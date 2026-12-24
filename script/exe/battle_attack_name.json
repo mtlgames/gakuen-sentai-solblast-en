@@ -1,0 +1,611 @@
+{
+ "file": "SLPS_018.52",
+ "entries": [
+  {
+   "id": "0x80018144",
+   "box": "battle_attack_name",
+   "jp": "マグナム・レベル２",
+   "en": ""
+  },
+  {
+   "id": "0x80018158",
+   "box": "battle_attack_name",
+   "jp": "マグナム・レベル１",
+   "en": ""
+  },
+  {
+   "id": "0x8001816C",
+   "box": "battle_attack_name",
+   "jp": "集中光弾",
+   "en": ""
+  },
+  {
+   "id": "0x80018178",
+   "box": "battle_attack_name",
+   "jp": "回復光弾",
+   "en": ""
+  },
+  {
+   "id": "0x80018184",
+   "box": "battle_attack_name",
+   "jp": "拡散光弾",
+   "en": ""
+  },
+  {
+   "id": "0x80018190",
+   "box": "battle_attack_name",
+   "jp": "グレネード",
+   "en": ""
+  },
+  {
+   "id": "0x8001819C",
+   "box": "battle_attack_name",
+   "jp": "シャインスパーク",
+   "en": ""
+  },
+  {
+   "id": "0x800181B0",
+   "box": "battle_attack_name",
+   "jp": "６連ビーム",
+   "en": ""
+  },
+  {
+   "id": "0x800181BC",
+   "box": "battle_attack_name",
+   "jp": "リフレクトビーム",
+   "en": ""
+  },
+  {
+   "id": "0x800181D0",
+   "box": "battle_attack_name",
+   "jp": "機銃掃射",
+   "en": ""
+  },
+  {
+   "id": "0x800181DC",
+   "box": "battle_attack_name",
+   "jp": "機銃バースト",
+   "en": ""
+  },
+  {
+   "id": "0x800181EC",
+   "box": "battle_attack_name",
+   "jp": "殺人光線",
+   "en": ""
+  },
+  {
+   "id": "0x800181F8",
+   "box": "battle_attack_name",
+   "jp": "回復光線",
+   "en": ""
+  },
+  {
+   "id": "0x80018204",
+   "box": "battle_attack_name",
+   "jp": "ファニーキャノン",
+   "en": ""
+  },
+  {
+   "id": "0x80018218",
+   "box": "battle_attack_name",
+   "jp": "パワーボム",
+   "en": ""
+  },
+  {
+   "id": "0x80018224",
+   "box": "battle_attack_name",
+   "jp": "クロー改",
+   "en": ""
+  },
+  {
+   "id": "0x80018230",
+   "box": "battle_attack_name",
+   "jp": "ロケットパンチ",
+   "en": ""
+  },
+  {
+   "id": "0x80018240",
+   "box": "battle_attack_name",
+   "jp": "ドーピング",
+   "en": ""
+  },
+  {
+   "id": "0x8001824C",
+   "box": "battle_attack_name",
+   "jp": "シールド",
+   "en": ""
+  },
+  {
+   "id": "0x80018258",
+   "box": "battle_attack_name",
+   "jp": "手りゅう弾ＩＩ",
+   "en": ""
+  },
+  {
+   "id": "0x80018268",
+   "box": "battle_attack_name",
+   "jp": "手りゅう弾Ｉ",
+   "en": ""
+  },
+  {
+   "id": "0x80018278",
+   "box": "battle_attack_name",
+   "jp": "Ｓ・チャージ",
+   "en": ""
+  },
+  {
+   "id": "0x80018288",
+   "box": "battle_attack_name",
+   "jp": "ブースターＩＩ",
+   "en": ""
+  },
+  {
+   "id": "0x80018298",
+   "box": "battle_attack_name",
+   "jp": "ブースターＩ",
+   "en": ""
+  },
+  {
+   "id": "0x800182A8",
+   "box": "battle_attack_name",
+   "jp": "ダッシュパンチＣ",
+   "en": ""
+  },
+  {
+   "id": "0x800182BC",
+   "box": "battle_attack_name",
+   "jp": "ダッシュパンチＢ",
+   "en": ""
+  },
+  {
+   "id": "0x800182D0",
+   "box": "battle_attack_name",
+   "jp": "ダッシュパンチＡ",
+   "en": ""
+  },
+  {
+   "id": "0x800182E4",
+   "box": "battle_attack_name",
+   "jp": "ソルブラスター",
+   "en": ""
+  },
+  {
+   "id": "0x800182F4",
+   "box": "battle_attack_name",
+   "jp": "アルテミス",
+   "en": ""
+  },
+  {
+   "id": "0x80018300",
+   "box": "battle_attack_name",
+   "jp": "音速斬り",
+   "en": ""
+  },
+  {
+   "id": "0x8001830C",
+   "box": "battle_attack_name",
+   "jp": "分身殺風陣",
+   "en": ""
+  },
+  {
+   "id": "0x80018318",
+   "box": "battle_attack_name",
+   "jp": "京子ミラクルデンジャラススペシャル　略してＫＭＤＳ",
+   "en": ""
+  },
+  {
+   "id": "0x8001834C",
+   "box": "battle_attack_name",
+   "jp": "グンニグル",
+   "en": ""
+  },
+  {
+   "id": "0x80018358",
+   "box": "battle_attack_name",
+   "jp": "かりんチャージ",
+   "en": ""
+  },
+  {
+   "id": "0x80018368",
+   "box": "battle_attack_name",
+   "jp": "かりんパンチ",
+   "en": ""
+  },
+  {
+   "id": "0x80018378",
+   "box": "battle_attack_name",
+   "jp": "エース・テンプテーション",
+   "en": ""
+  },
+  {
+   "id": "0x80018394",
+   "box": "battle_attack_name",
+   "jp": "エース・チャージ",
+   "en": ""
+  },
+  {
+   "id": "0x800183A8",
+   "box": "battle_attack_name",
+   "jp": "エース・リカバリー",
+   "en": ""
+  },
+  {
+   "id": "0x800183BC",
+   "box": "battle_attack_name",
+   "jp": "エース・ショット",
+   "en": ""
+  },
+  {
+   "id": "0x800183D0",
+   "box": "battle_attack_name",
+   "jp": "エース・コンボプラス",
+   "en": ""
+  },
+  {
+   "id": "0x800183E8",
+   "box": "battle_attack_name",
+   "jp": "エース・コンボ",
+   "en": ""
+  },
+  {
+   "id": "0x800183F8",
+   "box": "battle_attack_name",
+   "jp": "ファイナル・ドラゴン・ブレス",
+   "en": ""
+  },
+  {
+   "id": "0x80018418",
+   "box": "battle_attack_name",
+   "jp": "ドラゴン・ブレス",
+   "en": ""
+  },
+  {
+   "id": "0x8001842C",
+   "box": "battle_attack_name",
+   "jp": "ドラゴン・ナックル",
+   "en": ""
+  },
+  {
+   "id": "0x80018440",
+   "box": "battle_attack_name",
+   "jp": "サルベーション・レイ",
+   "en": ""
+  },
+  {
+   "id": "0x80018458",
+   "box": "battle_attack_name",
+   "jp": "ペリファイ・ライト",
+   "en": ""
+  },
+  {
+   "id": "0x8001846C",
+   "box": "battle_attack_name",
+   "jp": "ヒーリング・レイ",
+   "en": ""
+  },
+  {
+   "id": "0x80018480",
+   "box": "battle_attack_name",
+   "jp": "ヘヴンズ・ソード",
+   "en": ""
+  },
+  {
+   "id": "0x80018494",
+   "box": "battle_attack_name",
+   "jp": "パニッシュ",
+   "en": ""
+  },
+  {
+   "id": "0x800184A0",
+   "box": "battle_attack_name",
+   "jp": "フラッシュ・インパクト",
+   "en": ""
+  },
+  {
+   "id": "0x800184B8",
+   "box": "battle_attack_name",
+   "jp": "チャージ",
+   "en": ""
+  },
+  {
+   "id": "0x800184C4",
+   "box": "battle_attack_name",
+   "jp": "リカバリー",
+   "en": ""
+  },
+  {
+   "id": "0x800184D0",
+   "box": "battle_attack_name",
+   "jp": "サウンド・ウェーブ",
+   "en": ""
+  },
+  {
+   "id": "0x800184E4",
+   "box": "battle_attack_name",
+   "jp": "超・ハウリング・ボイス",
+   "en": ""
+  },
+  {
+   "id": "0x800184FC",
+   "box": "battle_attack_name",
+   "jp": "ハウリング・ボイス",
+   "en": ""
+  },
+  {
+   "id": "0x80018510",
+   "box": "battle_attack_name",
+   "jp": "マーシィ",
+   "en": ""
+  },
+  {
+   "id": "0x8001851C",
+   "box": "battle_attack_name",
+   "jp": "チェリーストーム",
+   "en": ""
+  },
+  {
+   "id": "0x80018530",
+   "box": "battle_attack_name",
+   "jp": "アースウィンド",
+   "en": ""
+  },
+  {
+   "id": "0x80018540",
+   "box": "battle_attack_name",
+   "jp": "ウィスパー",
+   "en": ""
+  },
+  {
+   "id": "0x8001854C",
+   "box": "battle_attack_name",
+   "jp": "アースクェイク",
+   "en": ""
+  },
+  {
+   "id": "0x8001855C",
+   "box": "battle_attack_name",
+   "jp": "チェリーボム",
+   "en": ""
+  },
+  {
+   "id": "0x8001856C",
+   "box": "battle_attack_name",
+   "jp": "友達になろうよ！",
+   "en": ""
+  },
+  {
+   "id": "0x80018580",
+   "box": "battle_attack_name",
+   "jp": "がんばって～！！",
+   "en": ""
+  },
+  {
+   "id": "0x80018594",
+   "box": "battle_attack_name",
+   "jp": "元気だして～！！",
+   "en": ""
+  },
+  {
+   "id": "0x800185A8",
+   "box": "battle_attack_name",
+   "jp": "鎌いたち",
+   "en": ""
+  },
+  {
+   "id": "0x800185B4",
+   "box": "battle_attack_name",
+   "jp": "殺人魔球",
+   "en": ""
+  },
+  {
+   "id": "0x800185C0",
+   "box": "battle_attack_name",
+   "jp": "スーパーＺ",
+   "en": ""
+  },
+  {
+   "id": "0x800185CC",
+   "box": "battle_attack_name",
+   "jp": "パイルボール",
+   "en": ""
+  },
+  {
+   "id": "0x800185DC",
+   "box": "battle_attack_name",
+   "jp": "ホームラン・飯綱落とし",
+   "en": ""
+  },
+  {
+   "id": "0x800185F4",
+   "box": "battle_attack_name",
+   "jp": "真空地獄車",
+   "en": ""
+  },
+  {
+   "id": "0x80018600",
+   "box": "battle_attack_name",
+   "jp": "マッハ・大外刈り",
+   "en": ""
+  },
+  {
+   "id": "0x80018614",
+   "box": "battle_attack_name",
+   "jp": "ウォーター・シュラウド",
+   "en": ""
+  },
+  {
+   "id": "0x8001862C",
+   "box": "battle_attack_name",
+   "jp": "パラライズ",
+   "en": ""
+  },
+  {
+   "id": "0x80018638",
+   "box": "battle_attack_name",
+   "jp": "オキシディション",
+   "en": ""
+  },
+  {
+   "id": "0x8001864C",
+   "box": "battle_attack_name",
+   "jp": "デス・クラウド",
+   "en": ""
+  },
+  {
+   "id": "0x8001865C",
+   "box": "battle_attack_name",
+   "jp": "ポイズン",
+   "en": ""
+  },
+  {
+   "id": "0x80018668",
+   "box": "battle_attack_name",
+   "jp": "フレア・ブレス",
+   "en": ""
+  },
+  {
+   "id": "0x80018678",
+   "box": "battle_attack_name",
+   "jp": "スレイプニール・チャージ",
+   "en": ""
+  },
+  {
+   "id": "0x80018694",
+   "box": "battle_attack_name",
+   "jp": "ウィスプ・ライト",
+   "en": ""
+  },
+  {
+   "id": "0x800186A8",
+   "box": "battle_attack_name",
+   "jp": "フェニックス・ウイング",
+   "en": ""
+  },
+  {
+   "id": "0x800186C0",
+   "box": "battle_attack_name",
+   "jp": "イフリート・ナックル",
+   "en": ""
+  },
+  {
+   "id": "0x800186D8",
+   "box": "battle_attack_name",
+   "jp": "サラマンダ・ブロウ",
+   "en": ""
+  },
+  {
+   "id": "0x800186EC",
+   "box": "battle_attack_name",
+   "jp": "クリティカル！",
+   "en": ""
+  },
+  {
+   "id": "0x800186FC",
+   "box": "battle_attack_name",
+   "jp": "ヒット！",
+   "en": ""
+  },
+  {
+   "id": "0x80018708",
+   "box": "battle_attack_name",
+   "jp": "武器攻撃",
+   "en": ""
+  },
+  {
+   "id": "0x80018714",
+   "box": "battle_attack_name",
+   "jp": "通常攻撃・レベル３",
+   "en": ""
+  },
+  {
+   "id": "0x80018728",
+   "box": "battle_attack_name",
+   "jp": "通常攻撃・レベル２",
+   "en": ""
+  },
+  {
+   "id": "0x8001873C",
+   "box": "battle_attack_name",
+   "jp": "通常攻撃・レベル１",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A50",
+   "box": "battle_attack_name",
+   "jp": "電撃",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A58",
+   "box": "battle_attack_name",
+   "jp": "ビット",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A60",
+   "box": "battle_attack_name",
+   "jp": "クロー",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A68",
+   "box": "battle_attack_name",
+   "jp": "ガス",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A70",
+   "box": "battle_attack_name",
+   "jp": "爆撃",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A78",
+   "box": "battle_attack_name",
+   "jp": "火輪",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A80",
+   "box": "battle_attack_name",
+   "jp": "サート",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A88",
+   "box": "battle_attack_name",
+   "jp": "烈風陣",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A90",
+   "box": "battle_attack_name",
+   "jp": "春風陣",
+   "en": ""
+  },
+  {
+   "id": "0x800C6A98",
+   "box": "battle_attack_name",
+   "jp": "ニトロ",
+   "en": ""
+  },
+  {
+   "id": "0x800C6AA0",
+   "box": "battle_attack_name",
+   "jp": "反撃",
+   "en": ""
+  },
+  {
+   "id": "0x800C6AA8",
+   "box": "battle_attack_name",
+   "jp": "ミス！",
+   "en": ""
+  },
+  {
+   "id": "0x800C6ADC",
+   "box": "battle_attack_name",
+   "jp": "成功！",
+   "en": ""
+  }
+ ]
+}

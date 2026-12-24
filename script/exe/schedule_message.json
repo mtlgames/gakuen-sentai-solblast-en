@@ -1,0 +1,155 @@
+{
+ "file": "SLPS_018.52",
+ "entries": [
+  {
+   "id": "0x80010CBC",
+   "box": "schedule_message",
+   "jp": "以前のスケジュールの中に強化不能の項目が有ります。[n]スケジュールを設定しなおしてください。",
+   "en": ""
+  },
+  {
+   "id": "0x80010D18",
+   "box": "schedule_message",
+   "jp": "どちらを鍛えますか？",
+   "en": ""
+  },
+  {
+   "id": "0x80010D30",
+   "box": "schedule_message",
+   "jp": "このスケジュールで良いですか。",
+   "en": ""
+  },
+  {
+   "id": "0x80010D50",
+   "box": "schedule_message",
+   "jp": "何を覚えますか？[n]一度習得すると変更できません。",
+   "en": ""
+  },
+  {
+   "id": "0x80010D84",
+   "box": "schedule_message",
+   "jp": "何をしますか。",
+   "en": ""
+  },
+  {
+   "id": "0x80010D94",
+   "box": "schedule_message",
+   "jp": "何を開発しますか。",
+   "en": ""
+  },
+  {
+   "id": "0x80010DA8",
+   "box": "schedule_message",
+   "jp": "誰の武器を改良しますか？",
+   "en": ""
+  },
+  {
+   "id": "0x80010DC4",
+   "box": "schedule_message",
+   "jp": "スケジュールの設定が、完了していません。",
+   "en": ""
+  },
+  {
+   "id": "0x80010DF0",
+   "box": "schedule_message",
+   "jp": "曜日を選んでください。",
+   "en": ""
+  },
+  {
+   "id": "0x80010E08",
+   "box": "schedule_message",
+   "jp": "トレーニングメニューを選択してください。",
+   "en": ""
+  },
+  {
+   "id": "0x80010E34",
+   "box": "schedule_message",
+   "jp": "誰の特訓を行いますか？",
+   "en": ""
+  },
+  {
+   "id": "0x80010E4C",
+   "box": "schedule_message",
+   "jp": "スケジュールを決めてください。",
+   "en": ""
+  },
+  {
+   "id": "0x80010E6C",
+   "box": "schedule_message",
+   "jp": "使用武器の改良を行います。",
+   "en": ""
+  },
+  {
+   "id": "0x80010E88",
+   "box": "schedule_message",
+   "jp": "キャラクターの訓練をします。",
+   "en": ""
+  },
+  {
+   "id": "0x80010EA8",
+   "box": "schedule_message",
+   "jp": "スケジュールを実行します。",
+   "en": ""
+  },
+  {
+   "id": "0x80010EC4",
+   "box": "schedule_message",
+   "jp": "クイックセーブを行います。",
+   "en": ""
+  },
+  {
+   "id": "0x80010EE0",
+   "box": "schedule_message",
+   "jp": "システムメニューを呼び出します。",
+   "en": ""
+  },
+  {
+   "id": "0x80010F04",
+   "box": "schedule_message",
+   "jp": "この武器はもう改良出来ません。",
+   "en": ""
+  },
+  {
+   "id": "0x80010F24",
+   "box": "schedule_message",
+   "jp": "ホワイトボウ",
+   "en": ""
+  },
+  {
+   "id": "0x80010F34",
+   "box": "schedule_message",
+   "jp": "ピンクブレード",
+   "en": ""
+  },
+  {
+   "id": "0x80010F44",
+   "box": "schedule_message",
+   "jp": "グリーンチャクラム",
+   "en": ""
+  },
+  {
+   "id": "0x80010F58",
+   "box": "schedule_message",
+   "jp": "イエローバット",
+   "en": ""
+  },
+  {
+   "id": "0x80010F68",
+   "box": "schedule_message",
+   "jp": "ブルージャベリン",
+   "en": ""
+  },
+  {
+   "id": "0x80010F7C",
+   "box": "schedule_message",
+   "jp": "レッドトンファー",
+   "en": ""
+  },
+  {
+   "id": "0x800C6848",
+   "box": "schedule_message",
+   "jp": "　",
+   "en": ""
+  }
+ ]
+}

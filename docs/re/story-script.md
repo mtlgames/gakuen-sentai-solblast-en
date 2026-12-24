@@ -14,6 +14,16 @@ the EXE (unused). Files end with 0x1A.
 2. 0x800459A8 collects labels (`L` + 4 characters) into a table at the head of the buffer: count byte, then 4 bytes each.
 3. 0x80045A7C turns decimal arguments into raw bytes; 0x80046190 resolves labels.
 
+4. The result is: label count, a 4-byte offset per label, then the code; the `L` commands themselves are gone.
+
+`tools/story.py` is this compiler in Python; `tools/debug/check_compile.py` compares it with RAM for all 84 files that have
+text and are loaded: identical (verified, run). Details that matter when writing source text:
+
+- The compiler has no notion of a box: letters and digits inside `T...E` are commands too. A half-width character it doesn't
+  know (`!`, `?`, a digit without a letter) is dropped.
+- A number with a leading 0 is octal (`S04` = 4). `V` stores start, then end minus start.
+- A `T` inside a box is ignored: where the developers forgot an `E`, two boxes became one (15 times, in 13 files; `[T]` in `script/`).
+
 ## Commands (jump table 0x80013564; verified in code, meaning seen in the run where marked +)
 
 | Command | Meaning |

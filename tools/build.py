@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import check_rom
+import extract
 
 DISC = ROOT / "work/disc"
 LAYOUT = DISC / "layout.xml"
@@ -100,8 +101,9 @@ def differences(image):
 
 
 def edits():
-    """{disc path: new bytes} for the translation. Filled from phase 4 on."""
-    return {}
+    """{disc path: new bytes} for the translation: the files with English in script/."""
+    unpack()
+    return extract.rebuilt(extract.load())
 
 
 def main():

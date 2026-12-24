@@ -1,0 +1,191 @@
+{
+ "file": "SLPS_018.52",
+ "entries": [
+  {
+   "id": "0x800188E0",
+   "box": "battle_unit_name",
+   "jp": "ＫＳＲ－３",
+   "en": ""
+  },
+  {
+   "id": "0x800188EC",
+   "box": "battle_unit_name",
+   "jp": "ＮＫＲ－１",
+   "en": ""
+  },
+  {
+   "id": "0x800188F8",
+   "box": "battle_unit_name",
+   "jp": "ＮＫＲ－３",
+   "en": ""
+  },
+  {
+   "id": "0x80018D10",
+   "box": "battle_unit_name",
+   "jp": "ＳＪ－２",
+   "en": ""
+  },
+  {
+   "id": "0x80018D1C",
+   "box": "battle_unit_name",
+   "jp": "ＳＪ－１",
+   "en": ""
+  },
+  {
+   "id": "0x80018D28",
+   "box": "battle_unit_name",
+   "jp": "ＮＫＲ－ＬＳＴ",
+   "en": ""
+  },
+  {
+   "id": "0x80018D38",
+   "box": "battle_unit_name",
+   "jp": "ＮＫＲ－２Ｒ",
+   "en": ""
+  },
+  {
+   "id": "0x80018D48",
+   "box": "battle_unit_name",
+   "jp": "ＮＫＲ－２Ｈ",
+   "en": ""
+  },
+  {
+   "id": "0x80018D58",
+   "box": "battle_unit_name",
+   "jp": "ＮＫＲ－２Ｋ",
+   "en": ""
+  },
+  {
+   "id": "0x80018D68",
+   "box": "battle_unit_name",
+   "jp": "ＳＪ－３",
+   "en": ""
+  },
+  {
+   "id": "0x80018D74",
+   "box": "battle_unit_name",
+   "jp": "ＫＳＲ－５",
+   "en": ""
+  },
+  {
+   "id": "0x80018D80",
+   "box": "battle_unit_name",
+   "jp": "ＫＳＲ－４",
+   "en": ""
+  },
+  {
+   "id": "0x80018D8C",
+   "box": "battle_unit_name",
+   "jp": "ＫＳＲ－２",
+   "en": ""
+  },
+  {
+   "id": "0x80018D98",
+   "box": "battle_unit_name",
+   "jp": "ＫＳＲ－１",
+   "en": ""
+  },
+  {
+   "id": "0x80018DA4",
+   "box": "battle_unit_name",
+   "jp": "ザッカー",
+   "en": ""
+  },
+  {
+   "id": "0x80018DB0",
+   "box": "battle_unit_name",
+   "jp": "テシター",
+   "en": ""
+  },
+  {
+   "id": "0x80018DBC",
+   "box": "battle_unit_name",
+   "jp": "シタッパー",
+   "en": ""
+  },
+  {
+   "id": "0x80018DC8",
+   "box": "battle_unit_name",
+   "jp": "キャプテンエース",
+   "en": ""
+  },
+  {
+   "id": "0x80018DDC",
+   "box": "battle_unit_name",
+   "jp": "キャプテンＤ",
+   "en": ""
+  },
+  {
+   "id": "0x80018DEC",
+   "box": "battle_unit_name",
+   "jp": "ソルホワイト",
+   "en": ""
+  },
+  {
+   "id": "0x80018DFC",
+   "box": "battle_unit_name",
+   "jp": "ソルオレンジ",
+   "en": ""
+  },
+  {
+   "id": "0x80018E0C",
+   "box": "battle_unit_name",
+   "jp": "ソルピンク",
+   "en": ""
+  },
+  {
+   "id": "0x80018E18",
+   "box": "battle_unit_name",
+   "jp": "ソルグリーン",
+   "en": ""
+  },
+  {
+   "id": "0x80018E28",
+   "box": "battle_unit_name",
+   "jp": "ソルイエロー",
+   "en": ""
+  },
+  {
+   "id": "0x80018E38",
+   "box": "battle_unit_name",
+   "jp": "ソルブルー",
+   "en": ""
+  },
+  {
+   "id": "0x80018E44",
+   "box": "battle_unit_name",
+   "jp": "ソルレッド",
+   "en": ""
+  },
+  {
+   "id": "0x80018E50",
+   "box": "battle_unit_name",
+   "jp": "フィールド",
+   "en": ""
+  },
+  {
+   "id": "0x800C6AB0",
+   "box": "battle_unit_name",
+   "jp": "シド",
+   "en": ""
+  },
+  {
+   "id": "0x800C6AB8",
+   "box": "battle_unit_name",
+   "jp": "ふめい",
+   "en": ""
+  },
+  {
+   "id": "0x800C6AC0",
+   "box": "battle_unit_name",
+   "jp": "混乱",
+   "en": ""
+  },
+  {
+   "id": "0x800C6AC8",
+   "box": "battle_unit_name",
+   "jp": "ザカー",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "file": "SLPS_018.52",
+ "entries": [
+  {
+   "id": "0x800AFBEC",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "Ｓ・ブロウ　　　Ｅ・ナックル　　Ｐ・ウイング　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFC1D",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "ウィスプ・ライトＳ・チャージ　　フレア・ブレス　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFC4E",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "ポイズン　　　　ニトロ　　　　　デス・クラウド　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFC7F",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "オキシディションパラライズ　　　Ｗ・シュラウド　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFCB0",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "Ｍ・大外刈り　　真空地獄車　　　Ｈ・飯綱落とし　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFCE1",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "パイルボール　　スーパーＺ　　　殺人魔球　　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFD12",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "春風陣　　　　　烈風陣　　　　　鎌いたち　　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFD43",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "元気だして～！！がんばって～！！友達になろうよ！",
+   "en": ""
+  },
+  {
+   "id": "0x800AFD74",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "チェリーボム　　アースクェイク　ウィスパー　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFDA5",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "アースウィンド　チェリーストームマーシィ　　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFDD6",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "Ｈ・ボイス　　　超・Ｈ・ボイス　Ｓ・ウェーブ　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFE07",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "リカバリー　　　チャージ　　　　サート　　　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFE38",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "Ｆ・インパクト　パニッシュ　　　ヘヴンズ・ソード",
+   "en": ""
+  },
+  {
+   "id": "0x800AFE69",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "ヒーリング・レイＰ・ライト　　　Ｓ・レイ　　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFE9A",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "Ｄ・ナックル　　Ｄ・ブレス　　　Ｆ・Ｄ・ブレス　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFECB",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "ヒーリング・レイＰ・ライト　　　Ｓ・レイ　　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFEFC",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "エース・コンボ　エース・コンボ＋エース・ショット",
+   "en": ""
+  },
+  {
+   "id": "0x800AFF2D",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "エース・リカバリエース・チャージエース・Ｔ　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFF60",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "かりんパンチ　　　　　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "0x800AFF91",
+   "box": "battle_move_cells",
+   "max": 24,
+   "jp": "かりんチャージ　　　　　　　　　　　　　　　　　",
+   "en": ""
+  }
+ ]
+}

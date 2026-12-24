@@ -10,6 +10,7 @@ Set first: SKILL is the folder printed by `python tools/skill.py`.
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 tools/build.py` -> `build/solblast_en.cue` + `.bin` (checks the dump against `rom.sha1` first; `--identity`: pack without edits and compare with the dump; changed files go in `edits()`, never into `work/disc/tree`)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py` (disc -> `script/`, keeps English; entry fields and text format in its docstring); `python -X utf8 tools/debug/check_compile.py [--rom build/solblast_en.cue --built]` compares the scripts the game compiles in RAM with ours
 - Smoke:    `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original disc: `python -X utf8 tools/doctor_check.py`)
 - Warp:     `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 20000` (scenes: `tools/debug/scenes.tsv`; several on one sheet: `sh tools/debug/try.sh A B`; string viewer, save editor: `docs/re/debug-tool.md`; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 tools/debug/check_scenes.py [--rom build/solblast_en.cue]` (all 393 scenes, edited saves, viewer; run it in the background)

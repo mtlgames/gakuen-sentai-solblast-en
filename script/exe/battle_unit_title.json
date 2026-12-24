@@ -1,0 +1,65 @@
+{
+ "file": "SLPS_018.52",
+ "entries": [
+  {
+   "id": "0x80016AC0",
+   "box": "battle_unit_title",
+   "jp": "『かりん』",
+   "en": ""
+  },
+  {
+   "id": "0x80016ACC",
+   "box": "battle_unit_title",
+   "jp": "『キャプテンエース』",
+   "en": ""
+  },
+  {
+   "id": "0x80016AE4",
+   "box": "battle_unit_title",
+   "jp": "『キャプテンＤ』",
+   "en": ""
+  },
+  {
+   "id": "0x80016AF8",
+   "box": "battle_unit_title",
+   "jp": "『ソルホワイト』",
+   "en": ""
+  },
+  {
+   "id": "0x80016B0C",
+   "box": "battle_unit_title",
+   "jp": "『ソルオレンジ』",
+   "en": ""
+  },
+  {
+   "id": "0x80016B20",
+   "box": "battle_unit_title",
+   "jp": "『ソルピンク』",
+   "en": ""
+  },
+  {
+   "id": "0x80016B30",
+   "box": "battle_unit_title",
+   "jp": "『ソルグリーン』",
+   "en": ""
+  },
+  {
+   "id": "0x80016B44",
+   "box": "battle_unit_title",
+   "jp": "『ソルイエロー』",
+   "en": ""
+  },
+  {
+   "id": "0x80016B58",
+   "box": "battle_unit_title",
+   "jp": "『ソルブルー』",
+   "en": ""
+  },
+  {
+   "id": "0x80016B68",
+   "box": "battle_unit_title",
+   "jp": "『ソルレッド』",
+   "en": ""
+  }
+ ]
+}
