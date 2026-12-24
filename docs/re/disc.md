@@ -1,4 +1,4 @@
-# Disc and first look (phase 0 notes; phase 1 completes them)
+# Disc
 
 Unpack (relative paths matter, see the skill's `platform-ps1.md`):
 
@@ -13,18 +13,8 @@ Unpack (relative paths matter, see the skill's `platform-ps1.md`):
 - `XA1/*.XA` (305 MB): one XA file, probably all the voices (guess). No .STR movie file.
 - `SE`, `SOUND*`: VAB/SEQ sound. `DA/*.WAV`, `DAPLUS.WAV`: the CD audio tracks.
 
-## Story scripts (verified: decodes as CP932 text; the meaning of the commands is a guess)
-
-Plain Shift-JIS text, one command per line, CRLF. Read from S_01A, S_01B and S_07A only:
-
-- `*` at a line start or after a command: a developer comment (scene title, portrait name, stage direction).
-- `L0100`: label. `H5,1,1`: background. `C0,1,1`: portrait. `M52`: music. `V163,187`: voice clip start and end.
-- `S0T...E`: text box; text can run over several lines, `R` = line break, `E` = wait for the button and end.
-  A raw CRLF inside a box also appears where the box edge wraps the line. `W176` inside text: a timed wait.
-- `S4`, `S04`, `S0`: text speed (guess), also inside a box after the opening bracket.
-- Speaker = the name before `「` in the text itself; there is no separate name field.
-- Commands are ASCII letters inside the text stream, so English text can't be stored as plain ASCII without
-  changing the parser or using full-width / remapped codes.
+Story scripts: `story-script.md`. File names the EXE never uses, and names it uses that aren't on the disc (`4X1.TIM`,
+`EG_223`-`EG_250` and others), are normal here: the game ships with leftovers.
 
 ## Boot (verified: `work/qa/boot`, `work/qa/ng`)
 

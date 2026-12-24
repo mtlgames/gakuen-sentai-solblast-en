@@ -12,4 +12,13 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| `disc.md` | Disc layout, how to unpack it, first look at the story scripts | file list verified, script commands are guesses |
+| `disc.md` | Disc layout, how to unpack it, boot route | verified |
+| `text-engine.md` | Font (BIOS), text box, inline codes, other text drawing, memory map, free space | verified; free RAM not yet run in battle, schedule, save |
+| `story-script.md` | STORY*.DAT source format, commands, compiler, game modes | verified in code; a few `P` codes are guesses |
+| `exe-text.md` | Japanese in the EXE: ranges, pointer tables, what is not text | verified (`tests/test_recon.py`) |
+| `graphics.md` | Every picture with drawn Japanese, every picture without | verified (`tests/test_recon.py`) |
+
+No compression and no archives anywhere on the disc. No earlier patch in any language: web searches on 2026-12-25 found none.
+
+Tools: `tools/re_listing.py` (annotated disassembly, xrefs), `tools/tim.py` (TIM read/write), `tools/montage.py` (contact sheets),
+`tools/debug/recon.lua` (font, text-box and RAM trap probe for `emu.py`).
