@@ -1,0 +1,6 @@
+# Cold boot (SCPH-5500 BIOS) -> logos, opening -> title (drawn by frame 3300) -> New Game -> first dialogue box.
+3400 -
+5 start
+295 -
+5 circle
+1300 -
