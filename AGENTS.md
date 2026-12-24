@@ -11,7 +11,8 @@ Set first: SKILL is the folder printed by `python tools/skill.py`.
 - Build:    `python -X utf8 tools/build.py` -> `build/solblast_en.cue` + `.bin` (checks the dump against `rom.sha1` first; written in phase 3)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original disc: `python -X utf8 tools/doctor_check.py`)
-- Warp:     `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; written in phase 2; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 20000` (scenes: `tools/debug/scenes.tsv`; several on one sheet: `sh tools/debug/try.sh A B`; string viewer, save editor: `docs/re/debug-tool.md`; never ask the user to play to a scene)
+- Scenes:   `python -X utf8 tools/debug/check_scenes.py [--rom build/solblast_en.cue]` (all 393 scenes, edited saves, viewer; run it in the background)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 

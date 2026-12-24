@@ -33,10 +33,20 @@ the EXE (unused). Files end with 0x1A.
 | `Pn` | game command, below |
 | `Z` | end of the file: back to the schedule |
 
-`Pn`, n < 119: tens digit = girl and sign (even +10, odd -10), ones digit = stat (0-8). Otherwise (table 0x800135F4):
-140 and 170 = battle type 0, 171-173 = types 1-3 (type in 0x800C6BCC, then story state 5 in 0x800C6856); 141 = Karin joins
-(guess); 150-158, 190, 191 = story flags at 0x801766CE and up; 160-169 = 0x8001D960 with a track number (CD audio, guess);
-180 = story state 8 (guess: game over or ending); 200-205 = other flags and effects, not read yet.
+`Pn`, n < 119: tens digit = girl and sign (even +10, odd -10), ones digit = stat (0-8). Otherwise (table 0x800135F4, all read in the code):
+
+| `P` | Does |
+|---|---|
+| 140, 170; 171-173 | battle of type 0; types 1-3 (type in 0x800C6BCC, then story state 5) + |
+| 141 | Karin joins: party slot 5 = 6, starting stats from 0x80035194 |
+| 150-152; 153-154; 155-156; 157-158 | flag 0x801766CE = 1-3; 0x8017672E = 1-2; 0x80176738 = 1-2; 0x80176744 = 1-2 |
+| 160-169 | 0x8001D960 with track 9, 11, 13, 19, 24, 8, 10, 12, 18, 23 (CD track or stream, guess) |
+| 180 | credits of this ending (story state 8) |
+| 190-191; 202-203; 204-205 | 0x80176750 = 1-2; 0x801766D6 = 1-2; 0x80176704 = 1-2 |
+| 200 | the next `B` is not a menu: it takes the battle's result (0x800C6BE8: 0 won, 1 lost). Only in `S_13B` |
+| 201 | stops the script and runs sprite effect 0x2A |
+
+`S_16A` has a stray `PP67`: it compiles to P0 and P67, harmless. `S_26A` has no text, only `P140`.
 
 ## Game modes (verified, code: dispatch 0x8001C02C; seen in the run: 3 boot/title, 1 story)
 

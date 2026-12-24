@@ -22,7 +22,7 @@ An 8bpp TIM has one 256-colour palette. "Unused" = the EXE never names the file:
 | `LOD/LOD09.TIM` | loading | 出番少ないなー… |
 | `LOD/LOD10.TIM` | loading | ヘアバンドって長くしてるとこうならない？ / アカン…なおさな… |
 | `LOD/LOD11.TIM` | loading | なァたつい… / この学校って女子はブルマじゃないんだよな… / 泣くほどのことか |
-| `LOD/LOD12.TIM` | loading, first after New Game (guess) | お願い ゲームをする時は部屋を明るくし、テレビモニターとの距離を十分に取ってプレイしてください。 + logo |
+| `LOD/LOD12.TIM` | loading | お願い ゲームをする時は部屋を明るくし、テレビモニターとの距離を十分に取ってプレイしてください。 + logo |
 | `SCHE1/1X1.TIM` | month card | 1月 |
 | `SCHE1/2X1.TIM` | month card | 2月 |
 | `SCHE1/3X1.TIM` | month card | 3月 |
@@ -38,7 +38,7 @@ An 8bpp TIM has one 256-colour palette. "Unused" = the EXE never names the file:
 | `SCHE1/W_P_C.TIM` | pattern under the story text box (4bpp, 16 palettes) | ソルブラスト, outline lettering |
 | `FIGHT1/BA_E_C4P.TIM` | battle icons, 32x24 cells | 攻撃 移動 終了 通常 行動 防御 武器 必殺 サポート かばう 身代り 合体 鉄壁 能力 はい いいえ |
 | `FIGHT1/BA_E_C4P.TIM` | battle name plates, slanted, 8 px | ソルレッド ソルブルー ソルイエロー テシター ソルグリーン カリン ソルピンク シタッパー ザカーシタッパー ザッカー ソルオレンジ ソルホワイト キャプテンD キャプテンA シド カヅキ サンジョウ キ (NKR_ SJ_ KSR_ N_ stay) |
-| `FIGHT1/EF_P.TIM` | strip at x 0-63, y 248-255 (4bpp) | top slice of 防御…身代りのぼ…; probably a leftover that never shows (guess): look for it on a battle tour |
+| `FIGHT1/EF_P.TIM` | strip at x 0-63, y 248-255 (4bpp) | four labels, 16x8 each, shown over a unit's head while it defends: 防御 鉄壁 身代り かばう (防御 seen in game: scene `bt_support_act`; the order of the last two is read from the pixels) |
 | `CHR7/EG_199.TIM` | curry bag, S_17A only | 激辛 カレー (cut off by the picture's edge) |
 
 ## No Japanese to redraw

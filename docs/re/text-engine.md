@@ -57,9 +57,9 @@ callers, for VWF) covers all text on the disc.
 
 - BSS 0x800C6AE8-0x80196F88 is cleared at start. The game never calls malloc (no A0:33 stub).
 - Stack from 0x80200000 down; biggest frames 0x12D00 (story compiler) and 0x11040 (TIM loader).
-- **Free RAM: 0x80197000-0x801E8000 stayed untouched** (trap fill 0xA5, title, two story files, a loading screen:
-  `emu.py ... --script tools/debug/recon.lua --var NOHOOKS=true`). Not yet run in battle, schedule, save or credits: repeat
-  there with the phase-2 warps before code depends on it, and prefer the low end.
+- **Free RAM: 0x80197000-0x801E8000 stayed untouched** in every mode (trap fill 0xA5: `docs/re/debug-tool.md` §Free RAM).
+  Prefer the low end: the stack comes down from the top.
+- A text box can be started by RAM writes alone: 0x8001E65C only sets variables (`tools/debug/viewer.lua`, `open_box`).
 - **Dead code in the EXE**, no reference found (guess until trapped): 0x800407A0-0x80041EE8 (a leftover stat editor,
   5.9 KB), 0x800452F8-0x80045758 (stat printout), 0x8001EA58-0x8001ED44.
 - Story file buffer 0x8015CA78; next variable used by code is past 0x8016CA78 (64 KB). Compiler buffer: 65,000 bytes for the
