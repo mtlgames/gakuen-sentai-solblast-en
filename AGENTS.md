@@ -8,7 +8,7 @@ Set first: SKILL is the folder printed by `python tools/skill.py`.
     export SKILL="$(python tools/skill.py)"
 
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
-- Build:    `python -X utf8 tools/build.py` -> `build/solblast_en.cue` + `.bin` (checks the dump against `rom.sha1` first; written in phase 3)
+- Build:    `python -X utf8 tools/build.py` -> `build/solblast_en.cue` + `.bin` (checks the dump against `rom.sha1` first; `--identity`: pack without edits and compare with the dump; changed files go in `edits()`, never into `work/disc/tree`)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original disc: `python -X utf8 tools/doctor_check.py`)
 - Warp:     `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 20000` (scenes: `tools/debug/scenes.tsv`; several on one sheet: `sh tools/debug/try.sh A B`; string viewer, save editor: `docs/re/debug-tool.md`; never ask the user to play to a scene)
