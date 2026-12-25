@@ -22,7 +22,7 @@ Set first: SKILL is the folder printed by `python tools/skill.py`.
 
 ## Paths
 - Original disc: `rom/Gakuen Sentai Solblast (Japan).cue` + 7 track .bin files (gitignored; SHA-1 of Track 1, the data track, in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked tree: `work/disc/tree`, layout `work/disc/layout.xml` (dumpsxiso, see `docs/re/README.md`).
-- Emulator: this repo's own PCSX-Redux QA fork in `tools/pcsx/` (release `qa-2`, `https://github.com/mtlgames/pcsx-redux/releases/download/qa-2/pcsx-redux-qa-70bd9f85-win64.zip`), BIOS `tools/bios/scph5500.bin`. Tools: `tools/mkpsxiso/` v2.30, `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0. All gitignored; restore with `fetch_emu.py pcsx|psx-bios|mkpsxiso|armips|xdelta3`.
+- Emulator: this repo's own PCSX-Redux QA fork in `tools/pcsx/` (latest release, installed one in `tools/pcsx/SOURCE.txt`, https://github.com/mtlgames/pcsx-redux/releases), BIOS `tools/bios/scph5500.bin`. Tools: `tools/mkpsxiso/` v2.30, `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0. All gitignored; restore with `fetch_emu.py pcsx|psx-bios|mkpsxiso|armips|xdelta3`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
