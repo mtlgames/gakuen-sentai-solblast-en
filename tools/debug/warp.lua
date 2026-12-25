@@ -51,6 +51,19 @@ local function run_choice(name, n)
   wait(at(0x800C686C, 1), "choice cursor", 1500)
   sleep(20)
 end
+-- box_<FILE>_<n>: the n-th box (T command, numbered as in the string viewer), played from the last jump before it (a
+-- section starts there: the compiled script has no labels), so its pictures are up; for sections behind a battle
+local function run_box(name, n)
+  open_story(name)
+  sleep(30)
+  local ops = S.parse()
+  local i = nth(ops, n, function(e) return e.op == "T" end, "box")
+  local from = i
+  while from > 1 and ops[from - 1].op ~= "J" do from = from - 1 end
+  S.goto_pc(ops[from].at)
+  S.mash("circle", function() return r16(S.MODE) ~= 1 or (S.r32(S.PC) > ops[i].at and r16(S.BOXBUSY) == 1) end, "box " .. n, 400)
+  sleep(90)
+end
 local BATTLE = { [140] = 0, [170] = 0, [171] = 1, [172] = 2, [173] = 3 }
 -- battle_<FILE>_<n>_m<month> plays it on another month's stage
 local function run_battle(name, n, month)
@@ -283,6 +296,8 @@ local function find(name)
   if s then return function() run_story(s) end end
   local f, n = name:match("^choice_(S_%w+)_(%d+)$")
   if f then return function() run_choice(f, tonumber(n)) end end
+  local bf, bn = name:match("^box_(S_%w+)_(%d+)$")
+  if bf then return function() run_box(bf, tonumber(bn)) end end
   local b, k, m = name:match("^battle_(S_%d+%a)_(%d+)_?m?(%d*)$")
   if b then return function() run_battle(b, tonumber(k), tonumber(m)) end end
   local u, row, e = name:match("^bt_special_(%d)_([fb])_(%d)$")

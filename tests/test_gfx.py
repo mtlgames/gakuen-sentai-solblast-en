@@ -62,6 +62,14 @@ def test_cells_beside_the_plates_stay(drawn):
         assert np.array_equal(old[cell], new[cell]), box
 
 
+def test_curry_bag_changes_only_around_its_letters(drawn):
+    """The old letters touch the bottom edge: a shadow mask that wraps round painted bars on the see-through top edge."""
+    path = "CHR7/EG_199.TIM"
+    old, new = Tim.parse((gfx.TREE / path).read_bytes()).indices, Tim.parse(drawn[path]).indices
+    y, x = np.nonzero(old != new)
+    assert y.min() >= 120 and x.min() >= 40 and x.max() < 130
+
+
 def test_labels_fit_their_cells(drawn):
     battle = Tim.parse(drawn["FIGHT1/BA_E_C4P.TIM"]).indices
     for name, (x, y) in gfx.plates().items():

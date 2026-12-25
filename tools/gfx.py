@@ -124,6 +124,13 @@ def spread(mask, px):
     return big.resize(mask.size, Image.BOX)
 
 
+def shifted(mask, dx, dy):
+    """mask moved by dx, dy; what leaves the picture is gone (ImageChops.offset brings it back in on the other side)."""
+    out = Image.new(mask.mode, mask.size)
+    out.paste(mask, (dx, dy))
+    return out
+
+
 def lettering(text, size, name="hand", align="center", leading=1.0, xscale=1.0, shear=0.0, angle=0, bold=0, weight=None):
     """L mask of the text, cropped to its ink; size is the height of a capital in pixels."""
     f = font(name, 200, weight)
@@ -497,7 +504,7 @@ def curry():
     kana = np.zeros_like(old)
     kana[162:192, 78:120] = white[162:192, 78:120] * 255
     old, kana = (spread(Image.fromarray(m), px).point(lambda v: 255 if v else 0) for m, px in ((old, 2), (kana, 1)))
-    old, kana = (ImageChops.lighter(m, ImageChops.lighter(ImageChops.offset(m, 1, 1), ImageChops.offset(m, 1, 2))) for m in (old, kana))
+    old, kana = (ImageChops.lighter(m, ImageChops.lighter(shifted(m, 1, 1), shifted(m, 1, 2))) for m in (old, kana))
     inside = small(star).point(lambda v: 255 if v > 127 else 0)
     p.paint(ImageChops.subtract(kana, inside), (148, 198, 0))
     p.heal(ImageChops.subtract(old, kana))

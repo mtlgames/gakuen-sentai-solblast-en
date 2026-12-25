@@ -17,6 +17,9 @@ disc and on a build **as long as the addresses below stay put**. Verified by `to
 Options of `warp.lua` (`--var NAME=1`): `GOD`, `FAST` (maximum stats), `HOLD=N` (keep running N frames after the scene), `TRACE`
 (log every state change). `pcwatch.lua` beside it logs the story interpreter.
 
+Any box with its pictures up, also behind a battle: `box_<FILE>_<n>` (numbered like the viewer ids below; not in `scenes.tsv`; use
+`--frames 20000`). It starts after the last jump before the box and presses Circle up to it.
+
 Scene names (`scenes.tsv`, written by `gen_scenes.py`): `story_<FILE>`, `choice_<FILE>_<n>`, `battle_<FILE>_<n>[_m<month>]`,
 `credits_<FILE>` (last page), `loading_0`-`12`, `month_1`-`12` (no 4: the game never shows it), `sched_*`, `save_*`, `load_*`,
 `title*`, `newgame`, `bt_*` (menus inside a battle), `bt_special_<unit 0-4>_<f|b>_<n>` (special attacks, front or back row).
