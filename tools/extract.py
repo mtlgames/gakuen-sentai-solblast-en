@@ -15,9 +15,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import exetext  # noqa: E402
 import story  # noqa: E402
+import vwf  # noqa: E402
 
 SCRIPT = ROOT / "script"
 UNUSED = {"S_26D"}  # a story file the EXE never names (docs/re/story-script.md)
+STORY_BUFFER = 0xF800  # the game loads a story file into 64 KB, whole sectors; its compiler takes 65,000 bytes
 
 
 def extract():
@@ -69,6 +71,37 @@ def rebuilt(docs, field="en"):
             out[path] = exetext.rebuild(data, found)
         else:
             out[path] = story.rebuild(data, {int(i.split(":")[1]): t for i, t in found.items()})
+    return out
+
+
+def english(docs):
+    """{disc file: new bytes} of the translation: English in the proportional font, untranslated lines as they are.
+    The EXE is always in it: it carries the engine."""
+    found = texts(docs)
+    exe = (story.TREE / exetext.NAME).read_bytes()
+    strings = {s.id: s for s in exetext.strings(exe)}
+    drawn = []
+    for path, lines in found.items():
+        for i, t in lines.items():
+            s = strings.get(i)
+            try:
+                if not s:
+                    lines[i] = vwf.wrap(t)
+                    drawn.append(lines[i])
+                elif s.box not in exetext.NO_END:
+                    drawn.append(exetext.layout(s, t))
+            except ValueError as e:
+                sys.exit(f"{i}: {e}")
+    codec = vwf.Codec(drawn)
+    out = {}
+    for path, lines in found.items():
+        if path != exetext.NAME:
+            data = (story.TREE / path).read_bytes()
+            out[path] = story.rebuild(data, {int(i.split(":")[1]): t for i, t in lines.items()}, codec.encode)
+            if len(out[path]) > STORY_BUFFER:
+                sys.exit(f"{path}: {len(out[path])} bytes, over the game's {STORY_BUFFER}")
+    exe, *rest = exetext.rebuild_english(exe, found.get(exetext.NAME, {}), codec, vwf.POOL)
+    out[exetext.NAME] = vwf.patch(exe, codec, *rest)
     return out
 
 

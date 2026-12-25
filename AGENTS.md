@@ -9,6 +9,8 @@ Set first: SKILL is the folder printed by `python tools/skill.py`.
 
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 tools/build.py` -> `build/solblast_en.cue` + `.bin` (checks the dump against `rom.sha1` first; `--identity`: pack without edits and compare with the dump; changed files go in `edits()`, never into `work/disc/tree`)
+- Marker:   `tools/build.py --marker` -> `build/marker.cue` (every string shows its id at full width); `--set 'ID=text'` -> `build/qa.cue` (try one line)
+- Boxes:    `python -X utf8 tools/check_boxes.py` (width gate; limits in `tools/windows.py`, shots `tools/debug/box_shots.py`); `python -X utf8 tools/vwf.py "text"` wraps a line; after engine changes also `python -X utf8 tools/debug/check_japanese.py`
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Extract:  `python -X utf8 tools/extract.py` (disc -> `script/`, keeps English; entry fields and text format in its docstring); `python -X utf8 tools/debug/check_compile.py [--rom build/solblast_en.cue --built]` compares the scripts the game compiles in RAM with ours
 - Smoke:    `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original disc: `python -X utf8 tools/doctor_check.py`)

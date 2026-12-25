@@ -306,6 +306,11 @@ L.on_frame(function(n)
       if FAST then S.max_stats() end
       L.log("WARP " .. SCENE .. " frame " .. L.frame)
       fn()
+      if SHOW then  -- the address of a pointer to a string: put that string into this scene's text box
+        S.sleep(30)
+        S.open_box(S.r32(SHOW), 0xFF)
+        S.sleep(40)
+      end
       reached = true
       L.log("REACHED " .. S.where() .. " frame " .. L.frame)
     end)

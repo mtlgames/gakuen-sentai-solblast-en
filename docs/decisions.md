@@ -14,3 +14,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-25 | Specs and plans | need approval, pre-approved | Pre-approved; every checkpoint too. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip |
 | D7 | 2026-12-25 | Saves the user already has | - | None provided; build the debug tool |
 | D8 | 2026-12-25 | Review agent | agent[:model[:effort]] | `claude:claude-opus-5-6:high` (set by the harness) |
+| D9 | 2026-12-25 | English font and widths | full-width BIOS letters (18 a row), half-width, VWF | Default, not asked: proportional 12 px Ark Pixel through our own engine, about 45 letters a row (`docs/re/vwf.md`) |
+| D10 | 2026-12-25 | Dates and pages in the save list | keep number + word, or word + number | Default, not asked: "Page 1: Solblast Data 0", "Month 6 Day 7" (the sprite table is rewritten) |

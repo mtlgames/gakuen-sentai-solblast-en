@@ -25,22 +25,10 @@ local function copy(a)
   S.p8(o, 0x45); S.p8(o + 1, 0)
 end
 
--- What the box-start routine 0x8001E65C does: only RAM writes.
-local function open_box(speed)
-  S.w16(0x800C681E, speed); S.w16(0x800C681A, 0); S.w32(0x800C682C, 0)
-  S.w16(0x800C6834, 1); S.w16(0x800C6836, 0); S.w16(0x800C683A, 0)
-  S.w32(0x800C6B04, BUF); S.w32(0x800C6B00, BUF)
-  for i, a in ipairs({ 0x801887B3, 0x801887D7, 0x801887FB, 0x8018881F }) do S.p8(a, 0x10 * i) end
-  S.p8(0x8018878F, 0); S.p8(0x80188843, 0x50)
-  for _, a in ipairs({ 0x80188788, 0x801887AC, 0x801887D0, 0x801887F4, 0x80188818, 0x8018883C }) do S.w16(a, 0) end
-  S.w16(0x800C6826, 0); S.w16(0x800C6838, 0)
-  S.w16(S.BOXBUSY, 1)
-end
-
 local shown = 0
 local function show(id, addr)
   copy(addr)
-  open_box(SPEED or 1)
+  S.open_box(BUF, SPEED or 1)
   S.sleep(1)
   local file, row, n = id:gsub("[^%w]", "_"), 0, 0
   while S.r16(S.BOXBUSY) ~= 0 do

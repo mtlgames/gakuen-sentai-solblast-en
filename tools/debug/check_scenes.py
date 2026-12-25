@@ -29,6 +29,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--rom", default=ROM)
     ap.add_argument("--jobs", type=int, default=8)
+    ap.add_argument("--out", default="work/states", help="states and proof shots (use another folder for a build)")
     ap.add_argument("--resume", action="store_true")
     a = ap.parse_args()
     if run("tools/debug/gen_scenes.py"):
@@ -40,7 +41,7 @@ def main():
     if run("tools/debug/save.py", "cases", card, "work/saves"):
         return 1
     bad = run(SCRIPTS / "scene_states.py", "regen", "tools/debug/scenes.tsv", "--rom", a.rom, "--warp", "tools/debug/warp.lua",
-              "--out", "work/states", "--jobs", a.jobs, "--frames", 20000, *(["--resume"] if a.resume else []),
+              "--out", a.out, "--jobs", a.jobs, "--frames", 20000, *(["--resume"] if a.resume else []),
               "--sav-cases", "work/saves/*.mcd", "--sav-route", LOAD_ROUTE, "--sav-flag", LOAD_FLAG)
     return 1 if run("tools/debug/check_viewer.py", "--rom", a.rom, "--jobs", min(a.jobs, 6)) or bad else 0
 

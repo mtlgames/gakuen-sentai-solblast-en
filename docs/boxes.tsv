@@ -1,0 +1,21 @@
+# group	wrap	line_max	shot	note
+# Measured on the marker build (tools/debug/box_shots.py). px: tools/windows.py owns the widths and rows named in the note.
+story	px	0	work/qa/shots/box_story.png	288 px, 3 rows on screen; up to 8, the box scrolls
+choice	px	0	work/qa/shots/box_choice.png	288 px, one row for each option
+schedule_message	px	0	work/qa/shots/box_schedule_message.png	288 px, 3 rows
+schedule_help	px	0	work/qa/shots/box_schedule_help.png	288 px, 3 rows
+training	px	0	work/qa/shots/box_training.png	288 px, 3 rows
+points	px	0	work/qa/shots/box_points.png	288 px, 3 rows
+memory_card	px	0	work/qa/shots/box_memory_card.png	288 px, 3 rows; answers on row 3 under a cursor at 0-127 and 144-271
+formation	px	0	work/qa/shots/box_formation.png	288 px, 2 rows; answers on row 2, same cursor
+cursor_option	px	0	work/qa/shots/box_cursor_option.png	288 px, 2 rows; answers on row 2, same cursor
+battle_unit_title	px	0	work/qa/shots/box_battle_unit_title.png	288 px, 2 rows
+battle_unit_name	px	0	work/qa/shots/box_battle_unit_name.png	288 px, 2 rows
+battle_attack_name	px	0	work/qa/shots/box_battle_attack_name.png	288 px, 2 rows
+battle_move_line	px	0	work/qa/shots/box_battle_move_line.png	288 px, 2 rows
+battle_help	px	0	work/qa/shots/box_battle_help.png	288 px, 2 rows
+battle_bonus	px	0	work/qa/shots/box_battle_bonus.png	288 px, 2 rows
+battle_move_cells	px	0	work/qa/shots/box_battle_move_cells.png	three names of 128 px, a|b|c
+save_menu	px	0	work/qa/shots/box_save_menu.png	fields of one picture, exetext.FIELDS and save_sprites
+credits	px	0	work/qa/shots/box_credits.png	16 rows of 256 px a page, centred by the build
+blank	px	0	work/qa/shots/box_blank.png	a single space that empties the box: never translated

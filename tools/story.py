@@ -237,8 +237,9 @@ def notes(data, start, end):
     return out
 
 
-def rebuild(data, texts):
-    """The source with boxes replaced: texts = {box number: text in the repo's format}. Everything else stays."""
+def rebuild(data, texts, encode=encode):
+    """The source with boxes replaced: texts = {box number: text in the repo's format}. Everything else stays.
+    encode: vwf.Codec.encode for the build, full-width characters by default."""
     out, at = b"", 0
     for box in boxes(data):
         if box.n in texts:

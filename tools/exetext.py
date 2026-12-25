@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import story  # noqa: E402
+import vwf  # noqa: E402
 
 NAME = "SLPS_018.52"
 BASE = 0x8000F800  # RAM address of file offset 0
@@ -76,6 +77,46 @@ CELLS = 24     # a battle_move_cells record: 24 characters and an E
 ROW = 16       # a row of a grid or of the credits
 NO_END = {"save_title", "system_title"}  # the console reads these: no E
 FIXED = {"battle_move_cells": CELLS, "save_menu": ROW, "credits": ROW}  # box -> cells in one row
+# Where the game cuts the pictures these are drawn into: x of each field, by row. English separates fields with "|".
+FIELDS = {
+    "battle_move_cells": [[0, 128], [0]],
+    # save, load, quick load; back, previous page, next page, quit; add page, new, colon; digits; title, page, month, day
+    "save_menu": [[0, 48, 96], [0, 48, 112, 176], [0, 128, 176], list(range(0, 256, 16)), [0, 112, 144, 184]],
+}
+
+
+# "Yes[x144]No": the cursor covers x 0-127 or 144-271 of a row fixed in the code (the Japanese questions wrapped to fill
+# the rows above it), so blank rows are added before the answers where our question is shorter.
+ANSWERS = "[x144]"
+ANSWER_PX = 128
+ANSWER_ROW = {"memory_card": 3, "formation": 2, "cursor_option": 2}
+
+
+def has_answers(box, jp):
+    return box in ANSWER_ROW and jp.rsplit("[n]", 1)[-1].startswith(("はい", "タイプＡ"))
+
+
+def save_sprites():
+    """{address of a sprite's x, y, u, v, w, h: (x, u, v, w), None = keep} for the English save menu: the original puts single
+    kanji (page, month, day) after their numbers; here words stand before them. Digits are 6 px wide, right-aligned in pairs."""
+    out = {}
+
+    def date(at, x):  # NEW is drawn in place of the first month digit
+        for i, new in enumerate([(x + 36, None, None, None), (x + 42, None, None, None), (x, 144, 64, 40),
+                                 (x + 82, None, None, None), (x + 88, None, None, None), (x + 58, 184, 64, 24)]):
+            out[at + 12 * i] = new
+
+    date(0x800AAADE, 100)
+    for row in range(4):
+        at = 0x800AAB5A + 0x6C * row
+        out[at], out[at + 12], out[at + 24] = (8, None, None, None), (14, None, None, None), (20, None, None, 8)
+        date(at + 36, 40)
+    for at in (0x800AAD3A, 0x800AADAA):  # tens, ones, page, colon, title, its number (one digit, or two in the first list)
+        for i, new in enumerate([(36, None, None, None), (42, None, None, None), (8, 112, 64, 32), (48, None, None, 8),
+                                 (58, None, None, 112), (138, None, None, None)]):
+            out[at + 12 * i] = new
+    out[0x800AAD82] = (144, None, None, None)
+    return out
 
 
 class String:
@@ -157,6 +198,60 @@ def rows(raw):
     return "[n]".join(decode(raw[i:i + ROW * 2]) for i in range(0, len(raw), ROW * 2))
 
 
+def place(s, text):
+    """Our text of a fixed layout for the proportional font: "|" goes to the next field, credits are centred."""
+    out = []
+    lines = text.split("[n]")
+    if s.box == "battle_move_cells":
+        names = text.split("|")
+        if len(names) != 3 or "[n]" in text:
+            raise ValueError(f"{s.id}: a record is three names: a|b|c")
+        lines = ["|".join(names[:2]), names[2]]
+    if len(lines) > (ROW if s.box == "credits" else len(FIELDS[s.box])):
+        raise ValueError(f"{s.id}: too many rows")
+    for i, line in enumerate(lines):
+        if s.box == "credits":
+            w = vwf.rows(line)[0]
+            if w > ROW * 16:
+                raise ValueError(f"{s.id}: {w} px: {line}")
+            out.append(f"[x{(ROW * 16 - w) // 4 * 2}]{line}" if w else "")
+            continue
+        starts, row = FIELDS[s.box][i], ""
+        fields = line.split("|")
+        if len(fields) > len(starts):
+            raise ValueError(f"{s.id}: more than {len(starts)} fields: {line}")
+        for field, x, end in zip(fields, starts, starts[1:] + [ROW * 16]):
+            if vwf.rows(field)[0] > end - x:
+                raise ValueError(f"{s.id}: over {end - x} px: {field}")
+            row += f"[x{x}]{field}" if x else field
+        out.append(row)
+    return "[n]".join(out)
+
+
+def layout(s, text):
+    """Our text of string s as it is drawn: rows broken, fields and answers in their places."""
+    if s.box in FIXED:
+        return place(s, text)
+    if ANSWERS not in text:
+        return vwf.wrap(text)
+    question, _, answers = text.rpartition("[n]")
+    row, question = ANSWER_ROW[s.box], vwf.wrap(question)
+    rows = question.count("[n]") + 1
+    if rows > row - 1:
+        raise ValueError(f"the question takes {rows} rows, the answers are on row {row}")
+    first, second = answers.split(ANSWERS)
+    if max(vwf.rows(first) + vwf.rows(second)) > ANSWER_PX:
+        raise ValueError(f"an answer is wider than the cursor, {ANSWER_PX} px")
+    return question + "[n]" * (row - rows) + answers
+
+
+def encode_english(s, text, codec):
+    """The bytes of string s for the proportional engine (tools/vwf.py), end code included."""
+    if s.box in NO_END:  # the console's own screens draw these
+        return story.encode(text)
+    return codec.encode(layout(s, text)) + b"E"
+
+
 def encode(s, text):
     """The bytes of string s with this text, end code included."""
     if s.kind in ("grid", "credits", "cells"):
@@ -188,6 +283,48 @@ def rebuild(data, texts):
     if left:
         raise ValueError(f"no such string: {sorted(left)}")
     return bytes(new)
+
+
+def rebuild_english(data, texts, codec, pool_at):
+    """(EXE, move records, save menu, string pool at address pool_at) with texts = {id: English}; the rest stays Japanese.
+
+    A string goes back into its slot if it fits, else into the pool, and everything that points to it follows."""
+    new, left, pool, moves, save = bytearray(data), dict(texts), bytearray(), [], b""
+    for s in strings(data):
+        text = left.pop(s.id, None)
+        if s.box in ("battle_move_cells", "save_menu"):  # the engine reads these from its own tables
+            code = encode_english(s, text, codec) if text else data[s.at:s.at + s.size]
+            if s.box == "save_menu":
+                save = code
+                for at, (x, u, v, w) in save_sprites().items() if text else ():
+                    for i, value in ((0, x), (2, u), (3, v), (4, w)):
+                        if value is not None:
+                            new[at + 2 * i - BASE:at + 2 * i + 2 - BASE] = value.to_bytes(2, "little")
+            else:
+                moves.append(code)
+            continue
+        if text is None:
+            continue
+        code = encode_english(s, text, codec)
+        if len(code) < s.size or len(code) == s.size and data[s.at + s.size] == 0:
+            new[s.at:s.at + s.size] = code.ljust(s.size, b"\0")
+            continue
+        if s.box == "system_title":
+            raise ValueError(f"{s.id}: {len(code)} bytes; the game copies {s.size}")
+        at = pool_at + len(pool)
+        pool += code + b"\0" * (4 - len(code) % 4)
+        for ref in s.refs:
+            i = ref - BASE
+            if s.id in {f"0x{a:08X}" for a in CODE_REFS}:  # lui, addiu
+                if new[i - 1] != 0x3C or new[i + 3] >> 2 != 9:
+                    raise ValueError(f"{s.id}: no lui/addiu at {ref:#x}")
+                new[i - 4:i - 2] = (at + 0x8000 >> 16).to_bytes(2, "little")
+                new[i:i + 2] = (at & 0xFFFF).to_bytes(2, "little")
+            else:
+                new[i:i + 4] = at.to_bytes(4, "little")
+    if left:
+        raise ValueError(f"no such string: {sorted(left)}")
+    return bytes(new), moves, save, bytes(pool)
 
 
 def uncovered(data):

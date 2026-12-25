@@ -2,6 +2,7 @@
 
     python -X utf8 tools/build.py              # the translation
     python -X utf8 tools/build.py --identity   # no edits: exit 1 unless the image equals the dump byte for byte
+    python -X utf8 tools/build.py --marker     # build/marker.cue: every string shows its id and fills its box
 
 Checks the dump against rom.sha1, unpacks it to work/disc/ if that is missing, then packs it again with mkpsxiso.
 edits() returns the changed files. They reach the image through `source` attributes in a generated layout, so
@@ -19,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import check_rom
 import extract
+import marker
 
 DISC = ROOT / "work/disc"
 LAYOUT = DISC / "layout.xml"
@@ -100,15 +102,17 @@ def differences(image):
     return found
 
 
-def edits():
-    """{disc path: new bytes} for the translation: the files with English in script/."""
+def edits(docs=None):
+    """{disc path: new bytes} for the translation: the EXE with the text engine, and the files with English in script/."""
     unpack()
-    return extract.rebuilt(extract.load())
+    return extract.english(docs or extract.load())
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true", help="pack with no edits and compare with the dump")
+    ap.add_argument("--marker", action="store_true", help="every string replaced by its id and filler (tools/marker.py)")
+    ap.add_argument("--set", action="append", metavar="ID=TEXT", help="build/qa.cue: this string gets this English (repeatable)")
     args = ap.parse_args()
     check_rom.check()
     if args.identity:
@@ -121,8 +125,15 @@ def main():
         out.unlink()
         out.with_suffix(".cue").unlink()
         return 1 if bad else 0
-    out = ROOT / "build/solblast_en.bin"
-    files = edits()
+    docs = marker.mark(extract.load()) if args.marker else extract.load()
+    if args.set:
+        left = dict(s.split("=", 1) for s in args.set)
+        for e in (e for doc in docs.values() for e in doc["entries"]):
+            e["en"] = left.pop(e["id"], e["en"])
+        if left:
+            sys.exit(f"no such string: {', '.join(left)}")
+    out = ROOT / f"build/{'qa' if args.set else 'marker' if args.marker else 'solblast_en'}.bin"
+    files = edits(docs)
     pack(files, out)
     print(f"{out.with_suffix('.cue').relative_to(ROOT).as_posix()}: {len(files)} files changed")
     return 0

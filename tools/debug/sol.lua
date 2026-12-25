@@ -180,4 +180,16 @@ function S.goto_pc(pc)
   S.w16(S.FREEZE, 0)
 end
 
+-- What the box-start routine 0x8001E65C does: only RAM writes. text: address of a string that ends in E.
+function S.open_box(text, speed)
+  S.w16(0x800C681E, speed); S.w16(0x800C681A, 0); S.w32(0x800C682C, 0)
+  S.w16(0x800C6834, 1); S.w16(0x800C6836, 0); S.w16(0x800C683A, 0)
+  S.w32(0x800C6B04, text); S.w32(0x800C6B00, text)
+  for i, a in ipairs({ 0x801887B3, 0x801887D7, 0x801887FB, 0x8018881F }) do S.p8(a, 0x10 * i) end
+  S.p8(0x8018878F, 0); S.p8(0x80188843, 0x50)
+  for _, a in ipairs({ 0x80188788, 0x801887AC, 0x801887D0, 0x801887F4, 0x80188818, 0x8018883C }) do S.w16(a, 0) end
+  S.w16(0x800C6826, 0); S.w16(0x800C6838, 0)
+  S.w16(S.BOXBUSY, 1)
+end
+
 return S

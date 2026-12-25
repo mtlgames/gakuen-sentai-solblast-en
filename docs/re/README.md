@@ -14,6 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | `disc.md` | Disc layout, how to unpack it, boot route | verified |
 | `text-engine.md` | Font (BIOS), text box, inline codes, other text drawing, memory map, free space | verified |
+| `vwf.md` | Our proportional text engine: codes, hooks, memory, measured boxes | verified (`tools/check_boxes.py`) |
 | `story-script.md` | STORY*.DAT source format, commands, compiler, game modes | verified (`tools/debug/check_compile.py`) |
 | `debug-tool.md` | Warps, string viewer, save editor; game states, calendar, save format, free RAM | verified (`tools/debug/check_scenes.py`) |
 | `exe-text.md` | Japanese in the EXE: ranges, pointer tables, what is not text | verified (`tests/test_recon.py`, `tests/test_extract.py`) |
