@@ -41,7 +41,7 @@
    "id": "0x80016D78",
    "box": "battle_move_line",
    "jp": "ブラーンチ　　　　　　　　ＢＰ　　７必殺技を全体対応にする",
-   "en": "Branch[x240]BP[x270]7[n]Makes a special attack hit everyone"
+   "en": "Branch[x240]BP[x270]7[n]Makes a special attack target everyone"
   },
   {
    "id": "0x80016DB4",
@@ -83,7 +83,7 @@
    "id": "0x80016E80",
    "box": "battle_move_line",
    "jp": "エース・テンプテーション　ＢＰ　１５敵全体を誘惑する",
-   "en": "Ace Temptation[x240]BP[x264]15[n]Seduces all enemies"
+   "en": "Ace Temptation[x240]BP[x264]15[n]Charms all enemies"
   },
   {
    "id": "0x80016EB8",
@@ -209,7 +209,7 @@
    "id": "0x80017310",
    "box": "battle_move_line",
    "jp": "ホームラン・飯綱落とし　　ＢＰ　２０全体＋α　防御不能　メカには無効",
-   "en": "Home Run Izuna Drop[x240]BP[x264]20[n]All + α, unblockable, useless on machines"
+   "en": "Home Run Izuna Drop[x240]BP[x264]20[n]All + extra, unblockable, useless on machines"
   },
   {
    "id": "0x80017358",
@@ -281,7 +281,7 @@
    "id": "0x800175D8",
    "box": "battle_move_line",
    "jp": "エース・テンプテーション　ＢＰ　１５敵単体を誘惑する",
-   "en": "Ace Temptation[x240]BP[x264]15[n]Seduces one enemy"
+   "en": "Ace Temptation[x240]BP[x264]15[n]Charms one enemy"
   },
   {
    "id": "0x80017610",
@@ -503,7 +503,7 @@
    "id": "0x80017DDC",
    "box": "battle_move_line",
    "jp": "ホームラン・飯綱落とし　　ＢＰ　２０単体＋α　防御不能　メカには無効",
-   "en": "Home Run Izuna Drop[x240]BP[x264]20[n]One + α, unblockable, useless on machines"
+   "en": "Home Run Izuna Drop[x240]BP[x264]20[n]One + extra, unblockable, useless on machines"
   },
   {
    "id": "0x80017E24",

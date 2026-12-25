@@ -90,7 +90,7 @@
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おかしいなあ…。[n]確率論から言っても今日は偶数番目に[n]来るはずだったのに……」",
-   "en": "Tatsui: \"[S4]It's odd... Going by probability, too, today's should have come on an even number...\""
+   "en": "Tatsui: \"[S4]It's odd... Even going by probability, today's should have come on an even number...\""
   },
   {
    "id": "S_21A:11",
@@ -438,7 +438,7 @@
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]なあ、会長はん。[n]ウチ、ちょおっと気になる事[n]思い出したんやけど」[X][W20]",
-   "en": "Hanada: \"[S4]Say, Prez-han. I just remembered somethin' that's botherin' me a wee bit.\"[X][W20]"
+   "en": "Hanada: \"[S4]Say, Prez-han. I just remembered somethin' that's botherin' me a little bit.\"[X][W20]"
   },
   {
    "id": "S_21A:58",

@@ -203,7 +203,7 @@
    "id": "0x80018E84",
    "box": "battle_help",
    "jp": "　敵を誘惑して、[n]見方に引き入れます。",
-   "en": "Seduces an enemy into joining your side."
+   "en": "Charms an enemy into joining your side."
   },
   {
    "id": "0x80018EAC",
@@ -287,7 +287,7 @@
    "id": "0x80019108",
    "box": "battle_help",
    "jp": "　味方のＨＰ、身体異常を完全回復[n]させます。原理は謎。",
-   "en": "Fully cures allies' HP and physical ailments. How it works is a mystery."
+   "en": "Fully restores allies' HP and cures physical ailments. How it works is a mystery."
   },
   {
    "id": "0x80019140",

@@ -5,7 +5,7 @@
    "id": "0x80010CBC",
    "box": "schedule_message",
    "jp": "以前のスケジュールの中に強化不能の項目が有ります。[n]スケジュールを設定しなおしてください。",
-   "en": "The previous schedule has something that can't be improved any more. Please plan the schedule again."
+   "en": "The previous schedule has something that can't be improved anymore. Please plan the schedule again."
   },
   {
    "id": "0x80010D18",
