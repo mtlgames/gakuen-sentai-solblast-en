@@ -7,6 +7,12 @@ An 8bpp TIM has one 256-colour palette. "Unused" = the EXE never names the file:
 
 ## Japanese to redraw
 
+All redrawn in English 2026-12-25: `tools/gfx.py` has one function per file and draws from the disc's own picture at build
+time (`python -X utf8 tools/gfx.py` writes PNGs to `work/gfx/en`); `tests/test_gfx.py` fails when a file of this table is
+missing there. What each says is in the code; choices that are not a plain translation: `docs/decisions.md` D13.
+Two sprite tables in the EXE changed with them (`gfx.patch_exe`): the second cell of the stat label 学力 at 0x800AA3D6, and the
+battle name plates (heroes 0x800B0380: u, v, width in 8 px; enemies 0x800B03CC: 22 rows of 7 cells; blank cell 160,192).
+
 | File | Where | Japanese |
 |---|---|---|
 | `OP/OP_TI_3B.TIM` | title | logo 学園戦隊ソルブラスト; 株式会社クリエイティブ ヘッズ (menu already English) |
@@ -37,7 +43,7 @@ An 8bpp TIM has one 256-colour palette. "Unused" = the EXE never names the file:
 | `SCHE1/EYE_C51.TIM` | schedule screen icons, 32x24 cells | 月 日 (date); 月火水木金土日; セーブ 実行 特訓 開発 通常 弱点 特殊 鉄拳 集中 反撃 見切 熱血 改良 兵器 予定; 学 体力 センス 愛 根性 運動 格闘 ヒーロー; スキル |
 | `SCHE1/W_P_C.TIM` | pattern under the story text box (4bpp, 16 palettes) | ソルブラスト, outline lettering |
 | `FIGHT1/BA_E_C4P.TIM` | battle icons, 32x24 cells | 攻撃 移動 終了 通常 行動 防御 武器 必殺 サポート かばう 身代り 合体 鉄壁 能力 はい いいえ |
-| `FIGHT1/BA_E_C4P.TIM` | battle name plates, slanted, 8 px | ソルレッド ソルブルー ソルイエロー テシター ソルグリーン カリン ソルピンク シタッパー ザカーシタッパー ザッカー ソルオレンジ ソルホワイト キャプテンD キャプテンA シド カヅキ サンジョウ キ (NKR_ SJ_ KSR_ N_ stay) |
+| `FIGHT1/BA_E_C4P.TIM` | battle name plates, slanted, 8 px | ソルレッド ソルブルー ソルイエロー テシター ソルグリーン カリン ソルピンク シタッパー ザカーシタッパー ザッカー ソルオレンジ ソルホワイト キャプテンD キャプテンA シド カヅキ サンジョウ キ (NKR_ SJ_ KSR_ N_ stay; テシター カリン カヅキ サンジョウ キ are never drawn, so they are left out) |
 | `FIGHT1/EF_P.TIM` | strip at x 0-63, y 248-255 (4bpp) | four labels, 16x8 each, shown over a unit's head while it defends: 防御 鉄壁 身代り かばう (防御 seen in game: scene `bt_support_act`; the order of the last two is read from the pixels) |
 | `CHR7/EG_199.TIM` | curry bag, S_17A only | 激辛 カレー (cut off by the picture's edge) |
 

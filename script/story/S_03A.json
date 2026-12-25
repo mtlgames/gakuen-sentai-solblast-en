@@ -17,140 +17,140 @@
     "昼休み・校舎、屋上"
    ],
    "jp": "　昼休み・校舎屋上",
-   "en": ""
+   "en": "Lunch break. The roof of the school building."
   },
   {
    "id": "S_03A:2",
    "box": "story",
    "speaker": "",
    "jp": "　手すりに寄りかかってぼんやりと空を見上げている男子生徒二人。",
-   "en": ""
+   "en": "Two boys lean against the railing, gazing blankly up at the sky."
   },
   {
    "id": "S_03A:3",
    "box": "story",
    "speaker": "",
    "jp": "　龍居と敦也だ。",
-   "en": ""
+   "en": "They are Tatsui and Atsuya."
   },
   {
    "id": "S_03A:4",
    "box": "story",
    "speaker": "",
    "jp": "　しばらくの沈黙の後、[n]敦也が口を開いた。",
-   "en": ""
+   "en": "After a long silence, Atsuya opens his mouth."
   },
   {
    "id": "S_03A:5",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]んー…、いい天気だなー…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Mmm... Nice weather, huh...\""
   },
   {
    "id": "S_03A:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん…、いい天気だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Mm... Nice weather.\""
   },
   {
    "id": "S_03A:7",
    "box": "story",
    "speaker": "",
    "jp": "　しばらく静寂。",
-   "en": ""
+   "en": "Silence for a while."
   },
   {
    "id": "S_03A:8",
    "box": "story",
    "speaker": "",
    "jp": "　まるで、時間の流れが遅くなったかのような錯覚さえ覚える、うららかな秋の午後、だ。",
-   "en": ""
+   "en": "It is a bright and gentle autumn afternoon, the kind that makes it seem as if time itself has slowed down."
   },
   {
    "id": "S_03A:9",
    "box": "story",
    "speaker": "",
    "jp": "　雲の流れを見ているとどれだけ時間が過ぎているのかわからなくなる。",
-   "en": ""
+   "en": "Watching the clouds drift by, one loses track of how much of it has passed."
   },
   {
    "id": "S_03A:10",
    "box": "story",
    "speaker": "",
    "jp": "　視線を空に向けたまま敦也が口を開いた。",
-   "en": ""
+   "en": "His eyes still on the sky, Atsuya opens his mouth."
   },
   {
    "id": "S_03A:11",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]どう？　最近。あれは」",
-   "en": ""
+   "en": "Atsuya: \"[S4]So, how's it going lately? That thing.\""
   },
   {
    "id": "S_03A:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]倦怠期…かな。[n]飽きた訳ではないけど、少し刺激がほしいね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]We're in a rut... I suppose. It's not that I'm tired of it, but I'd like a little excitement.\""
   },
   {
    "id": "S_03A:13",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]刺激…ね」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Excitement... huh.\""
   },
   {
    "id": "S_03A:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]刺激がね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Excitement, yes...\""
   },
   {
    "id": "S_03A:15",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]…、もうそろそろ授業かな。」",
-   "en": ""
+   "en": "Atsuya: \"[S4]...Guess it's about time for class.\""
   },
   {
    "id": "S_03A:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]次は世界史だったな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]World history's next, isn't it?\""
   },
   {
    "id": "S_03A:17",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]渡辺の授業か。こりゃ、睡魔に逆らうのに一苦労だな。全く、あいつの授業こそ刺激が欲しいよ…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Watanabe's class, huh. Gonna be a real fight to stay awake. Man, if anything needs a little excitement, it's that guy's classes...\""
   },
   {
    "id": "S_03A:18",
    "box": "story",
    "speaker": "",
    "jp": "　敦也が苦笑する。",
-   "en": ""
+   "en": "Atsuya smiles wryly."
   },
   {
    "id": "S_03A:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは、そう言うなよ。[n]ほら、ベルが鳴るぞ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha, don't be like that. Come on, the bell's about to ring.\""
   },
   {
    "id": "S_03A:20",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あ～あ…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Awww, man...\""
   },
   {
    "id": "S_03A:21",
@@ -165,7 +165,7 @@
     "はなだのテーマ"
    ],
    "jp": "　放課後・廊下",
-   "en": ""
+   "en": "After school. The corridor."
   },
   {
    "id": "S_03A:22",
@@ -175,77 +175,77 @@
     "(生徒会室に向かう龍居。その前にリポーター花田が現れる)"
    ],
    "jp": "花田「[S4]会長はん。こんちは」",
-   "en": ""
+   "en": "Hanada: \"[S4]Prez-han! How's it goin'?\""
   },
   {
    "id": "S_03A:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、花田くん。[n]何か事件でも？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hello there, Hanada-kun. Has there been an incident?\""
   },
   {
    "id": "S_03A:24",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]その事件をこれから探しに行くんですわ。[W120]あ、そや、会長はん。[n]もうそろそろ、なんぞでかいのドカーンと起こしたって下さいよ。[W30][n]あんたらが頼りなんですぅて」",
-   "en": ""
+   "en": "Hanada: \"[S4]An incident's just what I'm off to look for. [W120]Ah, say, Prez-han! Ain't it about time ya set off somethin' big for us, ka-boom? [W30]We're all countin' on you lot, y'know.\""
   },
   {
    "id": "S_03A:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは、僕に言われてもね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha, I'm not sure I'm the one to ask...\""
   },
   {
    "id": "S_03A:26",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]何、言うてますのん。[n]大体、あんなもん作って…」",
-   "en": ""
+   "en": "Hanada: \"[S4]What're ya talkin' about? I mean, who was it went and made that whatsit in the first place...\""
   },
   {
    "id": "S_03A:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]すまないけど、ちょっと急いでいるんだ。[n]その件についてはまた…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry, but I am in something of a hurry. As to that matter, some other time...\""
   },
   {
    "id": "S_03A:28",
    "box": "story",
    "speaker": "",
    "jp": "　そそくさと逃げようとする龍居に[n]後ろから花田ががなりたてる。",
-   "en": ""
+   "en": "Tatsui tries to slip away in haste, and Hanada bawls after him."
   },
   {
    "id": "S_03A:29",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]あ、ちょう、待ってーな！[n]　あんたら事件起こしてくれんと、うちら商売上がったりなんやで！[W132][n]　そーゆうんも会長はんの仕事ちゃうんかー！！こらあー、まてー！！[n]人の話し聞かんかー！！」",
-   "en": ""
+   "en": "Hanada: \"[S4]Ah, hey, hold it, will ya! If you lot don't cause us some incidents, we're goin' outta business here! [W132]Ain't that part of the Prez's job, too!? Heeey! Get back heeere!! Listen when folks are talkin' to ya!!\""
   },
   {
    "id": "S_03A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは、すごい仕事もあったもんだ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha, what a remarkable job I seem to have...\""
   },
   {
    "id": "S_03A:31",
    "box": "story",
    "speaker": "",
    "jp": "　そのまま小走りに廊下を[n]曲がったところで[n]“何か”が龍居の頭に閃いた。",
-   "en": ""
+   "en": "He trots on around the corner, and just then 'something' flashes through Tatsui's mind."
   },
   {
    "id": "S_03A:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm...?\""
   },
   {
    "id": "S_03A:33",
@@ -258,7 +258,7 @@
     "＃２Ｃ●「S4おっと、美織君が待ってるな」"
    ],
    "jp": "「花田君…か」[n]「敦也…、に何か頼まれていたかな？」「おっと、美織君が待ってるな」",
-   "en": ""
+   "en": "\"Hanada-kun... hm?\"[n]\"Atsuya... Did he ask me for something?\"[n]\"Whoops, Miori-kun is waiting for me.\""
   },
   {
    "id": "S_03A:34",
@@ -269,21 +269,21 @@
     "日常１（ド根性）"
    ],
    "jp": "龍居「[S4]花田君！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hanada-kun!\""
   },
   {
    "id": "S_03A:35",
    "box": "story",
    "speaker": "",
    "jp": "　角から頭だけ戻して花田を呼んでみたが既にそこには誰もいなかった。",
-   "en": ""
+   "en": "He pokes just his head back around the corner to call Hanada, but there is no longer anyone there."
   },
   {
    "id": "S_03A:36",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さすが、速い…、ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]As quick on her feet as ever... I see.\""
   },
   {
    "id": "S_03A:37",
@@ -295,7 +295,7 @@
     "＃２Ｃ●「S4まあ、いいか」"
    ],
    "jp": "「ま、備えあれば憂いなし…、か」[n]「まあ、いいか」",
-   "en": ""
+   "en": "\"Well, better safe than sorry... hm?\"[n]\"Oh, well. Never mind.\""
   },
   {
    "id": "S_03A:38",
@@ -308,14 +308,14 @@
     "日常１（ド根性）"
    ],
    "jp": "龍居「[S4]あ、思い出した」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, now I remember.\""
   },
   {
    "id": "S_03A:39",
    "box": "story",
    "speaker": "",
    "jp": "　ぽん、と手を打つ。",
-   "en": ""
+   "en": "He claps his fist into his palm."
   },
   {
    "id": "S_03A:40",
@@ -325,21 +325,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]そう言えば、アレが欲しいって[n]頼まれていたんだった。[n]いきなり渡して驚かせてやろうかな。[W166][n]うん、面白くなってきたな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Come to think of it, he did ask me for one of those. Perhaps I'll surprise him and hand it over out of the blue. [W166]Yes, this is getting interesting.\""
   },
   {
    "id": "S_03A:41",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の顔がいたずらを思い付いた[n]子どものように明るくなった。",
-   "en": ""
+   "en": "Tatsui's face lights up like that of a child who has just thought of a prank."
   },
   {
    "id": "S_03A:42",
    "box": "story",
    "speaker": "",
    "jp": "　生徒会室に向かう足も、[n]心なしか軽くなったようだ。",
-   "en": ""
+   "en": "Even his steps toward the student council room seem somehow lighter."
   },
   {
    "id": "S_03A:43",
@@ -354,7 +354,7 @@
     "廊下Ｃ"
    ],
    "jp": "　第８生徒会室に向かう道すがら、[n]様々な考えに頭を巡らせる。",
-   "en": ""
+   "en": "On the way to Student Council Room 8, he turns all sorts of thoughts over in his mind."
   },
   {
    "id": "S_03A:44",
@@ -364,28 +364,28 @@
     "(龍居、移動ＣＧ)"
    ],
    "jp": "龍居「[S4]ん…、[n]停滞した現状の打開…、か。」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm... A way to break the deadlock... is it?\""
   },
   {
    "id": "S_03A:45",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]龍居さん！」",
-   "en": ""
+   "en": "\"[S4]Tatsui-san!\""
   },
   {
    "id": "S_03A:46",
    "box": "story",
    "speaker": "",
    "jp": "　不意に耳元に聞き覚えのある声が[n]飛び込んできた。",
-   "en": ""
+   "en": "Out of nowhere, a familiar voice bursts into his ear."
   },
   {
    "id": "S_03A:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm...?\""
   },
   {
    "id": "S_03A:48",
@@ -396,63 +396,63 @@
     "(美織グラフィックin)"
    ],
    "jp": "美織「[S4]どこまで行くんですか？[n]　第８生徒会室はここですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]How far are you going? This is Student Council Room 8, right here.\""
   },
   {
    "id": "S_03A:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、美織君。[n]いつからそこに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Miori-kun. How long have you been there?\""
   },
   {
    "id": "S_03A:50",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の間抜けた問いに、あきれた風で",
-   "en": ""
+   "en": "Miori looks quite exasperated by Tatsui's clueless question."
   },
   {
    "id": "S_03A:51",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]さっきからずっと一緒だったじゃないですか。[n]ずっと独り言ブツブツ言いながら…」",
-   "en": ""
+   "en": "Miori: \"[S4]I've been with you the whole time. You just kept mumbling away to yourself...\""
   },
   {
    "id": "S_03A:52",
    "box": "story",
    "speaker": "",
    "jp": "　不意に美織の表情が曇る。",
-   "en": ""
+   "en": "All at once, Miori's face clouds over."
   },
   {
    "id": "S_03A:53",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]もしかして何か、重大な問題でも起きているんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Um... has some kind of serious problem come up?\""
   },
   {
    "id": "S_03A:54",
    "box": "story",
    "speaker": "",
    "jp": "　美織が深刻そうな表情をむける。",
-   "en": ""
+   "en": "She turns a grave look on him."
   },
   {
    "id": "S_03A:55",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ハハ、いや、ごめんごめん。[n]大した事じゃないんだ。[n]心配かけてしまったかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha, no, no. I'm sorry. It's nothing much. Did I make you worry?\""
   },
   {
    "id": "S_03A:56",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はぐらかさないで下さい。[n]私が出来る事なら何でも手伝います。[n]だから…、」",
-   "en": ""
+   "en": "Miori: \"[S4]Please don't dodge the question. If there's anything I can do, I'll help, whatever it is. So...\""
   },
   {
    "id": "S_03A:57",
@@ -463,35 +463,35 @@
     "少しトーンダウンして、E"
    ],
    "jp": "美織「[S4]隠し事なんてやめて下さい」",
-   "en": ""
+   "en": "Miori: \"[S4]Please don't keep secrets from me.\""
   },
   {
    "id": "S_03A:58",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あー…、本当に大した事じゃないんだけどね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ahh... It really is nothing much, you know.\""
   },
   {
    "id": "S_03A:59",
    "box": "story",
    "speaker": "",
    "jp": "　美織の瞳がいいかげんな返答では[n]済まされない事を訴えている。",
-   "en": ""
+   "en": "Miori's eyes say that no halfhearted answer is going to do."
   },
   {
    "id": "S_03A:60",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、分かった。とりあえず[n]立ち話も何だから、中に入ろうか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I understand. Well, we can hardly talk standing out here, so shall we go in?\""
   },
   {
    "id": "S_03A:61",
    "box": "story",
    "speaker": "",
    "jp": "　そう言いながら[n]『なるほど、美織君か…』となにやら[n]頭を巡らす龍居であった。",
-   "en": ""
+   "en": "And even as he says so, Tatsui is turning something over in his mind: 'I see. Miori-kun, hm...'"
   },
   {
    "id": "S_03A:62",
@@ -503,7 +503,7 @@
     "美織"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_03A:63",
@@ -514,63 +514,63 @@
     "C0,1,1 *キャラクターの表示位置（０左、１真ん中、２右）"
    ],
    "jp": "龍居「[S4]あー、美織くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ahem, Miori-kun.\""
   },
   {
    "id": "S_03A:64",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい。なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes? What is it?\""
   },
   {
    "id": "S_03A:65",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これを…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here, take this...\""
   },
   {
    "id": "S_03A:66",
    "box": "story",
    "speaker": "",
    "jp": "　と、龍居は懐から[n]『ある物』を取り出す。",
-   "en": ""
+   "en": "And from inside his jacket, Tatsui produces 'a certain something'."
   },
   {
    "id": "S_03A:67",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]これって…。[n]　チャージフォンですね」",
-   "en": ""
+   "en": "Miori: \"[S4]But this is... a Charge Phone, isn't it?\""
   },
   {
    "id": "S_03A:68",
    "box": "story",
    "speaker": "",
    "jp": "　美織は龍居の意図が分からず、[n]戸惑った視線を向ける。",
-   "en": ""
+   "en": "Unsure what Tatsui has in mind, Miori gives him a puzzled look."
   },
   {
    "id": "S_03A:69",
    "box": "story",
    "speaker": "",
    "jp": "　そんな美織の気持ちを知ってか[n]知らずか、龍居はとニコニコと[n]微笑んでいる。",
-   "en": ""
+   "en": "Whether he knows how Miori feels or not, Tatsui just goes on smiling and smiling."
   },
   {
    "id": "S_03A:70",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]これ…がどうかしたんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Um... is there something the matter with it?\""
   },
   {
    "id": "S_03A:71",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうもなにも、[n]これは君のものだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Nothing is the matter. It's yours.\""
   },
   {
    "id": "S_03A:72",
@@ -580,56 +580,56 @@
     "美織"
    ],
    "jp": "　美織はますます分からなったようだ。",
-   "en": ""
+   "en": "Now Miori seems more lost than ever."
   },
   {
    "id": "S_03A:73",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]だって、これはソルブラストに[n]変身するためのものですよ？[n]　どうしてわたしが…？」",
-   "en": ""
+   "en": "Miori: \"[S4]But this is for transforming into Solblast, isn't it? Why would you give it to me...?\""
   },
   {
    "id": "S_03A:74",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、なに。例えば、[n]ソルブラストの誰か１人が欠席を[n]した場合。[W100][n]　そういう時は、補充要員が[n]必要だろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, well, you see... Suppose, for example, that one member of Solblast were to be absent. [W100]At a time like that, we would need a substitute, wouldn't we?\""
   },
   {
    "id": "S_03A:75",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え、ええ」",
-   "en": ""
+   "en": "Miori: \"[S4]Y-yes...\""
   },
   {
    "id": "S_03A:76",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]かといって、補充要員は誰でも[n]いいというわけじゃない。[W100][n]　特に、女生徒でずば抜けた運動能力を持つ者はもう、この学校には１人しか[n]いない。と、なると…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That said, not just anyone will do as a substitute. [W100]In particular, there is only one girl left at this school with truly outstanding athletic ability. Which means...\""
   },
   {
    "id": "S_03A:77",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]わたし…ですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]You mean... me?\""
   },
   {
    "id": "S_03A:78",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そのとおり。[n]　君は『ソルホワイト』となるんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Precisely. You are going to be 'Sol White'.\""
   },
   {
    "id": "S_03A:79",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも…、むりですよ！[n]　わたしなんか…！」",
-   "en": ""
+   "en": "Miori: \"[S4]But... I can't! Not someone like me...!\""
   },
   {
    "id": "S_03A:80",
@@ -641,7 +641,7 @@
     "＃２Ｂ●「S4君しかいないんだ」"
    ],
    "jp": "「そうか…、無理か」[n]「君しかいないんだ」",
-   "en": ""
+   "en": "\"I see... You can't, hm?\"[n]\"There is no one else but you.\""
   },
   {
    "id": "S_03A:81",
@@ -651,42 +651,42 @@
     "＃２Ａ"
    ],
    "jp": "龍居「[S4]それじゃあ、しょうがないな。[n]嫌がっているものを強要はできないし。[W150]　うん。[n]それじゃ、この話は忘れてくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, that's that, then. I can't very well force you into something you don't want to do. [W150]Right. In that case, please forget I ever mentioned it.\""
   },
   {
    "id": "S_03A:82",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え…？[n]　あっさりと引き下がるんですね…」",
-   "en": ""
+   "en": "Miori: \"[S4]Huh...? You're giving up just like that...?\""
   },
   {
    "id": "S_03A:83",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だって、きみは嫌なんだろう？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, you don't want to do it, do you?\""
   },
   {
    "id": "S_03A:84",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え、ええ…。でも…」",
-   "en": ""
+   "en": "Miori: \"[S4]W-well, no... But...\""
   },
   {
    "id": "S_03A:85",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]でも？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But?\""
   },
   {
    "id": "S_03A:86",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いえ、何でもないです…」",
-   "en": ""
+   "en": "Miori: \"[S4]No, it's nothing...\""
   },
   {
    "id": "S_03A:87",
@@ -696,35 +696,35 @@
     "（ＳＥチャイム）"
    ],
    "jp": "龍居「[S4]あ、授業始まる。[n]　急ごう、美織くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, class is starting. Let's hurry, Miori-kun.\""
   },
   {
    "id": "S_03A:88",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あ、はい…！[n]　もう少し、[n]しつこく言ってくれればやるのに…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, right...! If you'd only pushed me a little more, I'd have said yes...\""
   },
   {
    "id": "S_03A:89",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　何か言った？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Did you say something?\""
   },
   {
    "id": "S_03A:90",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あ、いいえ！[n]　何でもないです！[n]　ひとり言です、ひとり言」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, no! It's nothing! I was just talking to myself, that's all. Just to myself.\""
   },
   {
    "id": "S_03A:91",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、そう？[n]　それならいいけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, were you? That's all right, then...\""
   },
   {
    "id": "S_03A:92",
@@ -735,28 +735,28 @@
     "＃２Ｂ"
    ],
    "jp": "美織「[S4]でも…、わたし…」",
-   "en": ""
+   "en": "Miori: \"[S4]But... I...\""
   },
   {
    "id": "S_03A:93",
    "box": "story",
    "speaker": "",
    "jp": "　美織は戸惑っている。",
-   "en": ""
+   "en": "Miori is at a loss."
   },
   {
    "id": "S_03A:94",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なにも、そんなに深刻に考える[n]ことはないよ。あくまでも不測の事態に備えてのサポート要員なんだから」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There's no need to take it so very seriously. You would only be there as support, in case of unforeseen circumstances.\""
   },
   {
    "id": "S_03A:95",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そんな事言っても…」",
-   "en": ""
+   "en": "Miori: \"[S4]That's easy for you to say...\""
   },
   {
    "id": "S_03A:96",
@@ -768,7 +768,7 @@
     "＃２ＢＢ●「S4恐いのかい？」"
    ],
    "jp": "「大丈夫。君ならできる！」[n]「恐いのかい？」",
-   "en": ""
+   "en": "\"Don't worry. You can do it!\"[n]\"Are you afraid?\""
   },
   {
    "id": "S_03A:97",
@@ -778,77 +778,77 @@
     "＃２ＢＡ"
    ],
    "jp": "美織「[S4]そんな…」",
-   "en": ""
+   "en": "Miori: \"[S4]But that's...\""
   },
   {
    "id": "S_03A:98",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君は強い娘だ。[n]　きっと大丈夫さ。[n]　心配することなんかない」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You are a strong girl. I'm sure you will be fine. There is nothing at all to worry about.\""
   },
   {
    "id": "S_03A:99",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも…」",
-   "en": ""
+   "en": "Miori: \"[S4]But...\""
   },
   {
    "id": "S_03A:100",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さて、強化スーツについて[n]一通り説明してしまおう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now then, let me take you through the power suit from start to finish.\""
   },
   {
    "id": "S_03A:101",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、わざと美織の発言を無視して無理矢理はなしを進めた。",
-   "en": ""
+   "en": "Tatsui deliberately ignores what Miori is saying and forges ahead."
   },
   {
    "id": "S_03A:102",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…ってところかな？[n]　分かったかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...And that is about the size of it. Is everything clear?\""
   },
   {
    "id": "S_03A:103",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい、わかりました。[n]せめて、わたしが変身しなくていいように祈ることにします」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes, I understand. I'll just have to pray that I never need to transform.\""
   },
   {
    "id": "S_03A:104",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕としては、君の戦っている姿もみたいんだがな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Speaking for myself, I would rather like to see you fight, too...\""
   },
   {
    "id": "S_03A:105",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]期待はなさらない方が[n]いいんじゃないですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Perhaps it would be better if you didn't get your hopes up.\""
   },
   {
    "id": "S_03A:106",
    "box": "story",
    "speaker": "",
    "jp": "　なぜか美織は、[n]少し不機嫌そうである。",
-   "en": ""
+   "en": "For some reason, Miori seems a little cross."
   },
   {
    "id": "S_03A:107",
    "box": "story",
    "speaker": "",
    "jp": "　が、龍居は、なぜ美織が不機嫌なのか知る由もなかった。",
-   "en": ""
+   "en": "But why she should be cross, Tatsui has no way of knowing."
   },
   {
    "id": "S_03A:108",
@@ -859,77 +859,77 @@
     "＃２ＢＢ"
    ],
    "jp": "　龍居の問いに美織は黙ってうなずく。",
-   "en": ""
+   "en": "Miori answers Tatsui's question with a silent nod."
   },
   {
    "id": "S_03A:109",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なぜ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Why?\""
   },
   {
    "id": "S_03A:110",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]だって…、わたしが代わりに[n]入って、それで失敗なんかしてしまったらと思うと…」",
-   "en": ""
+   "en": "Miori: \"[S4]Well... if I went in as the substitute, and then I went and failed... When I think of that...\""
   },
   {
    "id": "S_03A:111",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はそれを聞いて、[n]美織の両肩に優しく手を置く。",
-   "en": ""
+   "en": "Hearing this, Tatsui gently places his hands on Miori's shoulders."
   },
   {
    "id": "S_03A:112",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん。きみは、もっと自分に自信をもっていい。きみはすばらしい[n]能力を持っている」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun. You should have more confidence in yourself. You have marvelous abilities.\""
   },
   {
    "id": "S_03A:113",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そんな…。龍居さん、買いかぶり過ぎです。[n]わたしなんか失敗ばかりで…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, no... You give me far too much credit, Tatsui-san. All I ever do is make mistakes...\""
   },
   {
    "id": "S_03A:114",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はじめから何でもできる人間[n]なんていないんだ。みんな、失敗から[n]経験を得て成長していくんだ。[W200][n]　ほら、『苦労は買ってでもしろ』[n]って言うだろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Nobody can do everything right from the start. We all gain experience from our failures, and that is how we grow. [W200]You know what they say: 'Hardship is worth having, even if you have to pay for it.'\""
   },
   {
    "id": "S_03A:115",
    "box": "story",
    "speaker": "",
    "jp": "　美織はそれを聞いて、[n]表情を不安げなものから、[n]笑顔へと変える。",
-   "en": ""
+   "en": "At these words, the unease on Miori's face gives way to a smile."
   },
   {
    "id": "S_03A:116",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]なにか…、うまく丸め込まれた[n]ような気もしますけど…。[W200][n]　分かりました。わたし、やります。[n]龍居さんの期待を裏切らないように[n]がんばります」",
-   "en": ""
+   "en": "Miori: \"[S4]Somehow... I feel as if I've just been sweet-talked into it... [W200]But all right. I'll do it. I'll do my best not to let you down, Tatsui-san.\""
   },
   {
    "id": "S_03A:117",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか。ありがとう。[n]でも、あまり肩に力を入れ過ぎないようにね。リラックスしていこう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. Thank you. But try not to get too tense about it. Let's take it nice and easy.\""
   },
   {
    "id": "S_03A:118",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい」",
-   "en": ""
+   "en": "Miori: \"[S4]I will.\""
   }
  ]
 }

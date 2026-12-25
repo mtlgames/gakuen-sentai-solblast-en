@@ -11,70 +11,70 @@
     "ちえりのテーマ"
    ],
    "jp": "　朝　校門前",
-   "en": ""
+   "en": "Morning. The school gate."
   },
   {
    "id": "S_25B:2",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]おはようございます」",
-   "en": ""
+   "en": "\"[S4]Good morning.\""
   },
   {
    "id": "S_25B:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、智恵理くん。[n]おはよう…あれ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hello, Chieri-kun. Good morn... Hm?\""
   },
   {
    "id": "S_25B:4",
    "box": "story",
    "speaker": "",
    "jp": "　振り向いた龍居の前にいるのは、[n]『いつも』の智恵理だ。",
-   "en": ""
+   "en": "Tatsui turns around, and before him stands the 'usual' Chieri."
   },
   {
    "id": "S_25B:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]髪型…、戻したんだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Your hair... You've changed it back.\""
   },
   {
    "id": "S_25B:6",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、ええ。また、[n]リボンなくすといけないから…。[n]前の方がいいですか？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, y-yes. I might lose my ribbon again, so... Did you like it better before?\""
   },
   {
    "id": "S_25B:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだな…。どっちも[n]似合っていると思うけど、[n]僕はこの方が落ち着くかな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well... I think both of them suit you, but I suppose this one puts me at ease.\""
   },
   {
    "id": "S_25B:8",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]うふふ…。そうですよね。[n]この方が落ち着きますよね。[n]それじゃ、先に行ってます」",
-   "en": ""
+   "en": "Chieri: \"[S4]Hehe... I thought so. This one does put you at ease, doesn't it? Well, I'll go on ahead.\""
   },
   {
    "id": "S_25B:9",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと、智恵理は軽やかに[n]駆けていってしまった。",
-   "en": ""
+   "en": "With that, Chieri runs off, light on her feet."
   },
   {
    "id": "S_25B:10",
    "box": "story",
    "speaker": "",
    "jp": "　その後ろ姿を見ながら、",
-   "en": ""
+   "en": "As he watches her go,"
   },
   {
    "id": "S_25B:11",
@@ -84,14 +84,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]そういえば智恵理くん。[n]どうして、いきなり髪型を[n]変えたんだろう？[W150][n]これが微妙な女心と言うやつ[n]なんだろうか…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Come to think of it, why did Chieri-kun change her hairstyle all of a sudden? [W150]Is this what they call the subtle heart of a woman...?\""
   },
   {
    "id": "S_25B:12",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が女心を分かるのは、[n]まだ先の事なのだろうか？",
-   "en": ""
+   "en": "Will it be a while yet before Tatsui understands the heart of a woman?"
   }
  ]
 }

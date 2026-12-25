@@ -13,112 +13,112 @@
     "走れ（バトル前）"
    ],
    "jp": "　昼休み　校庭",
-   "en": ""
+   "en": "Lunch break. The schoolyard."
   },
   {
    "id": "S_18C:2",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]さーあ！[n]大変な事になってまいりました！[W100][n]学園の覇権を賭けて今！[n]両雄が対じしようとしています！[W120][n]この勝敗の行方は[n]一体どうなるのでしょうか！？」",
-   "en": ""
+   "en": "Hanada: \"[S4]Ladies and gentlemen! Dramatic events are unfolding here! [W100]At this very moment, with supremacy over the academy at stake, two great rivals are about to face off! [W120]Just how will this contest end!?\""
   },
   {
    "id": "S_18C:3",
    "box": "story",
    "speaker": "",
    "jp": "　何やら勝手に盛り上げている花田を、龍居はあきれながらながめている。",
-   "en": ""
+   "en": "Tatsui watches in dismay as Hanada works up the excitement all on her own."
   },
   {
    "id": "S_18C:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんか、変な方向に話が[n]進んでいるようだけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]This seems to be heading in a rather strange direction...\""
   },
   {
    "id": "S_18C:5",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]なーに、気にすんなって。[n]さてと、勝負の方法だけど…。会長、[n]打つのと投げるのどっちが得意？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Aaah, don't sweat it. Now, about how we do this... Prez, what're ya better at, hittin' or throwin'?\""
   },
   {
    "id": "S_18C:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どちらかといえば打つ方…かな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]If I had to choose, hitting... I suppose.\""
   },
   {
    "id": "S_18C:7",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]オッケー。んじゃ、アタシ、[n]投げる方ね。ルールは簡単。[W110][n]アタシが３球投げるから、[n]そのうち１つでも打てれば[n]アンタの勝ち」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Okay. Then I'm throwin'. The rules're simple. [W110]I throw ya three pitches, and if ya hit even one of 'em, you win.\""
   },
   {
    "id": "S_18C:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君の方が不利じゃないかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Doesn't that put you at a disadvantage?\""
   },
   {
    "id": "S_18C:9",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ぬっふっふ。それはどうかな？[n]アンタ、野球やったことある？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Heh heh heh. I wonder about that. You ever played baseball?\""
   },
   {
    "id": "S_18C:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、体育の授業くらいでしか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, only in PE class.\""
   },
   {
    "id": "S_18C:11",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]アタシは、何といっても東洋の[n]女ノーマン・ライアンだからね」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Well, yer lookin' at the Orient's female Norman Ryan, no less.\""
   },
   {
    "id": "S_18C:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？だれ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Pardon? Who?\""
   },
   {
    "id": "S_18C:13",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]知らない」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Dunno.\""
   },
   {
    "id": "S_18C:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_18C:15",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]とにかく、始めるよ」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Anyway, here we go.\""
   },
   {
    "id": "S_18C:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, right.\""
   },
   {
    "id": "S_18C:17",
@@ -133,126 +133,126 @@
     "校庭"
    ],
    "jp": "　がく然とする京子。",
-   "en": ""
+   "en": "Kyoko is thunderstruck."
   },
   {
    "id": "S_18C:18",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ば、ばかな…。[n]アタシの１５８Ｋｍの稲妻轟速球が…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]N-No way... My 158 km/h Lightning Fastball...\""
   },
   {
    "id": "S_18C:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]えーと…、僕の勝ち…かな？[n]…京子くん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Um... I believe that means I win...? ...Kyoko-kun?\""
   },
   {
    "id": "S_18C:20",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]フ…フフ…ハ…[n]ハーッハッハッハ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Heh... heheh... ha... HAAAHAHAHAHA!!\""
   },
   {
    "id": "S_18C:21",
    "box": "story",
    "speaker": "",
    "jp": "　うつむいてふるふる震えていたかと[n]思うと、いきなり笑い始めた。",
-   "en": ""
+   "en": "One moment she is hanging her head and trembling, the next she bursts out laughing."
   },
   {
    "id": "S_18C:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うわ。京子くん、どうし…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whoa. Kyoko-kun, what's the...?\""
   },
   {
    "id": "S_18C:23",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]会長、アンタさすがだよ！[n]負けだ。完ぺきにアタシの負けだ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Prez, yer really somethin'! I lose. I lost, fair 'n' square!\""
   },
   {
    "id": "S_18C:24",
    "box": "story",
    "speaker": "",
    "jp": "　京子は異様なほどに清々しい笑顔で[n]親指を立てる。",
-   "en": ""
+   "en": "With an almost unnaturally radiant smile, Kyoko gives him a thumbs-up."
   },
   {
    "id": "S_18C:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, y-yes.\""
   },
   {
    "id": "S_18C:26",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]こうなったらもうなにも言わないアタシの体も心も隅から隅まで[n]アンタのものだァーッッ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]That settles it, I got nothin' more to say! Heart 'n' soul, a hundred 'n' ten percent, I'm all yours, Preeez!!\""
   },
   {
    "id": "S_18C:27",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと、[n]京子は龍居に抱きついてきた。",
-   "en": ""
+   "en": "With that, Kyoko throws her arms around Tatsui."
   },
   {
    "id": "S_18C:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]お、おい！　京子くん！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]H-Hey! Kyoko-kun!?\""
   },
   {
    "id": "S_18C:29",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ん、ん～。ジュテ～ムフゥ～」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Mmm, mmm. Je t'aimmmmwaaah!\""
   },
   {
    "id": "S_18C:30",
    "box": "story",
    "speaker": "",
    "jp": "　京子は口を尖らせて龍居の[n]くちびるに迫る。",
-   "en": ""
+   "en": "Kyoko puckers up and closes in on Tatsui's lips."
   },
   {
    "id": "S_18C:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う、うわ！　やめ…！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]W-Whoa! Stop th...!\""
   },
   {
    "id": "S_18C:32",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]天王丸！！」",
-   "en": ""
+   "en": "\"[S4]Tennomaru!!\""
   },
   {
    "id": "S_18C:33",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]い、いかん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, n-no!\""
   },
   {
    "id": "S_18C:34",
    "box": "story",
    "speaker": "",
    "jp": "　キスをしようと迫る京子を[n]無理矢理引き剥がした。",
-   "en": ""
+   "en": "Tatsui forcibly peels off Kyoko, who is still going for the kiss."
   },
   {
    "id": "S_18C:35",
@@ -262,98 +262,98 @@
     "三条"
    ],
    "jp": "京子「[S4]あ～ん、もお。[n]い・け・ずぅ～ん」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Awww, c'mon. Yer such a meeeanie.\""
   },
   {
    "id": "S_18C:36",
    "box": "story",
    "speaker": "",
    "jp": "　京子が不気味にシナをつくる。",
-   "en": ""
+   "en": "Kyoko strikes a coy pose. The effect is unsettling."
   },
   {
    "id": "S_18C:37",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]貴様！！[n]　あれは何のつもりだ！！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]You cur!! What is the meaning of that!?\""
   },
   {
    "id": "S_18C:38",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何のつもりだって言われても…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You may well ask what the meaning of it is...\""
   },
   {
    "id": "S_18C:39",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]このようなくだらない事に血道をあげるなど…[n]我々を愚弄するにも程がある！！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]To lose your head over such drivel... You go too far in making sport of us!!\""
   },
   {
    "id": "S_18C:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しょうがないなあ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, well, if I must...\""
   },
   {
    "id": "S_18C:41",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はポケットから[n]専用携帯電話を取りだし、[n]直通短縮ダイヤルをプッシュする。",
-   "en": ""
+   "en": "Tatsui takes a special mobile phone from his pocket and presses the direct speed-dial button."
   },
   {
    "id": "S_18C:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん、至急、[n]ソルブラストの準備を！[n]…ん？　美織くん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun, get Solblast ready at once, please! ...Hm? Miori-kun?\""
   },
   {
    "id": "S_18C:43",
    "box": "story",
    "speaker": "",
    "jp": "　が、スピーカーの向こうの美織の声はかなり刺々しい。",
-   "en": ""
+   "en": "But the voice of Miori on the other end has quite an edge to it."
   },
   {
    "id": "S_18C:44",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん。ずいぶん、[n]お楽しみのようじゃありません？[W120][n]　ほら、こんなに鼻の下を伸ばしちゃって…[n]　まあ、いやらしい」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san. You're enjoying yourself very much, aren't you? [W120]Oh, look at that, what a big silly grin you have on your face... My, how improper.\""
   },
   {
    "id": "S_18C:45",
    "box": "story",
    "speaker": "",
    "jp": "　スピーカーからかすかに[n]『ピッ』『ピッ』という電子音と[n]花田の声が聞こえる。",
-   "en": ""
+   "en": "From the speaker come a faint electronic 'beep', 'beep' and the voice of Hanada."
   },
   {
    "id": "S_18C:46",
    "box": "story",
    "speaker": "",
    "jp": "　どうやら、ビデオで京子に[n]抱き着かれたところを[n]繰り返し見ているようだ。",
-   "en": ""
+   "en": "Miori appears to be watching a video of Kyoko hugging him, over and over again."
   },
   {
    "id": "S_18C:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ごめん！　すまなかった！[n]とにかくソルブラストを！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry! I apologize! Just please, send Solblast!\""
   },
   {
    "id": "S_18C:48",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あら、謝る事なんて[n]ありませんよ？　そうそう、[n]ソルブラストでしたね。[W220][n]ご安心ください、[n]ちゃんと呼び出しますから。[W60][n]では、ごきげんよう！！」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, but you have nothing to apologize for, do you? Ah, yes, it was Solblast you wanted. [W220]Please don't worry, I'll be sure to call them. [W60]Well then, good day to you!!\""
   },
   {
    "id": "S_18C:49",
@@ -363,7 +363,7 @@
     "（ＳＥ「S4ブチッ」）"
    ],
    "jp": "龍居「[S4]まったくなんなんだ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What on earth was that about...?\""
   },
   {
    "id": "S_18C:50",
@@ -378,21 +378,21 @@
     "校庭"
    ],
    "jp": "龍居「[S4]何故だか知らないが、[n]すごく疲れたような気がする…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I can't say why, but I feel utterly exhausted...\""
   },
   {
    "id": "S_18C:51",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ほらほら。黄昏てんじゃねーっ[n]ての。さあ、一緒にメジャーリーグの[n]星を目指すのだ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]C'mon, c'mon, quit mopin' around. Now you 'n' me are gonna aim for the top 'n' be the Star of the Majors!\""
   },
   {
    "id": "S_18C:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]とほほ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, brother...\""
   }
  ]
 }

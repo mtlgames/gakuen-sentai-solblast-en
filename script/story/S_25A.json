@@ -14,112 +14,112 @@
     "＃１　午前中　休み時間　廊下"
    ],
    "jp": "　午前中　休み時間　廊下",
-   "en": ""
+   "en": "Before noon. Break time. The corridor."
   },
   {
    "id": "S_25A:2",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]あの…会長さん…」",
-   "en": ""
+   "en": "\"[S4]Um... Mr. President...\""
   },
   {
    "id": "S_25A:3",
    "box": "story",
    "speaker": "",
    "jp": "　後ろから龍居を呼び止める声がした。",
-   "en": ""
+   "en": "A voice from behind calls out to Tatsui."
   },
   {
    "id": "S_25A:4",
    "box": "story",
    "speaker": "",
    "jp": "　この少しおびえたようなこの声は[n]聞き覚えがある。",
-   "en": ""
+   "en": "It sounds a little frightened, this voice, and he has heard it before."
   },
   {
    "id": "S_25A:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何だい？　智恵理くん。[n]…あれ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it, Chieri-kun? ...Hm?\""
   },
   {
    "id": "S_25A:6",
    "box": "story",
    "speaker": "",
    "jp": "　振り向いた龍居の目の前にいるのは、龍居が予想していた人間ではなかった。",
-   "en": ""
+   "en": "When Tatsui turns around, the person before his eyes is not the one he expected."
   },
   {
    "id": "S_25A:7",
    "box": "story",
    "speaker": "",
    "jp": "　いや、このおおきな瞳には[n]見覚えがあるのだが。",
-   "en": ""
+   "en": "No, wait. He does remember seeing these big eyes somewhere."
   },
   {
    "id": "S_25A:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ…人違い…でした」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah... I took you for... somebody else.\""
   },
   {
    "id": "S_25A:9",
    "box": "story",
    "speaker": "",
    "jp": "　その少女はにっこりと微笑んだ。",
-   "en": ""
+   "en": "The girl gives him a sweet smile."
   },
   {
    "id": "S_25A:10",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]わたしです。[n]桜井智恵理です」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's me. Chieri Sakurai.\""
   },
   {
    "id": "S_25A:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　智恵理くん？　でも、[n]何か違うような気がするんだけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Chieri-kun? But I have the feeling something's different...\""
   },
   {
    "id": "S_25A:12",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…、髪、おろしたんです。[n]少し…雰囲気変えようと思って」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... my hair, I let it down. I thought I'd... change my look. A little.\""
   },
   {
    "id": "S_25A:13",
    "box": "story",
    "speaker": "",
    "jp": "　少し髪型を変えただけでこうも雰囲気が変わるものなのだろうか。",
-   "en": ""
+   "en": "Can a small change of hairstyle really change a person's whole air this much?"
   },
   {
    "id": "S_25A:14",
    "box": "story",
    "speaker": "",
    "jp": "　いや、おそらく敦也に言わせれば龍居が鈍すぎるという事になるのだろうが。",
-   "en": ""
+   "en": "No, if you asked Atsuya, he would probably say that Tatsui is just too dense."
   },
   {
    "id": "S_25A:15",
    "box": "story",
    "speaker": "",
    "jp": "　言葉を失っている龍居をみて、[n]智恵理は表情を曇らせた。",
-   "en": ""
+   "en": "When she sees Tatsui at a loss for words, Chieri's face clouds over."
   },
   {
    "id": "S_25A:16",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あの…、似合いませんか？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... doesn't it suit me?\""
   },
   {
    "id": "S_25A:17",
@@ -131,7 +131,7 @@
     "＃２Ｂ●「S4そうだな…。前の方がいいかな」"
    ],
    "jp": "「いや、とても似合っているよ」[n]「そうだな…。前の方がいいかな」",
-   "en": ""
+   "en": "\"No, it really suits you.\"[n]\"Well... I liked it better before.\""
   },
   {
    "id": "S_25A:18",
@@ -141,70 +141,70 @@
     "＃２Ａ"
    ],
    "jp": "智恵理「[S4]あ…、良かった…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... I'm so glad...\""
   },
   {
    "id": "S_25A:19",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は、ほっとしたように[n]微笑んだ。",
-   "en": ""
+   "en": "Chieri smiles, as if relieved."
   },
   {
    "id": "S_25A:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大人っぽくなったよう感じだね。ふーん…。女性って髪型変えるだけでずいぶんイメージも変わるものなんだな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It gives you a more grown-up air. Hmm... So changing her hairstyle is all it takes to change a woman's whole image.\""
   },
   {
    "id": "S_25A:21",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…。リボンしていないから[n]じゃないですか？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... isn't it because I'm not wearing my ribbon?\""
   },
   {
    "id": "S_25A:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうか。あれは[n]智恵理くんのトレードマークみたいな[n]物だったからな。なんか変だな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, of course. That was something like your trademark, after all, Chieri-kun. It does look a bit strange.\""
   },
   {
    "id": "S_25A:23",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]おかしいですか？　やっぱり」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's strange? I... I knew it.\""
   },
   {
    "id": "S_25A:24",
    "box": "story",
    "speaker": "",
    "jp": "　また智恵理の表情が曇る。",
-   "en": ""
+   "en": "Chieri's face clouds over again."
   },
   {
    "id": "S_25A:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、いや。[W32][n]　そういう『おかしい』じゃなくて、[n]僕がまだ、新しい髪型に慣れてなくて、それで違和感があるって意味なんだ。[W204][n]　その髪型は似合っていると思うよ。[n]　本当に」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, no. [W32]I don't mean 'strange' in that way. I'm just not used to your new hairstyle yet, so it feels unfamiliar to me, that's all. [W204]I do think it suits you. Really.\""
   },
   {
    "id": "S_25A:26",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の必死の弁解に智恵理の表情も[n]明るくなる。",
-   "en": ""
+   "en": "At Tatsui's desperate explanation, Chieri's face brightens, too."
   },
   {
    "id": "S_25A:27",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]良かった。[n]変って言われなくて…」",
-   "en": ""
+   "en": "Chieri: \"[S4]I'm glad. That you don't... think it's strange...\""
   },
   {
    "id": "S_25A:28",
@@ -217,35 +217,35 @@
     "敦也"
    ],
    "jp": "　龍居のその言葉を聞いた途端、[n]智恵理は怒ったような、それでいて今にも泣きそうな表情になった。",
-   "en": ""
+   "en": "The moment she hears these words from Tatsui, Chieri looks angry, and yet about to burst into tears at any second."
   },
   {
    "id": "S_25A:29",
    "box": "story",
    "speaker": "",
    "jp": "そして、何も言わずに走り去ってしまった。",
-   "en": ""
+   "en": "And then, without a word, she runs away."
   },
   {
    "id": "S_25A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、智恵理くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Chieri-kun!\""
   },
   {
    "id": "S_25A:31",
    "box": "story",
    "speaker": "",
    "jp": "　なぜかこういう時は、追うための[n]第１歩が踏み出せないものだったり[n]するものである。",
-   "en": ""
+   "en": "For some reason, it is at times like these that one just can't take that first step to go after somebody."
   },
   {
    "id": "S_25A:32",
    "box": "story",
    "speaker": "",
    "jp": "　龍居もいま、[n]まさにその状況にあった。",
-   "en": ""
+   "en": "And that is exactly the situation Tatsui is in now."
   },
   {
    "id": "S_25A:33",
@@ -255,133 +255,133 @@
     "あつやのテーマ"
    ],
    "jp": "敦也「[S4]そりゃぁ、だめだろう。[n]大失格だよ。いまのは」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Nooo, that's no good, man. Total fail, what you did just now.\""
   },
   {
    "id": "S_25A:34",
    "box": "story",
    "speaker": "",
    "jp": "　どこからともなく敦也が現れた。",
-   "en": ""
+   "en": "Out of nowhere, Atsuya has appeared."
   },
   {
    "id": "S_25A:35",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]敦也…。いや、でも、[n]僕は自分の感じた事をだな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Atsuya... No, but look, I only said what I felt...\""
   },
   {
    "id": "S_25A:36",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は龍居の鼻面を指差し、[n]言葉をさえぎりつつ返す。",
-   "en": ""
+   "en": "Atsuya points at the tip of Tatsui's nose and cuts him off."
   },
   {
    "id": "S_25A:37",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]そぉれがいけないってんだろが？なんでわからんかね？　この人は」",
-   "en": ""
+   "en": "Atsuya: \"[S4]And thaaat's exactly what's wrong, see? How can he not get it? This guy, I swear.\""
   },
   {
    "id": "S_25A:38",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なにがいけなかったんだ？[n]教えてくれよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What was wrong with it? Tell me.\""
   },
   {
    "id": "S_25A:39",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あのなぁ。まず彼女は、わざわざお前に見せに来たわけだよ。[n]新しい髪型を」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Look, man. First of all, you're the one she came all this way to show it to. Her new hairstyle.\""
   },
   {
    "id": "S_25A:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Uh-huh.\""
   },
   {
    "id": "S_25A:41",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]で、ニコニコしながら髪型を[n]変えた事をお前に伝えた」",
-   "en": ""
+   "en": "Atsuya: \"[S4]And then, all smiles, she told you that she'd changed it.\""
   },
   {
    "id": "S_25A:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Uh-huh.\""
   },
   {
    "id": "S_25A:43",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ってことはだ。彼女は褒めて[n]欲しかったワケよ。お前に。[W172][n]似合ってるとか。可愛いとか。[n]そういう答えを期待して[n]やってきてるんだからさ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Which means she wanted a compliment. From you. [W172]That it suits her. That it's cute. That's the kind of answer she came here hoping for, y'know?\""
   },
   {
    "id": "S_25A:44",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Uh-huh.\""
   },
   {
    "id": "S_25A:45",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]一概におだてりゃいいって[n]もんじゃないけど、今のケースは[n]褒めるべきなワケよ。[W152][n]お前の意見は置いといて。[n]もう、男の義務みたいなもんなワケ」[X][W30]",
-   "en": ""
+   "en": "Atsuya: \"[S4]I'm not saying flattery's always the way to go, but in a case like this, you gotta pay the compliment. [W152]Never mind your own opinion. It's pretty much a man's duty.\"[X][W30]"
   },
   {
    "id": "S_25A:46",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Uh-huh.\""
   },
   {
    "id": "S_25A:47",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]おまえ、ちゃんと聞いてる？[n]　分かったらすぐに追って謝る。[n]ほら！」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hey, are you even listening? If you get it, go after her right now and apologize. C'mon!\""
   },
   {
    "id": "S_25A:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかし、それでいいのか？[n]なにか微妙に違うような…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But is that really all right? Something about it seems subtly off...\""
   },
   {
    "id": "S_25A:49",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]こういうのは子育てと[n]似たようなものでな」",
-   "en": ""
+   "en": "Atsuya: \"[S4]This kinda thing's a lot like raising kids, see.\""
   },
   {
    "id": "S_25A:50",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]その前におまえ、[n]子供いないだろうが」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Before we get to that, you don't have any kids.\""
   },
   {
    "id": "S_25A:51",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ゴチャゴチャうるさいなあ。[n]そんなことしてるとタイミング[n]逃すぞ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yap, yap, yap. Keep that up and you'll miss your moment, y'know?\""
   },
   {
    "id": "S_25A:52",
@@ -391,21 +391,21 @@
     "（ＳＥ　チャイム）"
    ],
    "jp": "　この時、始業チャイムがなった。",
-   "en": ""
+   "en": "At this point, the bell rings for class."
   },
   {
    "id": "S_25A:53",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あ。ほら見ろ。[n]これでお前はさらに[n]１ポイント失った事になるんだぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Ah. There, see? Now that's another point you've lost, man.\""
   },
   {
    "id": "S_25A:54",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ…、う～ん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah... Hmmm...\""
   },
   {
    "id": "S_25A:55",
@@ -419,77 +419,77 @@
     "美織"
    ],
    "jp": "　昼休み　生徒会室",
-   "en": ""
+   "en": "Lunch break. The student council room."
   },
   {
    "id": "S_25A:56",
    "box": "story",
    "speaker": "",
    "jp": "　静かに昼食をとる２人。",
-   "en": ""
+   "en": "Two people are quietly having lunch."
   },
   {
    "id": "S_25A:57",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…というわけで驚いたよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...And so, it came as quite a surprise.\""
   },
   {
    "id": "S_25A:58",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうですね。でも、[n]何かあったのかしら？　桜井さん」",
-   "en": ""
+   "en": "Miori: \"[S4]I can imagine. But I wonder what could have happened? With Sakurai-san, I mean.\""
   },
   {
    "id": "S_25A:59",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ないんです…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's gone...\""
   },
   {
    "id": "S_25A:60",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なくなったらしいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's gone, apparently.\""
   },
   {
    "id": "S_25A:61",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]まあ、そうだったんですか。[n]たいへんですねえ」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh my, so that's what it was. How awful for her.\""
   },
   {
    "id": "S_25A:62",
    "box": "story",
    "speaker": "",
    "jp": "　パクパクモシャモシャ。",
-   "en": ""
+   "en": "Munch, munch, chomp, chomp."
   },
   {
    "id": "S_25A:63",
    "box": "story",
    "speaker": "",
    "jp": "　………。",
-   "en": ""
+   "en": "........."
   },
   {
    "id": "S_25A:64",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ないんですよお～…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's gooone...\""
   },
   {
    "id": "S_25A:65",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか。ないのか…って、[n]智恵理くん！？　いつのまに…！？」[X][W10]",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. It's gone... Wait, Chieri-kun!? Since when have you...!?\"[X][W10]"
   },
   {
    "id": "S_25A:66",
@@ -499,224 +499,224 @@
     "ちえりのテーマ"
    ],
    "jp": "美織「[S4]あらやだ。気付かなかった…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, goodness. I didn't notice...\""
   },
   {
    "id": "S_25A:67",
    "box": "story",
    "speaker": "",
    "jp": "　いつの間にやら智恵理が[n]龍居の机の前に立っていた。",
-   "en": ""
+   "en": "At some point, Chieri has come to stand in front of Tatsui's desk."
   },
   {
    "id": "S_25A:68",
    "box": "story",
    "speaker": "",
    "jp": "　とびきり陰気な顔をして。",
-   "en": ""
+   "en": "With an exceptionally gloomy look on her face."
   },
   {
    "id": "S_25A:69",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ないんですないんです[n]ないんですよお～…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's gone, it's gone, it's gooone...\""
   },
   {
    "id": "S_25A:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、とにかく落ち着いて。[n]なにが無いんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, in any case, please calm down. What is it that's gone?\""
   },
   {
    "id": "S_25A:71",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]リボンです」",
-   "en": ""
+   "en": "Chieri: \"[S4]My ribbon.\""
   },
   {
    "id": "S_25A:72",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]リボンって、きみがいつも[n]しているあのリボン？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Your ribbon? You mean the one you always wear?\""
   },
   {
    "id": "S_25A:73",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]はい」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes.\""
   },
   {
    "id": "S_25A:74",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あの、大きな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The big one?\""
   },
   {
    "id": "S_25A:75",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ええ。あの大きな」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. The big one.\""
   },
   {
    "id": "S_25A:76",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ピンクの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The pink one?\""
   },
   {
    "id": "S_25A:77",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ええ。ピンクの」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. The pink one.\""
   },
   {
    "id": "S_25A:78",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]リボン？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The ribbon?\""
   },
   {
    "id": "S_25A:79",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ええ。あの大きなピンクの[n]リボンが無いんですよお…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. The big pink ribbon is gooone...\""
   },
   {
    "id": "S_25A:80",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]でも、今日はきみ、[n]リボンしていないんじゃ…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But you're not wearing your ribbon today, are you...?\""
   },
   {
    "id": "S_25A:81",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]カバンには入れて[n]おいたんです。それが、[n]さっき見たら無くなっていて…」",
-   "en": ""
+   "en": "Chieri: \"[S4]I'd put it... in my bag. But then, when I looked just now, it was gone, and...\""
   },
   {
    "id": "S_25A:82",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理の瞳に涙が浮かぶ。",
-   "en": ""
+   "en": "Tears well up in Chieri's eyes."
   },
   {
    "id": "S_25A:83",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか。わかった。[n]調べてみるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. Very well. I'll look into it.\""
   },
   {
    "id": "S_25A:84",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は手元のデスクトップを[n]すばやく操作して、[n]拾得物リストを調べる。",
-   "en": ""
+   "en": "With quick fingers, Tatsui works the desktop computer at hand and checks the lost-and-found list."
   },
   {
    "id": "S_25A:85",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～ん…。どうやら届けられて[n]いないようだ。それらしきものが[n]見つからない」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm... It doesn't seem to have been handed in. I can't find anything that looks like it.\""
   },
   {
    "id": "S_25A:86",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そんな…！！」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, no...!!\""
   },
   {
    "id": "S_25A:87",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は、死を宣告されたような[n]表情になった。",
-   "en": ""
+   "en": "Chieri looks as if she has just been sentenced to death."
   },
   {
    "id": "S_25A:88",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]何とかなりませんか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Isn't there anything you can do?\""
   },
   {
    "id": "S_25A:89",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何とかといっても…、[n]これ以上は誰かが届けてくれるのを[n]待つか、自分で探すか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Anything I can do... All that's left is to wait for somebody to hand it in, or to go and look for it in person...\""
   },
   {
    "id": "S_25A:90",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]わたし、探します」[W10]",
-   "en": ""
+   "en": "Chieri: \"[S4]I'll look for it.\"[W10]"
   },
   {
    "id": "S_25A:91",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm?\""
   },
   {
    "id": "S_25A:92",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]わたし、１人でも探します。[n]あれはわたしの宝物なんです。[n]それじゃ、ありがとうございました」",
-   "en": ""
+   "en": "Chieri: \"[S4]I'll look for it, even if I'm on my own. It's my treasure. Well, um... thank you very much.\""
   },
   {
    "id": "S_25A:93",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、待って。智恵理くん。[n]僕も探すよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, wait, Chieri-kun. I'll look, too.\""
   },
   {
    "id": "S_25A:94",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、でも会長さん…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, but, Mr. President...\""
   },
   {
    "id": "S_25A:95",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]関係無い、なんて言わないで[n]くれよ？　大体、この学校を[n]１人で探すのなんて大変だろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You're not going to tell me it's none of my business, are you? Besides, searching this whole school on your own would be hard work.\""
   },
   {
    "id": "S_25A:96",
    "box": "story",
    "speaker": "",
    "jp": "　その言葉を聞いて、[n]智恵理の表情がぱっと明るくなった。",
-   "en": ""
+   "en": "At these words, Chieri's face lights up."
   },
   {
    "id": "S_25A:97",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…、ありがとうございます」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... th-thank you.\""
   },
   {
    "id": "S_25A:98",
@@ -731,154 +731,154 @@
     "美織"
    ],
    "jp": "　生徒会室",
-   "en": ""
+   "en": "The student council room."
   },
   {
    "id": "S_25A:99",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]と、まあ、こんなわけで僕には[n]何がなんだか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And so, as you can see, I have no idea what any of it means...\""
   },
   {
    "id": "S_25A:100",
    "box": "story",
    "speaker": "",
    "jp": "　昼休み。",
-   "en": ""
+   "en": "Lunch break."
   },
   {
    "id": "S_25A:101",
    "box": "story",
    "speaker": "",
    "jp": "　生徒会室で昼食をとる２人。",
-   "en": ""
+   "en": "Two people are having lunch in the student council room."
   },
   {
    "id": "S_25A:102",
    "box": "story",
    "speaker": "",
    "jp": "　なぜ、生徒会室で昼食をとるのか？",
-   "en": ""
+   "en": "Why have lunch in the student council room?"
   },
   {
    "id": "S_25A:103",
    "box": "story",
    "speaker": "",
    "jp": "　理由は簡単。",
-   "en": ""
+   "en": "The reason is simple."
   },
   {
    "id": "S_25A:104",
    "box": "story",
    "speaker": "",
    "jp": "　静かだから。",
-   "en": ""
+   "en": "It's quiet."
   },
   {
    "id": "S_25A:105",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも、それは龍居さんが[n]悪いと思いますよ」",
-   "en": ""
+   "en": "Miori: \"[S4]But I do think you're the one at fault there, Tatsui-san.\""
   },
   {
    "id": "S_25A:106",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]きみもそう言うのか…。[W100][n]しかしだね、そんな事、[n]エスパーじゃないんだから[n]分かるはずないじゃないか。[W152][n]そうは思わないか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So you say that, too... [W100]But look, I'm not a psychic. How could I possibly know a thing like that? [W152]Don't you agree?\""
   },
   {
    "id": "S_25A:107",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも、敦也さんは、わたしが[n]髪を少し整えただけでも[n]気付いてくれますよ？」",
-   "en": ""
+   "en": "Miori: \"[S4]But Atsuya-san notices even when I've only had my hair trimmed a little, you know?\""
   },
   {
    "id": "S_25A:108",
    "box": "story",
    "speaker": "",
    "jp": "　美織の口調には、ほんの少し、[n]それに気付かない龍居を責めるような[n]ニュアンスが込められていた。",
-   "en": ""
+   "en": "In Miori's tone there is the faintest hint of reproach for Tatsui's failure to notice such things."
   },
   {
    "id": "S_25A:109",
    "box": "story",
    "speaker": "",
    "jp": "が、龍居には当然分からない。",
-   "en": ""
+   "en": "Which Tatsui, naturally, does not notice."
   },
   {
    "id": "S_25A:110",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]アイツは変なんだよ。[n]そういう事に関してのみエスパーだと[n]言っても過言じゃない…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]He's the strange one. When it comes to that sort of thing, and only that, it's no exaggeration to call him a psychic...\""
   },
   {
    "id": "S_25A:111",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そんな事いってるとそのうち[n]女の子みんな敵に回しちゃいますよ？」",
-   "en": ""
+   "en": "Miori: \"[S4]If you keep saying things like that, you'll make enemies of all the girls before long, you know?\""
   },
   {
    "id": "S_25A:112",
    "box": "story",
    "speaker": "",
    "jp": "　からかうような口調で美織が言う。",
-   "en": ""
+   "en": "Miori says this in a teasing tone."
   },
   {
    "id": "S_25A:113",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]敵に…、って言われてもなあ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Enemies... What am I supposed to say to that...?\""
   },
   {
    "id": "S_25A:114",
    "box": "story",
    "speaker": "",
    "jp": "　トホホな風情で箸を進める龍居。",
-   "en": ""
+   "en": "With an air of 'Oh, brother...', Tatsui goes on plying his chopsticks."
   },
   {
    "id": "S_25A:115",
    "box": "story",
    "speaker": "",
    "jp": "　ところで、先ほど２人がここで[n]昼食をとるのは静かだからと述べた。[n]が、時々それが邪魔される時もある。",
-   "en": ""
+   "en": "Now, it was stated just before that the two have lunch here because it's quiet. At times, however, that quiet is disturbed."
   },
   {
    "id": "S_25A:116",
    "box": "story",
    "speaker": "",
    "jp": "　たとえば、こんな事でだ。",
-   "en": ""
+   "en": "For example, by something like this."
   },
   {
    "id": "S_25A:117",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]ないんです…」",
-   "en": ""
+   "en": "\"[S4]It's gone...\""
   },
   {
    "id": "S_25A:118",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_25A:119",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]ないんですう～…」",
-   "en": ""
+   "en": "\"[S4]It's gooone...\""
   },
   {
    "id": "S_25A:120",
@@ -888,273 +888,273 @@
     "ちえりのテーマ"
    ],
    "jp": "　智恵理が目に涙をいっぱい溜めて[n]龍居の前に立っている。",
-   "en": ""
+   "en": "Chieri is standing in front of Tatsui, her eyes brimming with tears."
   },
   {
    "id": "S_25A:121",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]きみ…いたっけ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Were you... here before?\""
   },
   {
    "id": "S_25A:122",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ないんですないんです[n]ないんですう～…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's gone, it's gone, it's gooone...\""
   },
   {
    "id": "S_25A:123",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は、ただおろおろと[n]それを繰り返すばかりだ。",
-   "en": ""
+   "en": "Completely at a loss, Chieri just repeats it over and over."
   },
   {
    "id": "S_25A:124",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ～、ま～…。[n]とにかく落ち着いて。[n]なにが無いんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Errr, well... In any case, please calm down. What is it that's gone?\""
   },
   {
    "id": "S_25A:125",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]リボンが…。わたしのリボンがないんです…。大事なリボンが…」",
-   "en": ""
+   "en": "Chieri: \"[S4]My ribbon... My ribbon's gone... My precious ribbon...\""
   },
   {
    "id": "S_25A:126",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理のリボンといえば、[n]いつも頭につけている[n]あのピンクの大きなリボンだ。",
-   "en": ""
+   "en": "Chieri's ribbon: that would be the big pink one she always wears on her head."
   },
   {
    "id": "S_25A:127",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]リボンって…、[n]もう使わないんじゃないの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Your ribbon... Aren't you done with wearing it?\""
   },
   {
    "id": "S_25A:128",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は激しく首を振る。",
-   "en": ""
+   "en": "Chieri shakes her head violently."
   },
   {
    "id": "S_25A:129",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あれはわたしのお気に入り[n]なんです。小さい時から使ってる[n]大事なリボンなんです～…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's my favorite. I've worn it ever since I was little, it's my precious ribbon, and...\""
   },
   {
    "id": "S_25A:130",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]小さい時って…。[n]そんなに古くは見えなかったけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Since you were little... It didn't look that old to me, though...\""
   },
   {
    "id": "S_25A:131",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、リボン自体は古くなったら変えてますけど、使ってる布は[n]同じ物なんです」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, the ribbon itself, I... I make a new one when it gets old. But the cloth is always the same.\""
   },
   {
    "id": "S_25A:132",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…それじゃ、また作れば？[n]冷たいようだけど」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Then why not make another one? Cold as that may sound.\""
   },
   {
    "id": "S_25A:133",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あれが最後なんです…。[n]もう同じ物は作れないんです…。[n]もう２度と同じ物は作れないんです…。[W496][n]　あああ、幼稚園の頃からお気に入りのあのリボン…。もうわたしの元に[n]は帰ってこないの？」",
-   "en": ""
+   "en": "Chieri: \"[S4]That was the last one... I can't make another one like it... I can never, ever make another one like it... [W496]Aaah, my ribbon, my favorite ever since kindergarten... Will you never come back to me?\""
   },
   {
    "id": "S_25A:134",
    "box": "story",
    "speaker": "",
    "jp": "　左手を胸に、右手を掲げ[n]『誰か』に問う智恵理。",
-   "en": ""
+   "en": "Her left hand on her heart, her right hand raised high, Chieri puts this question to 'somebody'."
   },
   {
    "id": "S_25A:135",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は『智恵理くんってこんな[n]キャラクターだったかな？』[n]などと思いながら…",
-   "en": ""
+   "en": "Wondering, 'Was Chieri-kun always this kind of character?', Tatsui..."
   },
   {
    "id": "S_25A:136",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]わかったよ。取り敢えず、[n]拾得物のリストの中に無いか[n]調べてみるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]All right. For a start, I'll check whether it's on the lost-and-found list.\""
   },
   {
    "id": "S_25A:137",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は手元のデスクトップを[n]操作する。",
-   "en": ""
+   "en": "Tatsui works the desktop computer at hand."
   },
   {
    "id": "S_25A:138",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ホントですか！？[n]ありがとうございます！！[n]ああ、よかったあ…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Really!? Thank you so much!! Oh, thank goodness...\""
   },
   {
    "id": "S_25A:139",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうまで言われちゃね…。[n]負い目もあるし…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, after hearing all that... And I do have something to make up for...\""
   },
   {
    "id": "S_25A:140",
    "box": "story",
    "speaker": "",
    "jp": "　しばらく後。",
-   "en": ""
+   "en": "A little while later."
   },
   {
    "id": "S_25A:141",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あー…。そんなに希望に満ちた[n]瞳のきみにこの知らせは[n]酷かも知れないが…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Errr... With your eyes so full of hope, it may be cruel to break this news to you, but...\""
   },
   {
    "id": "S_25A:142",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]え…？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Huh...?\""
   },
   {
    "id": "S_25A:143",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それらしきものは１つも無い」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There isn't a single thing that looks like it.\""
   },
   {
    "id": "S_25A:144",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そそそ…、そんなあ…」",
-   "en": ""
+   "en": "Chieri: \"[S4]N-n-no, it can't beee...\""
   },
   {
    "id": "S_25A:145",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]残念だが、[n]あきらめるしかない…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry to say it, but you'll just have to give up...\""
   },
   {
    "id": "S_25A:146",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]いやです！」",
-   "en": ""
+   "en": "Chieri: \"[S4]I will not!\""
   },
   {
    "id": "S_25A:147",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかし…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But...\""
   },
   {
    "id": "S_25A:148",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]いやです！！」",
-   "en": ""
+   "en": "Chieri: \"[S4]I will not!!\""
   },
   {
    "id": "S_25A:149",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうは言っても…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Be that as it may...\""
   },
   {
    "id": "S_25A:150",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ぜぇったい、[n]い・や・で・す！！」",
-   "en": ""
+   "en": "Chieri: \"[S4]I absolutely, positively... Will! Not!!\""
   },
   {
    "id": "S_25A:151",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理のあまりの気迫に[n]龍居はたじろいでしまった。",
-   "en": ""
+   "en": "Chieri is so fierce that Tatsui shrinks back."
   },
   {
    "id": "S_25A:152",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]わたしは絶対あきらめません。いいです。１人でも探します」",
-   "en": ""
+   "en": "Chieri: \"[S4]I'm never giving up. That's fine. I'll look for it, even if I'm on my own.\""
   },
   {
    "id": "S_25A:153",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと、智恵理は生徒会室を[n]でていってしまった。",
-   "en": ""
+   "en": "With that, Chieri walks out of the student council room."
   },
   {
    "id": "S_25A:154",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、智恵理くん…！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Chieri-kun...!\""
   },
   {
    "id": "S_25A:155",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、ばつが悪そうに美織の[n]顔を見る。",
-   "en": ""
+   "en": "Tatsui gives Miori an awkward look."
   },
   {
    "id": "S_25A:156",
    "box": "story",
    "speaker": "",
    "jp": "　美織はにっこりと微笑んで、",
-   "en": ""
+   "en": "Miori smiles sweetly."
   },
   {
    "id": "S_25A:157",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]言うまでもない…ですよね？」",
-   "en": ""
+   "en": "Miori: \"[S4]I don't need to say it... do I?\""
   },
   {
    "id": "S_25A:158",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…はい。分かりました…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...No. I understand...\""
   },
   {
    "id": "S_25A:159",
@@ -1165,28 +1165,28 @@
     "＃４　生徒会室の外　廊下"
    ],
    "jp": "　生徒会室の外　廊下",
-   "en": ""
+   "en": "Outside the student council room. The corridor."
   },
   {
    "id": "S_25A:160",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]智恵理くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri-kun.\""
   },
   {
    "id": "S_25A:161",
    "box": "story",
    "speaker": "",
    "jp": "　そこには涙をいっぱいにためた瞳で[n]恨めしそうに振り向く智恵理がいた。",
-   "en": ""
+   "en": "There is Chieri, turning around with a reproachful look, her eyes brimming with tears."
   },
   {
    "id": "S_25A:162",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さっきはすまなかった。[n]僕にも探すのを手伝わせてくれ。頼む」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry about before. Let me help you look for it. Please.\""
   },
   {
    "id": "S_25A:163",
@@ -1199,7 +1199,7 @@
     "日常２（ギリシア）"
    ],
    "jp": "　放課後　廊下",
-   "en": ""
+   "en": "After school. The corridor."
   },
   {
    "id": "S_25A:164",
@@ -1209,49 +1209,49 @@
     "＃５　放課後　廊下"
    ],
    "jp": "龍居「[S4]はあ…。あれから放課後まで[n]探してみたものの…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haah... We've been searching ever since, right up until the end of school, but...\""
   },
   {
    "id": "S_25A:165",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ないですう…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's gooone...\""
   },
   {
    "id": "S_25A:166",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]むやみに広すぎるんだよ。[n]この学校は…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's just needlessly big, this school...\""
   },
   {
    "id": "S_25A:167",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あれが無いとわたしは[n]生きていけません…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Without it, I... I can't go on living...\""
   },
   {
    "id": "S_25A:168",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理のこの落ち込みようは、[n]本当に生きていけないのではないか[n]と思わせるほどの落ち込みようである。",
-   "en": ""
+   "en": "Chieri is so downcast that one could believe she really can't go on living."
   },
   {
    "id": "S_25A:169",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これはまいったな…。[n]取り敢えず、拾得物リストを[n]もう１回チェックしてみよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now this is a problem... For a start, let's check the lost-and-found list one more time.\""
   },
   {
    "id": "S_25A:170",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]はい…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes...\""
   },
   {
    "id": "S_25A:171",
@@ -1261,168 +1261,168 @@
     "華月　リボン　怒り　仮"
    ],
    "jp": "　とぼとぼと生徒会室へ向かう２人。",
-   "en": ""
+   "en": "The two trudge off toward the student council room."
   },
   {
    "id": "S_25A:172",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あ～ら。お２人仲良く[n]お散歩かしら？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]My, myyy. Are the two of you out for a friendly little stroll?\""
   },
   {
    "id": "S_25A:173",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Kazuki.\""
   },
   {
    "id": "S_25A:174",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]仲がよろしくてらっしゃって[n]うらやましいですわ。では」",
-   "en": ""
+   "en": "Kazuki: \"[S4]How I envy you, being on such intimate terms. Farewell, then.\""
   },
   {
    "id": "S_25A:175",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月、ちょっと待ってくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki, wait a moment.\""
   },
   {
    "id": "S_25A:176",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]なにかしら？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]What is it, pray?\""
   },
   {
    "id": "S_25A:177",
    "box": "story",
    "speaker": "",
    "jp": "　いつもの華月と微妙に違うような気が[n]していたのだが…。",
-   "en": ""
+   "en": "He has had the feeling that there is something subtly different about Kazuki..."
   },
   {
    "id": "S_25A:178",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そのリボンは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That ribbon...\""
   },
   {
    "id": "S_25A:179",
    "box": "story",
    "speaker": "",
    "jp": "　そう。華月の頭のリボンが[n]違うのである。",
-   "en": ""
+   "en": "Yes. The ribbon on Kazuki's head is different."
   },
   {
    "id": "S_25A:180",
    "box": "story",
    "speaker": "",
    "jp": "　華月がいつもしているリボンは[n]赤い色。",
-   "en": ""
+   "en": "The ribbon that Kazuki always wears is red."
   },
   {
    "id": "S_25A:181",
    "box": "story",
    "speaker": "",
    "jp": "　いましているリボンはピンク色。",
-   "en": ""
+   "en": "The ribbon that she is wearing now is pink."
   },
   {
    "id": "S_25A:182",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そのリボンはどうしたんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Where did you get that ribbon?\""
   },
   {
    "id": "S_25A:183",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]わたくしのファンからの[n]プレゼントよ。それがお兄様に[n]何の関係があって？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]It is a present from a fan of mine. And what concern might that be of yours, dear Brother?\""
   },
   {
    "id": "S_25A:184",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、実は[n]かくかくしかじかで…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, the fact is, such-and-such, and so on and so forth...\""
   },
   {
    "id": "S_25A:185",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]んま！　失礼な。[n]それでわたくしがそのリボンを[n]盗ったとでも！？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Well! How rude! And so you mean to say that I stole that ribbon!?\""
   },
   {
    "id": "S_25A:186",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや。そうは言わないが、[n]智恵理くんのリボンにとても[n]似ているから、もしかしたらと」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, I'm not saying that. It's just that it looks so much like Chieri-kun's ribbon that I thought, perhaps...\""
   },
   {
    "id": "S_25A:187",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そんなはずあるわけないじゃ[n]ありませんか！　人をばかにするのも[n]限度がありますわ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That is quite out of the question! There is a limit to how far you may insult a person!\""
   },
   {
    "id": "S_25A:188",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう興奮しないで…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, don't get so worked up...\""
   },
   {
    "id": "S_25A:189",
    "box": "story",
    "speaker": "",
    "jp": "　なんとか華月をなだめようとする[n]龍居のそでを、智恵理が[n]クイクイと引っ張る。",
-   "en": ""
+   "en": "While he is trying to calm Kazuki down, Chieri gives Tatsui's sleeve a little tug, and then another."
   },
   {
    "id": "S_25A:190",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it?\""
   },
   {
    "id": "S_25A:191",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あれ…、[n]わたしのリボンです…」",
-   "en": ""
+   "en": "Chieri: \"[S4]That's... that's my ribbon...\""
   },
   {
    "id": "S_25A:192",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　ほんとに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Are you sure?\""
   },
   {
    "id": "S_25A:193",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]見間違えるはずはありません。あれは絶対わたしのリボンです」",
-   "en": ""
+   "en": "Chieri: \"[S4]I couldn't mistake it. That's my ribbon, I'm certain.\""
   },
   {
    "id": "S_25A:194",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか。あー、華月…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. Errr, Kazuki...\""
   },
   {
    "id": "S_25A:195",
@@ -1433,91 +1433,91 @@
     "華月"
    ],
    "jp": "華月「[S4]聞こえていましたわ！[n]んま～、なんて娘なのかしら？[n]人を泥棒扱いするなんて！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]I heard that! Well, I never! What a dreadful girl she is! To treat a person like a thief!\""
   },
   {
    "id": "S_25A:196",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そんな事、言ってません…！[n]多分、誰かが華月さんのリボンと間違えて届けてしまったんだと思います。[W332][n]でも、それはわたしの大事な[n]宝物なんです。お願いですから[n]返して下さい」",
-   "en": ""
+   "en": "Chieri: \"[S4]I never said that...! I think somebody probably mistook it for yours, Kazuki-san, and brought it to you. [W332]But it's my... it's my precious treasure. Please, I'm begging you, give it back.\""
   },
   {
    "id": "S_25A:197",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理の言葉を聞いて、[n]華月がにやりと笑う。",
-   "en": ""
+   "en": "At Chieri's words, Kazuki breaks into a grin."
   },
   {
    "id": "S_25A:198",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あら、そう。大事な宝物…。[n]返してあげてもよろしくってよ」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Oh, is that so? A precious treasure... I should not mind giving it back to you.\""
   },
   {
    "id": "S_25A:199",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ホントですか？　良かった…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Really? Oh, I'm so glad...\""
   },
   {
    "id": "S_25A:200",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]たーだーし！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Howeverrr!\""
   },
   {
    "id": "S_25A:201",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]え？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Huh?\""
   },
   {
    "id": "S_25A:202",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]このリボンはわたくしも[n]気に入ってるんですの。[W100][n]　と、言う訳でわたくしに勝つことが[n]出来たら返してあげますわ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]I, too, have taken a liking to this ribbon. [W100]And so, if you can defeat me, I shall give it back to you!\""
   },
   {
    "id": "S_25A:203",
    "box": "story",
    "speaker": "",
    "jp": "　華月が指を鳴らすと、[n]その数秒後に轟音が鳴り響いた。[V16779,16854]",
-   "en": ""
+   "en": "Kazuki snaps her fingers, and a few seconds later, a thunderous roar rings out.[V16779,16854]"
   },
   {
    "id": "S_25A:204",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そんな！　返して下さい！[n]お願いです！」",
-   "en": ""
+   "en": "Chieri: \"[S4]No! Please give it back! I'm begging you!\""
   },
   {
    "id": "S_25A:205",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]オーッホッホッホ！[n]欲しければ実力で奪い返しなさいな！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ohohoho! If you want it, do take it back by force!\""
   },
   {
    "id": "S_25A:206",
    "box": "story",
    "speaker": "",
    "jp": "　その様を見ていた龍居は[n]深いため息をひとつついて、つぶやく。",
-   "en": ""
+   "en": "Tatsui, who has been watching all this, heaves one deep sigh and murmurs,"
   },
   {
    "id": "S_25A:207",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]結局、こうなるのか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So it comes to this after all...\""
   }
  ]
 }

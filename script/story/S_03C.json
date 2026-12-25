@@ -13,63 +13,63 @@
     "ATSUYA 仮"
    ],
    "jp": "　昼休み・屋上",
-   "en": ""
+   "en": "Lunch break. The roof."
   },
   {
    "id": "S_03C:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほら、以前、頼まれていたもの」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here. That thing you asked me for a while back.\""
   },
   {
    "id": "S_03C:3",
    "box": "story",
    "speaker": "",
    "jp": "　敦也に携帯電話の様なものを[n]手渡す。",
-   "en": ""
+   "en": "He hands Atsuya something that looks like a mobile phone."
   },
   {
    "id": "S_03C:4",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ん？　なんだこれ…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hm? What's this...?\""
   },
   {
    "id": "S_03C:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]欲しがっていただろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You wanted one, didn't you?\""
   },
   {
    "id": "S_03C:6",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あ、『アレ』か！[n]でもいいのか？　他の娘達は？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Oh, it's 'that'! But you sure, man? What about the other girls?\""
   },
   {
    "id": "S_03C:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そこで、少し制限と言うか条件があるんだ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, about that. There's a little restriction, or rather, a condition...\""
   },
   {
    "id": "S_03C:8",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんだ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What is it?\""
   },
   {
    "id": "S_03C:9",
    "box": "story",
    "speaker": "",
    "jp": "　ごにょごにょ…",
-   "en": ""
+   "en": "Whisper, whisper..."
   }
  ]
 }

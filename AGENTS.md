@@ -12,6 +12,7 @@ Set first: SKILL is the folder printed by `python tools/skill.py`.
 - Marker:   `tools/build.py --marker` -> `build/marker.cue` (every string shows its id at full width); `--set 'ID=text'` -> `build/qa.cue` (try one line)
 - Boxes:    `python -X utf8 tools/check_boxes.py` (width gate; limits in `tools/windows.py`, shots `tools/debug/box_shots.py`); `python -X utf8 tools/vwf.py "text"` wraps a line; after engine changes also `python -X utf8 tools/debug/check_japanese.py`
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
+- Text:     `python -X utf8 tools/batches.py fix FILE.tsv` (id<TAB>English), then `check`; pictures: `python -X utf8 tools/gfx.py` (PNGs in `work/gfx/en`); all of phase 6: `python -X utf8 tools/check_translation.py`
 - Extract:  `python -X utf8 tools/extract.py` (disc -> `script/`, keeps English; entry fields and text format in its docstring); `python -X utf8 tools/debug/check_compile.py [--rom build/solblast_en.cue --built]` compares the scripts the game compiles in RAM with ours
 - Smoke:    `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original disc: `python -X utf8 tools/doctor_check.py`)
 - Warp:     `python -X utf8 "$SKILL/scripts/emu.py" build/solblast_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 20000` (scenes: `tools/debug/scenes.tsv`; several on one sheet: `sh tools/debug/try.sh A B`; string viewer, save editor: `docs/re/debug-tool.md`; never ask the user to play to a scene)

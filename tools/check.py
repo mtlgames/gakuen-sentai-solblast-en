@@ -17,7 +17,7 @@ def main():
         print("no dump in rom/: hash check skipped")
     steps.append(["-m", "pytest", "-q", "tests"])
     if (ROOT / "tools/batches.py").exists():
-        steps.append(["tools/batches.py", "lint"])
+        steps.append(["tools/batches.py", "check"])
     failed = []
     for step in steps:
         print(f"== {' '.join(step)}", flush=True)

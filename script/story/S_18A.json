@@ -15,112 +15,112 @@
     "＃１　放課後　生徒会室"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_18A:2",
    "box": "story",
    "speaker": "",
    "jp": "　暑くもなく、寒くもなく、[n]すごしやすい季節、秋。",
-   "en": ""
+   "en": "Neither too hot nor too cold: autumn, the most agreeable of seasons."
   },
   {
    "id": "S_18A:3",
    "box": "story",
    "speaker": "",
    "jp": "　龍居と美織はてきぱきと[n]仕事をこなしていく。",
-   "en": ""
+   "en": "Tatsui and Miori work briskly through their tasks."
   },
   {
    "id": "S_18A:4",
    "box": "story",
    "speaker": "",
    "jp": "　平和な放課後にみえる。",
-   "en": ""
+   "en": "It looks like a peaceful afternoon."
   },
   {
    "id": "S_18A:5",
    "box": "story",
    "speaker": "",
    "jp": "　少なくともこの瞬間までは。",
-   "en": ""
+   "en": "Until this very moment, at any rate."
   },
   {
    "id": "S_18A:6",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]え～、秋は『スポーツの秋』[n]などと申しまして、[W50]日ごろスポーツに縁遠い方々などが、いざスポーツを、などと慣れない事を始めたは良いのですが、[W365]なにぶんなまりきったからだは正直です転んでは腕を折り、走っては足を折る。[X][W10]",
-   "en": ""
+   "en": "\"[S4]Weeell now, folks, autumn's the season for sports, so they say, [W50]and your fine people who ain't never been on speakin' terms with sports up and decide to give 'em a go, which is all well and good, [W365]but an outta-shape body don't lie: they trip and break an arm, they run and break a leg.[X][W10]"
   },
   {
    "id": "S_18A:7",
    "box": "story",
    "speaker": "",
    "jp": "はたまた座っても腰も痛めると散々な目にあってしまう事も少なくございません[X][W10]",
-   "en": ""
+   "en": "Why, some of 'em just sit down and throw their back out, and a sorry sight they are, too![X][W10]"
   },
   {
    "id": "S_18A:8",
    "box": "story",
    "speaker": "",
    "jp": "そのような訳で『体育の日』は[n]『痛い行くの日』などと申しまして…」[X][W10]",
-   "en": ""
+   "en": "And that, folks, is why they say: Sports Day? More like Sprains Day!...\"[X][W10]"
   },
   {
    "id": "S_18A:9",
    "box": "story",
    "speaker": "",
    "jp": "　何の前触れもなく、扉の向こうから[n]謎の前口上が流れてきた。",
-   "en": ""
+   "en": "Without any warning, a mysterious opening patter comes drifting in from the other side of the door."
   },
   {
    "id": "S_18A:10",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]何ですか？　これ」",
-   "en": ""
+   "en": "Miori: \"[S4]Um, what is this?\""
   },
   {
    "id": "S_18A:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おそらくは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I would imagine it's...\""
   },
   {
    "id": "S_18A:12",
    "box": "story",
    "speaker": "",
    "jp": "　タイミングを計っていたかのように[n]扉が開いた。",
-   "en": ""
+   "en": "The door opens, as if on cue."
   },
   {
    "id": "S_18A:13",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ども～。黄瀬京子です～」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Howdy, howdy, folks! Kyoko Kise's the naaame!\""
   },
   {
    "id": "S_18A:14",
    "box": "story",
    "speaker": "",
    "jp": "　奇妙な関西風イントネーションで、[n]姿勢を低くし、小刻みに手拍子を[n]しながら小走りで京子が現れた。",
-   "en": ""
+   "en": "In the odd singsong of an Osaka comedian, bent low and clapping a quick little beat, Kyoko comes trotting in."
   },
   {
    "id": "S_18A:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほらね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You see?\""
   },
   {
    "id": "S_18A:16",
    "box": "story",
    "speaker": "",
    "jp": "　京子は龍居の机の前まで来ると、[n]いきなり龍居を指差した。",
-   "en": ""
+   "en": "Kyoko comes right up to Tatsui's desk and, out of nowhere, points a finger at him."
   },
   {
    "id": "S_18A:17",
@@ -130,70 +130,70 @@
     "日常４（スパイロキョウコ）"
    ],
    "jp": "京子「[S4]会長！　勝負だ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Prez! Fight me!!\""
   },
   {
    "id": "S_18A:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…何がどうしたものやら…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...I wonder what has brought this on...\""
   },
   {
    "id": "S_18A:19",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]えーと…、あの、[n]京子さんとりあえず落ち着いて…」",
-   "en": ""
+   "en": "Miori: \"[S4]Um... Well, Kyoko-san, why don't you calm down first...?\""
   },
   {
    "id": "S_18A:20",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]その必要はなァーい！[n]生徒会長　天王丸龍居！[n]このアタシと勝負しろォ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]No neeeed! Student council president Tatsui Tennomaru! You're gonna fight me!\""
   },
   {
    "id": "S_18A:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょっと待ってくれ。[n]僕には君と勝負する理由がないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wait just a moment. I have no reason to fight you.\""
   },
   {
    "id": "S_18A:22",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうですよ。[n]一体どうしたんですか？[n]京子さん」",
-   "en": ""
+   "en": "Miori: \"[S4]That's right. What's the matter with you, Kyoko-san?\""
   },
   {
    "id": "S_18A:23",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]理由？　理由ならあるね。アタシはアンタの仲間になったけどまだアンタを認めた訳じゃない。だからだ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Reason? Oh, I got a reason. I joined your team, but I ain't accepted ya as leader yet. That's why!\""
   },
   {
    "id": "S_18A:24",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そんな、今ごろになって…。[n]それに、理由になってませんよ、[n]そんなの」",
-   "en": ""
+   "en": "Miori: \"[S4]But why bring that up now...? And besides, that isn't a reason at all.\""
   },
   {
    "id": "S_18A:25",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]うるさーい！[n]うるさいうるさいうるさーい！！[n]アタシは会長に聞いてんだッ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Shaddup! Shaddup, shaddup, shadduuup!! I'm askin' the Prez here!!\""
   },
   {
    "id": "S_18A:26",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_18A:27",
@@ -205,7 +205,7 @@
     "＃２Ｂ●「S4しょうがない。いいだろう」"
    ],
    "jp": "「やはり、君と戦うわけにはいかない」「しょうがない。いいだろう」",
-   "en": ""
+   "en": "\"No, I really can't fight you.\"[n]\"Oh, very well. I accept.\""
   },
   {
    "id": "S_18A:28",
@@ -216,63 +216,63 @@
     "C2,0,75*京子　仮"
    ],
    "jp": "京子「[S4]ぬ…ぬあにィ！？[n]　なんで！？　どうして！？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Wh... Whaaat!? Why!? How come!?\""
   },
   {
    "id": "S_18A:29",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]意味がないよ。こんなこと」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There would be no point to it.\""
   },
   {
    "id": "S_18A:30",
    "box": "story",
    "speaker": "",
    "jp": "　そういって龍居は席を立つ。",
-   "en": ""
+   "en": "With that, Tatsui rises from his seat."
   },
   {
    "id": "S_18A:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん、今日はここまでだ。[n]帰ろうか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun, that will be all for today. Shall we go home?\""
   },
   {
    "id": "S_18A:32",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え、ええ…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, y-yes...\""
   },
   {
    "id": "S_18A:33",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]待てィ！　逃げるのか！？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Hold iiit! Ya runnin' away!?\""
   },
   {
    "id": "S_18A:34",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう捉えたければ[n]それでもいいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]If you wish to see it that way, by all means do.\""
   },
   {
    "id": "S_18A:35",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]く…っ。この…、[n]このヘッポコがァ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Ngh... Why, you... Ya big wimp!\""
   },
   {
    "id": "S_18A:36",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それじゃまた明日」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well then, see you tomorrow.\""
   },
   {
    "id": "S_18A:37",
@@ -284,21 +284,21 @@
     "京子　仮"
    ],
    "jp": "龍居「[S4]ただし、明日ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tomorrow, though.\""
   },
   {
    "id": "S_18A:38",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]オーケー、オーケー。[n]方法は明日伝える。[n]んじゃ、また明日」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Okay, okay. I'll tell ya tomorrow how we're gonna do it. See ya then.\""
   },
   {
    "id": "S_18A:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はいはい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, yes.\""
   },
   {
    "id": "S_18A:40",
@@ -308,7 +308,7 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　京子は満足そうな表情で退室した。",
-   "en": ""
+   "en": "Kyoko leaves the room, looking thoroughly satisfied."
   },
   {
    "id": "S_18A:41",
@@ -318,56 +318,56 @@
     "美織　仮　ノーマル"
    ],
    "jp": "美織「[S4]一体、[n]どういうつもりなんでしょう？」",
-   "en": ""
+   "en": "Miori: \"[S4]What in the world do you think she's after?\""
   },
   {
    "id": "S_18A:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん～…。[n]彼女の真意は測り兼ねるが、[n]おそらく…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm... Her true intentions are hard to fathom, but perhaps...\""
   },
   {
    "id": "S_18A:43",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]おそらく？」",
-   "en": ""
+   "en": "Miori: \"[S4]Perhaps?\""
   },
   {
    "id": "S_18A:44",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]全力を尽くして戦った者達は[n]『強敵』と書いて『とも』と呼ぶ、[n]になる…[W200][n]という事が言いたいんじゃない[n]だろうか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Those who have fought each other with all their might become friends: it's spelled 'rival', but it's read 'friend'... [W200]That, perhaps, is what she is trying to say?\""
   },
   {
    "id": "S_18A:45",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]『強敵』と書いて[n]『とも』って…、なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]It's spelled 'rival', but it's read 'friend'...? What does that mean?\""
   },
   {
    "id": "S_18A:46",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん。僕も詳しくは分からないんだけど、敦也が言っていたんだ。[W120][n]『強敵同士ほど、戦った後には強い[n]友情が生まれるものだ』って」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I don't know the details myself, but Atsuya once told me: [W120]'The mightier the rivals, the stronger the friendship that is born when the fight is over.'\""
   },
   {
    "id": "S_18A:47",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]…。[n][V4549,4654]わたしにはよくわかりません…」",
-   "en": ""
+   "en": "Miori: \"[S4]... [V4549,4654]I'm afraid I don't really understand...\""
   },
   {
    "id": "S_18A:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、なんか難しいような、[n]そうでないような話だよね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, it's rather difficult, and then again, perhaps it isn't.\""
   }
  ]
 }

@@ -14,7 +14,7 @@
     "美織"
    ],
    "jp": "美織「[S4]おはようございます」",
-   "en": ""
+   "en": "Miori: \"[S4]Good morning.\""
   },
   {
    "id": "S_08A:2",
@@ -24,42 +24,42 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]おはよう…どうしたんだい？　[n]それ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good morning... What happened there?\""
   },
   {
    "id": "S_08A:3",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、美織の左手に大仰に巻かれた包帯を見て尋ねた。",
-   "en": ""
+   "en": "He is looking at Miori's left hand, which is wrapped in an extravagant amount of bandage."
   },
   {
    "id": "S_08A:4",
    "box": "story",
    "speaker": "",
    "jp": "　美織は、その左手を右手で覆うようにしながら言った。",
-   "en": ""
+   "en": "Miori covers it with her right hand as she answers."
   },
   {
    "id": "S_08A:5",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あ、いえ。何でもないんです。[n]ちょっと、そこで転んでしまって…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, um, it's nothing. I just had a little fall on the way here...\""
   },
   {
    "id": "S_08A:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか…。ケガの具合は？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see... And how bad is it?\""
   },
   {
    "id": "S_08A:7",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ほんのすこしすりむいただけなんです。楢橋先生が大袈裟に包帯をしてしまって…」",
-   "en": ""
+   "en": "Miori: \"[S4]It's only a tiny scrape. But Ms. Narahashi got a bit carried away with the bandages...\""
   },
   {
    "id": "S_08A:8",
@@ -69,14 +69,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]なら、いいけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, if that's all it is...\""
   },
   {
    "id": "S_08A:9",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]さ、お仕事[n]かたづけちゃいましょう」",
-   "en": ""
+   "en": "Miori: \"[S4]Now then, let's get this work out of the way, shall we?\""
   },
   {
    "id": "S_08A:10",
@@ -88,7 +88,7 @@
     "＃２Ｂ●「S4ケガ人は休んでなくちゃ」"
    ],
    "jp": "「何か引っかかる…」[n]「ケガ人は休んでなくちゃ」",
-   "en": ""
+   "en": "\"Something about that catches in my mind...\"[n]\"The injured ought to be resting.\""
   },
   {
    "id": "S_08A:11",
@@ -100,7 +100,7 @@
     "美織"
    ],
    "jp": "美織「[S4]もう大丈夫です…え？」",
-   "en": ""
+   "en": "Miori: \"[S4]I'm quite all right now... Pardon?\""
   },
   {
    "id": "S_08A:12",
@@ -111,105 +111,105 @@
     "転んだの？」E"
    ],
    "jp": "龍居「[S4]どうして転んだの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]How did you come to fall?\""
   },
   {
    "id": "S_08A:13",
    "box": "story",
    "speaker": "",
    "jp": "　なぜか美織は不満そうな表情を[n]している。",
-   "en": ""
+   "en": "For some reason, Miori looks displeased."
   },
   {
    "id": "S_08A:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　どうしたの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Is something wrong?\""
   },
   {
    "id": "S_08A:15",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いーえ！　なんでもありません。それで、なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Not at all! Nothing whatsoever. So, what was it you wanted to know?\""
   },
   {
    "id": "S_08A:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、きみが転んだ状況が知りたいんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I would like to know the exact circumstances of your fall.\""
   },
   {
    "id": "S_08A:17",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]えーと…。いつも通りに歩いて[n]きて、それで校門を通ろうとしたら[n]何かに引っかかったような感じで…」",
-   "en": ""
+   "en": "Miori: \"[S4]Let me see... I was walking to school as usual, and when I went through the gate, it felt as if my foot caught on something...\""
   },
   {
    "id": "S_08A:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]転んだ、と」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And down you went.\""
   },
   {
    "id": "S_08A:19",
    "box": "story",
    "speaker": "",
    "jp": "　美織はコクリとうなずく。",
-   "en": ""
+   "en": "Miori gives a little nod."
   },
   {
    "id": "S_08A:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何かに…。その『何か』は何だか分かる？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]On something... Do you know what that 'something' was?\""
   },
   {
    "id": "S_08A:21",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いえ、起きた時には何もなくて…多分、段差か何かに引っかかったんだと思うんですけど」",
-   "en": ""
+   "en": "Miori: \"[S4]No, there was nothing there when I got up... I think I probably just caught my foot on a step or something.\""
   },
   {
    "id": "S_08A:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～む、あやしい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm. Suspicious.\""
   },
   {
    "id": "S_08A:23",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ただ転んだだけですよ。龍居さん気にしすぎです」",
-   "en": ""
+   "en": "Miori: \"[S4]I only fell over. You worry too much, Tatsui-san.\""
   },
   {
    "id": "S_08A:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうかなぁ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do I, now?\""
   },
   {
    "id": "S_08A:25",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうですよ。さ、お仕事、[n]お仕事」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes, you do. Come on, back to work, back to work.\""
   },
   {
    "id": "S_08A:26",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん～。気になるなぁ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm. It does bother me, though...\""
   },
   {
    "id": "S_08A:27",
@@ -220,42 +220,42 @@
     "＃２Ｂ"
    ],
    "jp": "美織「[S4]もう。大丈夫ですってば。[n]それにケガは左手だから問題はありませんよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, honestly. I told you, I'm fine. Besides, it's my left hand, so it won't get in the way.\""
   },
   {
    "id": "S_08A:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょうどいい機会だ。君は[n]たまには休んだ方がいい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]This is the perfect opportunity. You really should take a rest once in a while.\""
   },
   {
    "id": "S_08A:29",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも…」",
-   "en": ""
+   "en": "Miori: \"[S4]But...\""
   },
   {
    "id": "S_08A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]じゃあ、こういうのはどうだい？　次期生徒会長として、現生徒会長の仕事を見学する」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Then how about this? As the next student council president, you shall observe the current president at work.\""
   },
   {
    "id": "S_08A:31",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]…まあ、それなら…」",
-   "en": ""
+   "en": "Miori: \"[S4]...Well, if you put it like that...\""
   },
   {
    "id": "S_08A:32",
    "box": "story",
    "speaker": "",
    "jp": "　美織は渋々ながら了承したが表情は[n]思いのほか嬉しそうであった。",
-   "en": ""
+   "en": "She agrees with some reluctance, but she looks a good deal happier about it than he expected."
   },
   {
    "id": "S_08A:33",
@@ -266,21 +266,21 @@
     "＃３？"
    ],
    "jp": "龍居「[S4]さて、授業が始まるな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well now, class is about to start.\""
   },
   {
    "id": "S_08A:34",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は扉を開けて生徒会室を出て[n]教室に向かおうとする。",
-   "en": ""
+   "en": "Tatsui opens the door and steps out of the student council room to head for his classroom."
   },
   {
    "id": "S_08A:35",
    "box": "story",
    "speaker": "",
    "jp": "　美織も龍居の後に続いて生徒会室を[n]出ようとした。",
-   "en": ""
+   "en": "Miori follows him out of the student council room."
   },
   {
    "id": "S_08A:36",
@@ -290,315 +290,315 @@
     "（ＳＥ　バケツが頭に当たった「S4ガン」という音）"
    ],
    "jp": "[W30]美織「[S4]きゃッ！？」",
-   "en": ""
+   "en": "[W30]Miori: \"[S4]Eek!?\""
   },
   {
    "id": "S_08A:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]『きゃ』？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]'Eek'?\""
   },
   {
    "id": "S_08A:38",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が振り向くと、美織が頭を抱えてうずくまっている。",
-   "en": ""
+   "en": "Tatsui turns around. Miori is crouching on the floor, holding her head."
   },
   {
    "id": "S_08A:39",
    "box": "story",
    "speaker": "",
    "jp": "　その傍らにはバケツが転がっている。",
-   "en": ""
+   "en": "Beside her, a bucket is rolling about."
   },
   {
    "id": "S_08A:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん。どうした？[n]　だいじょうぶか！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun. What happened? Are you all right!?\""
   },
   {
    "id": "S_08A:41",
    "box": "story",
    "speaker": "",
    "jp": "　美織は顔を上げた。目には涙が[n]にじんでいる。",
-   "en": ""
+   "en": "Miori looks up. There are tears in her eyes."
   },
   {
    "id": "S_08A:42",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いっ…たぁ～い…」",
-   "en": ""
+   "en": "Miori: \"[S4]Ow... Owwwww...\""
   },
   {
    "id": "S_08A:43",
    "box": "story",
    "speaker": "",
    "jp": "　特に外傷はないようである。",
-   "en": ""
+   "en": "She doesn't seem to be injured."
   },
   {
    "id": "S_08A:44",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]バケツが落ちてきたのか…？[n]ん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Did this bucket fall on you...? Hm?\""
   },
   {
    "id": "S_08A:45",
    "box": "story",
    "speaker": "",
    "jp": "　美織の傍らに転がっているバケツには取っ手のところにロープが[n]くくり付けられている。",
-   "en": ""
+   "en": "There is a rope tied to the handle of the bucket at Miori's side."
   },
   {
    "id": "S_08A:46",
    "box": "story",
    "speaker": "",
    "jp": "　そのロープを追うと、生徒会室の扉の上にフックが取り付けられている事に気付いた。",
-   "en": ""
+   "en": "He follows the rope with his eyes and notices a hook, fixed above the door of the student council room."
   },
   {
    "id": "S_08A:47",
    "box": "story",
    "speaker": "",
    "jp": "　ロープはそれにかけられている。",
-   "en": ""
+   "en": "The rope runs over it."
   },
   {
    "id": "S_08A:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いつのまに…？[n]　しかし、今のは[n]完全に美織くんを狙ったものだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]When did that get there...? In any case, this was clearly aimed at you, Miori-kun.\""
   },
   {
    "id": "S_08A:49",
    "box": "story",
    "speaker": "",
    "jp": "　さらにそのロープの行方を追うと、[n]廊下の角で見えなくなっている。",
-   "en": ""
+   "en": "He follows the rope further still, to where it disappears around the corner of the corridor."
   },
   {
    "id": "S_08A:50",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん、ここで待っていて[n]くれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun, wait here for me.\""
   },
   {
    "id": "S_08A:51",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はそう言うとロープをたどって駆け出した。",
-   "en": ""
+   "en": "With that, Tatsui runs off along the rope."
   },
   {
    "id": "S_08A:52",
    "box": "story",
    "speaker": "",
    "jp": "　だが、ロープの先には、すでにだれもいなかった。",
-   "en": ""
+   "en": "But there is no longer anyone at the other end of it."
   },
   {
    "id": "S_08A:53",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ま、当然か…。[n]おっと、美織くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, what did I expect... Oh, Miori-kun!\""
   },
   {
    "id": "S_08A:54",
    "box": "story",
    "speaker": "",
    "jp": "　美織のもとに戻ると、美織は頭をさすりながらもすでに立ち上がっていた。",
-   "en": ""
+   "en": "When he gets back, Miori is already on her feet, though she is still rubbing her head."
   },
   {
    "id": "S_08A:55",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]どうでした？」",
-   "en": ""
+   "en": "Miori: \"[S4]Did you find anything?\""
   },
   {
    "id": "S_08A:56",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]逃げられた。しかし、これではっきりした。犯人は明らかに美織くんを狙っている」",
-   "en": ""
+   "en": "Tatsui: \"[S4]They got away. But this settles it. The culprit is clearly after you, Miori-kun.\""
   },
   {
    "id": "S_08A:57",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]わたしを？」",
-   "en": ""
+   "en": "Miori: \"[S4]After me?\""
   },
   {
    "id": "S_08A:58",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes.\""
   },
   {
    "id": "S_08A:59",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]どうして？」",
-   "en": ""
+   "en": "Miori: \"[S4]But why?\""
   },
   {
    "id": "S_08A:60",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_08A:61",
    "box": "story",
    "speaker": "",
    "jp": "　そう言えば美織が狙われる理由は[n]ない…はずだ。",
-   "en": ""
+   "en": "Come to think of it, there is no reason for anyone to be after Miori... or there shouldn't be."
   },
   {
    "id": "S_08A:62",
    "box": "story",
    "speaker": "",
    "jp": "　仮に、犯人が華月や三条なら龍居本人を狙ってくるはずなのだから。",
-   "en": ""
+   "en": "After all, if the culprit were Kazuki or Sanjo, the target would be Tatsui himself."
   },
   {
    "id": "S_08A:63",
    "box": "story",
    "speaker": "",
    "jp": "　…本当にそうだろうか？",
-   "en": ""
+   "en": "...Or would it?"
   },
   {
    "id": "S_08A:64",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]わたし…[n]いえ、なんでもないです」",
-   "en": ""
+   "en": "Miori: \"[S4]Maybe I... No, it's nothing.\""
   },
   {
    "id": "S_08A:65",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだい？[n]　思い当たる事があるなら言ってくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it? If you have any idea at all, please tell me.\""
   },
   {
    "id": "S_08A:66",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あの、もしかしたら、龍居さんのファンクラブの人じゃないかな…って」",
-   "en": ""
+   "en": "Miori: \"[S4]Um, I was just wondering if it might be someone from your fan club, Tatsui-san...\""
   },
   {
    "id": "S_08A:67",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕の…ファンクラブ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]My... fan club?\""
   },
   {
    "id": "S_08A:68",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は間の抜けた表情で聞き返す。",
-   "en": ""
+   "en": "Tatsui repeats it with a vacant look on his face."
   },
   {
    "id": "S_08A:69",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ええ。[n]　正確には、龍居さんと敦也さんのファンクラブですけど…」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes. Well, to be precise, it's a fan club for you and Atsuya-san...\""
   },
   {
    "id": "S_08A:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕と…敦也の？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]For me... and Atsuya?\""
   },
   {
    "id": "S_08A:71",
    "box": "story",
    "speaker": "",
    "jp": "　またまた龍居は間の抜けた表情で[n]聞き返す。",
-   "en": ""
+   "en": "Tatsui repeats it with, once again, a vacant look on his face."
   },
   {
    "id": "S_08A:72",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんで、また？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whatever for?\""
   },
   {
    "id": "S_08A:73",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]知らなかったんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Didn't you know?\""
   },
   {
    "id": "S_08A:74",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、知らない。初耳だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, I didn't. This is the first I've heard of it.\""
   },
   {
    "id": "S_08A:75",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]確かに、他のファンクラブと違ってあそこは表立った活動はしてませんけど…」",
-   "en": ""
+   "en": "Miori: \"[S4]Well, it's true that they don't do anything out in the open, unlike the other fan clubs...\""
   },
   {
    "id": "S_08A:76",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それで、そのファンクラブが、なぜ、君を襲うんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So why would this fan club want to attack you?\""
   },
   {
    "id": "S_08A:77",
    "box": "story",
    "speaker": "",
    "jp": "　美織は『まだ分からないのか』[n]といった表情でため息をつく。",
-   "en": ""
+   "en": "Miori sighs, with a look that says, 'You still don't get it?'"
   },
   {
    "id": "S_08A:78",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]その…、ちょっと言いにくいんですけど、そこは、その…」",
-   "en": ""
+   "en": "Miori: \"[S4]Well... it's a little hard to say this, but they, um...\""
   },
   {
    "id": "S_08A:79",
    "box": "story",
    "speaker": "",
    "jp": "　美織は先が言い出せなくて[n]モジモジしている。",
-   "en": ""
+   "en": "Miori fidgets, unable to get the rest out."
   },
   {
    "id": "S_08A:80",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]焦らさないでくれよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Please don't keep me in suspense.\""
   },
   {
    "id": "S_08A:81",
@@ -608,35 +608,35 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "美織「[S4]龍居さんと敦也さんをカップリングさせる事が目的なんです」",
-   "en": ""
+   "en": "Miori: \"[S4]Their goal is to pair you up with Atsuya-san. As a couple.\""
   },
   {
    "id": "S_08A:82",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なるほど。僕と敦也を[n]カップリング…。それでいつも一緒に[n]いる美織くんを…。理屈は合うな…。[X][n][V6375,6594]ん？　僕と敦也をカップリング？[n]　おい！　僕らは男だぞ！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. To pair me up with Atsuya... And since you are always at my side, Miori-kun... Yes, that does add up...[X] [V6375,6594]Hm? Pair me up with Atsuya? Hold on! We're both boys!?\""
   },
   {
    "id": "S_08A:83",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]だから…！　そういう所なんです…」",
-   "en": ""
+   "en": "Miori: \"[S4]I'm telling you...! That's the kind of club it is...\""
   },
   {
    "id": "S_08A:84",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…それは…、すごいな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Well... That's... really something...\""
   },
   {
    "id": "S_08A:85",
    "box": "story",
    "speaker": "",
    "jp": "　何がすごいのか全然分からないが、[n]龍居の口からはそんな言葉しか[n]出てこなかった。",
-   "en": ""
+   "en": "Quite what is 'something' about it, he has no idea, but no other words will come out of his mouth."
   },
   {
    "id": "S_08A:86",
@@ -652,119 +652,119 @@
     "あつやのテーマ"
    ],
    "jp": "龍居「[S4]まあ、そういう訳だ。[n]おまえ、知っていたか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So, that's the situation. Did you know about this?\""
   },
   {
    "id": "S_08A:87",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ああ、知ってるよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yeah, sure I did.\""
   },
   {
    "id": "S_08A:88",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は、さも当然と言った表情で返答する。",
-   "en": ""
+   "en": "Atsuya says it as if it were the most natural thing in the world."
   },
   {
    "id": "S_08A:89",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　いつから？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What? Since when?\""
   },
   {
    "id": "S_08A:90",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]オレたちがこの学校入って２、３ヶ月たったあたりで出来たはず」",
-   "en": ""
+   "en": "Atsuya: \"[S4]I think they got started two or three months after you and me came to this school.\""
   },
   {
    "id": "S_08A:91",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんで知ってるんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]How do you know that?\""
   },
   {
    "id": "S_08A:92",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]オレの情報網をバカにしちゃいけないよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Never underestimate my information network, man.\""
   },
   {
    "id": "S_08A:93",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…。それで、いいのか？[n]　あんな事させておいて」",
-   "en": ""
+   "en": "Tatsui: \"[S4]... And you're all right with it? Letting them do a thing like that?\""
   },
   {
    "id": "S_08A:94",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いいんじゃない？　実際、結成して３年近くたつけど、なにも本人に迷惑はかかってないわけだし」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Why not? They've been around for nearly three years, and it's never caused either of us any trouble.\""
   },
   {
    "id": "S_08A:95",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]オープンだね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You're very open-minded...\""
   },
   {
    "id": "S_08A:96",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]彼女たちの『夢』を敢えて壊す必要はないわけだし。[W100][n]でも、美織ちゃんに被害が出てくるとなるとちょっと話は違ってくるな」",
-   "en": ""
+   "en": "Atsuya: \"[S4]No need to go and crush the girls' 'dreams', right? [W100]But if Miori-chan's getting hurt, well, that's a different story.\""
   },
   {
    "id": "S_08A:97",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まだ、犯人と決まったわけじゃないけど」",
-   "en": ""
+   "en": "Tatsui: \"[S4]We don't know for certain that it was them, though.\""
   },
   {
    "id": "S_08A:98",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]こういうのは早めにすっきりさせとこうぜ。彼女たちに確かめよう。行くぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Best to clear this kinda thing up fast, man. Let's go ask the girls themselves. C'mon.\""
   },
   {
    "id": "S_08A:99",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おい、責任者を[n]知っているのか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hey, do you know who's in charge there?\""
   },
   {
    "id": "S_08A:100",
    "box": "story",
    "speaker": "",
    "jp": "　立ち上がりかけた敦也は片目を[n]つぶりながら『ニッ』と笑った。",
-   "en": ""
+   "en": "Atsuya, already halfway out of his seat, closes one eye and flashes a grin."
   },
   {
    "id": "S_08A:101",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]とォーぜん」",
-   "en": ""
+   "en": "Atsuya: \"[S4]But of couuurse.\""
   },
   {
    "id": "S_08A:102",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はため息をつきながら、[n]敦也の後について行く事にした。",
-   "en": ""
+   "en": "With a sigh, Tatsui decides to follow him."
   },
   {
    "id": "S_08A:103",
@@ -781,77 +781,77 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　呼び出してもらった生徒－綾小路貴子（あやのこうじ　たかこ）－は何の変哲もない…いや、少々地味目な、",
-   "en": ""
+   "en": "The pupil they have asked for, Takako Ayanokoji, is a perfectly ordinary... no, a slightly plain girl."
   },
   {
    "id": "S_08A:104",
    "box": "story",
    "speaker": "",
    "jp": "黒ぶちの眼鏡と（３年生には見えない[n]最大の要因である）三つ編みが特徴的な少女であった。",
-   "en": ""
+   "en": "Her most striking features are her black-rimmed glasses and her braids (the main reason she doesn't look like a third-year)."
   },
   {
    "id": "S_08A:105",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]えーと、綾小路…貴子さん。[n]だよね？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Let's see, Takako... Ayanokoji-san. Right?\""
   },
   {
    "id": "S_08A:106",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]あ！は！はいぃ…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Ah! Y-yes! Yesss...\""
   },
   {
    "id": "S_08A:107",
    "box": "story",
    "speaker": "",
    "jp": "　語尾が力無く『抜けて』いく。",
-   "en": ""
+   "en": "The end of the word goes limp, like air leaking out of a balloon."
   },
   {
    "id": "S_08A:108",
    "box": "story",
    "speaker": "",
    "jp": "　そもそも、龍居と敦也を目にしてからこの女生徒の態度は『変』であった。",
-   "en": ""
+   "en": "To begin with, the girl has been acting 'strange' from the moment she laid eyes on Tatsui and Atsuya."
   },
   {
    "id": "S_08A:109",
    "box": "story",
    "speaker": "",
    "jp": "　ぎくしゃくとまわりの机に[n]ぶつかりながら、なんとか２人の前にやってきた彼女の瞳は潤み、",
-   "en": ""
+   "en": "Stiff as a board, she has bumped into one desk after another on her way over to the two of them. Her eyes are swimming,"
   },
   {
    "id": "S_08A:110",
    "box": "story",
    "speaker": "",
    "jp": "顔は上気していた。",
-   "en": ""
+   "en": "and her face is bright red."
   },
   {
    "id": "S_08A:111",
    "box": "story",
    "speaker": "",
    "jp": "　はあはあと息が荒いので、病気なのでは？と２人は心配したほどである。",
-   "en": ""
+   "en": "She is so badly out of breath that they both worry she might be ill."
   },
   {
    "id": "S_08A:112",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]きみ…、ホントに大丈夫？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Are you... really all right?\""
   },
   {
    "id": "S_08A:113",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]はああああああぁぁぁぁ…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Haaaaaaaaahhhhh...\""
   },
   {
    "id": "S_08A:114",
@@ -861,21 +861,21 @@
     "（セリフに合わせてキャラ下方へスクロール）"
    ],
    "jp": "　龍居が声をかけた途端に、綾小路は腰が抜けたのかへたり込んでしまった。",
-   "en": ""
+   "en": "The moment Tatsui speaks to her, Ayanokoji's legs give way, and she sinks to the floor."
   },
   {
    "id": "S_08A:115",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]お、おい！　きみ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]H-hey! Are you all right!?\""
   },
   {
    "id": "S_08A:116",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路はなんとか立とうとしながら、龍居に笑みを返す。",
-   "en": ""
+   "en": "Struggling to get back on her feet, Ayanokoji gives him a smile."
   },
   {
    "id": "S_08A:117",
@@ -885,210 +885,210 @@
     "（キャラ戻ってくる→上方へスクロール）"
    ],
    "jp": "綾小路「[S4]す、すみません…。天王丸様と敦也様に一度に声をかけられるなんて、思ってもみなかったもので…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]F-forgive me... It's just that I never dreamed Tennomaru-sama and Atsuya-sama would both speak to me at once...\""
   },
   {
    "id": "S_08A:118",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]天王丸様…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tennomaru-sama...\""
   },
   {
    "id": "S_08A:119",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は絶句してしまった。",
-   "en": ""
+   "en": "Tatsui is lost for words."
   },
   {
    "id": "S_08A:120",
    "box": "story",
    "speaker": "",
    "jp": "　まさか、会って声をかけただけで腰を抜かす人間がいるとは思わなかったし、",
-   "en": ""
+   "en": "He never imagined that there were people who would collapse just because he spoke to them."
   },
   {
    "id": "S_08A:121",
    "box": "story",
    "speaker": "",
    "jp": "自分が『様』づけで呼ばれる程の存在になっているとは思ってもみなかったからだ。",
-   "en": ""
+   "en": "Nor did he ever imagine that he had become the kind of being who gets called '-sama'."
   },
   {
    "id": "S_08A:122",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]そ、それじゃ、早いとこ本題に移ろうか」",
-   "en": ""
+   "en": "Atsuya: \"[S4]W-well then, let's get straight down to business, shall we?\""
   },
   {
    "id": "S_08A:123",
    "box": "story",
    "speaker": "",
    "jp": "　めずらしく敦也が[n]動揺しているようだ。",
-   "en": ""
+   "en": "Atsuya seems rattled, which is rare."
   },
   {
    "id": "S_08A:124",
    "box": "story",
    "speaker": "",
    "jp": "　さすがにこれほどの『重傷』だとは[n]思っていなかっただろう。",
-   "en": ""
+   "en": "Even he can't have expected a case as 'severe' as this one."
   },
   {
    "id": "S_08A:125",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]実はね…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Y'see, the thing is...\""
   },
   {
    "id": "S_08A:126",
    "box": "story",
    "speaker": "",
    "jp": "　敦也が説明を始める。",
-   "en": ""
+   "en": "Atsuya starts to explain."
   },
   {
    "id": "S_08A:127",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路の方は顔を真っ赤にし、瞳を潤ませながら敦也の顔をじぃっと見つめている。",
-   "en": ""
+   "en": "Ayanokoji, scarlet in the face and misty-eyed, gazes at him without blinking."
   },
   {
    "id": "S_08A:128",
    "box": "story",
    "speaker": "",
    "jp": "　それこそ、表情筋の動きひとつまでも見逃さない勢いだ。",
-   "en": ""
+   "en": "She looks determined not to miss so much as the twitch of a single facial muscle."
   },
   {
    "id": "S_08A:129",
    "box": "story",
    "speaker": "",
    "jp": "　が、龍居は彼女がちゃんと話を[n]聞いているのか心配になった。",
-   "en": ""
+   "en": "Tatsui, however, begins to worry whether she is actually listening."
   },
   {
    "id": "S_08A:130",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]…お話は分かりました」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]...I understand the situation.\""
   },
   {
    "id": "S_08A:131",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、ちゃんと聞いていたのか、[n]と、少し感心した。",
-   "en": ""
+   "en": "So she was listening. Tatsui is a little impressed."
   },
   {
    "id": "S_08A:132",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路の表情が先ほどと打って[n]変わって引き締まる。",
-   "en": ""
+   "en": "Ayanokoji's face is suddenly stern, as if she were a different person."
   },
   {
    "id": "S_08A:133",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]ですが、私たち[n]『気高きバラの会』会員５８名。誰１人としてそんな事をする人はいません！[W216][n]　断言します！　会の規則として、[n]お２人または、その関係者に一切の[n]危害を加える事を禁じています」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]However, not one of the 58 members of our 'Noble Rose Society' would ever do such a thing! [W216]I guarantee it! It is a rule of the society that no harm whatsoever may come to the two of you, or to anyone connected with you.\""
   },
   {
    "id": "S_08A:134",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…もし、禁を破れば？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...And if someone were to break that rule?\""
   },
   {
    "id": "S_08A:135",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路は『きっ』と龍居をにらむ。",
-   "en": ""
+   "en": "Ayanokoji fixes Tatsui with a piercing glare."
   },
   {
    "id": "S_08A:136",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]厳罰に処し、除名いたします。私たちにとって除名は何よりも厳しい[n]処分です。[W162][n]それを犯してまで百合沢さんに危害を加える者はいないでしょう」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]She would be severely punished and expelled from the society. To us, there is no harsher penalty than expulsion. [W162]No one would risk that merely to harm Yurisawa-san.\""
   },
   {
    "id": "S_08A:137",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路の目は会の鉄の結束を[n]物語っていた。",
-   "en": ""
+   "en": "Her eyes speak of the iron solidarity of the society."
   },
   {
    "id": "S_08A:138",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]わかった。君を信じよう。[n]疑ってすまなかった」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Very well. I believe you. I apologize for doubting you.\""
   },
   {
    "id": "S_08A:139",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]あ…、は！わたしったら、天王丸様に何てことを…！[n]　すみません！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Ah... Oh! What have I done, speaking to Tennomaru-sama like that...! Do forgive me!!\""
   },
   {
    "id": "S_08A:140",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路は我に返ったのか、[n]突然おろおろし始めた。",
-   "en": ""
+   "en": "Ayanokoji seems to have come back to her senses, and all at once she is in a dreadful fluster."
   },
   {
    "id": "S_08A:141",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]綾小路くん、その、『様』ってのはやめてくれないかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ayanokoji-kun, about that '-sama'... Would you mind not calling me that?\""
   },
   {
    "id": "S_08A:142",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]わたしにとって、天王丸様は天王丸様です！　そんな恐れ多い事はとても…！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]To me, Tennomaru-sama is Tennomaru-sama! Anything less would be far too presumptuous of me...!\""
   },
   {
    "id": "S_08A:143",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ま、いいじゃないか。[n]『様』でもなんでも」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Aw, let her, man. '-sama', whatever, who cares?\""
   },
   {
    "id": "S_08A:144",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う、う～む…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm, hmmm...\""
   },
   {
    "id": "S_08A:145",
    "box": "story",
    "speaker": "",
    "jp": "　まったくもって、この学園は奥が深い[n]ところである事だなァ…。もうすぐ卒業とはもったいない限りだ…。",
-   "en": ""
+   "en": "Truly, this academy is a place of unfathomable depths... What a waste that he has to graduate so soon..."
   },
   {
    "id": "S_08A:146",
    "box": "story",
    "speaker": "",
    "jp": "　何てことを龍居は綾小路を見ながら[n]考えていた。",
-   "en": ""
+   "en": "Such are Tatsui's thoughts as he looks at Ayanokoji."
   },
   {
    "id": "S_08A:147",
@@ -1101,63 +1101,63 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "龍居「[S4]ま、そんな訳で[n]『気高きバラの会』は違うと言う事が[n]わかった。…聞いてる？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And that is how I know it wasn't the 'Noble Rose Society'. ...Are you listening?\""
   },
   {
    "id": "S_08A:148",
    "box": "story",
    "speaker": "",
    "jp": "　美織は笑いをこらえている風である。",
-   "en": ""
+   "en": "Miori appears to be trying not to laugh."
   },
   {
    "id": "S_08A:149",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい、聞いていますよ。でも…」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes, I'm listening. But...\""
   },
   {
    "id": "S_08A:150",
    "box": "story",
    "speaker": "",
    "jp": "　口元を抑えて笑いをこらえる。",
-   "en": ""
+   "en": "She holds a hand over her mouth to keep the laughter in."
   },
   {
    "id": "S_08A:151",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]すごいでしょう？彼女たち」",
-   "en": ""
+   "en": "Miori: \"[S4]They're quite something, aren't they?\""
   },
   {
    "id": "S_08A:152",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、よくコンサートなんかで[n]失神する人が出た、なんて話を[n]聞いた事があったけど、[W170]まさか、[n]目の前で腰を抜かされるとは…。[W60][n]触ったりなんかしたら[n]ショック死しそうな勢いだったよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. I had heard of people fainting at concerts and the like, [W170]but I never expected someone's legs to give way right before my eyes... [W60]One touch, and I think she would have died of shock.\""
   },
   {
    "id": "S_08A:153",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ファンというより、もう『信者』の域ですからね」",
-   "en": ""
+   "en": "Miori: \"[S4]They're not so much fans as 'believers' by now.\""
   },
   {
    "id": "S_08A:154",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ま、それはともかく。このまま待ちの態勢でいてもしょうがない。[W120][n]思い当たるところを片っ端から調べていこう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, be that as it may, we can't just sit here and wait. [W120]Let us look into every possibility we can think of, one after another.\""
   },
   {
    "id": "S_08A:155",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]わたしも行きます」",
-   "en": ""
+   "en": "Miori: \"[S4]I'm coming, too.\""
   },
   {
    "id": "S_08A:156",
@@ -1170,7 +1170,7 @@
     "＃７Ｂ●「S4いや、ここにいた方がいい」"
    ],
    "jp": "「わかった」[n]「いや、ここにいた方がいい」",
-   "en": ""
+   "en": "\"Very well.\"[n]\"No, you had better stay here.\""
   },
   {
    "id": "S_08A:157",
@@ -1180,21 +1180,21 @@
     "＃７Ａ"
    ],
    "jp": "龍居「[S4]それに、僕と一緒にいた方が安全だろうしね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Besides, you're probably safer with me.\""
   },
   {
    "id": "S_08A:158",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]どこから行きます？」",
-   "en": ""
+   "en": "Miori: \"[S4]Where shall we start?\""
   },
   {
    "id": "S_08A:159",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Let me see...\""
   },
   {
    "id": "S_08A:160",
@@ -1207,7 +1207,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "「華月のところでも行ってみようか」[n]「三条くんのところに行ってみようか」",
-   "en": ""
+   "en": "\"Let's pay Kazuki a visit.\"[n]\"Let's pay Sanjo-kun a visit.\""
   },
   {
    "id": "S_08A:161",
@@ -1220,133 +1220,133 @@
     "＃７ＡＡ　華月の教室へと向かう廊下"
    ],
    "jp": "龍居「[S4]あ、華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Kazuki.\""
   },
   {
    "id": "S_08A:162",
    "box": "story",
    "speaker": "",
    "jp": "　前を歩いている華月は自分の名を[n]呼ばれ振り向いた。",
-   "en": ""
+   "en": "Kazuki, who is walking ahead of them, turns around at the sound of her name."
   },
   {
    "id": "S_08A:163",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あ、あら。お兄様…と美織。[n]わたくしに何かご用かしら？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]O-oh my. Dear Brother... and Miori. Have you some business with me?\""
   },
   {
    "id": "S_08A:164",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おまえ、今、『ビクッ』としただろう？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You flinched just now, didn't you?\""
   },
   {
    "id": "S_08A:165",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]何を言っているのか、わたくしには全然分かりませんわ」",
-   "en": ""
+   "en": "Kazuki: \"[S4]I have not the faintest idea what you mean.\""
   },
   {
    "id": "S_08A:166",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、すまない。実はだな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, I'm sorry. The fact is...\""
   },
   {
    "id": "S_08A:167",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、華月に事件を説明する。",
-   "en": ""
+   "en": "Tatsui tells Kazuki about the incidents."
   },
   {
    "id": "S_08A:168",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あら、それは大変でしたこと。[n]それで、お兄様はわたくしを[n]疑ってらっしゃる、と？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]My, how perfectly dreadful. And so you suspect me, dear Brother, do you?\""
   },
   {
    "id": "S_08A:169",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ…、そういう事だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well... yes, that's about it.\""
   },
   {
    "id": "S_08A:170",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]美織のためにわざわざ犯人探しをしている、と？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]And you go to all the trouble of hunting for the culprit for Miori's sake, do you?\""
   },
   {
    "id": "S_08A:171",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, that's right.\""
   },
   {
    "id": "S_08A:172",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]美織の方が[n]わたくしより大事…と？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]And Miori matters more to you than I do... does she?\""
   },
   {
    "id": "S_08A:173",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そう…え？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, that's... huh?\""
   },
   {
    "id": "S_08A:174",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そうですか。わかりました。[n]よぉ～く、わかりました」",
-   "en": ""
+   "en": "Kazuki: \"[S4]I see. I understand. I understand perrrfectly well.\""
   },
   {
    "id": "S_08A:175",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何、言ってるんだ？華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What are you talking about, Kazuki?\""
   },
   {
    "id": "S_08A:176",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そのとぉーり！！　犯人はわたくしですわ！！　五藤！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That is riiight!! I am the culprit!! Goto!!\""
   },
   {
    "id": "S_08A:177",
    "box": "story",
    "speaker": "五藤",
    "jp": "五藤「[S4]…は」",
-   "en": ""
+   "en": "Goto: \"[S4]...Yes, ma'am.\""
   },
   {
    "id": "S_08A:178",
    "box": "story",
    "speaker": "",
    "jp": "　いつのまにか五藤が華月の傍らに[n]控えていた。",
-   "en": ""
+   "en": "Before anyone has noticed, Goto is standing at Kazuki's side."
   },
   {
    "id": "S_08A:179",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]出撃よ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]We attack!!\""
   },
   {
    "id": "S_08A:180",
@@ -1362,154 +1362,154 @@
     "教室内Ｂ"
    ],
    "jp": "龍居「[S4]えーと…、三条くんは…。[n]あ、一ノ瀬くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Let me see... Sanjo-kun should be... Ah, Ichinose-kun!\""
   },
   {
    "id": "S_08A:181",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、ちょうど席から立ち上がった一ノ瀬に声をかける。",
-   "en": ""
+   "en": "Tatsui calls out to Ichinose, who has just risen from her seat."
   },
   {
    "id": "S_08A:182",
    "box": "story",
    "speaker": "",
    "jp": "　が、一ノ瀬はその声が聞こえない[n]かのように反対側の出口から出て行こうとする。",
-   "en": ""
+   "en": "But she makes for the door on the far side, as if she hadn't heard him."
   },
   {
    "id": "S_08A:183",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは…。美織くん、どうやら僕は嫌われているみたいだ。君が呼んでくれるかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha... It would appear that she dislikes me, Miori-kun. Would you call her for me?\""
   },
   {
    "id": "S_08A:184",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい。一ノ瀬さーん！」",
-   "en": ""
+   "en": "Miori: \"[S4]Of course. Ichinose-saaan!\""
   },
   {
    "id": "S_08A:185",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]なんだ？」",
-   "en": ""
+   "en": "Ichinose: \"[S4]What is it?\""
   },
   {
    "id": "S_08A:186",
    "box": "story",
    "speaker": "",
    "jp": "　呼ばれて１秒もしないうちに、[n]一ノ瀬は２人の目の前にいた。",
-   "en": ""
+   "en": "Not one second after the call, Ichinose is standing right in front of them."
   },
   {
    "id": "S_08A:187",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、目線は美織にのみ[n]向けられている。",
-   "en": ""
+   "en": "Her eyes, however, are on Miori and Miori alone."
   },
   {
    "id": "S_08A:188",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]えーと…、三条くんはどこにいるのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Um... Where might we find Sanjo-kun?\""
   },
   {
    "id": "S_08A:189",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]図書室だろう」",
-   "en": ""
+   "en": "Ichinose: \"[S4]Probably the library.\""
   },
   {
    "id": "S_08A:190",
    "box": "story",
    "speaker": "",
    "jp": "　一ノ瀬はぶっきらぼうに、[n]そして視線を美織から外さずに答える。",
-   "en": ""
+   "en": "She answers curtly, and without taking her eyes off Miori."
   },
   {
    "id": "S_08A:191",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ありがとう…。[n]　あの、一ノ瀬くん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Th-thank you... Um, Ichinose-kun?\""
   },
   {
    "id": "S_08A:192",
    "box": "story",
    "speaker": "",
    "jp": "　一ノ瀬はすでに龍居の存在が視界外になっているらしい。",
-   "en": ""
+   "en": "It seems that Tatsui has already ceased to exist in Ichinose's field of vision."
   },
   {
    "id": "S_08A:193",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]百合沢さん、[n]　今度、食事にでも行かない？」",
-   "en": ""
+   "en": "Ichinose: \"[S4]Yurisawa-san. Come and eat with me sometime?\""
   },
   {
    "id": "S_08A:194",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]は？」",
-   "en": ""
+   "en": "Miori: \"[S4]Pardon?\""
   },
   {
    "id": "S_08A:195",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]嫌なら…、いいけど」",
-   "en": ""
+   "en": "Ichinose: \"[S4]If you'd rather not... that's fine.\""
   },
   {
    "id": "S_08A:196",
    "box": "story",
    "speaker": "",
    "jp": "　龍居と美織は一ノ瀬の意外な発言に[n]言葉に詰まってしまった。",
-   "en": ""
+   "en": "This is so unexpected, coming from Ichinose, that both Tatsui and Miori are at a loss for words."
   },
   {
    "id": "S_08A:197",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あ、いえ。嫌じゃないです。[n]いいですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, no, it's not that I'd rather not. Yes, I'd be happy to.\""
   },
   {
    "id": "S_08A:198",
    "box": "story",
    "speaker": "",
    "jp": "　途端に一ノ瀬の表情が[n]明るくなった（ように見える）。",
-   "en": ""
+   "en": "At once, Ichinose's face lights up (or seems to)."
   },
   {
    "id": "S_08A:199",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]そう、よかった。[n]それじゃ時間は後で伝えるから」",
-   "en": ""
+   "en": "Ichinose: \"[S4]Good. I'll tell you the time later.\""
   },
   {
    "id": "S_08A:200",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ええ、それじゃ、[n]ありがとうございました」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes. Well then, thank you very much.\""
   },
   {
    "id": "S_08A:201",
    "box": "story",
    "speaker": "",
    "jp": "　一ノ瀬はにっこりと微笑み、[n]手を振って二人を見送った。",
-   "en": ""
+   "en": "Ichinose gives a sweet smile and waves the two of them goodbye."
   },
   {
    "id": "S_08A:202",
@@ -1520,98 +1520,98 @@
     "廊下Ａ"
    ],
    "jp": "美織「[S4]わたし…、一ノ瀬さんに[n]気に入られたみたいですね」",
-   "en": ""
+   "en": "Miori: \"[S4]I... I think Ichinose-san has taken a liking to me.\""
   },
   {
    "id": "S_08A:203",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、そのようだね。[n]…その割には浮かない顔だね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, so it would seem. ...You don't look too cheerful about it, though.\""
   },
   {
    "id": "S_08A:204",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え、ええ…。食事に誘われた時、なぜか身の危険を感じてしまった[n]んです。何なんでしょうね？」",
-   "en": ""
+   "en": "Miori: \"[S4]N-no... When she invited me to eat with her, I somehow had the feeling I was in danger. Whatever could it be?\""
   },
   {
    "id": "S_08A:205",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何なんでしょうねって[n]言われても…、何なんだろう？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]If you ask me 'whatever could it be'... Well, whatever could it be?\""
   },
   {
    "id": "S_08A:206",
    "box": "story",
    "speaker": "",
    "jp": "　その時、２人の頭に同時にあるひとつの考えが浮かんだ。",
-   "en": ""
+   "en": "At that moment, one and the same idea occurs to both of them."
   },
   {
    "id": "S_08A:207",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まさか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Surely not...\""
   },
   {
    "id": "S_08A:208",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも…」",
-   "en": ""
+   "en": "Miori: \"[S4]But...\""
   },
   {
    "id": "S_08A:209",
    "box": "story",
    "speaker": "",
    "jp": "　２人は顔を見合わせる。",
-   "en": ""
+   "en": "The two of them look at each other."
   },
   {
    "id": "S_08A:210",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]は…ははは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ha... hahaha...\""
   },
   {
    "id": "S_08A:211",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ふ…うふふふ…」",
-   "en": ""
+   "en": "Miori: \"[S4]Hee... heeheehee...\""
   },
   {
    "id": "S_08A:212",
    "box": "story",
    "speaker": "",
    "jp": "　乾いた笑いしか出てこない。",
-   "en": ""
+   "en": "A dry laugh is all they can manage."
   },
   {
    "id": "S_08A:213",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そんなはずはないよね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, that can't be it...\""
   },
   {
    "id": "S_08A:214",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうですよね…」",
-   "en": ""
+   "en": "Miori: \"[S4]No, of course it can't...\""
   },
   {
    "id": "S_08A:215",
    "box": "story",
    "speaker": "",
    "jp": "　あははは…。",
-   "en": ""
+   "en": "Ahahaha..."
   },
   {
    "id": "S_08A:216",
@@ -1625,168 +1625,168 @@
     "図書館"
    ],
    "jp": "　図書室",
-   "en": ""
+   "en": "The library."
   },
   {
    "id": "S_08A:217",
    "box": "story",
    "speaker": "",
    "jp": "　図書室に入るとすぐ三条の小柄な姿を見つける事が出来た。",
-   "en": ""
+   "en": "They have barely set foot in the library when they spot the small figure of Sanjo."
   },
   {
    "id": "S_08A:218",
    "box": "story",
    "speaker": "",
    "jp": "　クリームパンをかじりながら長机で[n]なにかの本を読みふけっている。",
-   "en": ""
+   "en": "She is sitting at a long table, nibbling on a cream bun, engrossed in a book of some kind."
   },
   {
    "id": "S_08A:219",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、三条くん。[n]ちょっといいかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hello, Sanjo-kun. Do you have a moment?\""
   },
   {
    "id": "S_08A:220",
    "box": "story",
    "speaker": "",
    "jp": "　三条は視線も動かさずそのままの[n]体勢でぶっきらぼうに対応する。",
-   "en": ""
+   "en": "Sanjo replies curtly, without moving her eyes or any other part of her."
   },
   {
    "id": "S_08A:221",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]今更、何のようだ？　天王丸」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What could you possibly want with me now, after all this, Tennomaru?\""
   },
   {
    "id": "S_08A:222",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやね。実は…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, you see...\""
   },
   {
    "id": "S_08A:223",
    "box": "story",
    "speaker": "",
    "jp": "　三条に事件のあらましを説明する。",
-   "en": ""
+   "en": "He gives Sanjo an outline of the incidents."
   },
   {
    "id": "S_08A:224",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]ほお…、それで私が怪しいと[n]疑っている、と言う訳か？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Hoh... And so you have come because you suspect me, is that it?\""
   },
   {
    "id": "S_08A:225",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、そういう事なんだ…けど」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, yes, that is... more or less it.\""
   },
   {
    "id": "S_08A:226",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]…貴様…、私を愚弄するにも[n]程があるぞ…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]...Insolent cur... There are limits to how far you may make sport of me...\""
   },
   {
    "id": "S_08A:227",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、可能性と言う意味で、[n]いま調べまわっている所なんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, no, I am merely looking into every possibility at present.\""
   },
   {
    "id": "S_08A:228",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]まったく…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Good grief...\""
   },
   {
    "id": "S_08A:229",
    "box": "story",
    "speaker": "",
    "jp": "　あきれたという風に[n]美織に一瞥をくれる。",
-   "en": ""
+   "en": "With an air of utter exasperation, she throws a glance at Miori."
   },
   {
    "id": "S_08A:230",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]男を動かす…か？[n]　意外と尻にしかれるタイプか？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]So she says 'jump' and the man jumps, does he? Are you the henpecked type, against all expectations?\""
   },
   {
    "id": "S_08A:231",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]は？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Pardon?\""
   },
   {
    "id": "S_08A:232",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]なんでもない！　私を探している暇があるのなら華月の所にでも[n]行った方が早いんじゃないのか？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]It is nothing! If you have time to come looking for me, would it not be quicker to go and see Kazuki?\""
   },
   {
    "id": "S_08A:233",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]という事は、君は無関係と？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You mean that you have nothing to do with it?\""
   },
   {
    "id": "S_08A:234",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]そう言っているだろう。[n]大体、受験もあるんだ。そんな事していられるか」",
-   "en": ""
+   "en": "Sanjo: \"[S4]That is what I am telling you. Besides, I have entrance exams ahead of me. I have no time for such things.\""
   },
   {
    "id": "S_08A:235",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう言えば[n]そんなものもあったね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Come to think of it, there was something of the sort.\""
   },
   {
    "id": "S_08A:236",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]忘れていましたね」",
-   "en": ""
+   "en": "Miori: \"[S4]You had forgotten all about them, hadn't you?\""
   },
   {
    "id": "S_08A:237",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]ふん！　凡人は努力をしないと[n]天才にはかなわないのでね！[n]　…用が済んだら失せろ。目障りだ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Hmph! We ordinary mortals are no match for a genius unless we work at it! ...If you are finished, begone. You are an eyesore.\""
   },
   {
    "id": "S_08A:238",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ。それじゃ。[n]受験がんばって」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Y-yes. Goodbye, then. Good luck with your exams.\""
   },
   {
    "id": "S_08A:239",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]大きなお世話だ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]That is no concern of yours.\""
   },
   {
    "id": "S_08A:240",
@@ -1798,21 +1798,21 @@
     "＃７Ｂ"
    ],
    "jp": "龍居「[S4]どこから襲われるとも分からない特に僕と一緒にはいない方が[n]いいと思う」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There's no telling where the next attack will come from. I think it's best if you are not with me, of all people.\""
   },
   {
    "id": "S_08A:241",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい…」",
-   "en": ""
+   "en": "Miori: \"[S4]All right...\""
   },
   {
    "id": "S_08A:242",
    "box": "story",
    "speaker": "",
    "jp": "　美織は不満そうながらも了承した。",
-   "en": ""
+   "en": "Miori agrees, though she doesn't look happy about it."
   },
   {
    "id": "S_08A:243",
@@ -1825,105 +1825,105 @@
     "日常２（ギリシア）"
    ],
    "jp": "　廊下",
-   "en": ""
+   "en": "The corridor."
   },
   {
    "id": "S_08A:244",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そういって出ては来たものの…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So I said, and out I came, but...\""
   },
   {
    "id": "S_08A:245",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は周りを見まわす。",
-   "en": ""
+   "en": "Tatsui looks around."
   },
   {
    "id": "S_08A:246",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どこから調べたものか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Where should I begin?\""
   },
   {
    "id": "S_08A:247",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]ああああの…」",
-   "en": ""
+   "en": "\"[S4]U-u-u-um...\""
   },
   {
    "id": "S_08A:248",
    "box": "story",
    "speaker": "",
    "jp": "　後ろから声をかけられた。[n]この声は…。",
-   "en": ""
+   "en": "Someone speaks to him from behind. That voice..."
   },
   {
    "id": "S_08A:249",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]綾小路くん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ayanokoji-kun?\""
   },
   {
    "id": "S_08A:250",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]はあぁぁぁ…！　天王丸様に[n]名前を覚えていただける[n]なんてええぇ…！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Haaaaah...! To think that Tennomaru-sama has remembered my naaaame...!!\""
   },
   {
    "id": "S_08A:251",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路はまた腰が砕けそうになる。",
-   "en": ""
+   "en": "Ayanokoji's legs threaten to give way again."
   },
   {
    "id": "S_08A:252",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]お、おいおい！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]H-hey, careful!\""
   },
   {
    "id": "S_08A:253",
    "box": "story",
    "speaker": "",
    "jp": "　慌てて、崩れ落ちる[n]綾小路の腕をつかむ。",
-   "en": ""
+   "en": "He hurriedly catches her by the arm as she crumples."
   },
   {
    "id": "S_08A:254",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]ほえぇ…！！[n]　腕を…！[n]　天王丸様がわたしの腕…を…！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Hwehhh...!! My arm...! Tennomaru-sama has... my arm...!!\""
   },
   {
    "id": "S_08A:255",
    "box": "story",
    "speaker": "",
    "jp": "　その言葉を最後に[n]綾小路は気を失った。",
-   "en": ""
+   "en": "And with those last words, Ayanokoji passes out."
   },
   {
    "id": "S_08A:256",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まいったな…。[n]本当に失神したよ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh dear... She really did faint...\""
   },
   {
    "id": "S_08A:257",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、腕の中で至福の表情で気絶している綾小路を保健室に運ぶ事にした。",
-   "en": ""
+   "en": "Ayanokoji lies unconscious in his arms with a look of supreme bliss. He decides to carry her to the nurse's office."
   },
   {
    "id": "S_08A:258",
@@ -1938,175 +1938,175 @@
     "楢橋←このキャラ、絵が存在するか不明なので保留"
    ],
    "jp": "　保健室",
-   "en": ""
+   "en": "The nurse's office."
   },
   {
    "id": "S_08A:259",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]失神したなんて、[n]わたしも久しぶりよ」",
-   "en": ""
+   "en": "Narahashi: \"[S4]A fainting fit, huh? Haven't had to treat one of those in a while.\""
   },
   {
    "id": "S_08A:260",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ、お手数かけます」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. I'm sorry to trouble you.\""
   },
   {
    "id": "S_08A:261",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]…あ…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]...Ah...\""
   },
   {
    "id": "S_08A:262",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]目が覚めたみたいね。[n]じゃ、わたしはお昼行くから後はよろしくね」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Looks like she's awake. Well, I'm off to lunch, so she's all yours.\""
   },
   {
    "id": "S_08A:263",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい。ありがとうございました」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. Thank you very much.\""
   },
   {
    "id": "S_08A:264",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]す、すみません。[n]ご迷惑おかけして…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]F-forgive me. I have caused you so much trouble...\""
   },
   {
    "id": "S_08A:265",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]気にしなくていいよ。でも、僕の前で失神なんてもうやめてくれよ？[n]　僕の方が驚いてしまう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Don't worry about it. But please, no more fainting in front of me, all right? It gives me quite a shock.\""
   },
   {
    "id": "S_08A:266",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]ああああ…！[n]　すすすす…すみません！！[n]　わたしったら…！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Aaaaah...! F-f-f-forgive me!! What have I done...!\""
   },
   {
    "id": "S_08A:267",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]とにかくおちついて。[n]何もしないから」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Just calm down, please. There's nothing to be afraid of.\""
   },
   {
    "id": "S_08A:268",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]何もって…はぅぅ！　そんな、ハレンチな！　あ！[n]　わたしったらまた…！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]N-nothing to be... Hwaaah! Oh, such kindness, it's too much! Ah! There I go again...!\""
   },
   {
    "id": "S_08A:269",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は深く、深ぁくため息をついた。",
-   "en": ""
+   "en": "Tatsui heaves a deep, deeeep sigh."
   },
   {
    "id": "S_08A:270",
    "box": "story",
    "speaker": "",
    "jp": "　この調子ではいつになったら話が進むのか…？",
-   "en": ""
+   "en": "At this rate, will they ever get anywhere...?"
   },
   {
    "id": "S_08A:271",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]とにかく。本題に入るよ。[n]僕に何か用だったのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]In any case, let's get to the point. Was there something you wanted from me?\""
   },
   {
    "id": "S_08A:272",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路はつばを飲み込み[n]背筋を伸ばす。",
-   "en": ""
+   "en": "Ayanokoji swallows hard and straightens her back."
   },
   {
    "id": "S_08A:273",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]わたし、犯人探しのお手伝いがしたいんです」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]I wish to help you look for the culprit.\""
   },
   {
    "id": "S_08A:274",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]きみが？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You?\""
   },
   {
    "id": "S_08A:275",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は綾小路を指差す。[n]綾小路うなずく。",
-   "en": ""
+   "en": "Tatsui points at Ayanokoji. Ayanokoji nods."
   },
   {
    "id": "S_08A:276",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕を？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Me?\""
   },
   {
    "id": "S_08A:277",
    "box": "story",
    "speaker": "",
    "jp": "　今度は自分を指差す。[n]綾小路うなずく。",
-   "en": ""
+   "en": "Now he points at himself. Ayanokoji nods."
   },
   {
    "id": "S_08A:278",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]手伝う？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Help?\""
   },
   {
    "id": "S_08A:279",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路大きくうなずく。",
-   "en": ""
+   "en": "Ayanokoji gives a very big nod."
   },
   {
    "id": "S_08A:280",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だいじょうぶ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Are you sure you'll be all right?\""
   },
   {
    "id": "S_08A:281",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]だいじょうぶです。先ほどは[n]気を抜いていたのでお恥ずかしいところをお見せしてしまいましたけど、[W130][n]もうあんなことはありません」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]I shall be fine. I let my guard down earlier, and you saw me in a most embarrassing state, [W130]but nothing like that will ever happen again.\""
   },
   {
    "id": "S_08A:282",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん～、まあ、[n]きみがそう言うなら…、[n]僕には断る理由はないけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm, well, if you say so... I have no reason to refuse, but...\""
   },
   {
    "id": "S_08A:283",
@@ -2116,77 +2116,77 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "綾小路「[S4]いいんですか！？[n]　はぅぅ～…[n]勇気を出していってみるものねぇ」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]I may!? Haaah... It really does pay to pluck up one's courage and ask...\""
   },
   {
    "id": "S_08A:284",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]そうでした。[n]これは『気高きバラの会』[n]全員の意志です」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Oh, of course. This is the will of the entire 'Noble Rose Society'.\""
   },
   {
    "id": "S_08A:285",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路、パンと手を打つ。",
-   "en": ""
+   "en": "Ayanokoji claps her hands together."
   },
   {
    "id": "S_08A:286",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]全員の意志って…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The entire society...?\""
   },
   {
    "id": "S_08A:287",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]天王丸様のお目につかないところで、わたしの仲間たちが見守っています」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]My comrades are watching over us from places where they will not catch your eye, Tennomaru-sama.\""
   },
   {
    "id": "S_08A:288",
    "box": "story",
    "speaker": "",
    "jp": "　そう言われると、そこら中から視線を感じるような気が…しないでもない。",
-   "en": ""
+   "en": "Now that she mentions it, he does feel as if there might just possibly be eyes on him from every direction."
   },
   {
    "id": "S_08A:289",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]さ、行きましょう。天王丸様」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Come, let us be off, Tennomaru-sama.\""
   },
   {
    "id": "S_08A:290",
    "box": "story",
    "speaker": "",
    "jp": "　そういって綾小路は[n]ベッドから降りる。",
-   "en": ""
+   "en": "And with that, Ayanokoji gets down from the bed."
   },
   {
    "id": "S_08A:291",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]行くって…。[n]何かあてはあるのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Off where...? Do you have someone in mind?\""
   },
   {
    "id": "S_08A:292",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]はい」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]I do.\""
   },
   {
    "id": "S_08A:293",
    "box": "story",
    "speaker": "",
    "jp": "　振り向いた綾小路は[n]ニコッと微笑んだ。",
-   "en": ""
+   "en": "Ayanokoji turns around and gives him a bright smile."
   },
   {
    "id": "S_08A:294",
@@ -2199,14 +2199,14 @@
     "廊下Ｂ"
    ],
    "jp": "綾小路「[S4]まず、天王丸様がらみで[n]行ってみようと思います」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]First of all, I should like to try those connected with you, Tennomaru-sama.\""
   },
   {
    "id": "S_08A:295",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]All right.\""
   },
   {
    "id": "S_08A:296",
@@ -2216,98 +2216,98 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "綾小路「[S4]『過激派』ってわたしたちは[n]呼んでいるんですけど…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]We call them 'the radicals'...\""
   },
   {
    "id": "S_08A:297",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]過激派？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The radicals?\""
   },
   {
    "id": "S_08A:298",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]ええ、正式名称は『黒バラ会』と言うんですけど、その…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Yes. Their official name is the 'Black Rose Society', but, um...\""
   },
   {
    "id": "S_08A:299",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路はいいよどむ。",
-   "en": ""
+   "en": "Ayanokoji falters."
   },
   {
    "id": "S_08A:300",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But what?\""
   },
   {
    "id": "S_08A:301",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]ちょっと、お耳を…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Might I have your ear for a moment...?\""
   },
   {
    "id": "S_08A:302",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は綾小路の身長に合わせて少しかがむ。",
-   "en": ""
+   "en": "Tatsui stoops a little to bring himself down to her height."
   },
   {
    "id": "S_08A:303",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]『黒バラ会』は[n]（ゴニョゴニョ…）…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]The 'Black Rose Society' is... (whisper, whisper...)...\""
   },
   {
    "id": "S_08A:304",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の顔色が[n]みるみる青くなっていく。",
-   "en": ""
+   "en": "The color drains from Tatsui's face as she speaks."
   },
   {
    "id": "S_08A:305",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕が、敦也に？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Me? With Atsuya, of all people?\""
   },
   {
    "id": "S_08A:306",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路、コクリとうなずく。",
-   "en": ""
+   "en": "Ayanokoji nods."
   },
   {
    "id": "S_08A:307",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]だから…『過激派』なんです」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]And that is why... they are 'the radicals'.\""
   },
   {
    "id": "S_08A:308",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…確かに…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...I see your point...\""
   },
   {
    "id": "S_08A:309",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は倒錯しまくった愛情表現に[n]激しい目まいを覚えていた。",
-   "en": ""
+   "en": "So thoroughly twisted an idea of romance gives Tatsui a violent dizzy spell."
   },
   {
    "id": "S_08A:310",
@@ -2321,70 +2321,70 @@
     "教室内Ｂ"
    ],
    "jp": "　しかし、龍居の想像とは違い、代表の女生徒、桐生千鶴（きりゅう　ちずる）は、いたって普通の生徒であった。",
-   "en": ""
+   "en": "However, the girl who heads the society, Chizuru Kiryu, isn't at all what Tatsui imagined. She is a perfectly ordinary pupil."
   },
   {
    "id": "S_08A:311",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]…で？[n]　わたしに何か用ですか？」",
-   "en": ""
+   "en": "Kiryu: \"[S4]...So? Did you want something from me?\""
   },
   {
    "id": "S_08A:312",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路の反応とはまるで違う。[n]龍居は少々拍子抜けしていた。",
-   "en": ""
+   "en": "It's a far cry from the way Ayanokoji reacted. Tatsui feels a little let down."
   },
   {
    "id": "S_08A:313",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、実はね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, yes. The fact is...\""
   },
   {
    "id": "S_08A:314",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は要点をかいつまんで話した。",
-   "en": ""
+   "en": "He gives her a brief summary of the main points."
   },
   {
    "id": "S_08A:315",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]百合沢…？　えーと…、[n]ああ、副会長の」",
-   "en": ""
+   "en": "Kiryu: \"[S4]Yurisawa...? Let me think... Oh, the vice president.\""
   },
   {
    "id": "S_08A:316",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]とぼけたってムダよ！！[n]あなたでしょ！？[n]あなたがやったんでしょ！？[W110][n]白状しちゃいなさい！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]It's no use playing the innocent!! It was you, wasn't it!? You did it, didn't you!? [W110]Confess this instant!!\""
   },
   {
    "id": "S_08A:317",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おい、綾小路くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hey, Ayanokoji-kun!\""
   },
   {
    "id": "S_08A:318",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]ちょっと…、この人、[n]何とかしていただけませんか？」",
-   "en": ""
+   "en": "Kiryu: \"[S4]Excuse me... Could you do something about this person, please?\""
   },
   {
    "id": "S_08A:319",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、すまない。綾小路くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I'm sorry. Ayanokoji-kun!\""
   },
   {
    "id": "S_08A:320",
@@ -2395,147 +2395,147 @@
     "綾小路"
    ],
    "jp": "　まだわめいている綾小路を後ろに押しやる。",
-   "en": ""
+   "en": "He pushes Ayanokoji, who is still ranting, behind him."
   },
   {
    "id": "S_08A:321",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょっと静かにしていてくれ。[n]わかったかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Please be quiet for a moment. Do you understand?\""
   },
   {
    "id": "S_08A:322",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]すみません…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]I'm sorry...\""
   },
   {
    "id": "S_08A:323",
    "box": "story",
    "speaker": "",
    "jp": "　龍居に少しきつく言われると[n]綾小路は小さくなった。",
-   "en": ""
+   "en": "Tatsui was only a little stern with her, but Ayanokoji shrinks to half her size."
   },
   {
    "id": "S_08A:324",
    "box": "story",
    "speaker": "",
    "jp": "　桐生の方に向き直る。",
-   "en": ""
+   "en": "He turns back to Kiryu."
   },
   {
    "id": "S_08A:325",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君は、その…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So you, um...\""
   },
   {
    "id": "S_08A:326",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]ええ、あなたと敦也さんをモデルにいろいろやってますけど」",
-   "en": ""
+   "en": "Kiryu: \"[S4]Yes, we do all sorts of things with you and Atsuya-san as our models.\""
   },
   {
    "id": "S_08A:327",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それで、美織…百合沢くんを…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And so Miori... I mean, Yurisawa-kun...\""
   },
   {
    "id": "S_08A:328",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]知りませんよ。関係ないですし」",
-   "en": ""
+   "en": "Kiryu: \"[S4]I know nothing about that. She doesn't matter.\""
   },
   {
    "id": "S_08A:329",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]関係ないとは？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She doesn't matter?\""
   },
   {
    "id": "S_08A:330",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]わたしたちにはあなたと敦也さんの２人だけがいればいいんです。[W120][n]その周りの人間なんて[n]いようといまいと関係ありません」",
-   "en": ""
+   "en": "Kiryu: \"[S4]All we need is you and Atsuya-san, just the two of you. [W120]It doesn't matter whether the people around you exist or not.\""
   },
   {
    "id": "S_08A:331",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ。という事は、[n]本件には無関係、と」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. In other words, you have nothing to do with this affair.\""
   },
   {
    "id": "S_08A:332",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]当然です。それに、どうせやるならあなたを監禁しますよ」",
-   "en": ""
+   "en": "Kiryu: \"[S4]Of course not. Besides, if we were going to do something, we would lock you up instead.\""
   },
   {
    "id": "S_08A:333",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]か、監禁！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]L-lock me up!?\""
   },
   {
    "id": "S_08A:334",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]冗談ですよ。本当にやるはずないじゃないですか」",
-   "en": ""
+   "en": "Kiryu: \"[S4]I'm joking. As if we would really do that.\""
   },
   {
    "id": "S_08A:335",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ…冗談…ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah... Joking... I see.\""
   },
   {
    "id": "S_08A:336",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、桐生の目は一瞬ではあるがやりかねない光を放っていた。",
-   "en": ""
+   "en": "But for one brief instant, there was a gleam in Kiryu's eyes that said she just might."
   },
   {
    "id": "S_08A:337",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それじゃ、失礼するよ。[n]すまなかったね。疑って」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well then, I won't keep you any longer. I'm sorry for suspecting you.\""
   },
   {
    "id": "S_08A:338",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]いえ、気にしてませんから。[n]ところで…」",
-   "en": ""
+   "en": "Kiryu: \"[S4]That's all right, I don't mind. By the way...\""
   },
   {
    "id": "S_08A:339",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes?\""
   },
   {
    "id": "S_08A:340",
    "box": "story",
    "speaker": "桐生",
    "jp": "桐生「[S4]写真…、撮らせていただけませんか？」",
-   "en": ""
+   "en": "Kiryu: \"[S4]Could I... take a photo of you?\""
   },
   {
    "id": "S_08A:341",
@@ -2549,77 +2549,77 @@
     "廊下Ａ"
    ],
    "jp": "綾小路「[S4]さあ、次は…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Now then, next is...\""
   },
   {
    "id": "S_08A:342",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい、大丈夫なのかい？[n]　綾小路くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wait a moment. Are you quite sure about this, Ayanokoji-kun?\""
   },
   {
    "id": "S_08A:343",
    "box": "story",
    "speaker": "",
    "jp": "　すでに龍居は、綾小路に対し疑問を抱き始めていた。",
-   "en": ""
+   "en": "Tatsui is already beginning to have his doubts about Ayanokoji."
   },
   {
    "id": "S_08A:344",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]わたしを…[n]信じて下さらないんですね…？[W110][n]　疑っているんですね？[W110][n]　もう、わたしなんか[n]いらないんですね！？」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]You don't... believe in me, do you...? [W110]You doubt me, don't you? [W110]You have no more use for me, have you!?\""
   },
   {
    "id": "S_08A:345",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路は立ち止まると、[n]今にも泣きそうな顔になる。",
-   "en": ""
+   "en": "Ayanokoji stops in her tracks. She looks ready to burst into tears."
   },
   {
    "id": "S_08A:346",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]悪かった！　疑って悪かったよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry! I'm sorry I doubted you.\""
   },
   {
    "id": "S_08A:347",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]じゃあ、一緒にいてもいいんですね？」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Then I may stay by your side?\""
   },
   {
    "id": "S_08A:348",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ。次、行くんだろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. We're going on to the next one, aren't we?\""
   },
   {
    "id": "S_08A:349",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]はい！　次はですね…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Yes! Now, the next one is...\""
   },
   {
    "id": "S_08A:350",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路の表情が一気に明るくなる。",
-   "en": ""
+   "en": "Ayanokoji's face lights up at once."
   },
   {
    "id": "S_08A:351",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は何か大きな選択ミスを[n]したような気がしてきていた。",
-   "en": ""
+   "en": "Tatsui is starting to feel that he has picked the wrong option somewhere, and badly."
   },
   {
    "id": "S_08A:352",
@@ -2632,56 +2632,56 @@
     "教室内Ｂ"
    ],
    "jp": "　廊下",
-   "en": ""
+   "en": "The corridor."
   },
   {
    "id": "S_08A:353",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうして美織くんのファンクラブが疑わしいんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Why do you suspect Miori-kun's fan club?\""
   },
   {
    "id": "S_08A:354",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]え～と…。また、お耳、いいですか？」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Um, well... Might I have your ear again?\""
   },
   {
    "id": "S_08A:355",
    "box": "story",
    "speaker": "",
    "jp": "　先ほどの事が頭をよぎる。",
-   "en": ""
+   "en": "The memory of last time flashes through his mind."
   },
   {
    "id": "S_08A:356",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、大体分かった。[n]とにかくその可能性があるんだね？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, I think I get the general idea. In any case, you consider it possible?\""
   },
   {
    "id": "S_08A:357",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]『かわいさ余って憎さ百倍』[n]というやつだとわたしは[n]踏んでいるんです」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]I suspect it is a case of 'the greater the love, the greater the hate'.\""
   },
   {
    "id": "S_08A:358",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はだんだん、この学園には[n]アブノーマルな人間しかいないような[n]気がしてきた。",
-   "en": ""
+   "en": "Tatsui is gradually coming to feel that there isn't a single normal person in this academy."
   },
   {
    "id": "S_08A:359",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんなんだ…。この学校は…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is wrong with this school...?\""
   },
   {
    "id": "S_08A:360",
@@ -2691,105 +2691,105 @@
     "教室内Ｂ"
    ],
    "jp": "　教室",
-   "en": ""
+   "en": "A classroom."
   },
   {
    "id": "S_08A:361",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]私になにか御用ですか？」",
-   "en": ""
+   "en": "\"[S4]Did you wish to see me?\""
   },
   {
    "id": "S_08A:362",
    "box": "story",
    "speaker": "",
    "jp": "　やってきた女生徒－草津結花[n]（くさつ　ゆか）－は、とても落ち[n]着いた、お嬢様然とした少女だった。",
-   "en": ""
+   "en": "The girl who has come to meet them, Yuka Kusatsu, is very composed, the very picture of a well-bred young lady."
   },
   {
    "id": "S_08A:363",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]実はだね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, the fact is...\""
   },
   {
    "id": "S_08A:364",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は要点を話す。",
-   "en": ""
+   "en": "Tatsui explains the main points."
   },
   {
    "id": "S_08A:365",
    "box": "story",
    "speaker": "草津",
    "jp": "草津「[S4]はあ、お話は分かりました[n]けど…、美織お姉様にそんな事…、[n]私たちには出来ませんわ」",
-   "en": ""
+   "en": "Kusatsu: \"[S4]I see. I do understand what you are saying... but to do such a thing to our dear Sister Miori... I am afraid we never could.\""
   },
   {
    "id": "S_08A:366",
    "box": "story",
    "speaker": "",
    "jp": "　口調はゆったりと穏やかだが、[n]きっぱりと否定された。",
-   "en": ""
+   "en": "Her manner of speaking is slow and gentle, but the denial is absolute."
   },
   {
    "id": "S_08A:367",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、そうだろうね。[n]疑ってごめん。どうか、気にしないで」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, I didn't think so. I'm sorry for suspecting you. Please don't let it trouble you.\""
   },
   {
    "id": "S_08A:368",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]うそよー！！　あなたよ！！[n]あなたがやったのよ！！それ以外に誰がいるっていうのよ！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Liaaar!! It was you!! You're the one who did it!! Who else could it possibly be!?\""
   },
   {
    "id": "S_08A:369",
    "box": "story",
    "speaker": "",
    "jp": "　また、綾小路がわめき散らす。",
-   "en": ""
+   "en": "Ayanokoji is ranting and raving again."
   },
   {
    "id": "S_08A:370",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]綾小路くん！！[n]　いいかげんにしないか！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ayanokoji-kun!! That is quite enough!!\""
   },
   {
    "id": "S_08A:371",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]は…！　わたしったら、[n]また…！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Oh...! What have I done... Not again...!\""
   },
   {
    "id": "S_08A:372",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]すまない。この娘のいうことは気にしないでくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry. Please pay no attention to anything she says.\""
   },
   {
    "id": "S_08A:373",
    "box": "story",
    "speaker": "",
    "jp": "　草津はにっこりと微笑んで",
-   "en": ""
+   "en": "Kusatsu gives him a sweet smile."
   },
   {
    "id": "S_08A:374",
    "box": "story",
    "speaker": "草津",
    "jp": "草津「[S4]ええ、分かっています。[n]綾小路さんはそういう方ですから」",
-   "en": ""
+   "en": "Kusatsu: \"[S4]Not at all, I quite understand. After all, that is simply the kind of person Ayanokoji-san is.\""
   },
   {
    "id": "S_08A:375",
@@ -2800,7 +2800,7 @@
     "１口パク起動"
    ],
    "jp": "綾小路「[S4]ちょっと？[n]　どういう意味かしら？」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]I beg your pardon? And just what is that supposed to mean?\""
   },
   {
    "id": "S_08A:376",
@@ -2811,7 +2811,7 @@
     "０口パク起動"
    ],
    "jp": "草津「[S4]お気を悪くなさらないでくださいな。[n]　でも、本当の事ですから」",
-   "en": ""
+   "en": "Kusatsu: \"[S4]Oh, please do not take offense. It is, however, the truth.\""
   },
   {
    "id": "S_08A:377",
@@ -2822,7 +2822,7 @@
     "１口パク起動"
    ],
    "jp": "綾小路「[S4]本当って…！　あなた、[n]下級生のくせにちょっと[n]生意気じゃないの！？」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]The truth...! Aren't you being rather impertinent for a girl in a lower year!?\""
   },
   {
    "id": "S_08A:378",
@@ -2833,7 +2833,7 @@
     "０口パク起動"
    ],
    "jp": "草津「[S4]そうやって[n]すぐ興奮するところ…。上級生として尊敬に値しませんわね」",
-   "en": ""
+   "en": "Kusatsu: \"[S4]The way you fly into a temper so very easily... It is hardly what one would look up to in a senior pupil, is it?\""
   },
   {
    "id": "S_08A:379",
@@ -2844,7 +2844,7 @@
     "１口パク起動"
    ],
    "jp": "綾小路「[S4]なななな、[n]なんですってェ！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Wh-wh-wh-what did you saaay!?\""
   },
   {
    "id": "S_08A:380",
@@ -2855,7 +2855,7 @@
     "０口パク起動"
    ],
    "jp": "草津「[S4]ほら、また」",
-   "en": ""
+   "en": "Kusatsu: \"[S4]You see? Just like that.\""
   },
   {
    "id": "S_08A:381",
@@ -2866,91 +2866,91 @@
     "１口パク起動"
    ],
    "jp": "綾小路「[S4]……！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]......!!\""
   },
   {
    "id": "S_08A:382",
    "box": "story",
    "speaker": "",
    "jp": "　これではどちらが上級生か[n]分からない。いや、見た目通り、[n]ということなのか？",
-   "en": ""
+   "en": "It's hard to tell which of the two is the senior here. Or no, perhaps it's exactly as it looks?"
   },
   {
    "id": "S_08A:383",
    "box": "story",
    "speaker": "",
    "jp": "　とにかく、このままではらちが開かないので龍居は二人…いや、綾小路を止める事にした。",
-   "en": ""
+   "en": "At any rate, this is getting them nowhere, so Tatsui decides to stop the two of them... or rather, to stop Ayanokoji."
   },
   {
    "id": "S_08A:384",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]綾小路くん。やめないか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ayanokoji-kun. Stop this.\""
   },
   {
    "id": "S_08A:385",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]だって、この娘が…！！」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]But this girl is...!!\""
   },
   {
    "id": "S_08A:386",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]綾小路くん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ayanokoji-kun?\""
   },
   {
    "id": "S_08A:387",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]…すみません」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]...I'm sorry.\""
   },
   {
    "id": "S_08A:388",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路は不満そうだ。",
-   "en": ""
+   "en": "Ayanokoji doesn't look happy about it."
   },
   {
    "id": "S_08A:389",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は草津の方に向き直る。",
-   "en": ""
+   "en": "Tatsui turns back to Kusatsu."
   },
   {
    "id": "S_08A:390",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]迷惑をかけたね。[n]それじゃ失礼するよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I apologize for the trouble. We'll be going now.\""
   },
   {
    "id": "S_08A:391",
    "box": "story",
    "speaker": "草津",
    "jp": "草津「[S4]はい。あ、それと、[n]百合沢さんによろしくと[n]お伝えください」",
-   "en": ""
+   "en": "Kusatsu: \"[S4]Very well. Oh, and please be so kind as to give my regards to Yurisawa-san.\""
   },
   {
    "id": "S_08A:392",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、伝えておくよ。[n]さあ帰るよ、綾小路くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I'll tell her. Come along, Ayanokoji-kun, we're going back.\""
   },
   {
    "id": "S_08A:393",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]絶対あの娘だと思ったのに…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]And I was so sure it was her...\""
   },
   {
    "id": "S_08A:394",
@@ -2964,175 +2964,175 @@
     "廊下Ｃ"
    ],
    "jp": "　生徒会室へとつながる廊下",
-   "en": ""
+   "en": "The corridor leading to the student council room."
   },
   {
    "id": "S_08A:395",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれで君の思い当たるところは全部かい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Was that everyone you had in mind?\""
   },
   {
    "id": "S_08A:396",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]え、ええ…。　絶対、[n]あの中の誰かだと思ったのに…」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Y-yes... I was so absolutely sure it was one of them...\""
   },
   {
    "id": "S_08A:397",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君を疑った手前、大きな事は言えないが、犯人と決めてかかるのは良くないと思うよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm hardly one to talk, since I suspected you, but I don't think it's right to simply assume that someone did it.\""
   },
   {
    "id": "S_08A:398",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]だって、他に誰がいるっていうんですか…？」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]But who else could it possibly be...?\""
   },
   {
    "id": "S_08A:399",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]他に…ね。[n]　いない事はないけどね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Who else... Well, I wouldn't say there is no one.\""
   },
   {
    "id": "S_08A:400",
    "box": "story",
    "speaker": "",
    "jp": "　当然『彼女』の事である。[n]　が、そうだとすると、なぜ美織が攻撃対象になるのかが分からない。",
-   "en": ""
+   "en": "He means 'her', of course. But if it is 'her', he can't see why Miori should be the target."
   },
   {
    "id": "S_08A:401",
    "box": "story",
    "speaker": "綾小路",
    "jp": "綾小路「[S4]天王丸様、あれ」",
-   "en": ""
+   "en": "Ayanokoji: \"[S4]Tennomaru-sama, look there.\""
   },
   {
    "id": "S_08A:402",
    "box": "story",
    "speaker": "",
    "jp": "　綾小路の指差す先には、大きな赤いリボンをつけた女生徒、天王丸華月が廊下の角から生徒会室を伺っている。",
-   "en": ""
+   "en": "Where Ayanokoji is pointing, a girl with a big red ribbon, Kazuki Tennomaru, is watching the student council room from the corner of the corridor."
   },
   {
    "id": "S_08A:403",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]噂をすれば…か。[n]　しかし何をやっているんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Speak of the devil... But what is she doing?\""
   },
   {
    "id": "S_08A:404",
    "box": "story",
    "speaker": "",
    "jp": "　良く見ると華月の手には[n]ロープが握られている。そして生徒会室[n]の入り口の上にはバケツが",
-   "en": ""
+   "en": "He looks closely. In Kazuki's hand is a rope. And over the door of the student council room hangs a bucket,"
   },
   {
    "id": "S_08A:405",
    "box": "story",
    "speaker": "",
    "jp": "－おそらく中には水がたっぷりと[n]入っているのだろう－つるされている。",
-   "en": ""
+   "en": "no doubt filled to the brim with water."
   },
   {
    "id": "S_08A:406",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]現行犯だ。華月！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Caught in the act. Kazuki!\""
   },
   {
    "id": "S_08A:407",
    "box": "story",
    "speaker": "",
    "jp": "　華月は突然後ろから名前を呼ばれて肩をビクッとさせた。",
-   "en": ""
+   "en": "Kazuki's shoulders jump as someone suddenly calls her name from behind."
   },
   {
    "id": "S_08A:408",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何をしているんだ？　華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What are you doing, Kazuki?\""
   },
   {
    "id": "S_08A:409",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あ、あ～ら、お兄様。[n]どうかなさいました？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]O-oh myyy, dear Brother. Is something the matter?\""
   },
   {
    "id": "S_08A:410",
    "box": "story",
    "speaker": "",
    "jp": "　白々しくとぼける華月。",
-   "en": ""
+   "en": "Kazuki plays the innocent, and not at all convincingly."
   },
   {
    "id": "S_08A:411",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そのロープは何だ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is that rope?\""
   },
   {
    "id": "S_08A:412",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]ロープ？　何のことかしら？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Rope? Whatever can you mean?\""
   },
   {
    "id": "S_08A:413",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]とぼけるのもいい加減にしないかなぜ、美織くんを狙ったりするんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That's enough playing the innocent. Why are you going after Miori-kun?\""
   },
   {
    "id": "S_08A:414",
    "box": "story",
    "speaker": "",
    "jp": "　華月の表情が怒っているような、[n]それでいて今にも泣き出しそうな[n]表情になる。",
-   "en": ""
+   "en": "Kazuki looks angry, and yet at the same time as if she might burst into tears at any moment."
   },
   {
    "id": "S_08A:415",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]…分からないんですか？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]...Do you not understand?\""
   },
   {
    "id": "S_08A:416",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何が？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Understand what?\""
   },
   {
    "id": "S_08A:417",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様の……、バカーッ！！[n]　バカバカバカーッ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother, you...... FOOOOL!! Fool, fool, foooool!!\""
   },
   {
    "id": "S_08A:418",
    "box": "story",
    "speaker": "",
    "jp": "　華月の叫びに龍居は耳をふさぐ。",
-   "en": ""
+   "en": "Tatsui covers his ears against her shriek."
   },
   {
    "id": "S_08A:419",
@@ -3142,21 +3142,21 @@
     "美織"
    ],
    "jp": "龍居「[S4]一体、何なんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What on earth is the matter?\""
   },
   {
    "id": "S_08A:420",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん！　華月さんも！[n]　どうしたんですか！？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san! And Kazuki-san, too! What's going on!?\""
   },
   {
    "id": "S_08A:421",
    "box": "story",
    "speaker": "",
    "jp": "　その声で美織も生徒会室から[n]出てくる。",
-   "en": ""
+   "en": "The shouting has brought Miori out of the student council room as well."
   },
   {
    "id": "S_08A:422",
@@ -3166,21 +3166,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "華月「[S4]もう、とにかくお兄様をギャフンと言わせますわ！！[n]五藤！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Oh, that does it! I shall make you say 'Yeowch!', dear Brother!! Goto!!\""
   },
   {
    "id": "S_08A:423",
    "box": "story",
    "speaker": "",
    "jp": "　華月が五藤の名を呼ぶと、窓の外に華月のロボットが現れた。",
-   "en": ""
+   "en": "The moment Kazuki calls Goto's name, her robot appears outside the window."
   },
   {
    "id": "S_08A:424",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何だか分からんが、[n]とにかくソルブラスト出動だ！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I have no idea what this is about, but in any case: Solblast, move out!!\""
   },
   {
    "id": "S_08A:425",
@@ -3194,56 +3194,56 @@
     "校庭 校舎がないので校庭"
    ],
    "jp": "　戦闘後　中庭",
-   "en": ""
+   "en": "After the battle. The courtyard."
   },
   {
    "id": "S_08A:426",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]結局、華月は何のつもりだったんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So what was Kazuki trying to do, in the end?\""
   },
   {
    "id": "S_08A:427",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ねえ？　何なんでしょうね？」",
-   "en": ""
+   "en": "Miori: \"[S4]I know. Whatever could it be?\""
   },
   {
    "id": "S_08A:428",
    "box": "story",
    "speaker": "",
    "jp": "　それを見ていた京子があきれた風で[n]ため息をつきながら口を出す。",
-   "en": ""
+   "en": "Kyoko, who has been watching the two of them, lets out a sigh of sheer disbelief and speaks up."
   },
   {
    "id": "S_08A:429",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]嫉妬してんだよ。[n]なんでわかんないかな？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]She's jealous, that's what. How can ya not get it?\""
   },
   {
    "id": "S_08A:430",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]嫉妬？」",
-   "en": ""
+   "en": "Miori: \"[S4]Jealous?\""
   },
   {
    "id": "S_08A:431",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月が？　どうして？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki? But why?\""
   },
   {
    "id": "S_08A:432",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]だぁめだ。こりゃ」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Hopeleeess. These two are hopeless.\""
   }
  ]
 }

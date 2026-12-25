@@ -16,196 +16,196 @@
     "美織"
    ],
    "jp": "　朝　生徒会室",
-   "en": ""
+   "en": "Morning. The student council room."
   },
   {
    "id": "S_13A:2",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん。[n]　この資料、目を通しておいて下さい」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, please look through these documents.\""
   },
   {
    "id": "S_13A:3",
    "box": "story",
    "speaker": "",
    "jp": "　美織が分厚い書類の束を渡した。",
-   "en": ""
+   "en": "Miori hands him a thick bundle of papers."
   },
   {
    "id": "S_13A:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　何だい？[n]…『全国高校格闘選手権　県大会』？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? What's this? ...'National High School Martial Arts Championship, Prefectural Tournament'?\""
   },
   {
    "id": "S_13A:5",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]火燐さんの所属している部活動の大会ですよ。今年は天照学園で県大会が行われるんですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]It's the tournament for Karin-san's club. This year, the prefectural round is being held here at Amaterasu Academy.\""
   },
   {
    "id": "S_13A:6",
    "box": "story",
    "speaker": "",
    "jp": "　火燐の所属部活動の『格闘部』とは！",
-   "en": ""
+   "en": "And now, Karin's club: the 'Martial Arts Club'!"
   },
   {
    "id": "S_13A:7",
    "box": "story",
    "speaker": "",
    "jp": "　特に格闘スタイルを限定せずに様々な格闘技を学び、実践する事によって、[n]より強い格闘技を作り上げていく…",
-   "en": ""
+   "en": "It keeps to no single style. Its members study and practice all kinds of martial arts, and out of them build an even stronger one..."
   },
   {
    "id": "S_13A:8",
    "box": "story",
    "speaker": "",
    "jp": "…という活動をしている部である。",
-   "en": ""
+   "en": "...or such, at any rate, are its activities."
   },
   {
    "id": "S_13A:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なるほど。[n]　全国大会があるなんて知らなかったなあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. I had no idea there was a national tournament.\""
   },
   {
    "id": "S_13A:10",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]何、言ってるんですか。[n]去年もあったじゃないですか」",
-   "en": ""
+   "en": "Miori: \"[S4]What are you saying? There was one last year too, wasn't there?\""
   },
   {
    "id": "S_13A:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだったかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Was there?\""
   },
   {
    "id": "S_13A:12",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]確かに、去年はここでは[n]大会をしてませんけど…、[n]壮行会もしましたよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Well, it's true the tournament wasn't held here last year... but we did have a send-off rally for the team.\""
   },
   {
    "id": "S_13A:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]記憶に無いなあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I have no memory of it.\""
   },
   {
    "id": "S_13A:14",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]去年の全国大会ではうちの部が[n]１、２、３位独占で火燐さんも[n]３位になってるんですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]At last year's nationals, our club took first, second and third place. Karin-san was the one who came third.\""
   },
   {
    "id": "S_13A:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah!\""
   },
   {
    "id": "S_13A:16",
    "box": "story",
    "speaker": "",
    "jp": "　龍居、ポン、と手を打つ。",
-   "en": ""
+   "en": "Tatsui claps a fist into his palm."
   },
   {
    "id": "S_13A:17",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれは格闘部の壮行会だったの[n]か！　僕はてっきり空手部あたりのものだとばかり思っていたよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So that rally was for the Martial Arts Club! I was quite convinced it was for the karate club, or something of the sort.\""
   },
   {
    "id": "S_13A:18",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん…、[n]去年は副会長をやっていたのに…」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san... And you were vice president last year...\""
   },
   {
    "id": "S_13A:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だって、[n]部長さんらしき男性が[n]空手着だったから」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, the man who appeared to be the captain was wearing a karate uniform.\""
   },
   {
    "id": "S_13A:20",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あの人は女性ですよ。[n]３年Ｄ組、天剣絶刀さん」",
-   "en": ""
+   "en": "Miori: \"[S4]That person is a woman. Zetto Tenken-san, of Class 3-D.\""
   },
   {
    "id": "S_13A:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ふ～ん…[n]それじゃ彼女も今年出るのかな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm... Then I wonder if she'll be competing this year too.\""
   },
   {
    "id": "S_13A:22",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]天剣さんは今、[n]『修行の旅』で休学中なんです」",
-   "en": ""
+   "en": "Miori: \"[S4]Tenken-san is on leave from school right now. She's away on a 'training journey'.\""
   },
   {
    "id": "S_13A:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]修行の旅…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]A training journey...\""
   },
   {
    "id": "S_13A:24",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ちなみに、県大会の優勝候補は[n]火燐さんと、３年Ｆ組の[n]四戸リョージさんなんですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]By the way, the favorites to win the prefectural round are Karin-san and Ryoji Shido-san of Class 3-F.\""
   },
   {
    "id": "S_13A:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]四戸…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Shido...?\""
   },
   {
    "id": "S_13A:26",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あ…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh...\""
   },
   {
    "id": "S_13A:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]彼も出場するのか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So he'll be competing as well.\""
   },
   {
    "id": "S_13A:28",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうなると華月さん達が…」",
-   "en": ""
+   "en": "Miori: \"[S4]But that means Kazuki-san and the others might...\""
   },
   {
    "id": "S_13A:29",
@@ -215,56 +215,56 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]大丈夫…、だとは思うけど、[n]一応注意しておいた方が良いね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It should be all right... I think. But we had better be on our guard, just in case.\""
   },
   {
    "id": "S_13A:30",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ええ、[n]みんなに連絡しておきます」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes. I'll let everyone know.\""
   },
   {
    "id": "S_13A:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかし、[n]一月に県大会とは変わったスケジュールだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Still, a prefectural tournament in January. What an unusual schedule.\""
   },
   {
    "id": "S_13A:32",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうですね。[n]受験とかもあるのに」",
-   "en": ""
+   "en": "Miori: \"[S4]It really is. There are entrance exams to think of, too.\""
   },
   {
    "id": "S_13A:33",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]誰かの陰謀だったりして」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Perhaps it's somebody's plot.\""
   },
   {
    "id": "S_13A:34",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]誰のです？」",
-   "en": ""
+   "en": "Miori: \"[S4]Whose?\""
   },
   {
    "id": "S_13A:35",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さあ？[n]『因果律』とかかなあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Who knows? The 'law of causality', perhaps?\""
   },
   {
    "id": "S_13A:36",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]は？」",
-   "en": ""
+   "en": "Miori: \"[S4]Excuse me?\""
   },
   {
    "id": "S_13A:37",
@@ -279,252 +279,252 @@
     "かりんのテーマ"
    ],
    "jp": "　格闘部道場",
-   "en": ""
+   "en": "The Martial Arts Club dojo."
   },
   {
    "id": "S_13A:38",
    "box": "story",
    "speaker": "",
    "jp": "　天照学園の格闘部は全国でも[n]強豪の部類に入る。",
-   "en": ""
+   "en": "Amaterasu Academy's Martial Arts Club ranks among the strongest in the country."
   },
   {
    "id": "S_13A:39",
    "box": "story",
    "speaker": "",
    "jp": "　その格闘部のエース的存在が、[n]鳳火燐である。[n]ついでにマスコット的存在でもある。",
-   "en": ""
+   "en": "The ace of the Martial Arts Club is Karin Otori. She is also, while she's at it, its mascot."
   },
   {
    "id": "S_13A:40",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が、道場の扉を開け中を[n]のぞくと、それを見つけた運動着姿の[n]火燐が駆け寄ってきた。",
-   "en": ""
+   "en": "Tatsui opens the dojo door and peers inside. Karin, in her gym clothes, spots him and comes running over."
   },
   {
    "id": "S_13A:41",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]会長さん！　どしたの？」",
-   "en": ""
+   "en": "Karin: \"[S4]Mr. President! What's up?\""
   },
   {
    "id": "S_13A:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、火燐君。頑張ってるね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hello, Karin-kun. Hard at work, I see.\""
   },
   {
    "id": "S_13A:43",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yup!\""
   },
   {
    "id": "S_13A:44",
    "box": "story",
    "speaker": "",
    "jp": "　屈託の無い笑顔で返事をする。",
-   "en": ""
+   "en": "She answers with a smile that hasn't a care in the world."
   },
   {
    "id": "S_13A:45",
    "box": "story",
    "speaker": "",
    "jp": "　額に浮いた汗が輝いている。",
-   "en": ""
+   "en": "Beads of sweat sparkle on her forehead."
   },
   {
    "id": "S_13A:46",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ところで火燐君、[n]あのことは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]By the way, Karin-kun, about that matter...\""
   },
   {
    "id": "S_13A:47",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん、華月さんのことは、美織ちゃんから聞いたよ。でも、なるべくなら大会の邪魔はしないで欲しいな…」",
-   "en": ""
+   "en": "Karin: \"[S4]Yup, Miori-chan told me about Kazuki-san. But, you know, I'd really like it if she didn't mess with the tournament...\""
   },
   {
    "id": "S_13A:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだね。[n]ところで、四戸君がいないようだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Quite so. Incidentally, I don't see Shido-kun here.\""
   },
   {
    "id": "S_13A:49",
    "box": "story",
    "speaker": "",
    "jp": "　道場には火燐のほかには男女合わせて４、５人の部員がいるが[n]四戸リョージの姿は見えない。",
-   "en": ""
+   "en": "Besides Karin, there are four or five club members in the dojo, boys and girls together. Of Ryoji Shido there is no sign."
   },
   {
    "id": "S_13A:50",
    "box": "story",
    "speaker": "",
    "jp": "　火燐の表情が不機嫌そうなものに[n]変わる。",
-   "en": ""
+   "en": "Karin's face turns grumpy."
   },
   {
    "id": "S_13A:51",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん。だってアイツ、[n]幽霊部員だもん」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah. 'Cause that guy's a ghost member.\""
   },
   {
    "id": "S_13A:52",
    "box": "story",
    "speaker": "",
    "jp": "　そもそも、四戸は学校にいる所も[n]あまりみたことがない。",
-   "en": ""
+   "en": "For that matter, Shido is hardly ever seen at school at all."
   },
   {
    "id": "S_13A:53",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]幽霊部員でも大会に出る事が[n]出来るのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Can a ghost member enter the tournament?\""
   },
   {
    "id": "S_13A:54",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん…、この前、部内で選考会をやったんだけど、アイツ、練習なんか全然出ないくせに、無茶苦茶強くて…[W200][n]それで結局、出場枠を確保しちゃったんだ。[n]うちは実力主義だから…」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah... We had a selection meet in the club the other day, and he never even comes to practice, but he's just crazy strong... [W200]So he ended up grabbing one of the spots. In our club, it's all about how good you are...\""
   },
   {
    "id": "S_13A:55",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なるほど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see...\""
   },
   {
    "id": "S_13A:56",
    "box": "story",
    "speaker": "",
    "jp": "　四戸リョージの武勇伝は数多いが、[n]最も有名なのが昨年の『全国高校格闘[n]大会』決勝戦でのモノである。",
-   "en": ""
+   "en": "Many tales are told of Ryoji Shido's exploits. The most famous comes from the final of last year's 'National High School Martial Arts Tournament'."
   },
   {
    "id": "S_13A:57",
    "box": "story",
    "speaker": "",
    "jp": "　決勝戦は四戸リョージと天照学園格闘部部長　天剣絶刀との間で行われたが、",
-   "en": ""
+   "en": "That final was fought between Ryoji Shido and Zetto Tenken, captain of Amaterasu Academy's Martial Arts Club,"
   },
   {
    "id": "S_13A:58",
    "box": "story",
    "speaker": "",
    "jp": "その戦いはすでに人間のモノでは[n]なかったという。",
-   "en": ""
+   "en": "and the battle, they say, was no longer a human one."
   },
   {
    "id": "S_13A:59",
    "box": "story",
    "speaker": "",
    "jp": "　観戦に行った生徒の[n]『香港映画を見てるのかと思った』[n]という感想がそれを物語っている。",
-   "en": ""
+   "en": "As one student who went to watch put it, 'I thought I was seeing a Hong Kong movie.' That says it all."
   },
   {
    "id": "S_13A:60",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]アイツ、去年の大会の時、パンチの衝撃波で壁に大穴あけちゃったんだ。[W150][n]確か、それがアイツの必殺技の[n]『マグナム』なんだって言ってた」",
-   "en": ""
+   "en": "Karin: \"[S4]At last year's tournament, the shock wave from his punch blew a huge hole in the wall. [W150]I think he said that's his special attack, the 'Magnum'.\""
   },
   {
    "id": "S_13A:61",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]必殺技って…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]A special attack...\""
   },
   {
    "id": "S_13A:62",
    "box": "story",
    "speaker": "",
    "jp": "　火燐の身体能力も相当なものだが、[n]さすがに必殺技は持っていない。",
-   "en": ""
+   "en": "Karin's physical abilities are quite something too, but even she doesn't have a special attack."
   },
   {
    "id": "S_13A:63",
    "box": "story",
    "speaker": "",
    "jp": "　大会で四戸とあたれば[n]苦戦は必至だろう。",
-   "en": ""
+   "en": "If she meets Shido in the tournament, she is surely in for a hard fight."
   },
   {
    "id": "S_13A:64",
    "box": "story",
    "speaker": "",
    "jp": "　いや、ほとんどバケモノの四戸に[n]火燐が通用するのか？",
-   "en": ""
+   "en": "But wait, can Karin even hold her own against someone who is practically a monster?"
   },
   {
    "id": "S_13A:65",
    "box": "story",
    "speaker": "",
    "jp": "　そんな龍居の心配を知ってか[n]知らずか、火燐が口を開いた。",
-   "en": ""
+   "en": "Whether or not she knows how worried Tatsui is, Karin speaks up."
   },
   {
    "id": "S_13A:66",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]確かに、四戸は強いし、[n]ぼくは勝てないかもしれない。[W120][n]でも、勝ち負けなんてどうでもいいんだ　ぼくは、自分の力を試したいだけなんだよ」",
-   "en": ""
+   "en": "Karin: \"[S4]Shido's strong, that's for sure. Maybe I can't beat him. [W120]But I don't care about winning or losing. I just want to test my own strength.\""
   },
   {
    "id": "S_13A:67",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Karin-kun...\""
   },
   {
    "id": "S_13A:68",
    "box": "story",
    "speaker": "",
    "jp": "　いつも、子供のような笑顔の火燐ばかりを見ていたためか、",
-   "en": ""
+   "en": "Perhaps because he has only ever seen Karin with a smile like a child's,"
   },
   {
    "id": "S_13A:69",
    "box": "story",
    "speaker": "",
    "jp": "この、真剣な火燐は、少しだけ意外な感じがした。",
-   "en": ""
+   "en": "this serious Karin comes as a bit of a surprise to him."
   },
   {
    "id": "S_13A:70",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]だからこそ、試合の邪魔だけは[n]して欲しくないんだ。だから、会長さん大会だけは、試合に集中させて」",
-   "en": ""
+   "en": "Karin: \"[S4]That's why I don't want anyone messing with my matches. So please, Mr. President. Just for the tournament, let me focus on that.\""
   },
   {
    "id": "S_13A:71",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、わかった。[n]きみは心配しないで、練習に集中してくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I understand. Don't you worry about a thing. Just concentrate on your training.\""
   },
   {
    "id": "S_13A:72",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ごめんね、会長さん。[n]わがまま言って」",
-   "en": ""
+   "en": "Karin: \"[S4]Sorry, Mr. President. I know I'm being selfish.\""
   },
   {
    "id": "S_13A:73",
@@ -534,21 +534,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]いやいや、ぼくたちの活動は[n]あくまでも余興なんだ。[W120][n]君になすべきことがあるのなら、[n]それを優先することは当然のことだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Not at all. Our activities are never more than a sideshow. [W120]If there is something you need to do, it's only natural to put that first.\""
   },
   {
    "id": "S_13A:74",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の言葉を聞くと、[n]火燐は笑顔になった。",
-   "en": ""
+   "en": "At Tatsui's words, Karin breaks into a smile."
   },
   {
    "id": "S_13A:75",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ありがとう。[n]みんなのためにも、ぼく、がんばるよ」",
-   "en": ""
+   "en": "Karin: \"[S4]Thanks. I'm gonna do my best, for everybody's sake too!\""
   }
  ]
 }

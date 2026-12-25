@@ -13,49 +13,49 @@
     "黄昏"
    ],
    "jp": "敦也「[S4]この学校も今日で最後か…。[n]お前ともお別れだな…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]So today's our last day at this school... Guess it's goodbye for you and me too...\""
   },
   {
    "id": "S_10I:2",
    "box": "story",
    "speaker": "",
    "jp": "　めずらしく神妙な表情の敦也が[n]龍居を見つめる。",
-   "en": ""
+   "en": "Atsuya gazes at Tatsui with an unusually solemn look on his face."
   },
   {
    "id": "S_10I:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何を言ってるんだ、まったく…。[n]僕と同じ大学に行くくせに」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What are you talking about? Honestly... You're going to the same university as me.\""
   },
   {
    "id": "S_10I:4",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いや～。苦労したぜ。[n]何といっても『日本の最高学府』[n]だからなァ。[W200][n]　オレもちょ～っと本気を出さざるを[n]えなかったぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Maaan, that was hard work. I mean, we're talking about 'Japan's top university' here. [W200]Even I had to get juuust a little bit serious.\""
   },
   {
    "id": "S_10I:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まったく…。[n]　僕にくっついていくって理由だけで[n]合格してしまうんだから…[W180][n]僕はお前の方が恐ろしいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Honestly... You got in for no other reason than to tag along after me... [W180]If you ask me, you're the frightening one.\""
   },
   {
    "id": "S_10I:6",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ま、な。お、龍居、[n]お客さんだぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Well, y'know. Oh, Tatsui, you've got a visitor.\""
   },
   {
    "id": "S_10I:7",
    "box": "story",
    "speaker": "",
    "jp": "　教室の入り口にだれか立っている。",
-   "en": ""
+   "en": "Someone is standing at the classroom door."
   },
   {
    "id": "S_10I:8",
@@ -74,77 +74,77 @@
     "＃１Ｈ"
    ],
    "jp": "書記「[S4]これ、原稿です。生徒会室に[n]置きっぱなしになっていましたよ」",
-   "en": ""
+   "en": "Secretary: \"[S4]Here, it's your speech. You left it lying in the student council room.\""
   },
   {
    "id": "S_10I:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ。ありがとう…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, y-yes. Thank you...\""
   },
   {
    "id": "S_10I:10",
    "box": "story",
    "speaker": "書記",
    "jp": "書記「[S4]それじゃ、失礼します」",
-   "en": ""
+   "en": "Secretary: \"[S4]Well then, if you'll excuse me.\""
   },
   {
    "id": "S_10I:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes...\""
   },
   {
    "id": "S_10I:12",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]さびしいねェ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Lonely, huh?\""
   },
   {
    "id": "S_10I:13",
    "box": "story",
    "speaker": "",
    "jp": "　後ろから敦也が龍居の肩に腕を回し[n]ながら現れた。",
-   "en": ""
+   "en": "Atsuya turns up from behind, slinging an arm around Tatsui's shoulders."
   },
   {
    "id": "S_10I:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]敦也…。聞いていたのか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Atsuya... Were you listening?\""
   },
   {
    "id": "S_10I:15",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]聞こえちゃいましたよ。[n]残念ながら。しかし、誰も来ないね。[n]おまえ、嫌われてんじゃない？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Couldn't help but hear, I'm sorry to say. Nobody's coming, though, huh? Man, maybe they all hate you.\""
   },
   {
    "id": "S_10I:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうかもね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Maybe so...\""
   },
   {
    "id": "S_10I:17",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]お互いさびしいねェ…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Lonely, the pair of us...\""
   },
   {
    "id": "S_10I:18",
    "box": "story",
    "speaker": "",
    "jp": "　廊下に２人のため息が弱々しく流れて消えた。",
-   "en": ""
+   "en": "Two sighs drift feebly down the corridor and fade away."
   },
   {
    "id": "S_10I:19",
@@ -158,63 +158,63 @@
     "生徒会室"
    ],
    "jp": "龍居「[S4][W30]この部屋で仕事をするのも今日が最後か…」",
-   "en": ""
+   "en": "Tatsui: \"[S4][W30]So today is the last day I'll be working in this room...\""
   },
   {
    "id": "S_10I:20",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、元気ありませんね。[n]どうしたんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, you don't seem very cheerful. What's the matter?\""
   },
   {
    "id": "S_10I:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやなに、ちょっと感傷に浸ってみたくなってね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, it's nothing. I just felt like being a little sentimental.\""
   },
   {
    "id": "S_10I:22",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]この一年、早かったですね」",
-   "en": ""
+   "en": "Miori: \"[S4]This year went by so quickly, didn't it?\""
   },
   {
    "id": "S_10I:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It did indeed.\""
   },
   {
    "id": "S_10I:24",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]卒業といえば、華月さんも[n]卒業ですね」",
-   "en": ""
+   "en": "Miori: \"[S4]Speaking of graduating, Kazuki-san is graduating too, isn't she?\""
   },
   {
    "id": "S_10I:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She is indeed.\""
   },
   {
    "id": "S_10I:26",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]華月さん、慌てて襲ってきたり[n]して…」",
-   "en": ""
+   "en": "Miori: \"[S4]Kazuki-san might be in such a hurry that she comes to attack us...\""
   },
   {
    "id": "S_10I:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ありうるねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She might indeed.\""
   },
   {
    "id": "S_10I:28",
@@ -224,84 +224,84 @@
     "（ドガーン）"
    ],
    "jp": "　毎度のことながらロボットの上に[n]華月が仁王立ちになっている。",
-   "en": ""
+   "en": "As on every other occasion, Kazuki stands towering on top of a robot."
   },
   {
    "id": "S_10I:29",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様ーッ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brotherrr!!\""
   },
   {
    "id": "S_10I:30",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あら」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, my.\""
   },
   {
    "id": "S_10I:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん、勘がいいねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You have good instincts, Miori-kun.\""
   },
   {
    "id": "S_10I:32",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そんな、偶然ですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, no, it's just a coincidence.\""
   },
   {
    "id": "S_10I:33",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様！　わたくしたちにはもう時間がございませんわ！　最後の[n]勝負です！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother! There is no time left for the two of us! This shall be our final battle!!\""
   },
   {
    "id": "S_10I:34",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、ソルブラストの[n]出動を」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, please send out Solblast.\""
   },
   {
    "id": "S_10I:35",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだね…。最後の勝負…か」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes... Our final battle... is it?\""
   },
   {
    "id": "S_10I:36",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと龍居は華月を指差す。",
-   "en": ""
+   "en": "With that, Tatsui points at Kazuki."
   },
   {
    "id": "S_10I:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]望む所だ！　今日こそ決着を[n]つけよう！　我がライバル、華月よ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That is just what I was hoping for! Today we settle this once and for all! Kazuki, my rival!\""
   },
   {
    "id": "S_10I:38",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そう来なくては！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That is the spirit!\""
   },
   {
    "id": "S_10I:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ソルブラスト、出動だ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Solblast, move out!\""
   },
   {
    "id": "S_10I:40",
@@ -318,49 +318,49 @@
     "生徒会室"
    ],
    "jp": "華月「[S4]お兄様、今回はわたくしの[n]負けですわ。でも、あきらめた訳では[n]ありません。[W242][n]　いつの日か必ずお兄様に勝って[n]見せますわ」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother, this time the defeat is mine. But do not imagine that I have given up. [W242]One day, without fail, I shall triumph over you, dear Brother.\""
   },
   {
    "id": "S_10I:41",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、楽しみに待ってるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. I'll look forward to it.\""
   },
   {
    "id": "S_10I:42",
    "box": "story",
    "speaker": "",
    "jp": "　それに答えるかの様に[n]華月がにっこりと微笑む。",
-   "en": ""
+   "en": "As if in reply, Kazuki gives him a sweet smile."
   },
   {
    "id": "S_10I:43",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]それでは、ごきげんよう！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]And now, I bid you farewell!\""
   },
   {
    "id": "S_10I:44",
    "box": "story",
    "speaker": "",
    "jp": "　華月が去っていくのと[n]入れ替わるように[n]美織が駆け寄ってきた。",
-   "en": ""
+   "en": "As Kazuki leaves, Miori comes running up in her place."
   },
   {
    "id": "S_10I:45",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、卒業式が[n]始まりますよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, the graduation ceremony is about to start.\""
   },
   {
    "id": "S_10I:46",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、今行く」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I'm coming.\""
   },
   {
    "id": "S_10I:47",
@@ -381,189 +381,189 @@
     "（校舎遠景から場面転換、裏庭→ＢＧＭも変わる）"
    ],
    "jp": "龍居「[S4]…なぜ、[n]僕はここに来てしまったのだろう…？[n]　誰かが待っているわけでもないのに」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Why have I come here, I wonder...? It isn't as if anyone is waiting for me.\""
   },
   {
    "id": "S_10I:48",
    "box": "story",
    "speaker": "",
    "jp": "　そこにそびえたっている[n]大きな桜の木に右手を当てる。",
-   "en": ""
+   "en": "He lays his right hand against the great cherry tree that towers there."
   },
   {
    "id": "S_10I:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いろいろな事があったな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So much has happened...\""
   },
   {
    "id": "S_10I:50",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]お兄様…」",
-   "en": ""
+   "en": "\"[S4]Dear Brother...\""
   },
   {
    "id": "S_10I:51",
    "box": "story",
    "speaker": "",
    "jp": "　桜の木の向こう側から華月が現れた。",
-   "en": ""
+   "en": "Kazuki steps out from the other side of the cherry tree."
   },
   {
    "id": "S_10I:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki...\""
   },
   {
    "id": "S_10I:53",
    "box": "story",
    "speaker": "",
    "jp": "　彼女にかけるべき言葉が出てこない。",
-   "en": ""
+   "en": "He can't find the words to say to her."
   },
   {
    "id": "S_10I:54",
    "box": "story",
    "speaker": "",
    "jp": "　２人は、じっとお互いの瞳を[n]見つめ合う。",
-   "en": ""
+   "en": "The two of them gaze steadily into each other's eyes."
   },
   {
    "id": "S_10I:55",
    "box": "story",
    "speaker": "",
    "jp": "　華月がその沈黙を破る。",
-   "en": ""
+   "en": "Kazuki is the one to break the silence."
   },
   {
    "id": "S_10I:56",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様…。わたくし…。[n]お兄様に、言わなければならない事が[n]あるの…。[X][V11973,12190][n]わたくし…こんな…、[n]こんな気持ちになったの…、はじめて…[X][V12190,12416]いいえ、自分が気づかなかっただけ…。[n]気づこうとしなかっただけ…。[X]",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother... I... There is something I have to tell you... [X][V11973,12190]I have never... felt this way... before... [X][V12190,12416]No, I just hadn't noticed... I just didn't want to notice... [X]"
   },
   {
    "id": "S_10I:57",
    "box": "story",
    "speaker": "",
    "jp": "　でも…、でも…！　許されないもの！　こんな気持ち！[n]　実の兄妹なのにこんな…！こんな…」",
-   "en": ""
+   "en": "But...! But...! It can't be allowed! Not this feeling! Not when we're brother and sister...! Not this...\""
   },
   {
    "id": "S_10I:58",
    "box": "story",
    "speaker": "",
    "jp": "　華月の瞳に涙が浮かぶ。",
-   "en": ""
+   "en": "Tears well up in Kazuki's eyes."
   },
   {
    "id": "S_10I:59",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother...\""
   },
   {
    "id": "S_10I:60",
    "box": "story",
    "speaker": "",
    "jp": "　大粒の涙が、華月の頬を伝う。",
-   "en": ""
+   "en": "Large teardrops roll down her cheeks."
   },
   {
    "id": "S_10I:61",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]どうして…、兄妹なの…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Why... do we have to be brother and sister...?\""
   },
   {
    "id": "S_10I:62",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki...\""
   },
   {
    "id": "S_10I:63",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お願い…、お兄様…。[n]想い出に…したいから…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Please... dear Brother... Just so I have... a memory to keep...\""
   },
   {
    "id": "S_10I:64",
    "box": "story",
    "speaker": "",
    "jp": "　華月は顔を少し上に向け、[n]涙があふれる目を閉じた。",
-   "en": ""
+   "en": "Kazuki lifts her face a little and closes her brimming eyes."
   },
   {
    "id": "S_10I:65",
    "box": "story",
    "speaker": "",
    "jp": "　上下のまぶたが合わさると同時に[n]溜まっていた涙がいっきに流れ落ちる。",
-   "en": ""
+   "en": "The moment her eyelids meet, the tears that had gathered there spill over all at once."
   },
   {
    "id": "S_10I:66",
    "box": "story",
    "speaker": "",
    "jp": "　うっすらとピンク色に染まった頬に[n]涙の筋がつき、そして乾いて消えた。",
-   "en": ""
+   "en": "They leave their tracks on her faintly flushed cheeks, then dry and are gone."
   },
   {
    "id": "S_10I:67",
    "box": "story",
    "speaker": "",
    "jp": "　華月の唇が、[n]ほんの少し震えている事に気づく。",
-   "en": ""
+   "en": "He notices that her lips are trembling, ever so slightly."
   },
   {
    "id": "S_10I:68",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、[n]優しく華月の両肩に手を置くと、[n]ゆっくりと自分の顔を近づけていった。",
-   "en": ""
+   "en": "Tatsui gently lays his hands on her shoulders and slowly brings his face closer."
   },
   {
    "id": "S_10I:69",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の脳裏にさまざまな思い出が[n]よみがえり、そして消えていく。",
-   "en": ""
+   "en": "All kinds of memories come back to him, then fade away."
   },
   {
    "id": "S_10I:70",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の側にはいつも華月がいた。[n]華月がいなければ[n]龍居は成り立たなかった。",
-   "en": ""
+   "en": "Kazuki was always at his side. Without Kazuki, there would have been no Tatsui."
   },
   {
    "id": "S_10I:71",
    "box": "story",
    "speaker": "",
    "jp": "　華月に対するさまざまな思いが[n]浮かび、[n]龍居の胸をいっぱいにする。",
-   "en": ""
+   "en": "All that he feels for her rises up and fills his heart."
   },
   {
    "id": "S_10I:72",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は目を閉じた。",
-   "en": ""
+   "en": "Tatsui closes his eyes."
   },
   {
    "id": "S_10I:73",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki...\""
   },
   {
    "id": "S_10I:74",
@@ -573,140 +573,140 @@
     "（ＳＥ　ズパーン！！）"
    ],
    "jp": "龍居「[S4]ギャフン！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yeowch!?\""
   },
   {
    "id": "S_10I:75",
    "box": "story",
    "speaker": "",
    "jp": "　いきなり自分の頭をおそった衝撃に、[n]龍居は、何がどうなったのか状況を[n]理解できない。",
-   "en": ""
+   "en": "Something has just slammed into his head, and Tatsui can't make out what happened or how."
   },
   {
    "id": "S_10I:76",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]な？　なんだ…！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wha-? What in the...!?\""
   },
   {
    "id": "S_10I:77",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]オーッホッホッホ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ohohoho!!\""
   },
   {
    "id": "S_10I:78",
    "box": "story",
    "speaker": "",
    "jp": "　見ると、華月が右手に巨大な[n]ハリセンをもって大笑いしている。",
-   "en": ""
+   "en": "He looks up. Kazuki is roaring with laughter, a gigantic paper fan in her right hand."
   },
   {
    "id": "S_10I:79",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月…！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki...!?\""
   },
   {
    "id": "S_10I:80",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]油断しましたわね、お兄様！[n]　大甘ですわ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]You let your guard down, dear Brother! How terribly naive of you!\""
   },
   {
    "id": "S_10I:81",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Huh...?\""
   },
   {
    "id": "S_10I:82",
    "box": "story",
    "speaker": "",
    "jp": "　まだ、龍居は状況が理解できない。",
-   "en": ""
+   "en": "Tatsui still can't grasp the situation."
   },
   {
    "id": "S_10I:83",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]ついに、ついに、ついに！[n]　お兄様に[n]『ギャフン』と言わせましたわ！[W180][n]　やりましたわ！[n]　オーッホッホッホ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]At last, at last, at last! I have made my dear Brother say 'Yeowch'! [W180]I have done it! Ohohoho!\""
   },
   {
    "id": "S_10I:84",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だま…したのか…？　華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You... tricked me...? Kazuki?\""
   },
   {
    "id": "S_10I:85",
    "box": "story",
    "speaker": "",
    "jp": "　華月は笑いが止まらない様子だ。",
-   "en": ""
+   "en": "Kazuki can't seem to stop laughing."
   },
   {
    "id": "S_10I:86",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そのとおり！[n]　もう、笑いたくなるの、がまんするの大変でしたのよ。[W262][n]　あのお兄様の顔…。[n]　ウフフ…オーッホッホッホ…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Precisely! Oh, it was such a struggle not to laugh! [W262]That look on your face, dear Brother... Hee hee... Ohohoho...\""
   },
   {
    "id": "S_10I:87",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]か…、華月！[n]　冗談が過ぎるぞ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]K-Kazuki! That is taking a joke too far!\""
   },
   {
    "id": "S_10I:88",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、華月の持つハリセンを奪い、華月をうとうとする。",
-   "en": ""
+   "en": "Tatsui snatches the paper fan from her and tries to give her a whack."
   },
   {
    "id": "S_10I:89",
    "box": "story",
    "speaker": "",
    "jp": "　が、華月は軽やかに駆け出した。",
-   "en": ""
+   "en": "But Kazuki has already darted nimbly away."
   },
   {
    "id": "S_10I:90",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]アハハ…！[n]　お兄様なんかになんか[n]捕まりませんよ～だ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ahaha...! As if I would ever be caught by the likes of you, dear Brother! Nyah!\""
   },
   {
    "id": "S_10I:91",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだとー！[n]　よし！　絶対、捕まえてやるぞ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What was that!? Right! I'll catch you, just you wait!\""
   },
   {
    "id": "S_10I:92",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は華月を追って駆け出した。",
-   "en": ""
+   "en": "Tatsui sets off running after her."
   },
   {
    "id": "S_10I:93",
    "box": "story",
    "speaker": "",
    "jp": "　幼い日のことを思い出す…。",
-   "en": ""
+   "en": "It takes him back to when they were small..."
   }
  ]
 }

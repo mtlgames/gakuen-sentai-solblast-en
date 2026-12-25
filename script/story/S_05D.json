@@ -13,35 +13,35 @@
     "三条 仮"
    ],
    "jp": "　生徒会室　昼休み",
-   "en": ""
+   "en": "Lunch break. The student council room."
   },
   {
    "id": "S_05D:2",
    "box": "story",
    "speaker": "",
    "jp": "　のどかな昼下がり。冷たすぎない、乾いた風が窓の外を通り過ぎる。",
-   "en": ""
+   "en": "A peaceful early afternoon. A dry breeze, not too cold, drifts past the window."
   },
   {
    "id": "S_05D:3",
    "box": "story",
    "speaker": "",
    "jp": "　生徒会室に差し込む日光が、[n]心地よい。",
-   "en": ""
+   "en": "The sunlight streaming into the student council room is pleasant."
   },
   {
    "id": "S_05D:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]昼食後に、この日光は毒だよ。[n]眠気を払うのに一苦労だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sunlight like this is poison after lunch. It's quite a struggle to keep the drowsiness at bay.\""
   },
   {
    "id": "S_05D:5",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうですね」",
-   "en": ""
+   "en": "Miori: \"[S4]It really is.\""
   },
   {
    "id": "S_05D:6",
@@ -52,7 +52,7 @@
     "ラテン"
    ],
    "jp": "三条「[S4]助けてくれ！　天王丸！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Help me! Tennomaru!\""
   },
   {
    "id": "S_05D:7",
@@ -62,42 +62,42 @@
     "０口パク停止"
    ],
    "jp": "　三条が、顔面蒼白で飛び込んできた。",
-   "en": ""
+   "en": "Sanjo bursts in, her face as white as a sheet."
   },
   {
    "id": "S_05D:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうしたんだい？　三条くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whatever is the matter, Sanjo-kun?\""
   },
   {
    "id": "S_05D:9",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]アイツが…、アイツが…！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]It is her... It is her...!\""
   },
   {
    "id": "S_05D:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]落ち着いて。美織くん、三条くんにお茶を」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Calm down. Miori-kun, some tea for Sanjo-kun.\""
   },
   {
    "id": "S_05D:11",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい」",
-   "en": ""
+   "en": "Miori: \"[S4]Right away.\""
   },
   {
    "id": "S_05D:12",
    "box": "story",
    "speaker": "",
    "jp": "　三条は、美織の煎れてきたお茶を[n]一気に飲み干した。",
-   "en": ""
+   "en": "Sanjo gulps down the tea Miori has made for her in one go."
   },
   {
    "id": "S_05D:13",
@@ -107,217 +107,217 @@
     "S0T三条「S4ぷはーっ！うまいな…。XC1,2,5C1,3,1S2R"
    ],
    "jp": "三条「[S4]ぷはーっ！うまいな…。[W20][n]いや、それどころじゃない！[n]　天王丸、華月が戻ってきたんだ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Pwahh! That is good... [W20]No, this is no time for that! Tennomaru, Kazuki is back!\""
   },
   {
    "id": "S_05D:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]戻ってきたんだ…って、華月は学校にも来ているし、第一、きみは同じクラスじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Back...? But Kazuki has been coming to school all along. And in the first place, you're in the same class.\""
   },
   {
    "id": "S_05D:15",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]そういう意味ではない！[n]一ノ瀬と二藤が、学校を休んでいるのも華月の仕業なんだ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]That is not what I mean! It is also Kazuki's doing that Ichinose and Nito are absent from school!\""
   },
   {
    "id": "S_05D:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]と、言うと？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Meaning?\""
   },
   {
    "id": "S_05D:17",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]実は…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]The truth is...\""
   },
   {
    "id": "S_05D:18",
    "box": "story",
    "speaker": "",
    "jp": "　十二月の始め、いつもの通り三人で[n]学校に行こうと、",
-   "en": ""
+   "en": "At the start of December, the three of them were going to walk to school together, as always, and..."
   },
   {
    "id": "S_05D:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]仲がいいね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You do get along well.\""
   },
   {
    "id": "S_05D:20",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]うるさい！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Silence!\""
   },
   {
    "id": "S_05D:21",
    "box": "story",
    "speaker": "",
    "jp": "三条と二藤の二人で一ノ瀬の家に[n]行くと、一ノ瀬は理由も言わずに学校を[n]休むという。",
-   "en": ""
+   "en": "...when Sanjo and Nito called at Ichinose's house, Ichinose said she was staying home, and gave no reason."
   },
   {
    "id": "S_05D:22",
    "box": "story",
    "speaker": "",
    "jp": "何かあったのかと思った二人は、[n]一ノ瀬に会おうとしたが、",
-   "en": ""
+   "en": "Wondering if something had happened, the two of them tried to see her, but..."
   },
   {
    "id": "S_05D:23",
    "box": "story",
    "speaker": "",
    "jp": "『人に会いたくない』",
-   "en": ""
+   "en": "'I don't want to see anyone.'"
   },
   {
    "id": "S_05D:24",
    "box": "story",
    "speaker": "",
    "jp": "と一ノ瀬が言うので仕方なく二人で学校に行く事にした。",
-   "en": ""
+   "en": "...was all Ichinose would say, so they had no choice but to go to school without her."
   },
   {
    "id": "S_05D:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それが、[n]なにか変な事なのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And is there something strange about that?\""
   },
   {
    "id": "S_05D:26",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]続きがある。黙って聞け」",
-   "en": ""
+   "en": "Sanjo: \"[S4]There is more. Be silent and listen.\""
   },
   {
    "id": "S_05D:27",
    "box": "story",
    "speaker": "",
    "jp": "　それから数日して、三条が、学校に行こうと二藤の家に行くと、今度は二藤もいきなり学校を休む、と言い出した。",
-   "en": ""
+   "en": "A few days later, when Sanjo called at Nito's house on the way to school, Nito too suddenly announced that she was staying home."
   },
   {
    "id": "S_05D:28",
    "box": "story",
    "speaker": "",
    "jp": "　二藤も人に会いたくない、[n]というのだ。",
-   "en": ""
+   "en": "And Nito didn't want to see anyone either."
   },
   {
    "id": "S_05D:29",
    "box": "story",
    "speaker": "",
    "jp": "　なんとか、会って話を聞いてみると、二藤は『恐ろしい事』をされて、外に出る事が出来ない状態になっていた。",
-   "en": ""
+   "en": "Sanjo somehow got in to see her and hear her story. A 'terrible thing' had been done to Nito, and she was in no state to go outside."
   },
   {
    "id": "S_05D:30",
    "box": "story",
    "speaker": "",
    "jp": "　だれがこんなことをしたのか[n]聞いてみると、二藤は『アイツだ』[n]とだけ言った、という。",
-   "en": ""
+   "en": "Asked who had done this to her, Nito would say only this: 'It was her.'"
   },
   {
    "id": "S_05D:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]『アイツ』というと…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And by 'her', you mean...\""
   },
   {
    "id": "S_05D:32",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]そうだ。『アイツ』だ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Yes. 'Her'.\""
   },
   {
    "id": "S_05D:33",
    "box": "story",
    "speaker": "",
    "jp": "　ピンときた三条は、家に帰るとさっそく、三条家の誇る私設警備隊に自宅を警備させる事にした。",
-   "en": ""
+   "en": "It all became clear to Sanjo. As soon as she got home, she set the pride of the Sanjo family, its private guard, to watch over the house."
   },
   {
    "id": "S_05D:34",
    "box": "story",
    "speaker": "",
    "jp": "　が、三条が次の日の朝、目覚めてみると、警備隊はきれいに全滅。",
-   "en": ""
+   "en": "But when she woke up the next morning, the guard had been wiped out to the last man."
   },
   {
    "id": "S_05D:35",
    "box": "story",
    "speaker": "",
    "jp": "しかも、自室の机の上に[n]『明日、また来る』と書いたカードが置いてあったと言う。",
-   "en": ""
+   "en": "What's more, on the desk in her own room lay a card that read, 'I will come again tomorrow.'"
   },
   {
    "id": "S_05D:36",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほう、彼女にしては、ずいぶん回りくどい真似をするなぁ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]My, my. That's a very roundabout way of doing things, for her.\""
   },
   {
    "id": "S_05D:37",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]自慢ではないが、我が三条家の私設警備隊は一国の軍隊レベルだ。[W270][n]それを、寝ている私を起こさずに[n]全滅させるなどとは…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]I do not mean to boast, but our private guard is on a par with a nation's army. [W270]To wipe it out without even waking me from my sleep...\""
   },
   {
    "id": "S_05D:38",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なるほど。[n]それで僕に助けを求めに来た、と言う訳か」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. And so you came to ask me for help.\""
   },
   {
    "id": "S_05D:39",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]…くっ。悔しいが…そうだ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]...Ngh. It galls me, but... yes.\""
   },
   {
    "id": "S_05D:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかし、[n]一つ疑問があるんだけど？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There is one thing I'm wondering about, however.\""
   },
   {
    "id": "S_05D:41",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]なんだ？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What is it?\""
   },
   {
    "id": "S_05D:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いったい、一ノ瀬くんたちは、[n]『なに』をされたんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]'What', exactly, was done to Ichinose-kun and Nito-kun?\""
   },
   {
    "id": "S_05D:43",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]それは…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]That is...\""
   },
   {
    "id": "S_05D:44",
@@ -327,7 +327,7 @@
     "１口パク停止"
    ],
    "jp": "「[S4]それは、私が話すよ」",
-   "en": ""
+   "en": "\"[S4]I'll tell you about that.\""
   },
   {
    "id": "S_05D:45",
@@ -337,7 +337,7 @@
     "二人"
    ],
    "jp": "　扉の所に、顔をマスクとサングラスと帽子で隠した女生徒が、[n]２人立っている。",
-   "en": ""
+   "en": "At the door stand two schoolgirls, their faces hidden by masks, sunglasses and hats."
   },
   {
    "id": "S_05D:46",
@@ -347,7 +347,7 @@
     "１口パク起動"
    ],
    "jp": "三条「[S4]二藤！　一ノ瀬！[n]出てきてもいいのか？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Nito! Ichinose! Are you all right to come out?\""
   },
   {
    "id": "S_05D:47",
@@ -357,7 +357,7 @@
     "１口パク停止"
    ],
    "jp": "二藤「[S4]うん。こうすれば大丈夫」",
-   "en": ""
+   "en": "Nito: \"[S4]Yeah. We're okay like this.\""
   },
   {
    "id": "S_05D:48",
@@ -369,49 +369,49 @@
     "１口パク起動"
    ],
    "jp": "美織「[S4]まさか、顔を？」",
-   "en": ""
+   "en": "Miori: \"[S4]You don't mean... your faces?\""
   },
   {
    "id": "S_05D:49",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]ああ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Yes.\""
   },
   {
    "id": "S_05D:50",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ひどい…」",
-   "en": ""
+   "en": "Miori: \"[S4]How awful...\""
   },
   {
    "id": "S_05D:51",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]天王丸、これを見てくれ」",
-   "en": ""
+   "en": "Nito: \"[S4]Tennomaru, take a look at this.\""
   },
   {
    "id": "S_05D:52",
    "box": "story",
    "speaker": "",
    "jp": "　と言って、二藤はその顔を覆う物を取り去った。",
-   "en": ""
+   "en": "With that, Nito removes everything that covers her face."
   },
   {
    "id": "S_05D:53",
    "box": "story",
    "speaker": "",
    "jp": "　その顔にはサインペンらしきもので、めちゃくちゃにイタズラ書きがなされていた。",
-   "en": ""
+   "en": "That face has been scribbled on, all over, with what appears to be a felt-tip pen."
   },
   {
    "id": "S_05D:54",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_05D:55",
@@ -421,7 +421,7 @@
     "１口パク起動"
    ],
    "jp": "三条「[S4]二藤、一ノ瀬…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Nito, Ichinose...\""
   },
   {
    "id": "S_05D:56",
@@ -432,21 +432,21 @@
     "０口パク起動"
    ],
    "jp": "美織「[S4]ひどい。[n]女の子の顔になんてことを…」",
-   "en": ""
+   "en": "Miori: \"[S4]How awful. To do such a thing to a girl's face...\""
   },
   {
    "id": "S_05D:57",
    "box": "story",
    "speaker": "",
    "jp": "　呆然とする龍居。[n]　目を背け、わなわなとふるえる三条。　驚がくの表情の美織。",
-   "en": ""
+   "en": "Tatsui, dumbfounded. Sanjo, eyes averted, trembling with rage. Miori, a picture of shock."
   },
   {
    "id": "S_05D:58",
    "box": "story",
    "speaker": "",
    "jp": "　さあ、誰が正しい反応でしょうか？",
-   "en": ""
+   "en": "Now then, whose reaction is the correct one?"
   },
   {
    "id": "S_05D:59",
@@ -456,7 +456,7 @@
     "美織"
    ],
    "jp": "龍居「[S4]え～と…、ただのイタズラ書き、じゃないのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Errr... Aren't those just scribbles?\""
   },
   {
    "id": "S_05D:60",
@@ -466,7 +466,7 @@
     "二人"
    ],
    "jp": "美織「[S4]何てこというんですか[n]龍居さん！　女の子の顔は[n]何よりも大事なものなんですよ！」",
-   "en": ""
+   "en": "Miori: \"[S4]How can you say that, Tatsui-san!? A girl's face is more precious than anything!\""
   },
   {
    "id": "S_05D:61",
@@ -476,14 +476,14 @@
     "三条"
    ],
    "jp": "三条「[S4]しかも、これは油性なんだぞ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What is more, this is permanent marker!\""
   },
   {
    "id": "S_05D:62",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]その上、何回も何回も[n]重ね書きして落ちにくく[n]してあるんだ！」",
-   "en": ""
+   "en": "Nito: \"[S4]And she went over it again and again, just so it'd be hard to get off!\""
   },
   {
    "id": "S_05D:63",
@@ -493,14 +493,14 @@
     "０口パク起動"
    ],
    "jp": "美織「[S4]そんな！　許せない！」",
-   "en": ""
+   "en": "Miori: \"[S4]No! That's unforgivable!\""
   },
   {
    "id": "S_05D:64",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…油性って…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Permanent marker, they say...\""
   },
   {
    "id": "S_05D:65",
@@ -510,7 +510,7 @@
     "０口パク停止"
    ],
    "jp": "一ノ瀬「[S4]…落ちないんだ。[n]いくら洗っても、落ちないんだ。[n]落ちないんだよォォ～。[W170][n]あああ～～～……」",
-   "en": ""
+   "en": "Ichinose: \"[S4]...It won't come off. I wash and wash. It won't come off. It won't come ooooff! [W170]Aaaaaah......\""
   },
   {
    "id": "S_05D:66",
@@ -520,21 +520,21 @@
     "三条"
    ],
    "jp": "三条「[S4]一ノ瀬は、あまりのショックに、心に深い傷を負ってしまった…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]The shock was too much for Ichinose. It has left a deep wound in her heart...\""
   },
   {
    "id": "S_05D:67",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あの～、いい石鹸、[n]知っているけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Um... I do know of a good soap...\""
   },
   {
    "id": "S_05D:68",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]私は、仲間をこんな危険にさらす事には耐えられない。[n]私は…」",
-   "en": ""
+   "en": "Sanjo: \"[S4]I cannot bear to expose my comrades to such danger. I...\""
   },
   {
    "id": "S_05D:69",
@@ -544,21 +544,21 @@
     "（ＳＥ、「S4ドゴーン！」重量物が落下してきたような音）"
    ],
    "jp": "　今までとは一風変った姿のロボットの上に、相変わらず華月が仁王立ちをしている。",
-   "en": ""
+   "en": "Atop a robot with a rather different look from the ones before stands Kazuki, feet planted wide, the same as ever."
   },
   {
    "id": "S_05D:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]久しぶりのお出ましか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So she graces us with her presence again. It's been a while.\""
   },
   {
    "id": "S_05D:71",
    "box": "story",
    "speaker": "",
    "jp": "　スピーカーからおなじみの声が流れ出した。",
-   "en": ""
+   "en": "A familiar voice pours out of the loudspeaker."
   },
   {
    "id": "S_05D:72",
@@ -569,14 +569,14 @@
     "S0T華月「S4オーッホッホッホ！！XC0,2,4R"
    ],
    "jp": "華月「[S4]オーッホッホッホ！！[W100][n]　三条さんともあろうお方が、[n]敵である、龍居お兄様に助けを求める[n]とは何たる無様な！！[W220][n]　それだから、三条家は天王丸家にかなわないのよ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ohohoho!! [W100]The great Sanjo-san, begging for help from the enemy, from my dear Brother Tatsui! What a disgrace!! [W220]That is why the house of Sanjo is no match for the house of Tennomaru!!\""
   },
   {
    "id": "S_05D:73",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]タイミングがいいな…。[n]また、盗聴されているのかな？[n]あとで大掃除しないと…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What good timing... Are we being bugged again? I'll have to do a thorough cleaning later...\""
   },
   {
    "id": "S_05D:74",
@@ -587,7 +587,7 @@
     "１口パク起動"
    ],
    "jp": "三条「[S4]ひ、卑怯者！[n]　寝込みを襲うとは、卑怯だとは思わんのか！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]C-coward! To attack people in their sleep! Do you not think that cowardly!?\""
   },
   {
    "id": "S_05D:75",
@@ -598,7 +598,7 @@
     "０口パク起動"
    ],
    "jp": "華月「[S4]卑怯？[n]　あなたがそんな事、言えるの？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Cowardly? Are you in any position to say such a thing?\""
   },
   {
    "id": "S_05D:76",
@@ -609,56 +609,56 @@
     "１口パク起動"
    ],
    "jp": "三条「[S4]…くっ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]...Ngh.\""
   },
   {
    "id": "S_05D:77",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]ほぉ～ら、ご覧なさい！[n]　私は、正当なお礼をしたまで、[n]ですわ」",
-   "en": ""
+   "en": "Kazuki: \"[S4]There, you seeee? I have merely made a fair return for services rendered.\""
   },
   {
    "id": "S_05D:78",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ～、華月。[n]お前の気持ちも分からんではないけど、こういう手段は、兄さん感心しないな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Er, Kazuki. It's not that I don't understand how you feel, but your brother can't say he approves of these methods.\""
   },
   {
    "id": "S_05D:79",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様！　私は、それ以上に心に傷を負ったのです。[n]彼女たちは当然の報いを受けたのよ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother! The wounds to my own heart were deeper still. They have received no more than they deserve!\""
   },
   {
    "id": "S_05D:80",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see...\""
   },
   {
    "id": "S_05D:81",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そうですわ。お兄様、ちょうど良い機会です。私の、新しいしもべを紹介いたしますわ。[W240][n]出ていらっしゃい！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Oh, yes. Dear Brother, this is the perfect opportunity. I shall introduce my new servants to you. [W240]Come forth!\""
   },
   {
    "id": "S_05D:82",
    "box": "story",
    "speaker": "",
    "jp": "　華月が指を鳴らすと、その後方から[n]人が二人せり上がってきた。",
-   "en": ""
+   "en": "Kazuki snaps her fingers, and two people rise into view behind her."
   },
   {
    "id": "S_05D:83",
    "box": "story",
    "speaker": "",
    "jp": "　一人は眼鏡をかけた男子生徒。[n]もう一人は上半身はだかの上に学生服を羽織った金髪の男子生徒。",
-   "en": ""
+   "en": "One is a male student in glasses. The other is a blond male student with a school jacket slung over his shoulders and no shirt."
   },
   {
    "id": "S_05D:84",
@@ -668,35 +668,35 @@
     "火燐"
    ],
    "jp": "火燐「[S4]アイツは！」",
-   "en": ""
+   "en": "Karin: \"[S4]It's him!\""
   },
   {
    "id": "S_05D:85",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん。いつのまに…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Karin-kun. When did you get here...?\""
   },
   {
    "id": "S_05D:86",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]生徒会室のほうが騒がしかったから、もしかしたらって思って」",
-   "en": ""
+   "en": "Karin: \"[S4]It was getting noisy over by the student council room, and I thought, maybe it's them!\""
   },
   {
    "id": "S_05D:87",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]彼らを、知っているのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do you know those two?\""
   },
   {
    "id": "S_05D:88",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]眼鏡の人は知らないけど、[n]金髪の方は知ってる…」",
-   "en": ""
+   "en": "Karin: \"[S4]I don't know the one with the glasses, but I know the blond one...\""
   },
   {
    "id": "S_05D:89",
@@ -706,7 +706,7 @@
     "０口パク起動"
    ],
    "jp": "華月「[S4]そうよ、お嬢さん。[n]この男の名は四戸リョージ。[n]あなたと同じ格闘部の人間よ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That is right, young lady. This man's name is Ryoji Shido. He belongs to the Martial Arts Club, just as you do!\""
   },
   {
    "id": "S_05D:90",
@@ -716,91 +716,91 @@
     "シド"
    ],
    "jp": "四戸「[S4]よォ、火燐ちゃ～ん。[n]元気ィ？」",
-   "en": ""
+   "en": "Shido: \"[S4]Yooo, Karin-chaaan. How ya doin'?\""
   },
   {
    "id": "S_05D:91",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]う～。なれなれしく、ぼくの名前を呼ぶなー！」",
-   "en": ""
+   "en": "Karin: \"[S4]Grrr. Don't you go using my name like we're buddies!\""
   },
   {
    "id": "S_05D:92",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くんが、こんなに毛嫌いするなんてめずらしいな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's rare for Karin-kun to dislike someone this much.\""
   },
   {
    "id": "S_05D:93",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あら、あなた、嫌われてるのね」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Oh my, she cannot stand you, can she?\""
   },
   {
    "id": "S_05D:94",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]悲しいねえ、でも、オレには華月ちゃんがいるもんねェ」",
-   "en": ""
+   "en": "Shido: \"[S4]Breaks my heart. But hey, I've still got my Kazuki-chan, ain't I?\""
   },
   {
    "id": "S_05D:95",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]『お嬢様』とお呼びなさい！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]You will address me as 'my lady'!\""
   },
   {
    "id": "S_05D:96",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]ウイ～ッス」",
-   "en": ""
+   "en": "Shido: \"[S4]Yeees'm.\""
   },
   {
    "id": "S_05D:97",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]こちらの男は…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]And this man is...\""
   },
   {
    "id": "S_05D:98",
    "box": "story",
    "speaker": "",
    "jp": "　と、片方の眼鏡の生徒を指す。",
-   "en": ""
+   "en": "She points at the other student, the one in glasses."
   },
   {
    "id": "S_05D:99",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]五藤…」[X]",
-   "en": ""
+   "en": "Kazuki: \"[S4]Goto...\"[X]"
   },
   {
    "id": "S_05D:100",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]ハカセくんで～す！」",
-   "en": ""
+   "en": "Shido: \"[S4]...Professor-kun, everybodyyy!\""
   },
   {
    "id": "S_05D:101",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]ちょっと、あなた！[n]私が話してるのよ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Excuse me! I am the one speaking!\""
   },
   {
    "id": "S_05D:102",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]ハカセくんの方が分かりやすいって。[n]なァ、ハカセくん？」",
-   "en": ""
+   "en": "Shido: \"[S4]'Professor-kun' is way easier to remember. Ain't that right, Professor-kun?\""
   },
   {
    "id": "S_05D:103",
@@ -810,35 +810,35 @@
     "１口パク停止"
    ],
    "jp": "五藤「[S4]いえ、博士（ひろし）です」",
-   "en": ""
+   "en": "Goto: \"[S4]No. It's Hiroshi.\""
   },
   {
    "id": "S_05D:104",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ～、華月。あまり、悪い友達と付き合ったりしないように。[n]兄さんは心配だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Er, Kazuki. Do try not to fall in with bad company. Your brother is worried.\""
   },
   {
    "id": "S_05D:105",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]大きなお世話ですわ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That is none of your concern!\""
   },
   {
    "id": "S_05D:106",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]そうだ！　テメェ、ムカつくんだよ！生徒会長！[W160][n]テメェは派手に泣かしてやる！[n]期待してろォ！」",
-   "en": ""
+   "en": "Shido: \"[S4]Yeah, that's right! Ya tick me off, Prez! [W160]I'm gonna make ya cry, and I'm gonna do it in style! Look forward to it!\""
   },
   {
    "id": "S_05D:107",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]ちょっと、わたくしの前に出ないで！もう、目立ちすぎですわ。[W250][n]　行きますわよ！[n]　ニュー華月ロボ１号！[n]　略してＮＫＲ－１！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Excuse me, do not step in front of me! Honestly, you stand out far too much. [W250]Let us go! New Kazuki Robo No. 1! NKR-1 for short!\""
   },
   {
    "id": "S_05D:108",
@@ -848,14 +848,14 @@
     "not shown: 配置"
    ],
    "jp": "龍居「[S4]む！　火燐くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm! Karin-kun!\""
   },
   {
    "id": "S_05D:109",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん！　ソルチャージ！」[X]",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! Sol Charge!\"[X]"
   },
   {
    "id": "S_05D:110",
@@ -870,21 +870,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "華月「[S4]きィ～っ！[n]　おぼえてなさいよォ～！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Grrrrr! You shall be sorry for thiiis!\""
   },
   {
    "id": "S_05D:111",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]またのご来店を～」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do come agaaain!\""
   },
   {
    "id": "S_05D:112",
    "box": "story",
    "speaker": "",
    "jp": "　敗走する華月を、[n]龍居が笑顔で見送る。",
-   "en": ""
+   "en": "With a smile, Tatsui sees off the fleeing Kazuki."
   },
   {
    "id": "S_05D:113",
@@ -895,21 +895,21 @@
     "二藤"
    ],
    "jp": "三条「[S4]…天王丸」",
-   "en": ""
+   "en": "Sanjo: \"[S4]...Tennomaru.\""
   },
   {
    "id": "S_05D:114",
    "box": "story",
    "speaker": "",
    "jp": "　三条と一ノ瀬、二藤が立っている。",
-   "en": ""
+   "en": "Sanjo, Ichinose and Nito are standing there."
   },
   {
    "id": "S_05D:115",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　なんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? What is it?\""
   },
   {
    "id": "S_05D:116",
@@ -919,21 +919,21 @@
     "C0,2,2だが！　勘違いするな！R"
    ],
    "jp": "三条「[S4]我々はこれで退く…。[n]　だが！　勘違いするな！[n]　我々は負けたわけではない！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]We shall withdraw for now... But! Do not misunderstand! We have not been beaten!\""
   },
   {
    "id": "S_05D:117",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]三条くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sanjo-kun...\""
   },
   {
    "id": "S_05D:118",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]覚えておけ！[n]我々は必ず戻ってくる！[n]…さらばだ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Remember this! We shall return without fail! ...Farewell.\""
   },
   {
    "id": "S_05D:119",
@@ -943,63 +943,63 @@
     "（次、音量下げて。フェードアウトっぽく）"
    ],
    "jp": "二藤「[S4]ねぇ、三紀～。[n]さらばってのは無いんじゃない？[W122][n]ちょっと女子高生の使う言葉じゃないと思うんだけどなあ」[X]",
-   "en": ""
+   "en": "Nito: \"[S4]Hey, Mikiii. 'Farewell' is a bit much, isn't it? [W122]I don't think that's really a word for high school girls, y'know.\"[X]"
   },
   {
    "id": "S_05D:120",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]うるさい！[n]こういうものだ！[n]これが様式美なのだ」[X]",
-   "en": ""
+   "en": "Sanjo: \"[S4]Silence! This is how it is done! This is the beauty of tradition!\"[X]"
   },
   {
    "id": "S_05D:121",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]ふーん…、『様式美』ねえ…」[X]",
-   "en": ""
+   "en": "Nito: \"[S4]Hmmm... 'The beauty of tradition', huh...\"[X]"
   },
   {
    "id": "S_05D:122",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]時代遅れとも言う…」[X]",
-   "en": ""
+   "en": "Ichinose: \"[S4]...Also known as 'out of date'.\"[X]"
   },
   {
    "id": "S_05D:123",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]なにおぅ！[n]お前たちには様式美の良さが分かってないのだ！[W179][n]いいか！　まず、悪役たるもの…！」[X]",
-   "en": ""
+   "en": "Sanjo: \"[S4]What was thaaat!? You two do not understand the beauty of tradition! [W179]Now listen! First of all, a true villain must...!\"[X]"
   },
   {
    "id": "S_05D:124",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]あー、はいはい。[n]わかったわかった。もう、[n]三紀の演説は長いからなァ…。[W210][n]あ、そだ。ご飯、おごるよ、ね？」[X]",
-   "en": ""
+   "en": "Nito: \"[S4]Yeah, yeah. Got it, got it. Man, your speeches just go on and on, Miki... [W210]Oh, hey. Food's on me, okay?\"[X]"
   },
   {
    "id": "S_05D:125",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]私を食べ物で[n]つろうというのか！？[n]私は…」[X]",
-   "en": ""
+   "en": "Sanjo: \"[S4]Do you mean to bribe me with food!? I am...\"[X]"
   },
   {
    "id": "S_05D:126",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]焼き肉が食べたい…」[X]",
-   "en": ""
+   "en": "Ichinose: \"[S4]...I want grilled meat.\"[X]"
   },
   {
    "id": "S_05D:127",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]一ノ瀬！　人の話を…！！」[X]",
-   "en": ""
+   "en": "Sanjo: \"[S4]Ichinose! Listen when people...!!\"[X]"
   },
   {
    "id": "S_05D:128",
@@ -1009,28 +1009,28 @@
     "０口パク起動"
    ],
    "jp": "二藤「[S4]おっけー。んじゃ、行こうか」[X]",
-   "en": ""
+   "en": "Nito: \"[S4]Okaaay. Let's get going, then.\"[X]"
   },
   {
    "id": "S_05D:129",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]二藤も待たんか！」[X]",
-   "en": ""
+   "en": "Sanjo: \"[S4]You wait as well, Nito!\"[X]"
   },
   {
    "id": "S_05D:130",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]置いてくよ？　三紀」[X]",
-   "en": ""
+   "en": "Nito: \"[S4]We'll leave without ya, y'know, Miki?\"[X]"
   },
   {
    "id": "S_05D:131",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]早い者勝ち…」[X]",
-   "en": ""
+   "en": "Ichinose: \"[S4]...First come, first served.\"[X]"
   },
   {
    "id": "S_05D:132",
@@ -1040,7 +1040,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "三条「[S4]あ！　待て！　私も行く！[n]待てと言うのに！」[X]",
-   "en": ""
+   "en": "Sanjo: \"[S4]Ah! Wait! I am coming too! I said wait!\"[X]"
   },
   {
    "id": "S_05D:133",
@@ -1050,21 +1050,21 @@
     "（シーン戻る）"
    ],
    "jp": "龍居「[S4]一段落…か」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And that settles that... for now.\""
   },
   {
    "id": "S_05D:134",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]佳境に入ってきた…って[n]カンジだな」",
-   "en": ""
+   "en": "Atsuya: \"[S4]More like we're just getting to the good part, man.\""
   },
   {
    "id": "S_05D:135",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]敦也…、いつのまに」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Atsuya... When did you get here?\""
   },
   {
    "id": "S_05D:136",
@@ -1074,14 +1074,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "敦也「[S4]さあ、より手強くなって復活した華月一味とソルブラストとの戦いは、[n]クライマックスへと突き進む！[W190][n]行け！　ソルブラスト！[n]戦え！　ソルブラスト！[n]学園の平和を守るために！」",
-   "en": ""
+   "en": "Atsuya: \"[S4]And so the battle between Solblast and Kazuki's gang, back and tougher than ever, charges on to its climax! [W190]Go, Solblast! Fight, Solblast! For the peace of the academy!\""
   },
   {
    "id": "S_05D:137",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]人の話を聞けよ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Listen when people talk to you...\""
   }
  ]
 }

@@ -13,77 +13,77 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_15A:2",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]それにしても、この前のアレは[n]ビックリしましたね」",
-   "en": ""
+   "en": "Miori: \"[S4]Still, that business the other day was quite a shock, wasn't it?\""
   },
   {
    "id": "S_15A:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、さすがに僕も驚いたよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, even I was surprised, I must say.\""
   },
   {
    "id": "S_15A:4",
    "box": "story",
    "speaker": "",
    "jp": "　はっはっは。",
-   "en": ""
+   "en": "Ha ha ha."
   },
   {
    "id": "S_15A:5",
    "box": "story",
    "speaker": "",
    "jp": "　生命の危機を優雅に笑ってやり過ごすブルジョワ二人。",
-   "en": ""
+   "en": "Two bourgeois, elegantly laughing off a threat to life itself."
   },
   {
    "id": "S_15A:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さて、今日の仕事は終わり…と。何事も無く平和な一日であった…と」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now then, that's today's work... done. 'A peaceful day, without incident'... there.\""
   },
   {
    "id": "S_15A:7",
    "box": "story",
    "speaker": "",
    "jp": "　日誌に『異常無し』と書き込む。",
-   "en": ""
+   "en": "In the logbook he writes 'Nothing to report'."
   },
   {
    "id": "S_15A:8",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]それじゃ帰りましょうか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Shall we go home, then?\""
   },
   {
    "id": "S_15A:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、借りていた本を返さなくちゃいけない」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, I have to return a book I borrowed.\""
   },
   {
    "id": "S_15A:10",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]それじゃ、わたし、校門で待ってます」",
-   "en": ""
+   "en": "Miori: \"[S4]Then I'll be waiting at the school gate.\""
   },
   {
    "id": "S_15A:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、急いでいってくるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Right. I'll be as quick as I can.\""
   },
   {
    "id": "S_15A:12",
@@ -96,119 +96,119 @@
     "＃２　図書室"
    ],
    "jp": "　図書室",
-   "en": ""
+   "en": "The library."
   },
   {
    "id": "S_15A:13",
    "box": "story",
    "speaker": "",
    "jp": "　既に後片付けに入っている司書を[n]認めると龍居は駆け寄った。",
-   "en": ""
+   "en": "Tatsui sees that the librarian is already tidying up, and hurries over to him."
   },
   {
    "id": "S_15A:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、まだいいですか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, am I still in time?\""
   },
   {
    "id": "S_15A:15",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]はいはい。君はいつもぎりぎり[n]だね」",
-   "en": ""
+   "en": "Librarian: \"[S4]Yes, yes. You always cut it close, don't you?\""
   },
   {
    "id": "S_15A:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは、すみません」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha, I'm sorry.\""
   },
   {
    "id": "S_15A:17",
    "box": "story",
    "speaker": "",
    "jp": "　手続きを済ませると、龍居は図書室に残るもう１人を見つけた。",
-   "en": ""
+   "en": "Once the book is checked in, Tatsui notices that there is one other person left in the library."
   },
   {
    "id": "S_15A:18",
    "box": "story",
    "speaker": "",
    "jp": "　大きなリボンがトレードマークの[n]彼女は、図書室にいつも１人でいる。",
-   "en": ""
+   "en": "The girl whose trademark is her big ribbon. She is always in the library, and always alone."
   },
   {
    "id": "S_15A:19",
    "box": "story",
    "speaker": "",
    "jp": "　何か探し物をしているのか、本の[n]背表紙を一冊づつ指でなぞっている。",
-   "en": ""
+   "en": "She seems to be looking for something, running a finger along the spines of the books one by one."
   },
   {
    "id": "S_15A:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]智恵理君」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri-kun.\""
   },
   {
    "id": "S_15A:21",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は、龍居の呼びかけに体を[n]ビクッと震わせ、おびえた表情で振り[n]向いた。",
-   "en": ""
+   "en": "At the sound of his voice Chieri gives a start, and turns around with a frightened look."
   },
   {
    "id": "S_15A:22",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、会長さん…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, M-Mr. President...\""
   },
   {
    "id": "S_15A:23",
    "box": "story",
    "speaker": "",
    "jp": "　知っている人間と確認すると、少し[n]表情が和らいだ。",
-   "en": ""
+   "en": "When she sees that it's someone she knows, her face softens a little."
   },
   {
    "id": "S_15A:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君はほんとに図書室が好き[n]なんだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You really do love the library, don't you?\""
   },
   {
    "id": "S_15A:25",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、すみません…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, I'm sorry...\""
   },
   {
    "id": "S_15A:26",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは、謝る事じゃ無いよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha, that's nothing to apologize for.\""
   },
   {
    "id": "S_15A:27",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]もう閉めるよ。いいかな？」",
-   "en": ""
+   "en": "Librarian: \"[S4]I'm closing up now. Is that all right?\""
   },
   {
    "id": "S_15A:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、はい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, yes.\""
   },
   {
    "id": "S_15A:29",
@@ -221,70 +221,70 @@
     "＃３　廊下　放課後　人気なし"
    ],
    "jp": "智恵理「[S4]あ、あの、お話があるんです[n]けど…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... um, there's something I... I wanted to talk to you about...\""
   },
   {
    "id": "S_15A:30",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理が、自分から話しかけるなんて珍しいことだ。",
-   "en": ""
+   "en": "It is a rare thing for Chieri to be the one to start a conversation."
   },
   {
    "id": "S_15A:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん、なに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? What is it?\""
   },
   {
    "id": "S_15A:32",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理はもじもじしている。",
-   "en": ""
+   "en": "Chieri fidgets."
   },
   {
    "id": "S_15A:33",
    "box": "story",
    "speaker": "",
    "jp": "　話すべきか否か、迷っているようだ。",
-   "en": ""
+   "en": "She seems to be torn over whether to tell him or not."
   },
   {
    "id": "S_15A:34",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大事な事かな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is it something important?\""
   },
   {
    "id": "S_15A:35",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あの、あの…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... I, um...\""
   },
   {
    "id": "S_15A:36",
    "box": "story",
    "speaker": "",
    "jp": "　助け船を出してみたが、どうにも要領を得ない。",
-   "en": ""
+   "en": "He has thrown her a lifeline, but still he can't make out what she wants to say."
   },
   {
    "id": "S_15A:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]焦らなくていいんだよ。[n]落ち着いて…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There's no need to rush. Take your time...\""
   },
   {
    "id": "S_15A:38",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san.\""
   },
   {
    "id": "S_15A:39",
@@ -294,42 +294,42 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　そうこうしている内に美織が[n]やってきた。",
-   "en": ""
+   "en": "In the middle of all this, Miori turns up."
   },
   {
    "id": "S_15A:40",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]どうしたんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Is something the matter?\""
   },
   {
    "id": "S_15A:41",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、図書室で智恵理君と[n]会ってね。話をしていたんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, no. I ran into Chieri-kun in the library, and we were having a talk.\""
   },
   {
    "id": "S_15A:42",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、あの、わたし…！[n]　失礼します！」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um, um, I...! E-excuse me!\""
   },
   {
    "id": "S_15A:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]智恵理君！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri-kun!\""
   },
   {
    "id": "S_15A:44",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は一目散に駆けていって[n]しまった。",
-   "en": ""
+   "en": "Chieri runs off as fast as her legs will carry her."
   },
   {
    "id": "S_15A:45",
@@ -339,42 +339,42 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]話があるって言ったのに…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But she said she wanted to talk...\""
   },
   {
    "id": "S_15A:46",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]もしかしたらわたし、[n]…[n]嫌われているのかな…」",
-   "en": ""
+   "en": "Miori: \"[S4]Maybe it's me...[n]...[n]Maybe she doesn't like me...\""
   },
   {
    "id": "S_15A:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うーむ、そうかもね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm, you may be right.\""
   },
   {
    "id": "S_15A:48",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ひっどォーい！！　うそでも[n]違うって言って下さいよォ」",
-   "en": ""
+   "en": "Miori: \"[S4]You're so meaaan!! You could at least lie and say it isn't true!\""
   },
   {
    "id": "S_15A:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ははは、ごめん、ごめん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hahaha, I'm sorry, I'm sorry.\""
   },
   {
    "id": "S_15A:50",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、龍居は智恵理の態度に何か[n]不安なものを感じていた。",
-   "en": ""
+   "en": "And yet, something about the way Chieri behaved leaves Tatsui uneasy."
   }
  ]
 }

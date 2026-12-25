@@ -13,189 +13,189 @@
     "美織"
    ],
    "jp": "　生徒会室　放課後",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_05C:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]最近、華月が夜遅く家を出ていく事が多いんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki has been leaving the house late at night a good deal recently.\""
   },
   {
    "id": "S_05C:3",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]心配ですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Are you worried?\""
   },
   {
    "id": "S_05C:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～ん。彼女は、世間知らずだからね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm. She doesn't know much of the world, you see...\""
   },
   {
    "id": "S_05C:5",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]大丈夫ですよ。[n]華月さんも、もうそんなに子供じゃありませんよ」",
-   "en": ""
+   "en": "Miori: \"[S4]She'll be fine. Kazuki-san isn't such a child anymore, you know.\""
   },
   {
    "id": "S_05C:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうかなあ。[n]そうは思えないんだけどなあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I wonder. It doesn't look that way to me.\""
   },
   {
    "id": "S_05C:7",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]わたし、華月さんがうらやましいです。[n]そんなに心配してもらえて」",
-   "en": ""
+   "en": "Miori: \"[S4]I envy Kazuki-san. Having someone worry about her like that.\""
   },
   {
    "id": "S_05C:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun.\""
   },
   {
    "id": "S_05C:9",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]は、はい」",
-   "en": ""
+   "en": "Miori: \"[S4]Y-yes?\""
   },
   {
    "id": "S_05C:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これを見てくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Take a look at this.\""
   },
   {
    "id": "S_05C:11",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は一片の紙片を美織に差し出す。",
-   "en": ""
+   "en": "Tatsui holds out a slip of paper to Miori."
   },
   {
    "id": "S_05C:12",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]欠席届けですね。[n]一ノ瀬さんの」",
-   "en": ""
+   "en": "Miori: \"[S4]It's an absence note. Ichinose-san's.\""
   },
   {
    "id": "S_05C:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]彼女、もう一週間以上も休んでるんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She has been absent for over a week now.\""
   },
   {
    "id": "S_05C:14",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あら、めずらしいですね」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh my, that's unusual.\""
   },
   {
    "id": "S_05C:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]加えて」",
-   "en": ""
+   "en": "Tatsui: \"[S4]In addition...\""
   },
   {
    "id": "S_05C:16",
    "box": "story",
    "speaker": "",
    "jp": "　また、龍居は一片の紙片を差し出す。",
-   "en": ""
+   "en": "Tatsui holds out another slip of paper."
   },
   {
    "id": "S_05C:17",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あら？[n]二藤さんの欠席届けですね」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh? This is Nito-san's absence note.\""
   },
   {
    "id": "S_05C:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、一ノ瀬くんはまだしも、火燐くんに匹敵する、健康優良児の二藤くんが休むとは。[n]これは、なにかある」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. Ichinose-kun is one thing, but Nito-kun is a picture of health to rival Karin-kun. For her to be absent... There is something behind this.\""
   },
   {
    "id": "S_05C:19",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]なんでしょう？」",
-   "en": ""
+   "en": "Miori: \"[S4]Whatever could it be?\""
   },
   {
    "id": "S_05C:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだろう？…あ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whatever could it be? ...Ah.\""
   },
   {
    "id": "S_05C:21",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]まさか」",
-   "en": ""
+   "en": "Miori: \"[S4]Surely not...\""
   },
   {
    "id": "S_05C:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月が…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Could Kazuki have...?\""
   },
   {
    "id": "S_05C:23",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも」",
-   "en": ""
+   "en": "Miori: \"[S4]But...\""
   },
   {
    "id": "S_05C:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そんなはずはないよね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, that couldn't be.\""
   },
   {
    "id": "S_05C:25",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そ、そうですよね」",
-   "en": ""
+   "en": "Miori: \"[S4]N-no, of course not.\""
   },
   {
    "id": "S_05C:26",
    "box": "story",
    "speaker": "",
    "jp": "　はっはっは。",
-   "en": ""
+   "en": "Ha ha ha."
   },
   {
    "id": "S_05C:27",
    "box": "story",
    "speaker": "",
    "jp": "　まさかね。",
-   "en": ""
+   "en": "Surely not."
   }
  ]
 }

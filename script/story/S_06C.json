@@ -13,7 +13,7 @@
     "キャラクターの表示位置（０左、１真ん中、２右）"
    ],
    "jp": "　休み時間　廊下",
-   "en": ""
+   "en": "Break time. The corridor."
   },
   {
    "id": "S_06C:2",
@@ -23,63 +23,63 @@
     "キャラクター表示"
    ],
    "jp": "泉「[S4]…おはよ」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Morning.\""
   },
   {
    "id": "S_06C:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、泉くん。おはよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, Izumi-kun. Good morning.\""
   },
   {
    "id": "S_06C:4",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]もう、１２月ね」",
-   "en": ""
+   "en": "Izumi: \"[S4]It's December already.\""
   },
   {
    "id": "S_06C:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]１２月だね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]December it is.\""
   },
   {
    "id": "S_06C:6",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…クリスマスの季節、ね」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Christmas season.\""
   },
   {
    "id": "S_06C:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうか。でも、まだ、半月以上先だよ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, of course. But it's still more than half a month away, isn't it?\""
   },
   {
    "id": "S_06C:8",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...\""
   },
   {
    "id": "S_06C:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうかした？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is something the matter?\""
   },
   {
    "id": "S_06C:10",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]２４日とか…、どうするの？」",
-   "en": ""
+   "en": "Izumi: \"[S4]The 24th... What are you doing?\""
   },
   {
    "id": "S_06C:11",
@@ -89,35 +89,35 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]え？　うーん、たぶん２学期最後の日だから、書類整理に追われてるんじゃあないかなぁ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Let me see, that will probably be the last day of the second term, so I expect I'll be up to my ears in paperwork.\""
   },
   {
    "id": "S_06C:12",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]百合沢さんと？」",
-   "en": ""
+   "en": "Izumi: \"[S4]With Yurisawa-san?\""
   },
   {
    "id": "S_06C:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]たぶん、そうだろうね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Probably, yes.\""
   },
   {
    "id": "S_06C:14",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…そう…。それじゃ、授業、始まるから…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Oh... Well. Class is starting...\""
   },
   {
    "id": "S_06C:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、え？　それだけ？」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, what? Is that all?\"[X]"
   }
  ]
 }

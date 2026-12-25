@@ -15,7 +15,7 @@
     "キャラクターの目パチウェイト（０から２５５まで）"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_06B:2",
@@ -26,14 +26,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "美織「[S4]龍居さん。わたしの方は[n]終わりましたけど…？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, I've finished my part, but...?\""
   },
   {
    "id": "S_06B:3",
    "box": "story",
    "speaker": "",
    "jp": "　夕闇迫る生徒会室。[n]　書類を机の上で整えながら美織が尋ねる。",
-   "en": ""
+   "en": "Dusk closes in on the student council room. Miori asks this as she straightens the papers on the desk."
   },
   {
    "id": "S_06B:4",
@@ -46,7 +46,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "「僕はもう少しやっていく事にするよ」「少し待ってくれ、すぐ終わる」",
-   "en": ""
+   "en": "\"I think I'll keep at it a little longer.\"[n]\"Just wait a moment, I'm nearly done.\""
   },
   {
    "id": "S_06B:5",
@@ -56,63 +56,63 @@
     "＃Ａ　火燐と龍居後半（Ａ）　玄関で"
    ],
    "jp": "　数時間後、玄関",
-   "en": ""
+   "en": "A few hours later. The entrance hall."
   },
   {
    "id": "S_06B:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやはや、すっかり暗くなって[n]しまいましたなァ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Dear, oh dear, it's gone and gotten all dark on us, hasn't it, eh?\""
   },
   {
    "id": "S_06B:7",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]それじゃおじさんだよぉ」",
-   "en": ""
+   "en": "\"[S4]You sound like some old guy!\""
   },
   {
    "id": "S_06B:8",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は背後に気配を感じて[n]振り向いた。",
-   "en": ""
+   "en": "Sensing a presence behind him, Tatsui spins around."
   },
   {
    "id": "S_06B:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ムッ！？　なにやつ！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hah!? Who goes there!!\""
   },
   {
    "id": "S_06B:10",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4][S0]うわ！　ぼくだよ。ぼく。[n]もォ、びっくりするなぁ」",
-   "en": ""
+   "en": "Karin: \"[S4][S0]Whoa! It's me! Me! Sheesh, you made me jump!\""
   },
   {
    "id": "S_06B:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだ、火燐くんか…。[n]いま帰り？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, it's you, Karin-kun... Are you on your way home?\""
   },
   {
    "id": "S_06B:12",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん。部活の練習してたの」",
-   "en": ""
+   "en": "Karin: \"[S4]Yup! I was at club practice.\""
   },
   {
    "id": "S_06B:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ソルブラストの訓練以外に部活の練習とは…。よく体が持つね。無理しなくてもいいんだよ？[W236][n]僕らのはあくまでも趣味の活動の範囲なんだから」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Club practice, on top of the Solblast training... I'm amazed your body can take it. You needn't overdo it, you know. [W236]What we do is strictly a hobby, after all.\""
   },
   {
    "id": "S_06B:14",
@@ -122,42 +122,42 @@
     "S0T　火燐、にこりと微笑む。E"
    ],
    "jp": "火燐「[S4]ううん。全然大丈夫だよ。ぼく、からだ動かすの好きだし、からだ動かさないと逆に調子悪くなっちゃうんだ」",
-   "en": ""
+   "en": "Karin: \"[S4]Nope, I'm totally fine! I like moving around, and if I don't move around, I actually start feeling bad!\""
   },
   {
    "id": "S_06B:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ。とても火燐くんらしいね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. That's very like you, Karin-kun.\""
   },
   {
    "id": "S_06B:16",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]会長さんもいま帰り？」",
-   "en": ""
+   "en": "Karin: \"[S4]Are you on your way home too, Mr. President?\""
   },
   {
    "id": "S_06B:17",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ。２学期最後の日と言うのはいろいろとあってね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. There's a good deal to see to on the last day of the second term.\""
   },
   {
    "id": "S_06B:18",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ね、ね。それじゃ、さ。ちょっと遊びに行かない？　あのね、新しい格闘ゲームが出てね。すごい面白いんだよ」",
-   "en": ""
+   "en": "Karin: \"[S4]Hey, hey, then, wanna go have some fun? See, there's this new fighting game out, and it's sooo good!\""
   },
   {
    "id": "S_06B:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くんはほんとに格闘が好きだね。ふむ、ついでだ。[n]食事もしていこうお腹すいただろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You really do love fighting, don't you, Karin-kun? Hmm, while we're at it, let's have dinner too. You must be hungry.\""
   },
   {
    "id": "S_06B:20",
@@ -167,28 +167,28 @@
     "(MISS句読点)"
    ],
    "jp": "火燐「[S4]エヘヘ…。[n]もう、ペコペコなんだ」",
-   "en": ""
+   "en": "Karin: \"[S4]Ehehe... Yeah, I'm starving.\""
   },
   {
    "id": "S_06B:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]よし。今日はちょうどクリスマスイヴだし、２人だけでパーティーと行こうか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Very well. Today happens to be Christmas Eve, so let's make it a party, just the two of us.\""
   },
   {
    "id": "S_06B:22",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん[!!]」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah!\""
   },
   {
    "id": "S_06B:23",
    "box": "story",
    "speaker": "",
    "jp": "火燐の表情がさらに明るく輝いた。",
-   "en": ""
+   "en": "Karin's face lights up even brighter."
   },
   {
    "id": "S_06B:24",
@@ -202,7 +202,7 @@
     "黄昏"
    ],
    "jp": "　数時間後　玄関",
-   "en": ""
+   "en": "A few hours later. The entrance hall."
   },
   {
    "id": "S_06B:25",
@@ -212,63 +212,63 @@
     "＃Ｂ　火燐と龍居後半（Ｂ）　玄関で"
    ],
    "jp": "龍居「[S4]すっかり暗くなっちゃったな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's gotten completely dark...\""
   },
   {
    "id": "S_06B:26",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]会長さ～ん」",
-   "en": ""
+   "en": "\"[S4]Mr. Presideeent!\""
   },
   {
    "id": "S_06B:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm?\""
   },
   {
    "id": "S_06B:28",
    "box": "story",
    "speaker": "",
    "jp": "　靴を履き替え、外に出ようとした時、火燐の声がした。",
-   "en": ""
+   "en": "He has changed his shoes and is about to step outside when he hears Karin's voice."
   },
   {
    "id": "S_06B:29",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]会長さん、いま帰るとこ？　[n]あ、美織ちゃんも」",
-   "en": ""
+   "en": "Karin: \"[S4]Mr. President, are you heading home now? Oh, and Miori-chan too.\""
   },
   {
    "id": "S_06B:30",
    "box": "story",
    "speaker": "",
    "jp": "　美織を見つけた一瞬、火燐の表情が[n]曇った事に龍居は気付かない。",
-   "en": ""
+   "en": "The moment she spots Miori, Karin's face clouds over. Tatsui doesn't notice."
   },
   {
    "id": "S_06B:31",
    "box": "story",
    "speaker": "",
    "jp": "　何故ならそれは５／６０秒ほどの間だったからだ。そんなもの、集中している達人ゲーマーくらいしか分からない。",
-   "en": ""
+   "en": "That is because it lasts for about 5/60 of a second. Only a master gamer in deep concentration could catch a thing like that."
   },
   {
    "id": "S_06B:32",
    "box": "story",
    "speaker": "",
    "jp": "　ちなみに龍居はゲームはやらない。[n]ボンボンだから。",
-   "en": ""
+   "en": "Tatsui, incidentally, doesn't play games. He's a rich boy."
   },
   {
    "id": "S_06B:33",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あ、鳳さん。今まで部活？」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, Otori-san. Were you at your club until now?\""
   },
   {
    "id": "S_06B:34",
@@ -279,7 +279,7 @@
     "０口パク起動"
    ],
    "jp": "火燐「[S4]あ、うん。練習してたんだ。[n]ぼく練習してると時間忘れちゃうから」",
-   "en": ""
+   "en": "Karin: \"[S4]Oh, yeah. I was practicing. When I'm practicing, I just lose track of time.\""
   },
   {
    "id": "S_06B:35",
@@ -290,7 +290,7 @@
     "１口パク停止"
    ],
    "jp": "龍居「[S4]大変だね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That must be hard work.\""
   },
   {
    "id": "S_06B:36",
@@ -300,7 +300,7 @@
     "０口パク起動"
    ],
    "jp": "火燐「[S4]ううん。[n]ぼく、体動かすの好きだから」",
-   "en": ""
+   "en": "Karin: \"[S4]Nope. I like moving around.\""
   },
   {
    "id": "S_06B:37",
@@ -311,7 +311,7 @@
     "１口パク起動"
    ],
    "jp": "美織「[S4]鳳さんも、[n]いま帰るところでしょ？[n]よかったら一緒に帰らない？」",
-   "en": ""
+   "en": "Miori: \"[S4]You're going home now too, aren't you, Otori-san? Would you like to walk with us?\""
   },
   {
    "id": "S_06B:38",
@@ -322,49 +322,49 @@
     "０口パク起動"
    ],
    "jp": "火燐「[S4]え…。あ、ぼく、家まで走って帰る事にしてるんだ。[n][S1]それじゃ、おさきにね」",
-   "en": ""
+   "en": "Karin: \"[S4]Huh...? Oh, um, I always run all the way home. [S1]So, see you! I'm off!\""
   },
   {
    "id": "S_06B:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、火燐くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Karin-kun...\""
   },
   {
    "id": "S_06B:40",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は龍居の言葉を待たずに走っていってしまった。",
-   "en": ""
+   "en": "Karin runs off without waiting for him to finish."
   },
   {
    "id": "S_06B:41",
    "box": "story",
    "speaker": "",
    "jp": "　とてもランニングとは思えないスピードで。",
-   "en": ""
+   "en": "At a speed that could hardly be called jogging."
   },
   {
    "id": "S_06B:42",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]怪しい…」",
-   "en": ""
+   "en": "Miori: \"[S4]Suspicious...\""
   },
   {
    "id": "S_06B:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだい？薮から棒に」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is? That came out of nowhere.\""
   },
   {
    "id": "S_06B:44",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]彼女…、何か隠していますね」",
-   "en": ""
+   "en": "Miori: \"[S4]She... is hiding something.\""
   },
   {
    "id": "S_06B:45",
@@ -374,28 +374,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]どうして？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Why do you say that?\""
   },
   {
    "id": "S_06B:46",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]なにを隠しているのかはわかりませんが…、わたしの女の勘がそう告げているんです」",
-   "en": ""
+   "en": "Miori: \"[S4]I don't know what it is she's hiding... but my woman's intuition tells me so.\""
   },
   {
    "id": "S_06B:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なにか…。美織くん、智恵理くんに似てきたんじゃないか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You know... Miori-kun, aren't you getting to be rather like Chieri-kun?\""
   },
   {
    "id": "S_06B:48",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]怪しい…」",
-   "en": ""
+   "en": "Miori: \"[S4]Suspicious...\""
   }
  ]
 }

@@ -17,3 +17,8 @@
 - `emulator-qa.md`: `emu.py` always starts PCSX with `-fastboot`, so the console's memory card screen (save titles) can't be reached; without it and without a game disc the shell stays blue. Check the titles in the .mcd.
 - `emulator-qa.md`: unicorn under pytest on Windows prints "access violation" traces for page faults it handles itself: `faulthandler.disable()`.
 - `emulator-qa.md`: from Git Bash, `mapfile` or `$(...)` on Python output keeps `\r`; pipe it through `tr -d '\r'` before using it as arguments.
+- `pipeline.md` §Width gate: a choice option exactly as wide as the box has no line break after it, the row is simply full: count options as sum(ceil(cells / row width)), not as breaks + 1.
+- `translation.md` §Batches: an honorific on a job title (司書さん) trips the honorific check; a glossary row for the pair (司書さん | the librarian) rules it.
+- `translation.md` §Review: ask the story reviewers to check branches that share an answer: a repeated scene translated from one branch can stop fitting the other branch's question.
+- `graphics.md` §Edit and re-import: 3x5 pixel letters: V needs its last two rows on one column (else U), K its middle rows open (else H), and a slant breaks H, K, M and Y; upright reads better.
+- `graphics.md` §Edit and re-import: text over a photograph: cover the old lettering with a shifted copy of the photo itself, not an inpaint.

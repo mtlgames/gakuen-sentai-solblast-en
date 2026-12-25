@@ -13,119 +13,119 @@
     "＃３　数日後、朝、朝礼前、生徒会室"
    ],
    "jp": "　朝　朝礼前　生徒会室",
-   "en": ""
+   "en": "Morning, before assembly. The student council room."
   },
   {
    "id": "S_04B:2",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、ソルブラストの皆さんの欠席届けが出ていますけど…」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, we've received absence notes for the members of Solblast...\""
   },
   {
    "id": "S_04B:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]みんな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]All of them?\""
   },
   {
    "id": "S_04B:4",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ええ、皆さん」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes, every one.\""
   },
   {
    "id": "S_04B:5",
    "box": "story",
    "speaker": "",
    "jp": "　そう言って上げた両手の欠席届けには確かに彼女たちの名前が[n]記入されている。",
-   "en": ""
+   "en": "She holds up the absence notes in both hands, and there is no mistake: the girls' names are written on them."
   },
   {
    "id": "S_04B:6",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]こんな時に三条さん達が[n]動き始めたらどうしましょう？」",
-   "en": ""
+   "en": "Miori: \"[S4]What will we do if Sanjo-san and the others make a move at a time like this?\""
   },
   {
    "id": "S_04B:7",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はその問いに対して[n]にやりと笑みを浮かべた。",
-   "en": ""
+   "en": "At that question, a grin spreads across Tatsui's face."
   },
   {
    "id": "S_04B:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]こんな時だからこそ…、来るね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's precisely at a time like this... that they will come.\""
   },
   {
    "id": "S_04B:9",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そんな楽しそうに…。[n]でも、大丈夫なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]You don't have to look so pleased about it... But will we be all right?\""
   },
   {
    "id": "S_04B:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]フッフッフ…。[n]　美織くん、君の初陣が[n]近いかもしれないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Heh heh heh... Miori-kun, your first battle may be near.\""
   },
   {
    "id": "S_04B:11",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え…？　まさか…わたしが…」",
-   "en": ""
+   "en": "Miori: \"[S4]Huh...? You can't mean... that I'm...\""
   },
   {
    "id": "S_04B:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]その通り。６人目の戦士[n]『ソルホワイト』が出撃するんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Precisely. The sixth warrior, 'Sol White', is going into action.\""
   },
   {
    "id": "S_04B:13",
    "box": "story",
    "speaker": "",
    "jp": "　美織はいやに楽しそうな龍居を[n]見ながら、深く、深ぁく、[n]ため息をついた。",
-   "en": ""
+   "en": "Watching Tatsui, who seems to be enjoying this far too much, Miori heaves a deep, deeeep sigh."
   },
   {
    "id": "S_04B:14",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]本気だったんですね…。アレ…」",
-   "en": ""
+   "en": "Miori: \"[S4]So you really meant it... About 'that'...\""
   },
   {
    "id": "S_04B:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕はいつでも本気だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I always mean it.\""
   },
   {
    "id": "S_04B:16",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はまじめな顔で胸を張る。",
-   "en": ""
+   "en": "With a straight face, he puffs out his chest."
   },
   {
    "id": "S_04B:17",
    "box": "story",
    "speaker": "",
    "jp": "　それを見た美織は、[n]さらに深ぁ～く、ため息をついた。",
-   "en": ""
+   "en": "Seeing this, Miori heaves an even deeeeper sigh."
   },
   {
    "id": "S_04B:18",
@@ -137,56 +137,56 @@
     "日常２（ギリシア）"
    ],
    "jp": "　昼休み　廊下",
-   "en": ""
+   "en": "Lunch break. The corridor."
   },
   {
    "id": "S_04B:19",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、自分のロッカーに[n]見慣れない封筒が入っていることに[n]気づいた。",
-   "en": ""
+   "en": "Tatsui notices an unfamiliar envelope in his locker."
   },
   {
    "id": "S_04B:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだろう…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What might this be...?\""
   },
   {
    "id": "S_04B:21",
    "box": "story",
    "speaker": "",
    "jp": "　封筒には、[n]宛名も差出人もなにも書いていない。",
-   "en": ""
+   "en": "There is nothing written on it. No addressee, no sender."
   },
   {
    "id": "S_04B:22",
    "box": "story",
    "speaker": "",
    "jp": "　封を開けると、[n]中には便せんが１通入っていた。",
-   "en": ""
+   "en": "He opens the envelope. Inside is a single sheet of letter paper."
   },
   {
    "id": "S_04B:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]果たし状だったりして…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Maybe it's a letter of challenge...\""
   },
   {
    "id": "S_04B:24",
    "box": "story",
    "speaker": "",
    "jp": "　なんてことを[n]つぶやきながら開くと…。",
-   "en": ""
+   "en": "Murmuring this to himself, he unfolds it, and..."
   },
   {
    "id": "S_04B:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほんとに果たし状だった…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It really was a letter of challenge...\""
   },
   {
    "id": "S_04B:26",
@@ -199,182 +199,182 @@
     "二藤"
    ],
    "jp": "　校庭",
-   "en": ""
+   "en": "The schoolyard."
   },
   {
    "id": "S_04B:27",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]フッフッフ…。[n]　よく来たな、天王丸。[n]　私は来ないとばかり思っていたよ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Heh heh heh... So you have come, Tennomaru. I was quite certain you would not.\""
   },
   {
    "id": "S_04B:28",
    "box": "story",
    "speaker": "",
    "jp": "　校庭にはいつもの戦闘メカと３人組が待ち構えていた。",
-   "en": ""
+   "en": "Waiting for him in the schoolyard are the usual battle mech and the usual trio."
   },
   {
    "id": "S_04B:29",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]三条くん…。念のため聞いておくけど、今日、ソルブラストの５人が[n]欠席なのは君の差し金かい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sanjo-kun... Just to be sure, was it your doing that all five members of Solblast are absent today?\""
   },
   {
    "id": "S_04B:30",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]フッ。ようやく分かったか。[n]　その通りだ。今ごろヤツらは腹痛に[n]のたうち回っているだろうよ」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Hmph. So you have finally worked it out. Correct. At this very moment they will be writhing in agony with stomach aches.\""
   },
   {
    "id": "S_04B:31",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、三条の勝ち誇ったような[n]笑顔を見てため息をついた。",
-   "en": ""
+   "en": "Tatsui looks at Sanjo's triumphant smile and sighs."
   },
   {
    "id": "S_04B:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]三条くん…、[n]どうもきみはやり過ぎてしまう[n]傾向が強いね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sanjo-kun... You do have a marked tendency to go too far, you know...\""
   },
   {
    "id": "S_04B:33",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]止めようって[n]言ったんだけどね…」",
-   "en": ""
+   "en": "Nito: \"[S4]I did tell her we should drop it, y'know...\""
   },
   {
    "id": "S_04B:34",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]何を遠慮する必要がある！[n]　敵なんだぞ！　ヤツらは！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Why should we hold back!? They are the enemy! The enemy!\""
   },
   {
    "id": "S_04B:35",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君は責任が取れるのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Can you take responsibility for this?\""
   },
   {
    "id": "S_04B:36",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]ええい！　やかましい！[n]　行くぞ、天王丸！[n]　今日こそは貴様の最後だ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Enough! Be silent! Have at you, Tennomaru! Today you meet your end!\""
   },
   {
    "id": "S_04B:37",
    "box": "story",
    "speaker": "",
    "jp": "　三条が叫ぶと、それに呼応して[n]戦闘メカの腕が龍居に向かって[n]振り下ろされる。",
-   "en": ""
+   "en": "At Sanjo's shout, the arm of the battle mech comes swinging down at Tatsui."
   },
   {
    "id": "S_04B:38",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はそれを避けながら、[n]懐から携帯電話を取り出した。",
-   "en": ""
+   "en": "As he dodges it, he takes a mobile phone from inside his jacket."
   },
   {
    "id": "S_04B:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]もしもし、美織くん？[n]　君の出番だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hello, Miori-kun? You're on.\""
   },
   {
    "id": "S_04B:40",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]何をしている！　天王丸！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What are you doing, Tennomaru!?\""
   },
   {
    "id": "S_04B:41",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は振り下ろされる腕を[n]避けながらもにやりと笑った。",
-   "en": ""
+   "en": "Still dodging the arm as it swings down again and again, Tatsui grins."
   },
   {
    "id": "S_04B:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]三条くん。[n]ソルブラストは[n]５人だけじゃないんだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sanjo-kun. Solblast has more than five members, you see.\""
   },
   {
    "id": "S_04B:43",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]なにィ！？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Whaaat!?\""
   },
   {
    "id": "S_04B:44",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]お待ちなさい！」",
-   "en": ""
+   "en": "\"[S4]Stop right there!\""
   },
   {
    "id": "S_04B:45",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]誰だ！？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Who is that!?\""
   },
   {
    "id": "S_04B:46",
    "box": "story",
    "speaker": "",
    "jp": "　龍居たちから少し離れたところに[n]見慣れない人影が立っている。",
-   "en": ""
+   "en": "A little way off from Tatsui and the others stands an unfamiliar figure."
   },
   {
    "id": "S_04B:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]彼女こそが６人目の戦士、[n]ソルホワイトだ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She is the sixth warrior, Sol White!\""
   },
   {
    "id": "S_04B:48",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]なんだとぉ！？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What did you saaay!?\""
   },
   {
    "id": "S_04B:49",
    "box": "story",
    "speaker": "",
    "jp": "　集まる視線に、[n]ついポーズを取ってしまう美織だった。",
-   "en": ""
+   "en": "With all eyes on her, Miori strikes a pose in spite of herself."
   },
   {
    "id": "S_04B:50",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]意外とノリがいいな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She's surprisingly into it...\""
   },
   {
    "id": "S_04B:51",
    "box": "story",
    "speaker": "",
    "jp": "　そんな美織を見て龍居はつぶやくのだった。",
-   "en": ""
+   "en": "So Tatsui murmurs as he watches her."
   },
   {
    "id": "S_04B:52",
@@ -387,98 +387,98 @@
     "美織仮"
    ],
    "jp": "　校庭",
-   "en": ""
+   "en": "The schoolyard."
   },
   {
    "id": "S_04B:53",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん、お疲れ様」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good work, Miori-kun.\""
   },
   {
    "id": "S_04B:54",
    "box": "story",
    "speaker": "",
    "jp": "　変身を解いた美織に歩み寄る。",
-   "en": ""
+   "en": "He walks up to Miori, who has changed back."
   },
   {
    "id": "S_04B:55",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]わたし、ただ夢中で…」",
-   "en": ""
+   "en": "Miori: \"[S4]I was just so caught up in it...\""
   },
   {
    "id": "S_04B:56",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]見事な戦い振りだったよ。[n]やはり、見込んだだけのことはある」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You fought splendidly. I was right to expect great things of you.\""
   },
   {
    "id": "S_04B:57",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さんが[n]わたしを信じてくれたから…」",
-   "en": ""
+   "en": "Miori: \"[S4]It's because you believed in me, Tatsui-san...\""
   },
   {
    "id": "S_04B:58",
    "box": "story",
    "speaker": "",
    "jp": "　美織は[n]龍居に聞こえないように言った。",
-   "en": ""
+   "en": "She says it so that Tatsui can't hear."
   },
   {
    "id": "S_04B:59",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　なにか言った？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Did you say something?\""
   },
   {
    "id": "S_04B:60",
    "box": "story",
    "speaker": "",
    "jp": "　美織は龍居にむかって[n]いたずらっぽく微笑む。",
-   "en": ""
+   "en": "Miori gives him a mischievous smile."
   },
   {
    "id": "S_04B:61",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いいえ！[n]　なんでもありません」",
-   "en": ""
+   "en": "Miori: \"[S4]No! It's nothing at all.\""
   },
   {
    "id": "S_04B:62",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと校舎に向かって[n]軽やかに駆け出した。",
-   "en": ""
+   "en": "With that, she runs off toward the school building, light on her feet."
   },
   {
    "id": "S_04B:63",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おい、まってくれよ。[W60][n]そういうのって気になるんだよ。[W60][n]なんて言ったんだい？[n]　教えてくれよ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hey, wait for me. [W60]That sort of thing bothers me, you know. [W60]What did you say? Do tell me!\""
   },
   {
    "id": "S_04B:64",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]授業、始まっちゃいますよ！」",
-   "en": ""
+   "en": "Miori: \"[S4]Class is about to start, you know!\""
   },
   {
    "id": "S_04B:65",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おい、美織くん！」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hey, Miori-kun!\"[X][W20]"
   }
  ]
 }

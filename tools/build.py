@@ -19,7 +19,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import check_rom
+import exetext
 import extract
+import gfx
 import marker
 
 DISC = ROOT / "work/disc"
@@ -102,10 +104,15 @@ def differences(image):
     return found
 
 
-def edits(docs=None):
-    """{disc path: new bytes} for the translation: the EXE with the text engine, and the files with English in script/."""
+def edits(docs=None, pictures=True):
+    """{disc path: new bytes} for the translation: the EXE with the text engine, the files with English in script/ and the
+    redrawn pictures (pictures=False: text only)."""
     unpack()
-    return extract.english(docs or extract.load())
+    files = extract.english(docs or extract.load())
+    if not pictures:
+        return files
+    files[exetext.NAME] = gfx.patch_exe(files[exetext.NAME])
+    return files | gfx.edits()
 
 
 def main():

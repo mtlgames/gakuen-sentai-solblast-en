@@ -15,42 +15,42 @@
     "C0,5,1 *キャラクター表示"
    ],
    "jp": "　夜　玄関前",
-   "en": ""
+   "en": "Night. Outside the entrance hall."
   },
   {
    "id": "S_06H:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうしたんだい？　いきなり電話してきて。なにか重大なことでも？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's the matter, phoning me out of the blue? Is it something serious?\""
   },
   {
    "id": "S_06H:3",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]いいから、こっち来てくださイ。こっちこっち」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Never mind, please come this way! This way, this way!\""
   },
   {
    "id": "S_06H:4",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと校門の鉄柵を乗り越える。",
-   "en": ""
+   "en": "With that, she climbs over the iron bars of the school gate."
   },
   {
    "id": "S_06H:5",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]はやくはやく！[n]　乗り越えるですヨ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Quick, quick! Mr. President climbs over too!\""
   },
   {
    "id": "S_06H:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい、しょうがないな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Dear me, what am I to do with you...\""
   },
   {
    "id": "S_06H:7",
@@ -60,49 +60,49 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　苦笑しながら龍居も鉄柵を乗り越えた",
-   "en": ""
+   "en": "With a wry smile, Tatsui climbs over the bars as well."
   },
   {
    "id": "S_06H:8",
    "box": "story",
    "speaker": "",
    "jp": "　誰もいない校舎は、しんと静まり返ってまるで別の建物のようだ。",
-   "en": ""
+   "en": "With nobody in it, the school building is so hushed and still that it seems like a different place altogether."
   },
   {
    "id": "S_06H:9",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]こっちですヨ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]This way!\""
   },
   {
    "id": "S_06H:10",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗が手招きしている所は屋上へと[n]続く階段であった。",
-   "en": ""
+   "en": "Tsuiri is beckoning to him from the stairs that lead up to the roof."
   },
   {
    "id": "S_06H:11",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、先、行くですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri goes first!\""
   },
   {
    "id": "S_06H:12",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗は、階段を軽やかに駆け上がっていってしまった。",
-   "en": ""
+   "en": "And up the stairs she runs, light on her feet."
   },
   {
    "id": "S_06H:13",
    "box": "story",
    "speaker": "",
    "jp": "　龍居も追って階段を上り、[n]屋上へと出た。",
-   "en": ""
+   "en": "Tatsui climbs the stairs after her and comes out on the roof."
   },
   {
    "id": "S_06H:14",
@@ -112,49 +112,49 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]いったい何があるんだい、翠麗くん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What on earth is up here, Tsuiri-kun?\""
   },
   {
    "id": "S_06H:15",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ホラホラ！見てください、[n]このお星！　すごいですゥ！[n]　きれいですゥ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Look, look! Please look at the stars! They are amaaazing! They are so pretty!\""
   },
   {
    "id": "S_06H:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは…、なるほど」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha... I see now.\""
   },
   {
    "id": "S_06H:17",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ここ、夜は誰も来ないですヨ。[n]遊び放題ですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]At night, nobody comes here! We can play as much as we want!\""
   },
   {
    "id": "S_06H:18",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと、[n]翠麗は龍居の腕に抱きついてきた。",
-   "en": ""
+   "en": "With that, Tsuiri clings to Tatsui's arm."
   },
   {
    "id": "S_06H:19",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さん、お星きれいでスゥ！[n]　ホラホラ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President, the stars are pretty! Look, look!\""
   },
   {
    "id": "S_06H:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、きれいだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, they are pretty.\""
   }
  ]
 }

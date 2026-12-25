@@ -12,7 +12,7 @@
     "ちえりのテーマ"
    ],
    "jp": "　朝　廊下",
-   "en": ""
+   "en": "Morning. The corridor."
   },
   {
    "id": "S_06I:2",
@@ -22,7 +22,7 @@
     "＃智恵理と龍居"
    ],
    "jp": "龍居「[S4]おはよう、智恵理くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good morning, Chieri-kun.\""
   },
   {
    "id": "S_06I:3",
@@ -32,126 +32,126 @@
     "キャラクター表示"
    ],
    "jp": "智恵理「[S4]あ…、おはよう…ございます」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... G-good... good morning.\""
   },
   {
    "id": "S_06I:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]最近はめっきり[n]冷え込んできたね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's turned terribly cold lately, hasn't it?\""
   },
   {
    "id": "S_06I:5",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]もう、１２月ですから…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's, um... it's December already...\""
   },
   {
    "id": "S_06I:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]早いものだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]How time flies.\""
   },
   {
    "id": "S_06I:7",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]クリスマス…[W20]ですね」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's almost... [W20]Christmas...\""
   },
   {
    "id": "S_06I:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？[n]　ちょっと気が早くないかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Isn't it a little early for that?\""
   },
   {
    "id": "S_06I:9",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…、そう…ですね。[n]気が早いですよね…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... y-yes... I suppose. It's too early, isn't it...\""
   },
   {
    "id": "S_06I:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]智恵理くん、なにかクリスマスに予定でもあるの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri-kun, do you have some sort of plans for Christmas?\""
   },
   {
    "id": "S_06I:11",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、いえ、なにもないです。[n]あの、会長さんは…？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, no, I... nothing at all. Um, and you, Mr. President...?\""
   },
   {
    "id": "S_06I:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕はいつもの通り、山のような書類の整理だろうね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The same as always. Sorting through a mountain of paperwork, I imagine.\""
   },
   {
    "id": "S_06I:13",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]美織さん…も、ですか？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Is Miori-san... is she, too?\""
   },
   {
    "id": "S_06I:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、たぶん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, probably.\""
   },
   {
    "id": "S_06I:15",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そう…ですか…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... I... I see...\""
   },
   {
    "id": "S_06I:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なにか不都合でもあった？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is that a problem in some way?\""
   },
   {
    "id": "S_06I:17",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は、ちぎれるのではないかと言うほどに顔を左右に振った。",
-   "en": ""
+   "en": "Chieri shakes her head from side to side, so hard that it looks ready to come off."
   },
   {
    "id": "S_06I:18",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、いえ、何でもないです！[n]　それじゃ、[n]授業始まっちゃうから…！」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, no, it's... it's nothing! Um, class is about to start, so...!\""
   },
   {
    "id": "S_06I:19",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと、[n]智恵理は走り去ってしまった。",
-   "en": ""
+   "en": "With that, Chieri runs away."
   },
   {
    "id": "S_06I:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]智恵理くん！　[n]…授業まであと２０分もあるぞ…？」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri-kun! ...There are still twenty minutes until class, you know...?\"[X]"
   }
  ]
 }

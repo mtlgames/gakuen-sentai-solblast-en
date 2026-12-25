@@ -17,7 +17,7 @@
     "日常４（スパイロキョウコ）"
    ],
    "jp": "　朝　廊下",
-   "en": ""
+   "en": "Morning. The corridor."
   },
   {
    "id": "S_06E:2",
@@ -27,21 +27,21 @@
     "キャラクター表示"
    ],
    "jp": "京子「[S4]ういーっスゥ…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]'Suuup...\""
   },
   {
    "id": "S_06E:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おはよう、京子くん。[n]テンション低いね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good morning, Kyoko-kun. You're in low spirits.\""
   },
   {
    "id": "S_06E:4",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]むう…。メイクのノリが悪いんだよね…。[W110][n]なんつーの？[W20]　メイクのノリが悪いとさァ、[W20]なんかこう、[W20]朝の初っ端から不発ってカンジでさァ…、[W20]１日のノリが悪くなるんだよねー…。[W290][n]アンタ、そんな事ない？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Mrgh... My makeup just ain't sittin' right... [W110]How do I put it? [W20]When yer makeup ain't sittin' right, [W20]it's, like, [W20]the mornin's a dud right from the get-go... [W20]and then the whole day don't sit right either... [W290]Ya ever get that?\""
   },
   {
    "id": "S_06E:5",
@@ -51,14 +51,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]僕は化粧しないからねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I don't wear makeup, you see.\""
   },
   {
    "id": "S_06E:6",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]そりゃ、そうだな…。何、言ってんだアタシ…。…あふぁあああ～…[n]あ、そおいやぁ、１２月だな」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Well, yeah, 'course ya don't... What am I even sayin'... ...Fwaaaaah... Oh, hey, come to think of it, it's December!\""
   },
   {
    "id": "S_06E:7",
@@ -70,77 +70,77 @@
     "XC0,2,1あ、そおいやぁ、１２月だな」E"
    ],
    "jp": "　今までのテンションの低さはどこへやら、とたんに京子の口調の切れが良くなる。",
-   "en": ""
+   "en": "Where did those low spirits go? All of a sudden, there's a snap to Kyoko's voice."
   },
   {
    "id": "S_06E:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]早いものだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]How time flies.\""
   },
   {
    "id": "S_06E:9",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]１２月といえば、クリスマスだろう」",
-   "en": ""
+   "en": "Kyoko: \"[S4]And December means Christmas, don't it?\""
   },
   {
    "id": "S_06E:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]期末試験もあるけどね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It also means final exams.\""
   },
   {
    "id": "S_06E:11",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]そんなものはどおでもいい。[n]１２月はクリスマス『だけ』！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Who cares about that stuff? December means Christmas, and 'only' Christmas!\""
   },
   {
    "id": "S_06E:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see...\""
   },
   {
    "id": "S_06E:13",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]そこで、だ。やはりクリスマスと言えばプレゼント。プレゼントと言えば男から女に渡すもの！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]And so! Christmas, as we all know, means presents. And presents are for men to give to women!\""
   },
   {
    "id": "S_06E:14",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]と言う訳で、クリスマスには、あたしにプレゼントをよこす事。命令」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Which is why, for Christmas, you're gonna give me a present. That's an order.\""
   },
   {
    "id": "S_06E:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]は？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Pardon?\""
   },
   {
    "id": "S_06E:16",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]『は？』じゃない！　いいか？[n]ちゃーんと、あたしの欲しいもの調べてプレゼントする事！[W94][n]これはあんたの義務！[W10][n]今、決定。[W10][n]アタシが大決定！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Don't you 'Pardon?' me! Listen up, okay? You're gonna find out exactly what I want, and give it to me! [W94]That's yer duty! [W10]I just decided it. [W10]Decided by me, effective now!\""
   },
   {
    "id": "S_06E:17",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see...\""
   },
   {
    "id": "S_06E:18",
@@ -150,21 +150,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "京子「[S4]期待してるぞ！[n]そいじゃ、ヨロシクあいしゅう！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]I'm expectin' big things! Well then, later, alligator!\""
   },
   {
    "id": "S_06E:19",
    "box": "story",
    "speaker": "",
    "jp": "　一方的にまくしたてると、[n]京子は走っていってしまった。",
-   "en": ""
+   "en": "Having rattled all that off without a break, Kyoko runs away."
   },
   {
    "id": "S_06E:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]義務…だったのか…。[n]知らなかった」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So it was... a duty... I never knew.\""
   }
  ]
 }

@@ -12,6 +12,7 @@ sys.path.append(str(ROOT / "tools"))
 import exetext  # noqa: E402
 import story  # noqa: E402
 import vwf  # noqa: E402
+import windows  # noqa: E402
 
 FOX = "The quick brown fox jumps over the lazy dog while 1234567890 wizards mix jugs of quartz! "
 
@@ -42,7 +43,7 @@ def line(e):
     if exetext.has_answers(box, jp):
         rows = [fill(f"{ident} {i + 1} ", vwf.WIDTH) for i in range(exetext.ANSWER_ROW[box] - 1)]
         return "[n]".join(rows) + "[n]" + fill("Yes ", exetext.ANSWER_PX) + exetext.ANSWERS + fill("No ", exetext.ANSWER_PX)
-    count = min(jp.count("[n]") + 1, 3)
+    count = windows.jp_rows(jp) if box == "choice" else min(jp.count("[n]") + 1, 3)
     tokens = [t for t in re.findall(r"\[[^\]]*\]", jp) if t != "[n]" and not story.is_typo(t)]
     return "[n]".join(fill(f"{ident} {i + 1} " if i else f"{ident} ", vwf.WIDTH) for i in range(count)) + "".join(tokens)
 

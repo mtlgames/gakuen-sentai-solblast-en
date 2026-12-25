@@ -15,10 +15,10 @@ Work in progress, nothing released yet.
 
 | Part | Status |
 |---|---|
-| Dialogue and story | Not started |
-| Menus and system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Credits | Not started |
+| Dialogue and story | Translated, being tested |
+| Menus and system messages | Translated, being tested |
+| Title screen, logos, graphics with text | Translated, being tested |
+| Credits | Translated, being tested |
 
 Known issues: see [Issues](../../issues).
 

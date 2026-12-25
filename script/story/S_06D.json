@@ -15,7 +15,7 @@
     "キャラクターの目パチウェイト（０から２５５まで）"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_06D:2",
@@ -25,14 +25,14 @@
     "キャラクター表示"
    ],
    "jp": "美織「[S4]龍居さん。わたしの方は[n]終わりましたけど…？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, I've finished my part, but...?\""
   },
   {
    "id": "S_06D:3",
    "box": "story",
    "speaker": "",
    "jp": "　夕闇迫る生徒会室。[n][S0][T]　書類を机の上で整えながら[n]美織が尋ねる。",
-   "en": ""
+   "en": "Dusk closes in on the student council room. [S0]Miori asks this as she straightens the papers on the desk."
   },
   {
    "id": "S_06D:4",
@@ -45,7 +45,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "「僕はもう少しやっていく事にするよ」「少し待ってくれ、すぐ終わる」",
-   "en": ""
+   "en": "\"I think I'll keep at it a little longer.\"[n]\"Just wait a moment, I'm nearly done.\""
   },
   {
    "id": "S_06D:5",
@@ -55,7 +55,7 @@
     "＃Ａ　泉と龍居後半（Ａ）"
    ],
    "jp": "　数時間後　玄関",
-   "en": ""
+   "en": "A few hours later. The entrance hall."
   },
   {
    "id": "S_06D:6",
@@ -66,28 +66,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　すっかり暗くなった辺りを見ながら[n]龍居はつぶやいた。",
-   "en": ""
+   "en": "Looking out at the darkness all around, Tatsui murmurs to himself."
   },
   {
    "id": "S_06D:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょっと遅くなったかな…[n]早く帰るか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's gotten a little late... I'd better hurry home.\""
   },
   {
    "id": "S_06D:8",
    "box": "story",
    "speaker": "",
    "jp": "　と、校門の所に誰かがいるのに[n]気付いた。",
-   "en": ""
+   "en": "Then he notices that there is someone by the school gate."
   },
   {
    "id": "S_06D:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　泉くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Izumi-kun.\""
   },
   {
    "id": "S_06D:10",
@@ -98,70 +98,70 @@
     "キャラクター表示"
    ],
    "jp": "泉「[S4]いま、帰り？」",
-   "en": ""
+   "en": "Izumi: \"[S4]Going home now?\""
   },
   {
    "id": "S_06D:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、きみは？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, and you?\""
   },
   {
    "id": "S_06D:12",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]え、あ…、部活…」",
-   "en": ""
+   "en": "Izumi: \"[S4]Huh? Oh... Club...\""
   },
   {
    "id": "S_06D:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]化学同好会だっけ？[n]遅くまで大変だね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The Chemistry Club, wasn't it? It must be hard, staying so late.\""
   },
   {
    "id": "S_06D:14",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…百合沢さん、先に帰っちゃったわよ」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Yurisawa-san went home without you.\""
   },
   {
    "id": "S_06D:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、遅くなるといけないしね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, well, it wouldn't do for her to be out too late.\""
   },
   {
    "id": "S_06D:16",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...\""
   },
   {
    "id": "S_06D:17",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]送って行こうか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Shall I see you home?\""
   },
   {
    "id": "S_06D:18",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…うん」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Okay.\""
   },
   {
    "id": "S_06D:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん～、泉くん。良かったら何か[n]食べていかないかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm, Izumi-kun. If you like, why don't we have something to eat on the way?\""
   },
   {
    "id": "S_06D:20",
@@ -171,21 +171,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "泉「[S4]え？　お家の方とか…、いいの？」",
-   "en": ""
+   "en": "Izumi: \"[S4]Huh? But your family... Is that all right?\""
   },
   {
    "id": "S_06D:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]気にしない、気にしない。[n]さあ、行こう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Never mind that, never mind that. Come, let's go.\""
   },
   {
    "id": "S_06D:22",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]ええ」",
-   "en": ""
+   "en": "Izumi: \"[S4]Yes.\""
   },
   {
    "id": "S_06D:23",
@@ -195,7 +195,7 @@
     "S0T　泉の表情が、ぱっと明るくなった。E"
    ],
    "jp": "龍居（僕が帰るまで待っていてくれたのかな？）",
-   "en": ""
+   "en": "Tatsui: (Was she waiting all this time for me to come out, I wonder?)"
   },
   {
    "id": "S_06D:24",
@@ -208,7 +208,7 @@
     "（シーン変更　校門　夕方）"
    ],
    "jp": "　数時間後　玄関",
-   "en": ""
+   "en": "A few hours later. The entrance hall."
   },
   {
    "id": "S_06D:25",
@@ -218,7 +218,7 @@
     "S0T　夕方　校門E"
    ],
    "jp": "龍居「[S4]あれ？　泉くん。[n]誰かと待ち合わせ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh? Izumi-kun. Are you meeting someone?\""
   },
   {
    "id": "S_06D:26",
@@ -228,7 +228,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　龍居は校門にたたずむ泉を見つけ[n]声をかけた。",
-   "en": ""
+   "en": "Tatsui has spotted Izumi standing by the school gate, and calls out to her."
   },
   {
    "id": "S_06D:27",
@@ -238,21 +238,21 @@
     "S0T泉「S4あ…、XS10C0,2,4会長…XC0,2,3S4と百合沢さん…」E"
    ],
    "jp": "泉「[S4]あ…、会長…と百合沢さん…」",
-   "en": ""
+   "en": "Izumi: \"[S4]Ah... President... And Yurisawa-san...\""
   },
   {
    "id": "S_06D:28",
    "box": "story",
    "speaker": "",
    "jp": "　泉の表情は龍居の顔を見て一瞬明るくなるが、直後、美織の姿も確認すると、途端に暗くなってしまった。",
-   "en": ""
+   "en": "Izumi's face brightens for a moment at the sight of Tatsui. The next instant she sees Miori too, and it turns dark at once."
   },
   {
    "id": "S_06D:29",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　どうしたの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? What's wrong?\""
   },
   {
    "id": "S_06D:30",
@@ -262,21 +262,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "泉「[S4]なんでもない…。[n]…さよなら」",
-   "en": ""
+   "en": "Izumi: \"[S4]It's nothing... ...Goodbye.\""
   },
   {
    "id": "S_06D:31",
    "box": "story",
    "speaker": "",
    "jp": "　早口にそれだけ言うと[n]泉は走り去ってしまった。",
-   "en": ""
+   "en": "With those few quick words, Izumi runs off."
   },
   {
    "id": "S_06D:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれ？　誰かを待っていたんじゃないのか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh? Wasn't she waiting for someone?\""
   },
   {
    "id": "S_06D:33",
@@ -286,49 +286,49 @@
     "キャラクター表示"
    ],
    "jp": "美織「[S4]わたし…、[n]悪人になった気分です」",
-   "en": ""
+   "en": "Miori: \"[S4]I... feel as if I'm the villain here.\""
   },
   {
    "id": "S_06D:34",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　なんで？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Why?\""
   },
   {
    "id": "S_06D:35",
    "box": "story",
    "speaker": "",
    "jp": "　美織は深く深～くため息をついた。",
-   "en": ""
+   "en": "Miori heaves a deep, deeeep sigh."
   },
   {
    "id": "S_06D:36",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そこまで鈍いと…[n]さすがに『アレ』ですよね…」",
-   "en": ""
+   "en": "Miori: \"[S4]When a person is as dense as all that... it really is a bit... 'you know', isn't it...\""
   },
   {
    "id": "S_06D:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]『アレ』？　『アレ』ってなに？なんなんだ？　一体何がどうしたんだ？　教えてくれよ、美織くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]'You know'? What do you mean, 'you know'? What is it? What on earth is going on? Do tell me, Miori-kun.\""
   },
   {
    "id": "S_06D:38",
    "box": "story",
    "speaker": "",
    "jp": "　美織はもう一度、今度は更に深ぁ～くため息をついた。",
-   "en": ""
+   "en": "Miori heaves another sigh, this one even deeeeper."
   },
   {
    "id": "S_06D:39",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]これじゃ、だめですね…」",
-   "en": ""
+   "en": "Miori: \"[S4]This is hopeless...\""
   }
  ]
 }

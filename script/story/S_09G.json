@@ -12,98 +12,98 @@
     "廊下Ｃ"
    ],
    "jp": "「[S4]会長はん」",
-   "en": ""
+   "en": "\"[S4]Prez-han.\""
   },
   {
    "id": "S_09G:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、花田くん。どうしたの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hello, Hanada-kun. What is it?\""
   },
   {
    "id": "S_09G:3",
    "box": "story",
    "speaker": "",
    "jp": "　花田は龍居と目が合うと顔を[n]真っ赤にしてそっぽを向いてしまった。",
-   "en": ""
+   "en": "The moment their eyes meet, Hanada turns bright red and looks the other way."
   },
   {
    "id": "S_09G:4",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]な、なんちゅーか、[n]こうゆうんて、ウチ初めてやから[n]えっらい照れるわ…、んっ」",
-   "en": ""
+   "en": "Hanada: \"[S4]H-how do I put this? I ain't never done nothin' like this before, so it's awful embarrassin'... Here!\""
   },
   {
    "id": "S_09G:5",
    "box": "story",
    "speaker": "",
    "jp": "　花田は後ろ手に持っていたものを[n]差し出す。いや、その勢いは突き出す[n]という表現のほうが相応しいか。",
-   "en": ""
+   "en": "Hanada holds out what she was hiding behind her back. Or rather, given the force behind it, she thrusts it at him."
   },
   {
    "id": "S_09G:6",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]チョコや。どんなん買うていいかわからへんからテキトーに[n]選んでしもた」",
-   "en": ""
+   "en": "Hanada: \"[S4]It's chocolate. I didn't have a clue what kind to buy ya, so I just grabbed any old one.\""
   },
   {
    "id": "S_09G:7",
    "box": "story",
    "speaker": "",
    "jp": "　確かにコンビニエンスストアなどで[n]ワゴンに積まれているような直径[n]１０ｃｍ弱のハート型の",
-   "en": ""
+   "en": "It is indeed the sort of thing that convenience stores pile up in their bargain bins: a heart-shaped chocolate,"
   },
   {
    "id": "S_09G:8",
    "box": "story",
    "speaker": "",
    "jp": "チョコレートだ。",
-   "en": ""
+   "en": "not quite 10 cm across."
   },
   {
    "id": "S_09G:9",
    "box": "story",
    "speaker": "",
    "jp": "　しかし龍居は、そのワゴンの前で[n]どれにしたらいいかわからず、[n]いつまでもうろうろしている花田が",
-   "en": ""
+   "en": "Still, Tatsui has no trouble picturing Hanada in front of that bin, with no idea which one to take,"
   },
   {
    "id": "S_09G:10",
    "box": "story",
    "speaker": "",
    "jp": "容易に想像出来た。",
-   "en": ""
+   "en": "pacing up and down forever."
   },
   {
    "id": "S_09G:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ありがとう。頂かせてもらうよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Thank you. I'll gladly accept it.\""
   },
   {
    "id": "S_09G:12",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]へへ…。[n]なんやこっぱずかしいわ…。[n]ほなウチ、取材あるから！」",
-   "en": ""
+   "en": "Hanada: \"[S4]Heheh... Boy, is this embarrassin'... Well, I'll be off then, got a story to cover!\""
   },
   {
    "id": "S_09G:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、がんばって」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, good luck with it.\""
   },
   {
    "id": "S_09G:14",
    "box": "story",
    "speaker": "",
    "jp": "　花田は元気に走り去った。",
-   "en": ""
+   "en": "Hanada runs off, full of energy."
   },
   {
    "id": "S_09G:15",
@@ -116,161 +116,161 @@
     "日常１（ド根性）"
    ],
    "jp": "　龍居が、自分の教室に向かっていると校内が妙に騒がしいことに気付いた。",
-   "en": ""
+   "en": "On the way back to his classroom, Tatsui notices that the school is strangely noisy."
   },
   {
    "id": "S_09G:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何だ？　まさか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's this? It couldn't be...\""
   },
   {
    "id": "S_09G:17",
    "box": "story",
    "speaker": "",
    "jp": "　その言葉を受けるように窓の外から[n]おなじみの声が聞こえてきた。",
-   "en": ""
+   "en": "As if in answer, an all too familiar voice comes from outside the window."
   },
   {
    "id": "S_09G:18",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]軟弱な『バレンタイン』などに[n]興じている愚か者たちよ！[W120][n]　食品会社の計略にまんまとはまってチョコを買いあさるなど愚劣極まりないですわ！[X][V14887,14974]　このわたくしが成敗して[n]さしあげますわ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]You fools, making merry over anything as feeble as 'Valentine's Day'! [W120]To fall for a food company's plot and buy up chocolate is the very height of stupidity![X] [V14887,14974]I myself shall pass judgment upon you!!\""
   },
   {
    "id": "S_09G:19",
    "box": "story",
    "speaker": "",
    "jp": "　黒い鉄球のようなロボットに乗った[n]華月が、触手のようなマジックハンドで次々とチョコレートを奪っていく。",
-   "en": ""
+   "en": "Riding a robot like a black iron ball, Kazuki snatches one chocolate after another with its tentacle-like mechanical grabbers."
   },
   {
    "id": "S_09G:20",
    "box": "story",
    "speaker": "",
    "jp": "　チョコを奪われた女生徒や[n]男子生徒たちは悲痛な叫びを上げる。",
-   "en": ""
+   "en": "Robbed of their chocolate, girls and boys alike cry out in anguish."
   },
   {
    "id": "S_09G:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, come now...\""
   },
   {
    "id": "S_09G:22",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が呆気に取られていると、[n]鉄球上の華月がこちらを向いた。",
-   "en": ""
+   "en": "As Tatsui stands there dumbfounded, Kazuki turns his way on top of her iron ball."
   },
   {
    "id": "S_09G:23",
    "box": "story",
    "speaker": "",
    "jp": "　なかば狂気にとらわれたような華月[n]と目が合う。",
-   "en": ""
+   "en": "Their eyes meet. Hers look half mad."
   },
   {
    "id": "S_09G:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]や、やあ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]H-hello there.\""
   },
   {
    "id": "S_09G:25",
    "box": "story",
    "speaker": "",
    "jp": "　途端、華月の表情が[n]すさまじい形相に変わる。",
-   "en": ""
+   "en": "At once, Kazuki's face twists into something terrible to behold."
   },
   {
    "id": "S_09G:26",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様…。[n]それは…な～ん～で～す～の～っ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother... And what, pray... is... thaaaaaat!!\""
   },
   {
    "id": "S_09G:27",
    "box": "story",
    "speaker": "",
    "jp": "　そう、言うが早いかマジックハンドが龍居めがけて襲いかかって来る。",
-   "en": ""
+   "en": "The words are barely out before the grabbers come flying at Tatsui."
   },
   {
    "id": "S_09G:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うわあッ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whoa!\""
   },
   {
    "id": "S_09G:29",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は一目散に逃げ出した。",
-   "en": ""
+   "en": "Tatsui runs for his life."
   },
   {
    "id": "S_09G:30",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お待ちなさい、お兄様！！　そのチョコ、誰にもらったのですか～！[W160][n]　言わなければ痛い目を見ますことよ～ッ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Halt, dear Brother!! Who gave you that chocolaaate!? [W160]Speak, or you shall be made to suffer!!\""
   },
   {
    "id": "S_09G:31",
    "box": "story",
    "speaker": "",
    "jp": "　物凄い勢いで華月が追ってくる。",
-   "en": ""
+   "en": "Kazuki comes after him at a tremendous speed."
   },
   {
    "id": "S_09G:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いったいどうしったて[n]言うんだ！？　…あ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What on earth has gotten into her!? ...Ah.\""
   },
   {
    "id": "S_09G:33",
    "box": "story",
    "speaker": "",
    "jp": "　前方に四戸と五藤を発見する。",
-   "en": ""
+   "en": "Up ahead, he spots Shido and Goto."
   },
   {
    "id": "S_09G:34",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]よお、会長ォ。[n]華月ちゃんに追われてるね？」",
-   "en": ""
+   "en": "Shido: \"[S4]Yo, Prezzz. Kazuki-chan's after ya, huh?\""
   },
   {
    "id": "S_09G:35",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]一体どういうことなんだ！？[n]　君らは一緒じゃないのか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is the meaning of this!? Aren't you two with her?\""
   },
   {
    "id": "S_09G:36",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]いやあ～、[n]オレらにも全然わからねーんだ。[n]昔、なんかあったんじゃねーの？」",
-   "en": ""
+   "en": "Shido: \"[S4]Maaan, we got no clue either. Maybe somethin' happened way back when?\""
   },
   {
    "id": "S_09G:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんかって…、[n]何かあったかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Something... Did something happen, I wonder?\""
   },
   {
    "id": "S_09G:38",
@@ -280,168 +280,168 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "四戸「[S4]さあ？　ハカセくん知ってる？」",
-   "en": ""
+   "en": "Shido: \"[S4]Beats me. Any idea, Professor-kun?\""
   },
   {
    "id": "S_09G:39",
    "box": "story",
    "speaker": "五藤",
    "jp": "五藤「[S4]いえ、博士です…。[W60]あ、きた」",
-   "en": ""
+   "en": "Goto: \"[S4]No. And it's Hiroshi... [W60]Ah, here she comes.\""
   },
   {
    "id": "S_09G:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うわ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whoa!\""
   },
   {
    "id": "S_09G:41",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]に～が～し～ま～せ～ん～[n]わ～よォ～」",
-   "en": ""
+   "en": "Kazuki: \"[S4]You shall not get awaaaaaay!\""
   },
   {
    "id": "S_09G:42",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]ま、がんばって逃げてくれや」",
-   "en": ""
+   "en": "Shido: \"[S4]Well, good luck runnin'.\""
   },
   {
    "id": "S_09G:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そんな、なんとかしてくれよ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, come on, do something about her!\""
   },
   {
    "id": "S_09G:44",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そのチョコ、よこすのよ～！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Give me that chocolaaate!\""
   },
   {
    "id": "S_09G:45",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うわああ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whoaaa!\""
   },
   {
    "id": "S_09G:46",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]お達者でェ～」",
-   "en": ""
+   "en": "Shido: \"[S4]Take caaare, now.\""
   },
   {
    "id": "S_09G:47",
    "box": "story",
    "speaker": "",
    "jp": "　またもや脱兎のごとく逃げ出した[n]龍居であった。",
-   "en": ""
+   "en": "And once again, Tatsui has bolted like a rabbit."
   },
   {
    "id": "S_09G:48",
    "box": "story",
    "speaker": "",
    "jp": "　しばらく走ると今度は美織に出くわした。が、華月はすぐ後ろまで迫ってきている。",
-   "en": ""
+   "en": "After running for a while, he comes across Miori. Kazuki, however, is already right behind him."
   },
   {
    "id": "S_09G:49",
    "box": "story",
    "speaker": "",
    "jp": "止まることは出来ない。",
-   "en": ""
+   "en": "He cannot stop."
   },
   {
    "id": "S_09G:50",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん！[n]　どうしたんですか！？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san! What's the matter!?\""
   },
   {
    "id": "S_09G:51",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]見ての通りだ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Exactly what it looks like!\""
   },
   {
    "id": "S_09G:52",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様～ッ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brotherrr!\""
   },
   {
    "id": "S_09G:53",
    "box": "story",
    "speaker": "",
    "jp": "　龍居にマジックハンドが迫るが[n]身をよじってかわす。",
-   "en": ""
+   "en": "A grabber closes in on Tatsui, but he twists out of the way."
   },
   {
    "id": "S_09G:54",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん！」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san!\""
   },
   {
    "id": "S_09G:55",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]問題ない！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Not a problem!\""
   },
   {
    "id": "S_09G:56",
    "box": "story",
    "speaker": "",
    "jp": "　そういいながらも次々と迫る[n]マジックハンドをかわし続ける。",
-   "en": ""
+   "en": "Even as he says it, he goes on dodging one grabber after another."
   },
   {
    "id": "S_09G:57",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]すぐ、[n]ソルブラストを呼びます！」",
-   "en": ""
+   "en": "Miori: \"[S4]I'll call Solblast right away!\""
   },
   {
    "id": "S_09G:58",
    "box": "story",
    "speaker": "",
    "jp": "　すでに数メートル先にいる龍居は[n]顔だけ美織の方に向けた。",
-   "en": ""
+   "en": "Tatsui, already several meters off, turns only his face toward Miori."
   },
   {
    "id": "S_09G:59",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なるべく早く頼むよ～」",
-   "en": ""
+   "en": "Tatsui: \"[S4]At your earliest convenience, pleeease.\""
   },
   {
    "id": "S_09G:60",
    "box": "story",
    "speaker": "",
    "jp": "　ソルブラストが来るまでの辛抱だ。[n]せっかくのチョコを渡す訳には[n]いかない。",
-   "en": ""
+   "en": "He only has to hold out until Solblast arrives. He can't let that chocolate go, not after it was given to him."
   },
   {
    "id": "S_09G:61",
    "box": "story",
    "speaker": "",
    "jp": "彼女の気持ちが詰まっている[n]のだから。",
-   "en": ""
+   "en": "Her feelings are in it, after all."
   },
   {
    "id": "S_09G:62",
@@ -453,49 +453,49 @@
     "屋上"
    ],
    "jp": "　屋上",
-   "en": ""
+   "en": "The rooftop."
   },
   {
    "id": "S_09G:63",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は追いつめられていた。[n]屋上の柵を背にして華月の操る鉄球と[n]対じする。",
-   "en": ""
+   "en": "Tatsui is cornered. With his back to the rooftop fence, he faces the iron ball at Kazuki's command."
   },
   {
    "id": "S_09G:64",
    "box": "story",
    "speaker": "",
    "jp": "　柵から下を見下ろすと、[n]意外と高さがある。",
-   "en": ""
+   "en": "He looks down over the fence. It is higher than he expected."
   },
   {
    "id": "S_09G:65",
    "box": "story",
    "speaker": "",
    "jp": "　いくら龍居といえどもここから飛び降りては無事ではすまない。",
-   "en": ""
+   "en": "Not even Tatsui could jump from here and walk away unharmed."
   },
   {
    "id": "S_09G:66",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]も～お、逃げ場はありませんわよお兄様～。さあ、お渡しなさい～、[n]チョコを渡すのですゥ～」",
-   "en": ""
+   "en": "Kazuki: \"[S4]There is nowhere left to ruuun, dear Brother. Come, hand it over... Hand over the chocolaaate...\""
   },
   {
    "id": "S_09G:67",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これは何があっても渡せない。[n]大事なものなんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I won't hand this over, whatever happens. It's important to me.\""
   },
   {
    "id": "S_09G:68",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]キィ～！！　許せませんわ～！！[n]　痛い目にあわせちゃいますわよ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Eeeeek!! Unforgivable!! I shall make you suffer for this!!\""
   },
   {
    "id": "S_09G:69",
@@ -505,56 +505,56 @@
     "＃４Ｇ　花田にもらっている場合"
    ],
    "jp": "「[S4]待てェい！！」",
-   "en": ""
+   "en": "\"[S4]Hooold it!!\""
   },
   {
    "id": "S_09G:70",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]誰！？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Who's there!?\""
   },
   {
    "id": "S_09G:71",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]花田くん！…とみんな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hanada-kun! ...And everyone.\""
   },
   {
    "id": "S_09G:72",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]アンタなァ…、[n]やっていい事と[n]悪い事あるの分からんか！！」",
-   "en": ""
+   "en": "Hanada: \"[S4]Listen, you... Dontcha know there's things ya can do and things ya can't!?\""
   },
   {
    "id": "S_09G:73",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お黙りなさい！[n]　むしずが走りますわ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Silence! You make my skin crawl!!\""
   },
   {
    "id": "S_09G:74",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]なんやとぉ？[n]　あんまりワガママ過ぎると[n]『ギャフン』言わすでェ！？」",
-   "en": ""
+   "en": "Hanada: \"[S4]Say whaaat? Keep on bein' such a spoiled brat and I'll make ya say 'Yeowch!', got it!?\""
   },
   {
    "id": "S_09G:75",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]やれるものなら[n]やってごらんなさい！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]By all means try, if you think you can!\""
   },
   {
    "id": "S_09G:76",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]よう言うた！　では皆さん！[n]後はよろしゅうに」",
-   "en": ""
+   "en": "Hanada: \"[S4]Now ya said it! All right, everybody! The rest is up to you!\""
   },
   {
    "id": "S_09G:77",
@@ -567,21 +567,21 @@
     "黄昏"
    ],
    "jp": "華月「[S4]悔し～、覚えてなさいよォ～！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Curses! You shall be sorry for thiiis!\""
   },
   {
    "id": "S_09G:78",
    "box": "story",
    "speaker": "",
    "jp": "　情けない捨てぜりふを残して[n]華月は去っていった。",
-   "en": ""
+   "en": "With that pathetic parting shot, Kazuki is gone."
   },
   {
    "id": "S_09G:79",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]一体、何だったんだ？[n]　病気なのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What was that all about? Could she be ill?\""
   },
   {
    "id": "S_09G:80",
@@ -592,49 +592,49 @@
     "廊下Ｂ"
    ],
    "jp": "　放課後　廊下",
-   "en": ""
+   "en": "After school. A corridor."
   },
   {
    "id": "S_09G:81",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]見取ったで。アレ」",
-   "en": ""
+   "en": "Hanada: \"[S4]I was watchin', y'know. Back there.\""
   },
   {
    "id": "S_09G:82",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]花田くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hanada-kun.\""
   },
   {
    "id": "S_09G:83",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]まったくカッコエーなあ。[n]『これは何があっても渡せない。大事な[n]ものなんだ！』。[W200][n]　聞いてるこっちが恥ずかしくなってくるわ」",
-   "en": ""
+   "en": "Hanada: \"[S4]Boy, ain't you the cool one. 'I won't hand this over, whatever happens. It's important to me!' [W200]I get embarrassed just listenin' to ya.\""
   },
   {
    "id": "S_09G:84",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕にとっては大事なものなんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It is important to me.\""
   },
   {
    "id": "S_09G:85",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]そんな安物とっとと渡せば[n]えーやん。えーカッコして」",
-   "en": ""
+   "en": "Hanada: \"[S4]Ya shoulda just handed over a cheap thing like that. Actin' all cool.\""
   },
   {
    "id": "S_09G:86",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]値段とこれに込められた気持ちは比例しないだろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The price isn't proportional to the feelings that went into it, is it?\""
   },
   {
    "id": "S_09G:87",
@@ -644,28 +644,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "花田「[S4]それがえーカッコしいやっての！　もう、嬉しくなってまうやないか」",
-   "en": ""
+   "en": "Hanada: \"[S4]See, that's what I call a show-off! Aw, now ya gone and made me all happy.\""
   },
   {
    "id": "S_09G:88",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さ、帰ろうか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, shall we go home?\""
   },
   {
    "id": "S_09G:89",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]うん！」",
-   "en": ""
+   "en": "Hanada: \"[S4]Yeah!\""
   },
   {
    "id": "S_09G:90",
    "box": "story",
    "speaker": "",
    "jp": "　花田が満面の笑みでこたえた。",
-   "en": ""
+   "en": "Hanada answers with a beaming smile."
   }
  ]
 }

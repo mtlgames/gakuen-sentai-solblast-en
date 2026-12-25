@@ -15,126 +15,126 @@
     "美織　仮"
    ],
    "jp": "　会議室　放課後",
-   "en": ""
+   "en": "After school. The meeting room."
   },
   {
    "id": "S_12A:2",
    "box": "story",
    "speaker": "",
    "jp": "　体育祭運営委員会の会議終了が[n]宣言され、委員達が退室し始めた。",
-   "en": ""
+   "en": "The meeting of the sports festival committee is declared closed, and the members start to leave the room."
   },
   {
    "id": "S_12A:3",
    "box": "story",
    "speaker": "",
    "jp": "　すると、美織がはじの席の龍居の所へ[S0][T]近寄ってくる。",
-   "en": ""
+   "en": "Then Miori comes over to Tatsui [S0]in his seat at the far end."
   },
   {
    "id": "S_12A:4",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]…どうでした？」",
-   "en": ""
+   "en": "Miori: \"[S4]...How was it?\""
   },
   {
    "id": "S_12A:5",
    "box": "story",
    "speaker": "",
    "jp": "　山のような資料を胸に抱えて、[n]遠慮がちにたずねる。",
-   "en": ""
+   "en": "She asks it shyly, hugging a mountain of documents to her chest."
   },
   {
    "id": "S_12A:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]すばらしい進行だった。[n]何の問題もないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You chaired it splendidly. I have no complaints whatsoever.\""
   },
   {
    "id": "S_12A:7",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が笑って見せると、美織の顔が[n]やや赤らんだ。",
-   "en": ""
+   "en": "Tatsui gives her a smile, and Miori's face reddens a little."
   },
   {
    "id": "S_12A:8",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]よかった…。[n]もう何回もやっているのに、まだ緊張が取れなくて」",
-   "en": ""
+   "en": "Miori: \"[S4]I'm so glad... I've done this so many times now, but I still can't get over my nerves.\""
   },
   {
    "id": "S_12A:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]自分を信じればいいのさ。[n]君は十分いい仕事をしているんだから」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You need only believe in yourself. You're doing a perfectly good job, after all.\""
   },
   {
    "id": "S_12A:10",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも…、やっぱり緊張しちゃいます。何か不手際があったらと思うと…」",
-   "en": ""
+   "en": "Miori: \"[S4]But... I still get nervous. When I think that I might slip up somewhere...\""
   },
   {
    "id": "S_12A:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]失敗も貴重な経験だ。失敗を[n]恐れていたら何も出来ないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Failure is a valuable experience, too. If you're afraid to fail, you'll never get anything done.\""
   },
   {
    "id": "S_12A:12",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が腕を軽く広げて言うと、美織は小さく笑った。",
-   "en": ""
+   "en": "Tatsui says this with his arms lightly spread, and Miori gives a small laugh."
   },
   {
    "id": "S_12A:13",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]…龍居さんがそんな事[n]言っても、ぜんぜん説得力ないですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]...That isn't the least bit convincing coming from you, Tatsui-san.\""
   },
   {
    "id": "S_12A:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Isn't it?\""
   },
   {
    "id": "S_12A:15",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そうですよ。[n]あ、ところで[n]体育祭、どれかに出場しますか？」",
-   "en": ""
+   "en": "Miori: \"[S4]No, it isn't. Oh, by the way, will you be competing in anything at the sports festival?\""
   },
   {
    "id": "S_12A:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まだ、決めてないけど」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I haven't decided yet.\""
   },
   {
    "id": "S_12A:17",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]私は運営委員会の監督に[n]徹するんだと思っていましたけど…」",
-   "en": ""
+   "en": "Miori: \"[S4]I thought you were going to stick to supervising the committee, but...\""
   },
   {
    "id": "S_12A:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、どうしようかと[n]迷ってるんだけどね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I'm still wondering what to do.\""
   },
   {
    "id": "S_12A:19",
@@ -146,7 +146,7 @@
     "＃１Ｂ●やはり競技には参加しない"
    ],
    "jp": "いちおう参加しておく[n]やはり競技には参加しない",
-   "en": ""
+   "en": "I'll enter something, for form's sake.[n]I won't compete after all."
   },
   {
    "id": "S_12A:20",
@@ -156,21 +156,21 @@
     "＃１Ａ"
    ],
    "jp": "龍居「[S4]…う～ん、やっぱり[n]出ておくべきかなぁ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Hmm, perhaps I really ought to enter something.\""
   },
   {
    "id": "S_12A:21",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]なにか希望の種目があれば[n]出場枠を確保しておきますけど？」",
-   "en": ""
+   "en": "Miori: \"[S4]If there's an event you'd like, shall I keep a place open for you?\""
   },
   {
    "id": "S_12A:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]むぅ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm...\""
   },
   {
    "id": "S_12A:23",
@@ -185,7 +185,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "「特にないからまかせるよ」[n]「当たり障りなく騎馬戦あたりかな？」「メインじゃない前座のリレーとか」",
-   "en": ""
+   "en": "\"Nothing in particular. I'll leave it to you.\"[n]\"The cavalry battle, to play it safe?\"[n]\"Some warm-up relay, not a main event.\""
   },
   {
    "id": "S_12A:24",
@@ -196,14 +196,14 @@
     "このルートは＃３Ａに行きます。"
    ],
    "jp": "美織「[S4]わかりました。[n]手配しておきます」",
-   "en": ""
+   "en": "Miori: \"[S4]All right. I'll make the arrangements.\""
   },
   {
    "id": "S_12A:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、よろしく頼むよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, please do.\""
   },
   {
    "id": "S_12A:26",
@@ -213,14 +213,14 @@
     "このルートは＃４に行きます。"
    ],
    "jp": "美織「[S4]わかりました。[n]手配しておきます」",
-   "en": ""
+   "en": "Miori: \"[S4]All right. I'll make the arrangements.\""
   },
   {
    "id": "S_12A:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、よろしく頼むよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, please do.\""
   },
   {
    "id": "S_12A:28",
@@ -230,35 +230,35 @@
     "＃１Ｂ"
    ],
    "jp": "美織「[S4]エキシビジョンレースでも[n]だめですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]How about the exhibition race, at least?\""
   },
   {
    "id": "S_12A:29",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～ん、やっぱり何か出たほうがいいかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm, do you think I ought to enter something after all?\""
   },
   {
    "id": "S_12A:30",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]迷っているのなら[n]出て欲しいです。やはり龍居さん[n]は生徒会長ですから」",
-   "en": ""
+   "en": "Miori: \"[S4]If you're undecided, I'd like you to. You are the student council president, after all, Tatsui-san.\""
   },
   {
    "id": "S_12A:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…わかった。美織君が[n]そういうのなら出る事にしよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Very well. If you say so, Miori-kun, then I shall compete.\""
   },
   {
    "id": "S_12A:32",
    "box": "story",
    "speaker": "",
    "jp": "　美織がにっこりと微笑んだ。",
-   "en": ""
+   "en": "Miori beams at him."
   }
  ]
 }

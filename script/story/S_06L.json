@@ -11,21 +11,21 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_06L:2",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん。わたしの方は終わりましたけど…？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, I've finished my part, but...?\""
   },
   {
    "id": "S_06L:3",
    "box": "story",
    "speaker": "",
    "jp": "　夕闇迫る生徒会室。[n]　書類を机の上で整えながら美織が尋ねる。",
-   "en": ""
+   "en": "Dusk closes in on the student council room. Miori asks this as she straightens the papers on the desk."
   },
   {
    "id": "S_06L:4",
@@ -37,7 +37,7 @@
     "＃Ｂ●「S4そうだな。少し待ってくれ、すぐ終わる」"
    ],
    "jp": "「僕はもう少しやっていく事にするよ」「少し待ってくれ、すぐ終わる」",
-   "en": ""
+   "en": "\"I think I'll keep at it a little longer.\"[n]\"Just wait a moment, I'm nearly done.\""
   },
   {
    "id": "S_06L:5",
@@ -47,28 +47,28 @@
     "＃Ａ　美織と龍居後半（Ａ）"
    ],
    "jp": "美織「[S4]あ…、そうですか…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh... I see...\""
   },
   {
    "id": "S_06L:6",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の言葉を聞くと美織は傍目に[n]分かるほどがっかりした。",
-   "en": ""
+   "en": "At Tatsui's words, Miori is so let down that anyone could see it."
   },
   {
    "id": "S_06L:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　どうかした？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Is something wrong?\""
   },
   {
    "id": "S_06L:8",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いえ！　何でもありません！[n]それじゃ、失礼します！」",
-   "en": ""
+   "en": "Miori: \"[S4]No! It's nothing at all! Now, if you'll excuse me!\""
   },
   {
    "id": "S_06L:9",
@@ -78,14 +78,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　美織は、突然口調を荒げると[n]荒々しくドアを開けていってしまった。",
-   "en": ""
+   "en": "Her tone suddenly sharp, Miori flings the door open and is gone."
   },
   {
    "id": "S_06L:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…？　なにを怒っているんだ？[n]美織くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...? What is she angry about? Miori-kun...\""
   },
   {
    "id": "S_06L:11",
@@ -103,7 +103,7 @@
     "＃Ｂ　美織と龍居後半（Ｂ）"
    ],
    "jp": "　夕方　校門前",
-   "en": ""
+   "en": "Evening. By the school gate."
   },
   {
    "id": "S_06L:12",
@@ -113,14 +113,14 @@
     "（校門　夕方）"
    ],
    "jp": "龍居「[S4]ゴメン。待たせたね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sorry to have kept you waiting.\""
   },
   {
    "id": "S_06L:13",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いえ」",
-   "en": ""
+   "en": "Miori: \"[S4]Not at all.\""
   },
   {
    "id": "S_06L:14",
@@ -130,84 +130,84 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　玄関に一人たたずむ美織が[n]笑顔で答える。",
-   "en": ""
+   "en": "Standing all alone by the entrance, Miori answers with a smile."
   },
   {
    "id": "S_06L:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだ。君に言う事が[n]あったんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, yes. There's something I have to tell you.\""
   },
   {
    "id": "S_06L:16",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え？　なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh? What is it?\""
   },
   {
    "id": "S_06L:17",
    "box": "story",
    "speaker": "",
    "jp": "　なにを想像したのか美織の頬が[n]赤く染まる。",
-   "en": ""
+   "en": "What can she be imagining? A blush spreads over Miori's cheeks."
   },
   {
    "id": "S_06L:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]誕生日、おめでとう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Happy birthday.\""
   },
   {
    "id": "S_06L:19",
    "box": "story",
    "speaker": "",
    "jp": "　美織の表情がほっとしたような、[n]残念なような、それでいて嬉しいような[n]微妙な笑顔になる。",
-   "en": ""
+   "en": "Miori's face turns into a complicated smile: relieved, a little sorry, and yet happy all the same."
   },
   {
    "id": "S_06L:20",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]覚えていてくれたんですね」",
-   "en": ""
+   "en": "Miori: \"[S4]You remembered.\""
   },
   {
    "id": "S_06L:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやあ、はは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, haha...\""
   },
   {
    "id": "S_06L:22",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、美織の誕生日をすっかり忘れていたのであるが、当然そんな事は口には出せない。",
-   "en": ""
+   "en": "Tatsui had, in fact, clean forgotten Miori's birthday. Naturally, he can't say such a thing out loud."
   },
   {
    "id": "S_06L:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、そういう訳だから、[n]今日は美織くんの誕生パーティーと行こうか。２人だけで」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, that being the case, let's have your birthday party today, Miori-kun. Just the two of us.\""
   },
   {
    "id": "S_06L:24",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ほんとですか？　うれしい。[n]さ、行きましょう。龍居さん」",
-   "en": ""
+   "en": "Miori: \"[S4]Really? I'm so happy! Come on, let's go, Tatsui-san.\""
   },
   {
    "id": "S_06L:25",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の袖を引っ張る。",
-   "en": ""
+   "en": "She tugs at his sleeve."
   },
   {
    "id": "S_06L:26",
@@ -217,28 +217,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　こんなにはしゃぐ美織を見るのは、[n]龍居は久しぶりだった。",
-   "en": ""
+   "en": "It has been a long time since Tatsui last saw Miori in such high spirits."
   },
   {
    "id": "S_06L:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]忘れてるって言わなくて[n]良かった…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Thank goodness I didn't tell her I forgot...\""
   },
   {
    "id": "S_06L:28",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]え？　なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Hm? What was that?\""
   },
   {
    "id": "S_06L:29",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、何でもない。[n]さ、行こう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, nothing at all. Come, let's go.\""
   }
  ]
 }

@@ -13,112 +13,112 @@
     "ついりのテーマ"
    ],
    "jp": "翠麗「[S4]おっはよでスゥ～！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Good mooorning!\""
   },
   {
    "id": "S_06G:2",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗が、ばたばたと腕を振り回しながら、駆け寄ってきた。",
-   "en": ""
+   "en": "Tsuiri comes running up, her arms whirling like windmills."
   },
   {
    "id": "S_06G:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]翠麗くん、おはよう。[n]朝から元気だね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good morning, Tsuiri-kun. You're full of energy, and so early in the day.\""
   },
   {
    "id": "S_06G:4",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ハイ！　元気が、翠麗のとりえですヨ。[n]会長さん、会長さん。１２月ですヨ～」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yes! Energy is Tsuiri's strong point! Mr. President, Mr. President! It is Decemberrr!\""
   },
   {
    "id": "S_06G:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、１２月だね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, it's December.\""
   },
   {
    "id": "S_06G:6",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]１２月には『クルシミマス』って行事があるって聞いたでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri hears that December has an event called 'Crisis-mas'!\""
   },
   {
    "id": "S_06G:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これは、またずいぶん『ベタ』な間違いだね…。正しくは『クリスマス』だよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]My, that is a very 'corny' mistake... The correct word is 'Christmas'.\""
   },
   {
    "id": "S_06G:8",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]くりすます？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Christ...mas?\""
   },
   {
    "id": "S_06G:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう。日本ではすでに違う意味合いに、なってしまっているけれど。ところで、誰に聞いたんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. Although here in Japan, it has already come to mean something rather different. By the way, who told you that?\""
   },
   {
    "id": "S_06G:10",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]京子さン」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Kyoko-san!\""
   },
   {
    "id": "S_06G:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あの娘は…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That girl...\""
   },
   {
    "id": "S_06G:12",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]京子さん悪くないですヨ。[n]たぶん、京子さんも間違えちゃったですヨ。あとで教えてあげるですヨ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Kyoko-san is not bad! Maybe Kyoko-san makes a mistake too. Tsuiri will teach her later!\""
   },
   {
    "id": "S_06G:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah...\""
   },
   {
    "id": "S_06G:14",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はあくびを連発しながら登校してくる京子の姿を認め、にやりと笑った。",
-   "en": ""
+   "en": "Tatsui catches sight of Kyoko arriving at school, yawning over and over, and grins."
   },
   {
    "id": "S_06G:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょうどいい所に、[n]京子くんがやってきた。[n]翠麗くん、教えて来るといいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here comes Kyoko-kun, at just the right time. Tsuiri-kun, why don't you go and teach her?\""
   },
   {
    "id": "S_06G:16",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ハーイ。教えてくるでス。[n]京子さーン」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yeees! Tsuiri goes to teach! Kyoko-saaan!\""
   },
   {
    "id": "S_06G:17",
@@ -130,7 +130,7 @@
     "う！S4　翠麗…に会長！」E"
    ],
    "jp": "京子「[S4]…んあぁぁ…ふ…？[n]　う！　翠麗…に会長！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]...Nwaaah... fwah...? Urk! Tsuiri... and the Prez!\""
   },
   {
    "id": "S_06G:18",
@@ -141,7 +141,7 @@
     "０口パク起動"
    ],
    "jp": "翠麗「[S4]京子さん、京子さん！[W50][n]えとね、えとね、『クルシミマス』はァ『クルシミマス』でなくて、『クリス[n]マス』言うんですヨ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Kyoko-san, Kyoko-san! [W50]Um, um, 'Crisis-mas' is not 'Crisis-mas'! People say 'Christmas'!\""
   },
   {
    "id": "S_06G:19",
@@ -152,21 +152,21 @@
     "１口パク起動"
    ],
    "jp": "京子「[S4]あー…、そう？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Uhhh... That so?\""
   },
   {
    "id": "S_06G:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]京子くん、翠麗くんから『正しいクリスマス』を教わるように、ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kyoko-kun, do let Tsuiri-kun teach you all about the 'correct Christmas', won't you?\""
   },
   {
    "id": "S_06G:21",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]あ、わるかったよォ」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Ah, my baaad, okay?\""
   },
   {
    "id": "S_06G:22",
@@ -177,7 +177,7 @@
     "０口パク起動"
    ],
    "jp": "翠麗「[S4]ナゼ、あやまるですカ？[n]　京子さん、なにか悪いこと[n]したですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Why does Kyoko-san say sorry? Did Kyoko-san do something bad?\""
   },
   {
    "id": "S_06G:23",
@@ -188,7 +188,7 @@
     "１口パク起動"
    ],
    "jp": "京子「[S4]う…、いや、なんだ…。[n]おい、会長！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Urk... No, it's, uh... Hey, Prez!\""
   },
   {
    "id": "S_06G:24",
@@ -199,7 +199,7 @@
     "１口パク停止"
    ],
    "jp": "龍居「[S4]はっはっは、[n]では僕はお先に失礼」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ha ha ha. Well then, I'll be going on ahead.\"[X]"
   }
  ]
 }

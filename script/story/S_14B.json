@@ -14,84 +14,84 @@
     "いずみのテーマ"
    ],
    "jp": "わたり廊下",
-   "en": ""
+   "en": "The covered walkway."
   },
   {
    "id": "S_14B:2",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…生徒会長」",
-   "en": ""
+   "en": "Izumi: \"[S4]...President.\""
   },
   {
    "id": "S_14B:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おや、奇遇だね。[n]どうしたの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, what a coincidence. What is it?\""
   },
   {
    "id": "S_14B:4",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…これ」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Here.\""
   },
   {
    "id": "S_14B:5",
    "box": "story",
    "speaker": "",
    "jp": "　と差し出した泉の手のひらには[n]白い錠剤が二粒ほど乗っている。",
-   "en": ""
+   "en": "She holds out her hand. On her palm lie two white pills."
   },
   {
    "id": "S_14B:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これ…、なに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And these... are?\""
   },
   {
    "id": "S_14B:7",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]飲んで」",
-   "en": ""
+   "en": "Izumi: \"[S4]Take them.\""
   },
   {
    "id": "S_14B:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ビタミン剤か何か？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Are they vitamins, or something of the kind?\""
   },
   {
    "id": "S_14B:9",
    "box": "story",
    "speaker": "",
    "jp": "　泉、無言でうなずく。",
-   "en": ""
+   "en": "Izumi nods without a word."
   },
   {
    "id": "S_14B:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ありがたく頂くよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Then I gratefully accept.\""
   },
   {
    "id": "S_14B:11",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]それじゃ」",
-   "en": ""
+   "en": "Izumi: \"[S4]Bye, then.\""
   },
   {
    "id": "S_14B:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、うん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, yes.\""
   },
   {
    "id": "S_14B:13",
@@ -102,28 +102,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　用を済ませると泉は去っていった。[S0][T]　傍らにいた敦也が[n]龍居の手の中を覗き込む。",
-   "en": ""
+   "en": "Her business done, Izumi walks away. [S0]Atsuya, who has been standing by, peers into Tatsui's hand."
   },
   {
    "id": "S_14B:14",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんだこれ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What's that?\""
   },
   {
    "id": "S_14B:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]彼女の手製かな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Something she made herself, maybe?\""
   },
   {
    "id": "S_14B:16",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]おいおい、[n]それ、ヤバくないか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Whoa, whoa, man. Isn't that kinda dangerous?\""
   },
   {
    "id": "S_14B:17",
@@ -135,7 +135,7 @@
     "＃４Ｂ●「S4うーむ…、確かに」"
    ],
    "jp": "「ま、死にはしないだろ」[n]「うーむ…、確かに」",
-   "en": ""
+   "en": "\"Oh, it won't kill me.\"[n]\"Hmm... good point.\""
   },
   {
    "id": "S_14B:18",
@@ -146,21 +146,21 @@
     "敦也"
    ],
    "jp": "敦也「[S4]しらねーぞォ、どうなっても」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Don't blame me for what happens, man.\""
   },
   {
    "id": "S_14B:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大丈夫だって、[n]彼女がせっかく作ってくれたんだから[n]あまり言うなよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'll be fine. She went to the trouble of making them for me, so don't be like that.\""
   },
   {
    "id": "S_14B:20",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]う～む…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hmmm...\""
   },
   {
    "id": "S_14B:21",
@@ -173,14 +173,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "敦也「[S4]やめとけよ。彼女、素人だろ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Don't do it, man. She's an amateur, right?\""
   },
   {
    "id": "S_14B:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうだな。やめておこう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yeah, you're right. I'd better not.\""
   },
   {
    "id": "S_14B:23",
@@ -192,49 +192,49 @@
     "＃５　同日　生徒会室　昼休み"
    ],
    "jp": "龍居「[S4]…、甘かっ…た」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...I was... too naive...\""
   },
   {
    "id": "S_14B:24",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の顔にはおびただしい量の[n]脂汗が浮かんでいる。",
-   "en": ""
+   "en": "Tatsui's face is covered in an extraordinary quantity of greasy sweat."
   },
   {
    "id": "S_14B:25",
    "box": "story",
    "speaker": "",
    "jp": "　顔は紅潮を通り越して既に[n]紫色になりかかっている。",
-   "en": ""
+   "en": "It has gone well past red and is already turning purple."
   },
   {
    "id": "S_14B:26",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]フ…、フフ、ハハハ…、[n]不覚だ。このような事で…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Heh... heheh, hahaha... How careless of me. That a thing like this should be...\""
   },
   {
    "id": "S_14B:27",
    "box": "story",
    "speaker": "",
    "jp": "　どうきは更に激しくなり、[n]体中が激しく脈打つ。まるで体内で[n]火山が爆発したかのような状態だ。",
-   "en": ""
+   "en": "His heart races faster still, and his whole body throbs. It is as if a volcano had erupted inside him."
   },
   {
    "id": "S_14B:28",
    "box": "story",
    "speaker": "",
    "jp": "　視界は歪み、[n]意識がもうろうとしてくる。",
-   "en": ""
+   "en": "His vision warps, and his mind begins to cloud over."
   },
   {
    "id": "S_14B:29",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ここ…までか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So this... is the end...\""
   },
   {
    "id": "S_14B:30",
@@ -244,28 +244,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "美織「[S4]龍居さん！！」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san!!\""
   },
   {
    "id": "S_14B:31",
    "box": "story",
    "speaker": "",
    "jp": "　今にも事切れんその時、[n]美織が現れた。",
-   "en": ""
+   "en": "He is just about to breathe his last when Miori appears."
   },
   {
    "id": "S_14B:32",
    "box": "story",
    "speaker": "",
    "jp": "　が、その脇を疾風の如き黒い影が[n]すり抜けた、…ような気がした。",
-   "en": ""
+   "en": "But a black shadow shoots past her like a gale... or so it seems to him."
   },
   {
    "id": "S_14B:33",
    "box": "story",
    "speaker": "",
    "jp": "　その時、[n]既に龍居の意識は無かった。",
-   "en": ""
+   "en": "By then, Tatsui is already unconscious."
   },
   {
    "id": "S_14B:34",
@@ -278,7 +278,7 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　昼休み　食後　生徒会室",
-   "en": ""
+   "en": "Lunch break, after the meal. The student council room."
   },
   {
    "id": "S_14B:35",
@@ -288,28 +288,28 @@
     "＃５Ｂ　生徒会室　昼休み　食事終了"
    ],
    "jp": "　龍居と美織、[n]食後のお茶を楽しんでいる。",
-   "en": ""
+   "en": "Tatsui and Miori are enjoying an after-lunch cup of tea."
   },
   {
    "id": "S_14B:36",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、十代の若者の趣味にしては[n]渋い…。",
-   "en": ""
+   "en": "Rather elderly tastes, though, for a pair of teenagers..."
   },
   {
    "id": "S_14B:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やはり食後は緑茶だねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There really is nothing like green tea after a meal.\""
   },
   {
    "id": "S_14B:38",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ええ、ほんとに…あら、[n]泉さん」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes, there really isn't... Oh, Izumi-san.\""
   },
   {
    "id": "S_14B:39",
@@ -319,14 +319,14 @@
     "いずみのテーマ"
    ],
    "jp": "　いつの間にか泉が[n]入り口に立っている。",
-   "en": ""
+   "en": "Izumi is standing in the doorway. Nobody noticed her arrive."
   },
   {
    "id": "S_14B:40",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はほんの少し驚いた。",
-   "en": ""
+   "en": "Tatsui is ever so slightly startled."
   },
   {
    "id": "S_14B:41",
@@ -336,49 +336,49 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]どう…したの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's... the matter?\""
   },
   {
    "id": "S_14B:42",
    "box": "story",
    "speaker": "",
    "jp": "　泉の表情がほんの少し強張っている[n]ような気がしないでも…、[n]いや、確かに強張っている。",
-   "en": ""
+   "en": "Izumi's face might be just a little tense... or it might— no, it definitely is."
   },
   {
    "id": "S_14B:43",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]飲んだ？」",
-   "en": ""
+   "en": "Izumi: \"[S4]Did you take them?\""
   },
   {
    "id": "S_14B:44",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, y-yes.\""
   },
   {
    "id": "S_14B:45",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]うそ、飲んでない」",
-   "en": ""
+   "en": "Izumi: \"[S4]Liar. You didn't.\""
   },
   {
    "id": "S_14B:46",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]い、いや、実は…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]N-no, well, the truth is...\""
   },
   {
    "id": "S_14B:47",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]言い訳なんかいらない。[n]信じられないのね？」",
-   "en": ""
+   "en": "Izumi: \"[S4]I don't want excuses. You don't trust me, do you?\""
   },
   {
    "id": "S_14B:48",
@@ -390,7 +390,7 @@
     "＃５ＢＢ●「S4すまない、飲むよ」"
    ],
    "jp": "「ごめん、いくら君が天才でも…」[n]「すまない、飲むよ」",
-   "en": ""
+   "en": "\"Sorry, even if you are a genius...\"[n]\"I'm sorry. I'll take them.\""
   },
   {
    "id": "S_14B:49",
@@ -400,42 +400,42 @@
     "＃５ＢＡ"
    ],
    "jp": "泉「[S4]そう…、さよなら」",
-   "en": ""
+   "en": "Izumi: \"[S4]I see... Goodbye.\""
   },
   {
    "id": "S_14B:50",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと泉は出ていってしまった。",
-   "en": ""
+   "en": "With that, Izumi walks out."
   },
   {
    "id": "S_14B:51",
    "box": "story",
    "speaker": "",
    "jp": "　すると、今まで傍らで見ていた[n]美織が身を龍居に詰め寄ってきた。",
-   "en": ""
+   "en": "Miori, who has been watching from the side all along, now closes in on Tatsui."
   },
   {
    "id": "S_14B:52",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]今のはいくらなんでも[n]ひどいですよ。[n]　私、龍居さん見損ないました！」",
-   "en": ""
+   "en": "Miori: \"[S4]That was just too cruel, whatever your reasons. I've lost all respect for you, Tatsui-san!\""
   },
   {
    "id": "S_14B:53",
    "box": "story",
    "speaker": "",
    "jp": "　一気にそれだけ言うと美織は[n]生徒会室を出ていってしまった。",
-   "en": ""
+   "en": "She says it all in one breath, and then Miori too walks out of the student council room."
   },
   {
    "id": "S_14B:54",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織君…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun...\""
   },
   {
    "id": "S_14B:55",
@@ -445,49 +445,49 @@
     "（ＳＥ「S4ドゴーン！」）"
    ],
    "jp": "　龍居が呆気に取られていると、[n]突然、背後で轟音が鳴り響いた。",
-   "en": ""
+   "en": "Tatsui is still standing there dumbfounded when a sudden roar rings out behind him."
   },
   {
    "id": "S_14B:56",
    "box": "story",
    "speaker": "",
    "jp": "　後ろを見てみると華月が巨大な[n]ロボットの上に仁王立ちしている。",
-   "en": ""
+   "en": "He turns to look. There stands Kazuki, legs planted wide, on top of a gigantic robot."
   },
   {
    "id": "S_14B:57",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]！　ソルブラスト出…[n]　うっ…華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]! Solblast, move ou— Urk... Kazuki.\""
   },
   {
    "id": "S_14B:58",
    "box": "story",
    "speaker": "",
    "jp": "　龍居のセリフの途中で華月は[n]メガホンでその声を遮った。",
-   "en": ""
+   "en": "Halfway through his line, Kazuki drowns him out with a megaphone."
   },
   {
    "id": "S_14B:59",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]私も見損ないましたわ！[n]今日のお兄様は私のライバルに値しませんわ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]I, too, have lost all respect for you! Today, dear Brother, you are not worthy to be my rival!\""
   },
   {
    "id": "S_14B:60",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うとロボットごと飛び上がり[n]いずこかへと去ってしまった。",
-   "en": ""
+   "en": "With that, she soars up into the air, robot and all, and is gone, who knows where."
   },
   {
    "id": "S_14B:61",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki...\""
   },
   {
    "id": "S_14B:62",
@@ -498,28 +498,28 @@
     "一ノ瀬"
    ],
    "jp": "二藤「[S4]いやー、実際のとこ、[n]サイテーな男だね」",
-   "en": ""
+   "en": "Nito: \"[S4]Yeah, y'know, gotta be honest here. As guys go, you're the worst.\""
   },
   {
    "id": "S_14B:63",
    "box": "story",
    "speaker": "",
    "jp": "　振り向くと一ノ瀬と二藤の二人が。",
-   "en": ""
+   "en": "He turns around. There stand Ichinose and Nito."
   },
   {
    "id": "S_14B:64",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]ああ、サイテーだ」",
-   "en": ""
+   "en": "Ichinose: \"[S4]Yes. The worst.\""
   },
   {
    "id": "S_14B:65",
    "box": "story",
    "speaker": "",
    "jp": "　二人はそれだけ言うと[n]去ってしまった。",
-   "en": ""
+   "en": "That is all they have to say, and then the two of them are gone."
   },
   {
    "id": "S_14B:66",
@@ -529,7 +529,7 @@
     "三条"
    ],
    "jp": "龍居「[S4]み、みんなでよってたかって…[n]僕が何をしたと言うんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]E-everyone is ganging up on me... What am I supposed to have done?\""
   },
   {
    "id": "S_14B:67",
@@ -539,42 +539,42 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "三条「[S4]それが悪いのだ。愚か者め」",
-   "en": ""
+   "en": "Sanjo: \"[S4]That you must ask is your crime, you fool.\""
   },
   {
    "id": "S_14B:68",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う…、三条君まで…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Urk... Sanjo-kun, not you too...\""
   },
   {
    "id": "S_14B:69",
    "box": "story",
    "speaker": "",
    "jp": "　唐突に現れた三条、[n]それだけ言うと去っていってしまった。",
-   "en": ""
+   "en": "Sanjo, who has appeared out of nowhere, says only that, and then she too is gone."
   },
   {
    "id": "S_14B:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]敦也のせいだぞぉ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]This is your fault, Atsuyaaa...\""
   },
   {
    "id": "S_14B:71",
    "box": "story",
    "speaker": "",
    "jp": "　泣き言も空しく響く。",
-   "en": ""
+   "en": "His whimpering rings out to no avail."
   },
   {
    "id": "S_14B:72",
    "box": "story",
    "speaker": "",
    "jp": "　まだまだ未熟な龍居であった。",
-   "en": ""
+   "en": "Tatsui still has a long, long way to go."
   },
   {
    "id": "S_14B:73",
@@ -587,70 +587,70 @@
     "0,美織"
    ],
    "jp": "　龍居はしぶしぶと薬を飲みくだした。",
-   "en": ""
+   "en": "Reluctantly, Tatsui gulps down the pills."
   },
   {
    "id": "S_14B:74",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…！　なん…だ…！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...! What... is... this...!?\""
   },
   {
    "id": "S_14B:75",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の顔におびただしい量の[n]脂汗が浮かんできた。",
-   "en": ""
+   "en": "An extraordinary quantity of greasy sweat breaks out on Tatsui's face."
   },
   {
    "id": "S_14B:76",
    "box": "story",
    "speaker": "",
    "jp": "　顔は紅潮を通り越して既に[n]紫色になりかかっている。",
-   "en": ""
+   "en": "It has gone well past red and is already turning purple."
   },
   {
    "id": "S_14B:77",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]フ…、フフ、泉…君、[n]ちょっ…と、[n]効きすぎ…じゃ…ないか…な…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Heh... heheh, Izumi...-kun, aren't these... a little... too... effective...?\""
   },
   {
    "id": "S_14B:78",
    "box": "story",
    "speaker": "",
    "jp": "　どうきは更に激しくなり、[n]体中が激しく脈打つ。まるで体内で[n]火山が爆発したかのような状態だ。",
-   "en": ""
+   "en": "His heart races faster still, and his whole body throbs. It is as if a volcano had erupted inside him."
   },
   {
    "id": "S_14B:79",
    "box": "story",
    "speaker": "",
    "jp": "　視界は歪み、[n]意識がもうろうとしてくる。",
-   "en": ""
+   "en": "His vision warps, and his mind begins to cloud over."
   },
   {
    "id": "S_14B:80",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ここ…までか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So this... is the end...\""
   },
   {
    "id": "S_14B:81",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん！！」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san!!\""
   },
   {
    "id": "S_14B:82",
    "box": "story",
    "speaker": "",
    "jp": "　今にも事切れんその時、[n]美織が叫んだ。",
-   "en": ""
+   "en": "He is just about to breathe his last when Miori cries out."
   },
   {
    "id": "S_14B:83",
@@ -660,14 +660,14 @@
     "シナリオ矛盾、このシーンは美織が始めからいます。"
    ],
    "jp": "　が、その脇を疾風の如く泉が[n]がすり抜けた…様な気がした。",
-   "en": ""
+   "en": "But Izumi shoots past her like a gale... or so it seems to him."
   },
   {
    "id": "S_14B:84",
    "box": "story",
    "speaker": "",
    "jp": "　その時、[n]既に龍居の意識は無かった。",
-   "en": ""
+   "en": "By then, Tatsui is already unconscious."
   },
   {
    "id": "S_14B:85",
@@ -681,105 +681,105 @@
     "１＆２"
    ],
    "jp": "「[S4]…さん！　た…いさ…！[n]たつ…さん！　龍居さん！！」",
-   "en": ""
+   "en": "\"[S4]...-san! Ta...i-sa...! Tatsu...-san! Tatsui-san!!\""
   },
   {
    "id": "S_14B:86",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ…れ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wh... what?\""
   },
   {
    "id": "S_14B:87",
    "box": "story",
    "speaker": "",
    "jp": "　あれから十数分後、[n]龍居は美織の自分を呼ぶ声で目覚めた。",
-   "en": ""
+   "en": "Some ten minutes later, Tatsui wakes to the sound of Miori calling his name."
   },
   {
    "id": "S_14B:88",
    "box": "story",
    "speaker": "",
    "jp": "　目覚めたばかりだが意識は意外と[n]はっきりしている。むしろ以前よりすっきりしたぐらいだ。",
-   "en": ""
+   "en": "For someone who has only just come to, his head is surprisingly clear. If anything, he feels fresher than before."
   },
   {
    "id": "S_14B:89",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]私…！[n]　龍居さん死んじゃうかと[n]おもっ…！！」",
-   "en": ""
+   "en": "Miori: \"[S4]I...! Tatsui-san, I thought you were going to d...!!\""
   },
   {
    "id": "S_14B:90",
    "box": "story",
    "speaker": "",
    "jp": "　そこから先が言葉にならない。",
-   "en": ""
+   "en": "She can't get the rest of the words out."
   },
   {
    "id": "S_14B:91",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大丈夫。[n]僕はそう簡単には死なないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's all right. I don't die as easily as that.\""
   },
   {
    "id": "S_14B:92",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はそう言うと[n]美織の頭をなでた。",
-   "en": ""
+   "en": "With these words, Tatsui pats Miori on the head."
   },
   {
    "id": "S_14B:93",
    "box": "story",
    "speaker": "",
    "jp": "　周りを見ると美織の他にもう１人[n]いる事にすぐ気付いた。",
-   "en": ""
+   "en": "Looking around, he soon notices that Miori is not the only one here."
   },
   {
    "id": "S_14B:94",
    "box": "story",
    "speaker": "",
    "jp": "　彼女は居心地が悪そうに[n]入り口付近に背を向けてたっている。",
-   "en": ""
+   "en": "The other girl is standing near the door, ill at ease, with her back to them."
   },
   {
    "id": "S_14B:95",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]泉君。[n]　君…だよね？[n]　僕を助けてくれたのは」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Izumi-kun. It was you... wasn't it? The one who saved me.\""
   },
   {
    "id": "S_14B:96",
    "box": "story",
    "speaker": "",
    "jp": "　龍居に声をかけられると泉はビクッと背中を震わせてから顔をこちらに向けずにぼそぼそと声を絞り出した。",
-   "en": ""
+   "en": "At his voice, Izumi's back gives a start. Without turning her face to him, she forces out a mumble."
   },
   {
    "id": "S_14B:97",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]わた…！　私のミスだから…、[n]好きなように処分していいわ」",
-   "en": ""
+   "en": "Izumi: \"[S4]I...! It was my mistake... Punish me however you like.\""
   },
   {
    "id": "S_14B:98",
    "box": "story",
    "speaker": "",
    "jp": "　泉に近づき肩に手を乗せる。",
-   "en": ""
+   "en": "Tatsui goes over to her and puts a hand on her shoulder."
   },
   {
    "id": "S_14B:99",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そんなに…」[X][W20][V8115,8164][X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]There's no need to be so...\"[X][W20][V8115,8164][X]"
   },
   {
    "id": "S_14B:100",
@@ -789,21 +789,21 @@
     "（ドゴーンと言うカンジのＳＥ）"
    ],
    "jp": "　龍居のセリフをかき消すように[n]突然轟音が鳴り響く。",
-   "en": ""
+   "en": "As if to drown out his words, a thunderous roar suddenly rings out."
   },
   {
    "id": "S_14B:101",
    "box": "story",
    "speaker": "",
    "jp": "　生徒会室のすぐ前に巨大な塊…[n]いやロボットがそびえ立っている。",
-   "en": ""
+   "en": "Right outside the student council room looms a gigantic lump of... no, a robot."
   },
   {
    "id": "S_14B:102",
    "box": "story",
    "speaker": "",
    "jp": "　そしてその上にはおなじみの人達が。",
-   "en": ""
+   "en": "And on top of it, the usual crowd."
   },
   {
    "id": "S_14B:103",
@@ -813,77 +813,77 @@
     "（「S4ツピー」と言うカンジの拡声器のスイッチを入れた時のようなＳＥ）"
    ],
    "jp": "華月「[S4]ホーッホッホッホ！[n]　お兄様、覚悟なさい！[n]　今日こそ…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Hohohoho! Dear Brother, prepare yourself! Today, at long last...\""
   },
   {
    "id": "S_14B:104",
    "box": "story",
    "speaker": "",
    "jp": "　そこまで言ってから[n]『異変』に気付く。",
-   "en": ""
+   "en": "Having got that far, she notices that something is 'amiss'."
   },
   {
    "id": "S_14B:105",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あら、直ってる」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Oh. He is cured.\""
   },
   {
    "id": "S_14B:106",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]直ってますね」",
-   "en": ""
+   "en": "Sanjo: \"[S4]He is indeed cured.\""
   },
   {
    "id": "S_14B:107",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]ピンピンしてるよ」",
-   "en": ""
+   "en": "Nito: \"[S4]Fit as a fiddle, y'know.\""
   },
   {
    "id": "S_14B:108",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]…」",
-   "en": ""
+   "en": "Ichinose: \"[S4]...\""
   },
   {
    "id": "S_14B:109",
    "box": "story",
    "speaker": "",
    "jp": "　傍らの三条に食ってかかる。",
-   "en": ""
+   "en": "Kazuki rounds on Sanjo at her side."
   },
   {
    "id": "S_14B:110",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]ちょっと！？[n]お兄様が死にかけてると言うのは[n]うそなの！？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]One moment!? Was it a lie that dear Brother was at death's door!?\""
   },
   {
    "id": "S_14B:111",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]いえ、確かな情報ですが」",
-   "en": ""
+   "en": "Sanjo: \"[S4]No, the information was reliable.\""
   },
   {
    "id": "S_14B:112",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]お昼ご飯の片づけに[n]手間取っちゃったからねえ」",
-   "en": ""
+   "en": "Nito: \"[S4]Well, clearin' up after lunch took us kinda long, y'know.\""
   },
   {
    "id": "S_14B:113",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]その間に…」",
-   "en": ""
+   "en": "Ichinose: \"[S4]And in the meantime...\""
   },
   {
    "id": "S_14B:114",
@@ -893,21 +893,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "華月「[S4]キィ～～ッ！！　なんてこと！[n]とにかく！　やっておしまいなさい！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Eeeeek!! Of all the outrageous things! No matter! Crush them!\""
   },
   {
    "id": "S_14B:115",
    "box": "story",
    "speaker": "",
    "jp": "　ロボットが巨大な腕を振り上げる。",
-   "en": ""
+   "en": "The robot raises its enormous arms."
   },
   {
    "id": "S_14B:116",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]よし！　ソルブラスト出動だ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Very well! Solblast, move out!\""
   },
   {
    "id": "S_14B:117",
@@ -920,21 +920,21 @@
     "校庭"
    ],
    "jp": "龍居「[S4]泉君！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Izumi-kun!\""
   },
   {
    "id": "S_14B:118",
    "box": "story",
    "speaker": "",
    "jp": "　泉はその声に答えずそのまま去ろうとするが、龍居は駆け寄って呼び止めた。",
-   "en": ""
+   "en": "Izumi starts to walk away without answering, but Tatsui runs after her and stops her."
   },
   {
    "id": "S_14B:119",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]私のせいでこんなことに[n]なってしまって…」",
-   "en": ""
+   "en": "Izumi: \"[S4]It's my fault that it... that it all turned out like this...\""
   },
   {
    "id": "S_14B:120",
@@ -944,49 +944,49 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]泉君、さっき言えなかったけど…あれは生命活動を活性化させる[n]薬かなんかだったんだよね？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Izumi-kun, I couldn't say so earlier, but... that was some kind of medicine to stimulate the vital functions, wasn't it?\""
   },
   {
    "id": "S_14B:121",
    "box": "story",
    "speaker": "",
    "jp": "　泉はうなずくのが精いっぱいのように見え…無い事もない。",
-   "en": ""
+   "en": "A nod might be all that Izumi can manage... or it might not."
   },
   {
    "id": "S_14B:122",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さすがに驚いたけどあの後、[n]体の調子がすごくいいんだ。あの薬のおかげだよね？　ありがとう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It did give me a shock, I admit, but I've felt wonderful ever since. That's thanks to your medicine, isn't it? Thank you.\""
   },
   {
    "id": "S_14B:123",
    "box": "story",
    "speaker": "",
    "jp": "　泉は驚いた様な顔をしている。",
-   "en": ""
+   "en": "Izumi looks surprised."
   },
   {
    "id": "S_14B:124",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]でも、[n]今度はもう少しお手柔らかにね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do go a little easier on me next time, though.\""
   },
   {
    "id": "S_14B:125",
    "box": "story",
    "speaker": "",
    "jp": "　龍居のセリフに[n]泉の表情も和らいだ。",
-   "en": ""
+   "en": "At Tatsui's words, Izumi's face softens too."
   },
   {
    "id": "S_14B:126",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]うん」",
-   "en": ""
+   "en": "Izumi: \"[S4]Okay.\""
   }
  ]
 }

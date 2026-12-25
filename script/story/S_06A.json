@@ -14,7 +14,7 @@
     "かりんのテーマ"
    ],
    "jp": "　放課後　廊下",
-   "en": ""
+   "en": "After school. The corridor."
   },
   {
    "id": "S_06A:2",
@@ -24,14 +24,14 @@
     "キャラクター表示"
    ],
    "jp": "火燐「[S4]おはよ！　会長さん」",
-   "en": ""
+   "en": "Karin: \"[S4]Morning, Mr. President!\""
   },
   {
    "id": "S_06A:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おはよう、火燐くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good morning, Karin-kun.\""
   },
   {
    "id": "S_06A:4",
@@ -41,49 +41,49 @@
     "キャラクターの表情を指定します（Ｘ座標のキャラクター番号指定）"
    ],
    "jp": "火燐「[S4]んふ～」",
-   "en": ""
+   "en": "Karin: \"[S4]Eheheee!\""
   },
   {
    "id": "S_06A:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうしたんだい？[n]　そんなにニヤけて」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it? You're grinning from ear to ear.\""
   },
   {
    "id": "S_06A:6",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]もお、１２月だね」",
-   "en": ""
+   "en": "Karin: \"[S4]It's December already, huh!\""
   },
   {
    "id": "S_06A:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、そうだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, so it is.\""
   },
   {
    "id": "S_06A:8",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]１２月といえばァ…」",
-   "en": ""
+   "en": "Karin: \"[S4]And when you say Decemberrr...\""
   },
   {
    "id": "S_06A:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]２学期の終了と…、師走…というところかな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You say the end of the second term, and... the year-end rush, I suppose.\""
   },
   {
    "id": "S_06A:10",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]あー、もお、１２月といえば、[n]クリスマスだよぉ」",
-   "en": ""
+   "en": "Karin: \"[S4]Aww, c'mon! When you say December, you say Christmas!\""
   },
   {
    "id": "S_06A:11",
@@ -93,7 +93,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]ああ、そういえば」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, now that you mention it.\""
   },
   {
    "id": "S_06A:12",
@@ -103,42 +103,42 @@
     "キャラクターの表情を指定します（Ｘ座標のキャラクター番号指定）"
    ],
    "jp": "火燐「[S4]こんなワクワクする事、忘れちゃだめだよぉ」",
-   "en": ""
+   "en": "Karin: \"[S4]It's sooo exciting, you can't just go and forget it!\""
   },
   {
    "id": "S_06A:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやあ、なぜか僕はクリスマスと縁がなくてね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, for some reason, Christmas and I have never had much to do with each other.\""
   },
   {
    "id": "S_06A:14",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]そうなの？」",
-   "en": ""
+   "en": "Karin: \"[S4]Really?\""
   },
   {
    "id": "S_06A:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかし、クリスマスと言っても、まだ、半月以上先だよ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But even if you say Christmas, it's still more than half a month away, isn't it?\""
   },
   {
    "id": "S_06A:16",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]いーの！　ぼく、楽しみで[n]がまん出来ないんだもん」",
-   "en": ""
+   "en": "Karin: \"[S4]That's okay! I'm looking forward to it so much, I just can't wait!\""
   },
   {
    "id": "S_06A:17",
    "box": "story",
    "speaker": "",
    "jp": "　確かに火燐は落ちつきがない。[n]龍居は苦笑をもらした。",
-   "en": ""
+   "en": "Karin certainly can't keep still. A wry smile escapes Tatsui."
   },
   {
    "id": "S_06A:18",
@@ -148,14 +148,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]クリスマスなんて、そんなに楽しみな事あったかな？　あ、もしかしてサンタクロースとか信じてるの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Was Christmas ever that much to look forward to? Ah, could it be that you believe in Santa Claus?\""
   },
   {
    "id": "S_06A:19",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]アハハハ！　まっさか～。[n]ぼくだってそのぐらい分かってるよ」",
-   "en": ""
+   "en": "Karin: \"[S4]Ahahaha! No waaay! Even I know that much!\""
   },
   {
    "id": "S_06A:20",
@@ -165,14 +165,14 @@
     "（ＳＥ　チャイム）"
    ],
    "jp": "火燐「[S4]あ、授業始まっちゃう。じゃ、会長さん、また後でね～」",
-   "en": ""
+   "en": "Karin: \"[S4]Ah, class is starting! Okay, Mr. President, see you laterrr!\""
   },
   {
    "id": "S_06A:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes.\""
   },
   {
    "id": "S_06A:22",
@@ -183,7 +183,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　彼女はなにが言いたかったのだろう、と龍居は考えながら自分の教室に向かった。",
-   "en": ""
+   "en": "What was it she wanted to say? Tatsui wonders about it all the way to his classroom."
   }
  ]
 }

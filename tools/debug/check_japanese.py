@@ -62,7 +62,7 @@ def main():
         for doc in docs.values():
             for e in doc["entries"]:
                 e["en"] = ""
-        build.pack(build.edits(docs), ROOT / "build/solblast_ja.bin")
+        build.pack(build.edits(docs, pictures=False), ROOT / "build/solblast_ja.bin")
         with ThreadPoolExecutor(7) as pool:
             bad = sum(pool.map(job, [(d, n) for d in DISCS for n in names]), [])
     for name in names:

@@ -2,31 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (phase 5, engine and width gate, passed 2026-12-25). Only the save menu labels are English so far.
-- **Done:** recon (`docs/re/`), no earlier patch exists. Debug tool (`docs/re/debug-tool.md`): 393 scenes from a cold boot (every
-  story file, choice, battle, ending, month card, loading picture, menu), string viewer, save editor, free RAM proven in every
-  mode. Scope: ~8,500 story boxes (197,000 characters, ~5,900 different boxes), ~530 EXE strings plus credits, 30 pictures to redraw.
-  Identity build: all 7 tracks byte for byte. Extraction: `script/` holds 9,019 entries (8,466 story boxes in 84 files, 143 of them
-  choices, 553 EXE strings in 19 box groups).
-  Engine (`docs/re/vwf.md`): proportional font everywhere, letter pairs in 2-byte codes, rows broken at build time, EXE strings
-  relocated by themselves, save list laid out for English. All 19 boxes measured on the marker build (`docs/boxes.tsv`).
-- **Next:** phase 6.
-  - Copy the skill's `batches.py` and fit its adapter: `windows.fit(entry, text)` is the whole width check, `story.is_typo` names the
-    tokens English may drop; `[x144]` and `|` are layout, not commands. Its `check` must be the phase's check.
-  - Glossary first (names, move names, school and club terms), then the batches; then the 30 pictures (`docs/re/graphics.md`).
-- **For the translators' brief:**
-  - A story row is 288 px, about 45 letters; 3 rows show, more scroll (up to 8, and only as many as the Japanese has). No [n] needed
-    for a line that is merely long. `python -X utf8 tools/vwf.py "text"` shows the rows.
-  - Yes/no strings end in `[n]Yes[x144]No`; the move list is `a|b|c` (128 px each); credits rows are centred by the build.
-  - The font has ASCII, – — é × ♥ ★ ♪ α β; curly quotes and … are converted. `[` and `]` are not available as text.
-  - "Name + BP + cost + effect" lines: `[x..]` lines up columns (even numbers).
+- **Phase:** 7. Insert, fit, check (phase 6, translate, passed 2026-12-25). The whole game is in English: text and pictures.
+- **Done:** recon (`docs/re/`), no earlier patch exists. Debug tool (`docs/re/debug-tool.md`): 393 scenes from a cold boot, string
+  viewer, save editor. Identity build, extraction (`script/`, 9,019 entries), engine (`docs/re/vwf.md`), 19 boxes measured.
+  Translation: all 9,019 entries, every batch reviewed, all 16 chapters through the story pass (`work/qa/story`, not in git), all
+  findings applied. Pictures: 32 files redrawn by `tools/gfx.py` at build time (`docs/re/graphics.md`), seen in the game: title,
+  loading, month cards, schedule and battle icons, name plates. `tools/check_translation.py` proves the phase.
+- **Next:** phase 7.
+  - `docs/polish.md`: tick everything.
+  - A check that nothing outside the allowed ranges of the EXE changes (`romdiff.py`; the ranges: text ranges in
+    `docs/re/exe-text.md`, engine hooks in `docs/re/vwf.md`, two sprite tables in `docs/re/graphics.md`) and that only the story
+    files, the EXE and the pictures of `gfx.PICTURES` differ on the disc. Put it in `tools/check.py` and make that the phase's check.
+  - Then phase 8, the QA tour. Not seen in the game yet: the curry bag (`CHR7/EG_199.TIM`, S_17A), the guard labels IRON, SUB and
+    COV, the name plates other than SOL RED and MOOKOR.
+- **After a text change:** `tools/batches.py fix FILE.tsv` (id<TAB>English; it carries repeated scenes along), then `check`. The story
+  pass counts only for the chapter files as reviewed: `batches.py chapters`, `qa_gate.py init`, a fresh verdict per changed chapter.
 - **Known for later phases:**
   - The warps write fixed RAM addresses: keep the game's variables where they are when code is patched.
-  - `FIGHT1/EF_P.TIM` is real text (labels over defending units), not a leftover: it needs redrawing.
   - There is no game-over screen, and `S_26D.DAT` and `S_08B.DAT` are never loaded.
   - `[T]`, `[F]`, `[!!]`, `[?]`, `[6057,6073]` in `jp` are typos of the developers that draw nothing.
   - The system save title takes 11 characters, the save titles 31; both in the console's full-width letters (`windows.TITLE`).
 - **Open bugs:** none.
-- **Waiting on the user:**
-  - Not blocking: keyboard input in the emulator's own window was not tried by hand (unattended run); scripted input
-    works. To test: open `tools/pcsx/pcsx-redux.exe`, load the .cue and press Enter (Start) at the title.
+- **Waiting on the user** (nothing here blocks):
+  - The cast are school pupils, so about 60 boxes of sexual jokes, and one loading picture, are rewritten as harmless comedy instead
+    of translated as written (`docs/decisions.md` D12 lists them).
+  - Name spellings are plain Hepburn, as no official English was found (D11, `glossary.md`).
+  - Keyboard input in the emulator's own window was not tried by hand (unattended run); scripted input works. To test: open
+    `tools/pcsx/pcsx-redux.exe`, load the .cue and press Enter (Start) at the title.

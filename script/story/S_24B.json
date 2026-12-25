@@ -13,35 +13,35 @@
     "日常２（ギリシア）"
    ],
    "jp": "　休み時間　階段の踊り場",
-   "en": ""
+   "en": "Break time. The stair landing."
   },
   {
    "id": "S_24B:2",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]…と、まあ、そーいうわけよ、[n]これが」",
-   "en": ""
+   "en": "Atsuya: \"[S4]...And, well, that's the story, man. Believe it or not.\""
   },
   {
    "id": "S_24B:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ふ～ん……ん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm... Hm?\""
   },
   {
    "id": "S_24B:4",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんだよ、オレのはなし[n]聞いてる？　ちょっとォ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What? Are you even listening to me? Hellooo?\""
   },
   {
    "id": "S_24B:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、何か今…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, it's just, something just now...\""
   },
   {
    "id": "S_24B:6",
@@ -53,7 +53,7 @@
     "＃３Ｂ●「S4いや、何でもない」"
    ],
    "jp": "「違和感があったような…」[n]「いや、何でもない」",
-   "en": ""
+   "en": "\"Something felt out of place...\"[n]\"No, it's nothing.\""
   },
   {
    "id": "S_24B:7",
@@ -63,28 +63,28 @@
     "＃３Ａ"
    ],
    "jp": "敦也「[S4]また、華月ちゃんカンケー？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Is this about Kazuki-chan again?\""
   },
   {
    "id": "S_24B:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、どうだろう？　おまえ、[n]何か変だと思わなかった？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I'm not sure. Didn't anything strike you as odd?\""
   },
   {
    "id": "S_24B:9",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いや？　なにも」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Nope. Nothing.\""
   },
   {
    "id": "S_24B:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うーん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm...\""
   },
   {
    "id": "S_24B:11",
@@ -96,7 +96,7 @@
     "＃３Ｃ●「S4やはり、変だ」"
    ],
    "jp": "「気のせいか…」[n]「やはり、変だ」",
-   "en": ""
+   "en": "\"Just my imagination...\"[n]\"No, it is odd.\""
   },
   {
    "id": "S_24B:12",
@@ -106,21 +106,21 @@
     "＃３Ｂ"
    ],
    "jp": "敦也「[S4]そうだよ、気にしすぎ。[n]はげるよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Right, man, you worry too much. You'll go bald.\""
   },
   {
    "id": "S_24B:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大きなお世話。さ、行こうか。[n]次は叶先生だから、遅れるとうるさい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Mind your own business. Come on, let's go. Mr. Kanae is next, and he makes a fuss when people are late.\""
   },
   {
    "id": "S_24B:14",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ああ。しかし、あの先生の授業、何とかなんないかな…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yeah. Man, can't somebody do something about that guy's classes...?\""
   },
   {
    "id": "S_24B:15",
@@ -132,105 +132,105 @@
     "＃３Ｃ"
    ],
    "jp": "敦也「[S4]何がよ？　気にしすぎだって。[n]はげるよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What is? C'mon, you worry too much. You'll go bald.\""
   },
   {
    "id": "S_24B:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]カーテンだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The curtain.\""
   },
   {
    "id": "S_24B:17",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]は？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Huh?\""
   },
   {
    "id": "S_24B:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]見てみろ。あれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Take a look. There.\""
   },
   {
    "id": "S_24B:19",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hm?\""
   },
   {
    "id": "S_24B:20",
    "box": "story",
    "speaker": "",
    "jp": "　今、２人が降りてきた階段の踊り場の窓には確かにカーテンが備え付けられている。",
-   "en": ""
+   "en": "The two have just come down the stairs, and at the window of the landing there is indeed a curtain."
   },
   {
    "id": "S_24B:21",
    "box": "story",
    "speaker": "",
    "jp": "　そのカーテンは、今は左右に[n]まとめられている。",
-   "en": ""
+   "en": "At the moment, it is drawn back and tied on both sides."
   },
   {
    "id": "S_24B:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]普通、踊り場の窓にカーテン[n]なんか付けられてはいないだろ？[n]　しかし、ここには付いている」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Normally, nobody hangs a curtain at the window of a landing, right? But this one has one.\""
   },
   {
    "id": "S_24B:23",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ああ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yeah.\""
   },
   {
    "id": "S_24B:24",
    "box": "story",
    "speaker": "",
    "jp": "　２人は窓の側へ行く。",
-   "en": ""
+   "en": "The two walk over to the window."
   },
   {
    "id": "S_24B:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それにこれは学校の[n]備品ではない。なぜこんな事を…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's more, this isn't school property. Why would anyone do this...?\""
   },
   {
    "id": "S_24B:26",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]おい、龍居」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hey, Tatsui.\""
   },
   {
    "id": "S_24B:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　何かわかったのか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Have you figured something out?\""
   },
   {
    "id": "S_24B:28",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いや、授業始まるぞ。次、[n]叶先生だから遅れるとうるさいぞ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Nah, class is starting. Mr. Kanae is next, and he makes a fuss when people are late.\""
   },
   {
    "id": "S_24B:29",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだった。…しょうがない。[n]行くか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That's right. ...Can't be helped. Let's go.\""
   },
   {
    "id": "S_24B:30",
@@ -244,196 +244,196 @@
     "理科室"
    ],
    "jp": "敦也「[S4]…で、出席にはうるさいくせに[n]授業はこれだもんな…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]...And after all that fuss about attendance, this is what his class looks like...\""
   },
   {
    "id": "S_24B:31",
    "box": "story",
    "speaker": "",
    "jp": "　周りはおしゃべりをする者、[n]自習をする者、勝手に実験をする者…。",
-   "en": ""
+   "en": "All around them, some are chatting, some are studying, some are running experiments of their own..."
   },
   {
    "id": "S_24B:32",
    "box": "story",
    "speaker": "",
    "jp": "　教壇の横にはテレビモニターが[n]置かれ、その画面には退屈な資料映像が映じられている。",
-   "en": ""
+   "en": "Next to the teacher's desk stands a TV monitor, showing some dull educational film."
   },
   {
    "id": "S_24B:33",
    "box": "story",
    "speaker": "",
    "jp": "　教師の姿はどこにも見えない。",
-   "en": ""
+   "en": "The teacher himself is nowhere to be seen."
   },
   {
    "id": "S_24B:34",
    "box": "story",
    "speaker": "",
    "jp": "　黒板には『自習』と[n]殴り書かれていた。",
-   "en": ""
+   "en": "On the blackboard, somebody has scrawled 'Self-study'."
   },
   {
    "id": "S_24B:35",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あのオヤジ、いったい何の用が[n]あるってんだ？　授業の３回に２回は[n]自習じゃないか」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What's that old guy got to do that's so important, anyway? Two classes out of three, it's self-study!\""
   },
   {
    "id": "S_24B:36",
    "box": "story",
    "speaker": "",
    "jp": "　敦也はこうなる事を見越して、[n]前もって用意しておいたのか[n]スナック菓子をぱくついている。",
-   "en": ""
+   "en": "Atsuya is munching on a bag of chips, which he may well have packed in advance, seeing this coming."
   },
   {
    "id": "S_24B:37",
    "box": "story",
    "speaker": "",
    "jp": "当然、そのお供は缶ジュース。ちなみに天照学園には缶ジュースの自販機は[n]たくさんある。",
-   "en": ""
+   "en": "To go with it, naturally, a can of juice. Amaterasu Academy, incidentally, has a great many vending machines for canned juice."
   },
   {
    "id": "S_24B:38",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I suppose so...\""
   },
   {
    "id": "S_24B:39",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]こういうのって職場放棄とかって言わないのかよ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Don't they call this kinda thing dereliction of duty?\""
   },
   {
    "id": "S_24B:40",
    "box": "story",
    "speaker": "",
    "jp": "　見事なバーコードの頭髪と[n]古臭い極太フレームの眼鏡、[n]そして猫背にいつも白衣で",
-   "en": ""
+   "en": "With a magnificent barcode of a comb-over, old-fashioned glasses with extra-thick frames, a stoop, and a white coat at all times,"
   },
   {
    "id": "S_24B:41",
    "box": "story",
    "speaker": "",
    "jp": "理不尽な言動を繰り返す叶先生の[n]『自習』の場合、彼はこのまま[n]戻ってこない。",
-   "en": ""
+   "en": "Mr. Kanae says and does one unreasonable thing after another. And when he declares 'self-study', he does not come back."
   },
   {
    "id": "S_24B:42",
    "box": "story",
    "speaker": "",
    "jp": "で、彼がいま、何をしているかと言うとこの広大な学園を巡回して、サボりの[n]生徒を摘発しているのだ。",
-   "en": ""
+   "en": "As for what he is doing right now, he is patrolling the vast grounds of this academy and rounding up students who cut class."
   },
   {
    "id": "S_24B:43",
    "box": "story",
    "speaker": "",
    "jp": "　そう。彼は生活指導の[n]担当なのである。",
-   "en": ""
+   "en": "Yes. He is the teacher in charge of discipline."
   },
   {
    "id": "S_24B:44",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、全くもって本末転倒な[n]行動である。",
-   "en": ""
+   "en": "And yet, this is putting the cart squarely before the horse."
   },
   {
    "id": "S_24B:45",
    "box": "story",
    "speaker": "",
    "jp": "　このような無責任な『自習』状態に置いておけば放っておいても『サボり』が出てしまうのではないだろうか？",
-   "en": ""
+   "en": "Leave a class in such an irresponsible state of 'self-study', and won't somebody 'cut class' all by themselves?"
   },
   {
    "id": "S_24B:46",
    "box": "story",
    "speaker": "",
    "jp": "　だがそれも一説によると[n]『そのため』に『自習』にしている、[n]と言う話もある。",
-   "en": ""
+   "en": "But then, according to one theory, that is the very reason why he makes it 'self-study'."
   },
   {
    "id": "S_24B:47",
    "box": "story",
    "speaker": "",
    "jp": "　つまり、『逮捕』するために[n]『犯人』を『造る』。",
-   "en": ""
+   "en": "In other words, he 'manufactures' the 'criminals' so that he can 'arrest' them."
   },
   {
    "id": "S_24B:48",
    "box": "story",
    "speaker": "",
    "jp": "　一貫して主客転倒な男、教師叶。",
-   "en": ""
+   "en": "Kanae the teacher: a man who gets everything consistently backward."
   },
   {
    "id": "S_24B:49",
    "box": "story",
    "speaker": "",
    "jp": "　そんな訳で彼はほぼ例外なく、[n]生徒に大人気。逆の意味で。",
-   "en": ""
+   "en": "And so, almost without exception, he is hugely popular with the students. In the worst possible sense."
   },
   {
    "id": "S_24B:50",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes...\""
   },
   {
    "id": "S_24B:51",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんだよ、心ここにあらずって[n]感じだな。あ、まだあの事[n]気にしてんのか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hey, your mind's a million miles away. Oh, are you still worrying about that thing?\""
   },
   {
    "id": "S_24B:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ。どうしても[n]引っかかって…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. It just keeps nagging at me...\""
   },
   {
    "id": "S_24B:53",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あのさァ、華月ちゃん絡みなら[n]彼女、すぐ手ェ出してくるだろうし、[n]そうでないなら[n]大した問題じゃないって」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Look, man, if it's got to do with Kazuki-chan, she'll make her move soon enough, and if it doesn't, then it's no big deal.\""
   },
   {
    "id": "S_24B:54",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだといいけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I hope you're right...\""
   },
   {
    "id": "S_24B:55",
    "box": "story",
    "speaker": "",
    "jp": "　敦也はため息をつく。",
-   "en": ""
+   "en": "Atsuya heaves a sigh."
   },
   {
    "id": "S_24B:56",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]は～あ…。責任感にあふれる[n]お人だ。それとも騒動が起こって[n]欲しいとか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Haaah... Behold, a man overflowing with responsibility. Or are you hoping for some trouble?\""
   },
   {
    "id": "S_24B:57",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そういう訳じゃないけど…、[n]気になるだろ？　ああいう、[n]いかにも怪しい状況ってのは」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's not that... but it makes you wonder, doesn't it? A situation as plainly suspicious as that.\""
   },
   {
    "id": "S_24B:58",
@@ -448,7 +448,7 @@
     "あるのは不自然な事だ」E"
    ],
    "jp": "敦也「[S4]はいはい、分かりましたよ。[W60][n]ま、そろそろ４時限目も終わるし、[n]メシでも食べながら[n]のんびり考えましょう。[W120][n]今からなら学食の席もとれそうだ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yeah, yeah, I hear you. [W60]Well, fourth period's almost over, so let's take our time and think about it over lunch. [W120]If we go now, we might even get seats in the cafeteria.\""
   },
   {
    "id": "S_24B:59",
@@ -461,7 +461,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "「そうだな。まずは食事だ」[n]「三条くんの仕業なんだろうか…？」",
-   "en": ""
+   "en": "\"You're right. Lunch comes first.\"[n]\"Or could this be Sanjo-kun's doing...?\""
   },
   {
    "id": "S_24B:60",
@@ -475,28 +475,28 @@
     "廊下Ｂ"
    ],
    "jp": "　昼食後　廊下",
-   "en": ""
+   "en": "After lunch. The corridor."
   },
   {
    "id": "S_24B:61",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]くそ～、どういう事だ。昼休み[n]５分前から学食が人であふれかえって[n]いるってのは」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Dammit, what's the deal? Five minutes before lunch break, and the cafeteria's already overflowing with people!\""
   },
   {
    "id": "S_24B:62",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まったくだ。ゆゆしき問題だよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Quite right. It's a grave problem.\""
   },
   {
    "id": "S_24B:63",
    "box": "story",
    "speaker": "",
    "jp": "　昼休みで廊下には生徒が[n]あふれかえっている。",
-   "en": ""
+   "en": "It is lunch break, and the corridor is overflowing with students."
   },
   {
    "id": "S_24B:64",
@@ -506,154 +506,154 @@
     "（ＳＥ「S4ドン！」）"
    ],
    "jp": "「[S4]あう！」",
-   "en": ""
+   "en": "\"[S4]Oof!\""
   },
   {
    "id": "S_24B:65",
    "box": "story",
    "speaker": "",
    "jp": "　２人が学食に関する話題で[n]盛り上がっていると、いきなり誰かに[n]ぶつかった。",
-   "en": ""
+   "en": "Just as the two are warming to the subject of the cafeteria, they suddenly bump into somebody."
   },
   {
    "id": "S_24B:66",
    "box": "story",
    "speaker": "",
    "jp": "　ぶつかられた方は体重が軽いせいか、数歩ほどよろけ傍らの人間に[n]抱きかかえられた。",
-   "en": ""
+   "en": "The somebody, perhaps for being so light, staggers a few steps and is caught in the arms of the person alongside."
   },
   {
    "id": "S_24B:67",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]すまない。けがは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry. Are you hu...\""
   },
   {
    "id": "S_24B:68",
    "box": "story",
    "speaker": "",
    "jp": "　言いかけて止まる。龍居の目の前には三条を始めとする例の三人がいた。",
-   "en": ""
+   "en": "He stops halfway. Before his eyes stand the usual three, with Sanjo at their head."
   },
   {
    "id": "S_24B:69",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]ふん。ぶつかっておいて[n]言う事はそれだけか？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Hmph. You run into me, and that is all you have to say?\""
   },
   {
    "id": "S_24B:70",
    "box": "story",
    "speaker": "",
    "jp": "　本人は十分ドスを聞かせて[n]いったつもりだろうが、[W60]一ノ瀬に[n]抱きかかえられた状態では[n]何の迫力もあったものではない。",
-   "en": ""
+   "en": "No doubt she means to sound thoroughly menacing, [W60]but held in Ichinose's arms as she is, the effect is precisely zero."
   },
   {
    "id": "S_24B:71",
    "box": "story",
    "speaker": "",
    "jp": "　龍居と敦也はそろって[n]吹き出しそうになった。",
-   "en": ""
+   "en": "Tatsui and Atsuya both nearly burst out laughing."
   },
   {
    "id": "S_24B:72",
    "box": "story",
    "speaker": "",
    "jp": "龍居　敦也「[S4]クク…、ブフ！」",
-   "en": ""
+   "en": "Tatsui and Atsuya: \"[S4]Kh-kh... Pfft!\""
   },
   {
    "id": "S_24B:73",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]なんだ貴様！　無礼だろうが！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What is it, you curs!? How insolent!\""
   },
   {
    "id": "S_24B:74",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は笑いをこらえながら答える。",
-   "en": ""
+   "en": "Tatsui answers, fighting back his laughter."
   },
   {
    "id": "S_24B:75",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、すまない。[n]あまりにその…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, forgive me. It's just that you looked so, well...\""
   },
   {
    "id": "S_24B:76",
    "box": "story",
    "speaker": "",
    "jp": "　両手を引かれた宇宙人の写真に[n]似ていた…とは当然言えない。",
-   "en": ""
+   "en": "...much like that photo of the captured alien being led along by both hands. Which, of course, he cannot say."
   },
   {
    "id": "S_24B:77",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]可愛いもので」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Cute.\""
   },
   {
    "id": "S_24B:78",
    "box": "story",
    "speaker": "",
    "jp": "　敦也も同じ物を連想したのか必死に[n]笑いをこらえている。",
-   "en": ""
+   "en": "Atsuya, who may have thought of the same picture, is desperately holding back his laughter."
   },
   {
    "id": "S_24B:79",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]くっ…！　不愉快だ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Ngh...! This is most unpleasant!\""
   },
   {
    "id": "S_24B:80",
    "box": "story",
    "speaker": "",
    "jp": "　三条は一ノ瀬の腕を振り払い龍居の[n]わきを通りすぎようとする。",
-   "en": ""
+   "en": "Sanjo shakes off Ichinose's arms and makes to walk past Tatsui."
   },
   {
    "id": "S_24B:81",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、三条くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Sanjo-kun.\""
   },
   {
    "id": "S_24B:82",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]なんだ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What is it!?\""
   },
   {
    "id": "S_24B:83",
    "box": "story",
    "speaker": "",
    "jp": "　三条、龍居を『キッ』とにらむ。",
-   "en": ""
+   "en": "Sanjo shoots Tatsui a piercing glare."
   },
   {
    "id": "S_24B:84",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]保健室の先の階段の[n]カーテンはきみが…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The curtain on the stairs past the nurse's office, was that your...\""
   },
   {
    "id": "S_24B:85",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]カーテン？　そんなものは[n]知らん！　フン！…ンブ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Curtain? I know nothing of any such thing! Hmph! ...Mmph!\""
   },
   {
    "id": "S_24B:86",
@@ -663,7 +663,7 @@
     "一ノ瀬"
    ],
    "jp": "　振り返り行こうとした三条は、[n]一ノ瀬の胸に突っ込んでしまった。",
-   "en": ""
+   "en": "Turning on her heel to leave, Sanjo has walked straight into Ichinose."
   },
   {
    "id": "S_24B:87",
@@ -673,119 +673,119 @@
     "三条"
    ],
    "jp": "　鼻を抑えながら長身の[n]一ノ瀬の顔を見上げる。",
-   "en": ""
+   "en": "Holding her nose, she looks up at the face of the towering Ichinose."
   },
   {
    "id": "S_24B:88",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]く…。一ノ瀬！なんで[n]そんなところに立っているんだ！[n]　あーもお！　今日は最悪だ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Ngh... Ichinose! Why are you standing in a place like that!? Aaargh! This is the worst day ever!\""
   },
   {
    "id": "S_24B:89",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]けがは…？」",
-   "en": ""
+   "en": "Ichinose: \"[S4]Are you hurt...?\""
   },
   {
    "id": "S_24B:90",
    "box": "story",
    "speaker": "",
    "jp": "　一ノ瀬は三条の頭を両手で[n]やさしく包み、顔を覗き込もうとする。",
-   "en": ""
+   "en": "Ichinose gently takes Sanjo's head in both hands and tries to look into her face."
   },
   {
    "id": "S_24B:91",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]頭に触るな！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Do not touch my head!\""
   },
   {
    "id": "S_24B:92",
    "box": "story",
    "speaker": "",
    "jp": "　一ノ瀬の手を振り払う。",
-   "en": ""
+   "en": "She shakes off Ichinose's hands."
   },
   {
    "id": "S_24B:93",
    "box": "story",
    "speaker": "",
    "jp": "　それにしても、[n]三条の身長は一際低いため、[n]まるで今の状況は大人に囲まれて",
-   "en": ""
+   "en": "Even so, Sanjo is so exceptionally short that the whole scene almost looks like a child,"
   },
   {
    "id": "S_24B:94",
    "box": "story",
    "speaker": "",
    "jp": "いじめられている[n]子供のようにすら見える。",
-   "en": ""
+   "en": "surrounded by grown-ups and being picked on."
   },
   {
    "id": "S_24B:95",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]…天王丸、何を見ている」",
-   "en": ""
+   "en": "Sanjo: \"[S4]...Tennomaru, what are you looking at?\""
   },
   {
    "id": "S_24B:96",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　いやあ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Oh, well...\""
   },
   {
    "id": "S_24B:97",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は笑いをこらえる。",
-   "en": ""
+   "en": "Tatsui fights back his laughter."
   },
   {
    "id": "S_24B:98",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]その、人を小馬鹿にした目で[n]私を見下すな！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Do not look down on me with those mocking eyes!\""
   },
   {
    "id": "S_24B:99",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうは言っても…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That's easier said than done...\""
   },
   {
    "id": "S_24B:100",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]身長か！？[n]　私の身長が低いのが[n]いけないと言うのか！？[W100][n]　身長が５ミリ低くなった事が[n]そんなにおかしいか！？」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Is it my height!? Are you saying it is a crime for me to be short!? [W100]Is it so very funny that I have become five millimeters shorter!?\""
   },
   {
    "id": "S_24B:101",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　低くなったの？[n]　５ミリも？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? You got shorter? By five whole millimeters?\""
   },
   {
    "id": "S_24B:102",
    "box": "story",
    "speaker": "",
    "jp": "　三条はうっかり余計な事を[n]言ってしまったと気付き、[n]顔を真っ赤にしてわめき散らす。",
-   "en": ""
+   "en": "Realizing that she has let slip more than she should have, Sanjo turns bright red and starts to rant and rave."
   },
   {
    "id": "S_24B:103",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]く、くそお！[n]　人をばかにしおってェ！[n]　許さんぞォ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]C-curse you! Making a fool of meee! I will not forgive thiiis!\""
   },
   {
    "id": "S_24B:104",
@@ -795,21 +795,21 @@
     "二藤"
    ],
    "jp": "　龍居に殴り掛かろうとする三条を[n]二藤が抑える。",
-   "en": ""
+   "en": "Sanjo is about to take a swing at Tatsui, but Nito holds her back."
   },
   {
    "id": "S_24B:105",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]はいはいはい。[n]三紀、落ち着きなよ。[n]生徒会長も困ってるよ」",
-   "en": ""
+   "en": "Nito: \"[S4]Okay, okay, okay. Settle down, Miki. You're bothering the student council president, y'know.\""
   },
   {
    "id": "S_24B:106",
    "box": "story",
    "speaker": "",
    "jp": "　かんしゃくを起こした[n]『子供』をなだめる『姉』。",
-   "en": ""
+   "en": "A 'big sister' calming a 'child' in the middle of a tantrum."
   },
   {
    "id": "S_24B:107",
@@ -819,98 +819,98 @@
     "三条＆一ノ瀬"
    ],
    "jp": "三条「[S4]知った事か！　…あ！　何だ！？　一ノ瀬、放せ！！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]What do I care!? ...Ah! What is this!? Ichinose, unhand me!!\""
   },
   {
    "id": "S_24B:108",
    "box": "story",
    "speaker": "",
    "jp": "　一ノ瀬が三条を抱きかかえる。",
-   "en": ""
+   "en": "Ichinose has scooped Sanjo up in her arms."
   },
   {
    "id": "S_24B:109",
    "box": "story",
    "speaker": "",
    "jp": "　形的には『王子様』に[n]抱きかかえられる『お姫様』。",
-   "en": ""
+   "en": "In terms of form, a 'princess' carried in the arms of a 'prince'."
   },
   {
    "id": "S_24B:110",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]私を子供扱いするな！　おろせ！おろせェーッ！！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Do not treat me like a child! Put me down! Put me dooown!!\""
   },
   {
    "id": "S_24B:111",
    "box": "story",
    "speaker": "",
    "jp": "　三条は一ノ瀬に抱きかかえられたまま行ってしまった。",
-   "en": ""
+   "en": "And off Sanjo goes, still in Ichinose's arms."
   },
   {
    "id": "S_24B:112",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はそれを見送りながら、",
-   "en": ""
+   "en": "As he watches them leave,"
   },
   {
    "id": "S_24B:113",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]彼女、一体どうしたんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What on earth is the matter with her?\""
   },
   {
    "id": "S_24B:114",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]ごめんねぇ。ちょっと、[n]そうゆう日なんだよね。[n]気にしないでね、それじゃ」",
-   "en": ""
+   "en": "Nito: \"[S4]Sorryyy. It's just, y'know, she got her height measured today. Don't let it bother you. Well, see ya!\""
   },
   {
    "id": "S_24B:115",
    "box": "story",
    "speaker": "",
    "jp": "　ぱたぱたと走り去る二藤。",
-   "en": ""
+   "en": "Nito patters off after them."
   },
   {
    "id": "S_24B:116",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ。そうゆう日ね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]A-ah, yes. Measuring day...\""
   },
   {
    "id": "S_24B:117",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]そう言えば、三紀ちゃんも[n]女の子だったんだよねぇ…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Come to think of it, even Miki-chan's got a delicate side, huh...\""
   },
   {
    "id": "S_24B:118",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それがどうかしたか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What about it?\""
   },
   {
    "id": "S_24B:119",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]忘れていたよ。[n]彼女が女の子だって事」",
-   "en": ""
+   "en": "Atsuya: \"[S4]I'd forgotten, man. That she's got feelings.\""
   },
   {
    "id": "S_24B:120",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、分からんではないが…ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I can't say I don't see what you mean... but still.\""
   },
   {
    "id": "S_24B:121",
@@ -924,98 +924,98 @@
     "廊下Ｃ"
    ],
    "jp": "　昼食後　廊下",
-   "en": ""
+   "en": "After lunch. The corridor."
   },
   {
    "id": "S_24B:122",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]せっかくカツどん食えたって[n]いうのに、あれ、火の通り[n]悪くなかったか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]I finally get my hands on a pork cutlet bowl, and then... Hey, wasn't that thing kinda undercooked?\""
   },
   {
    "id": "S_24B:123",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は昼食のカツどんの文句を[n]言っている。",
-   "en": ""
+   "en": "Atsuya is complaining about the pork cutlet bowl he had for lunch."
   },
   {
    "id": "S_24B:124",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだな。最近、学食の質の[n]低下が目立つな。早急な改善を[n]検討しないといけないな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You're right. The cafeteria's quality has been slipping noticeably of late. We'll have to look into immediate improvements.\""
   },
   {
    "id": "S_24B:125",
    "box": "story",
    "speaker": "",
    "jp": "　２人が保健室の前を過ぎる。保健室は相変わらずの盛況ぶりだ。",
-   "en": ""
+   "en": "The two walk past the nurse's office. As ever, business there is booming."
   },
   {
    "id": "S_24B:126",
    "box": "story",
    "speaker": "",
    "jp": "　生徒がひっきりなしに[n]出たり入ったりしている。",
-   "en": ""
+   "en": "Students are going in and out without a break."
   },
   {
    "id": "S_24B:127",
    "box": "story",
    "speaker": "",
    "jp": "　生徒数が多い割には保健室が[n]１つしかない事が大きな理由であることは明白。",
-   "en": ""
+   "en": "One major reason is obvious: for all its many students, the school has only one nurse's office."
   },
   {
    "id": "S_24B:128",
    "box": "story",
    "speaker": "",
    "jp": "…だが、保健室に訪れる生徒のうち半数（あるいはそれ以上）は養護教諭である楢橋深雪（ならはし　みゆき）先生が…",
-   "en": ""
+   "en": "...However, for half of those who visit the nurse's office (or possibly more), the school nurse, Ms. Miyuki Narahashi, is..."
   },
   {
    "id": "S_24B:129",
    "box": "story",
    "speaker": "",
    "jp": "…目的と思われる。",
-   "en": ""
+   "en": "...believed to be the actual purpose of the visit."
   },
   {
    "id": "S_24B:130",
    "box": "story",
    "speaker": "",
    "jp": "　楢橋先生はひときわ美人と言う[n]訳ではないが、温厚でオープンな性格が男女問わずに人気の原因となっている。",
-   "en": ""
+   "en": "Ms. Narahashi is not a striking beauty as such, but her gentle, open nature makes her popular with boys and girls alike."
   },
   {
    "id": "S_24B:131",
    "box": "story",
    "speaker": "",
    "jp": "　信頼出来るお姉さん[n]というポジションだ。",
-   "en": ""
+   "en": "Her position is that of the big sister you can count on."
   },
   {
    "id": "S_24B:132",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]深雪さんは今日も大変だ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Miyuki-san's got her hands full again today.\""
   },
   {
    "id": "S_24B:133",
    "box": "story",
    "speaker": "",
    "jp": "　敦也はその様子を眺めながら[n]つぶやく。",
-   "en": ""
+   "en": "Atsuya murmurs this as he takes in the scene."
   },
   {
    "id": "S_24B:134",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So she does.\""
   },
   {
    "id": "S_24B:135",
@@ -1025,42 +1025,42 @@
     "敦也"
    ],
    "jp": "敦也「[S4]それにしても昼メシ食う暇も[n]ないんじゃないかな、深雪さん」",
-   "en": ""
+   "en": "Atsuya: \"[S4]I bet she doesn't even get time to eat lunch, Miyuki-san.\""
   },
   {
    "id": "S_24B:136",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、まったくだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, I'm sure she doesn't.\""
   },
   {
    "id": "S_24B:137",
    "box": "story",
    "speaker": "",
    "jp": "　龍居も同意する。",
-   "en": ""
+   "en": "Tatsui, too, agrees."
   },
   {
    "id": "S_24B:138",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]そう思うんなら、[n]お昼買ってきてくれる？」",
-   "en": ""
+   "en": "\"[S4]If that's what you think, how about going to buy me some?\""
   },
   {
    "id": "S_24B:139",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]楢橋先生。いつのまに…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ms. Narahashi. How long have you been...\""
   },
   {
    "id": "S_24B:140",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]もちろん。喜んでいかせて[n]もらいますよ。深雪さん」",
-   "en": ""
+   "en": "Atsuya: \"[S4]But of course. It would be my pleasure, Miyuki-san.\""
   },
   {
    "id": "S_24B:141",
@@ -1070,49 +1070,49 @@
     "楢橋"
    ],
    "jp": "楢橋「[S4]君ねえ、海内くん。名前で呼ぶのやめてって言っているじゃない。[n]変な誤解されるでしょ？」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Listen, Umiuchi-kun. Haven't I told you to stop calling me by my first name? People will get the wrong idea.\""
   },
   {
    "id": "S_24B:142",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]深雪さんとの事に関する誤解ならいくらでも。むしろ大歓迎ですよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]About you and me, Miyuki-san, they may get as many wrong ideas as they like. I'd welcome it, in fact.\""
   },
   {
    "id": "S_24B:143",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]まったく…。どこまで[n]本気なのかな、この子は…」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Good grief... I wonder how much of this the boy actually means...\""
   },
   {
    "id": "S_24B:144",
    "box": "story",
    "speaker": "",
    "jp": "　楢橋は苦笑する。",
-   "en": ""
+   "en": "Narahashi smiles wryly."
   },
   {
    "id": "S_24B:145",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]僕はいつでも本気ですよ。[n]あなたさえ良ければ…ね？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]I always mean it. As long as it's all right with you... hm?\""
   },
   {
    "id": "S_24B:146",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は楢橋の手を取り、[n]その目を見つめる。",
-   "en": ""
+   "en": "Atsuya takes Narahashi's hand and gazes into her eyes."
   },
   {
    "id": "S_24B:147",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]こらこら。君もとめなさいよ。[n]天王丸くん」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Now, now. And you, you're supposed to stop him, Tennomaru-kun.\""
   },
   {
    "id": "S_24B:148",
@@ -1122,28 +1122,28 @@
     "敦也"
    ],
    "jp": "龍居「[S4]はあ、止めるタイミングが[n]わからなくて」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I couldn't tell when would be the right moment to step in.\""
   },
   {
    "id": "S_24B:149",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ほんと朴念仁なんだから」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Honestly, what a blockhead.\""
   },
   {
    "id": "S_24B:150",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]君は見境いなさすぎ」",
-   "en": ""
+   "en": "Narahashi: \"[S4]And you'll go after anyone.\""
   },
   {
    "id": "S_24B:151",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]失礼だなあ。その一瞬は本気で[n]愛していますよ。[n]　ところで、なに買ってきます？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]How unkind. For that one moment, my love is perfectly sincere. Now then, what may I bring you?\""
   },
   {
    "id": "S_24B:152",
@@ -1153,14 +1153,14 @@
     "敦也"
    ],
    "jp": "楢橋「[S4]一瞬てのが引っかかるわね。[n]そうだな…、サンドイッチ関係を[n]適当に１、２個ほど」",
-   "en": ""
+   "en": "Narahashi: \"[S4]That 'one moment' part bothers me. Let's see... Something along the lines of sandwiches. One or two, anything will do.\""
   },
   {
    "id": "S_24B:153",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]分かりました。[n]行こうぜ、天王丸」",
-   "en": ""
+   "en": "Atsuya: \"[S4]As you wish. C'mon, Tennomaru, let's go.\""
   },
   {
    "id": "S_24B:154",
@@ -1170,28 +1170,28 @@
     "楢橋　ノーマル"
    ],
    "jp": "楢橋「[S4]あ、お金は？」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Oh, what about the money?\""
   },
   {
    "id": "S_24B:155",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]おごりですよ。僕の」",
-   "en": ""
+   "en": "Atsuya: \"[S4]It's on me.\""
   },
   {
    "id": "S_24B:156",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は振り向いて[n]楢橋先生にウィンクする。",
-   "en": ""
+   "en": "Atsuya turns around and gives Ms. Narahashi a wink."
   },
   {
    "id": "S_24B:157",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]なんか、後で見返りを[n]求められそうだな…」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Why do I get the feeling I'll be asked to return the favor...\""
   },
   {
    "id": "S_24B:158",
@@ -1205,28 +1205,28 @@
     "踊り場Ｂ"
    ],
    "jp": "　２人は教室に戻ろうと保健室の先の[n]階段を上るために曲がると、その[n]踊り場には智恵理が立っていた。",
-   "en": ""
+   "en": "On their way back to the classroom, the two turn to climb the stairs past the nurse's office. There, on the landing, stands Chieri."
   },
   {
    "id": "S_24B:159",
    "box": "story",
    "speaker": "",
    "jp": "　窓を見つめているようである。",
-   "en": ""
+   "en": "She seems to be gazing at the window."
   },
   {
    "id": "S_24B:160",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]智恵理くん。どうしたの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri-kun. What's the matter?\""
   },
   {
    "id": "S_24B:161",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理はその声にビクンとしてから[n]おびえるように振り向いた。",
-   "en": ""
+   "en": "Chieri jumps at the voice, then turns around as if frightened."
   },
   {
    "id": "S_24B:162",
@@ -1236,133 +1236,133 @@
     "ちえりのテーマ"
    ],
    "jp": "智恵理「[S4]あ…会長さん」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... Mr. President.\""
   },
   {
    "id": "S_24B:163",
    "box": "story",
    "speaker": "",
    "jp": "　知っている人間と知って安堵したのか表情が和らぐ。",
-   "en": ""
+   "en": "Perhaps relieved to see that it's somebody she knows, her face softens."
   },
   {
    "id": "S_24B:164",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何か落とし物？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Did you drop something?\""
   },
   {
    "id": "S_24B:165",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…いえ。その、[n]これ…が気になって」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... no. It's just, th-this... I was wondering about it.\""
   },
   {
    "id": "S_24B:166",
    "box": "story",
    "speaker": "",
    "jp": "　そういって智恵理は、[n]踊り場の『例の』カーテンを指す。",
-   "en": ""
+   "en": "With that, Chieri points to 'that' curtain on the landing."
   },
   {
    "id": "S_24B:167",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、これか。[n]やっぱり君もそう思う？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, this. So you think so too?\""
   },
   {
    "id": "S_24B:168",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ええ。ここだけカーテンが」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. This is the only place with a curtain...\""
   },
   {
    "id": "S_24B:169",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あーあー。そろって心配症な[n]人たちだなあ。いーじゃんか。[n]カーテンぐらいさあ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Oh, boy. What a pair of worrywarts you two are. C'mon, who cares? It's just a curtain.\""
   },
   {
    "id": "S_24B:170",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は文句をたれる。",
-   "en": ""
+   "en": "Atsuya grumbles."
   },
   {
    "id": "S_24B:171",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかし、現にこうして２人、[n]不審に感じている人間がいるんだ。[n]ほっとくわけにはいかないだろう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But as you can see, that makes two people who find it suspicious. We can't very well leave it at that.\""
   },
   {
    "id": "S_24B:172",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いいからほっときなさいって。[n]誰か親切な人が取り付けたんだよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]And I say leave it, man. Some kind soul put it up, that's all.\""
   },
   {
    "id": "S_24B:173",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何のために？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What for?\""
   },
   {
    "id": "S_24B:174",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]知るかよ。親切な人の[n]やる事なんかさぁ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]How should I know? Who knows why kind souls do anything?\""
   },
   {
    "id": "S_24B:175",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]コミュニケーションの[n]ためです」",
-   "en": ""
+   "en": "Chieri: \"[S4]For communication.\""
   },
   {
    "id": "S_24B:176",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]へ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Huh?\""
   },
   {
    "id": "S_24B:177",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]知っているのかい？[n]　このカーテンの意味を」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do you know? What this curtain means?\""
   },
   {
    "id": "S_24B:178",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]いえ。分かったんです。[n]さっき」",
-   "en": ""
+   "en": "Chieri: \"[S4]No. I worked it out. Just now.\""
   },
   {
    "id": "S_24B:179",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]どういうことよ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What's that supposed to mean?\""
   },
   {
    "id": "S_24B:180",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]説明してくれないか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Would you explain it to us?\""
   },
   {
    "id": "S_24B:181",
@@ -1372,154 +1372,154 @@
     "智恵理"
    ],
    "jp": "智恵理「[S4]はい」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes.\""
   },
   {
    "id": "S_24B:182",
    "box": "story",
    "speaker": "",
    "jp": "　そう言って智恵理はカーテンの方へ[n]歩いていきカーテンを手に取る。",
-   "en": ""
+   "en": "With that, Chieri walks over to the curtain and takes hold of it."
   },
   {
    "id": "S_24B:183",
    "box": "story",
    "speaker": "",
    "jp": "　そして、軽く深呼吸をしてから[n]龍居たちに向き直る。",
-   "en": ""
+   "en": "Then she takes a light, deep breath and turns to face Tatsui and Atsuya."
   },
   {
    "id": "S_24B:184",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]このカーテンの問題は、[n]この踊り場の窓に取り付けられて[n]いるという事です。[W170][n]　普通、踊り場にカーテンは[n]取り付けられません」",
-   "en": ""
+   "en": "Chieri: \"[S4]The problem with this curtain is that it hangs at the window of a stair landing. [W170]Normally, nobody puts up a curtain on a landing.\""
   },
   {
    "id": "S_24B:185",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]でも、ほら日差しが直に[n]入って困るとかさ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]But, y'know, maybe the sun shines right in and bothers people or something.\""
   },
   {
    "id": "S_24B:186",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は敦也の意見にうなずき、[n]続ける。",
-   "en": ""
+   "en": "Chieri nods at Atsuya's opinion and continues."
   },
   {
    "id": "S_24B:187",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そうですね。でも…」",
-   "en": ""
+   "en": "Chieri: \"[S4]That's a good point. However...\""
   },
   {
    "id": "S_24B:188",
    "box": "story",
    "speaker": "",
    "jp": "　そういいながら窓を指し示す。",
-   "en": ""
+   "en": "So saying, she points at the window."
   },
   {
    "id": "S_24B:189",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]見てください。ここの窓には[n]すりガラスが入っているんです。[W110][n]　それに窓は北向きですから、夕暮れ時に西日が入るという事もありませんし、日差しの問題も同時になくなります」",
-   "en": ""
+   "en": "Chieri: \"[S4]Please take a look. This window has frosted glass in it. [W110]It also faces north, so the setting sun never shines in at dusk. That takes care of the sunlight problem as well.\""
   },
   {
    "id": "S_24B:190",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]はあ、そうですか」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Uh, okay, if you say so.\""
   },
   {
    "id": "S_24B:191",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]続けます。そうなると、[n]カーテンの持つ役割のうち[n]１つは消去されます。[W204][n]では他にカーテンの持つ役割は…」",
-   "en": ""
+   "en": "Chieri: \"[S4]To continue: that eliminates one of the functions of a curtain. [W204]Now, the other function of a curtain is...\""
   },
   {
    "id": "S_24B:192",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]『誰か』の目から[n]『何か』を遮る」",
-   "en": ""
+   "en": "Tatsui: \"[S4]To hide 'something' from 'somebody's' eyes.\""
   },
   {
    "id": "S_24B:193",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そうです。ですが、[n]先ほど指摘したとおりこの窓には[n]すりガラスが入っています。[W218][n]つまり、この窓が閉まっている限り[n]『遮る』という目的はこの窓、[n]単体で達成する事が出来るわけです」",
-   "en": ""
+   "en": "Chieri: \"[S4]Correct. However, as I pointed out earlier, this window has frosted glass. [W218]In other words, as long as this window is closed, it can serve the purpose of 'hiding' things all by itself.\""
   },
   {
    "id": "S_24B:194",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]つまり、カーテンは全くの[n]無意味と」",
-   "en": ""
+   "en": "Atsuya: \"[S4]So the curtain's completely pointless.\""
   },
   {
    "id": "S_24B:195",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ええ。カーテン本来の役目に[n]関してはそうですね」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. As far as the proper function of a curtain is concerned.\""
   },
   {
    "id": "S_24B:196",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]その、持って回った言い方は、[n]他に役目があるって事？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]That's a pretty roundabout way to put it. You mean it's got some other function?\""
   },
   {
    "id": "S_24B:197",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]はい。それが[n]コミュニケーションのためなんです」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. And that is communication.\""
   },
   {
    "id": "S_24B:198",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]カーテンに何か書いて[n]あるのか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Is there something written on it?\""
   },
   {
    "id": "S_24B:199",
    "box": "story",
    "speaker": "",
    "jp": "　敦也はカーテンを広げたり、ひっくり返したりするが、なにも異常を[n]見つけられない。",
-   "en": ""
+   "en": "Atsuya spreads the curtain out and turns it over, but he can't find anything unusual."
   },
   {
    "id": "S_24B:200",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]もっと単純な事です」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's much simpler than that.\""
   },
   {
    "id": "S_24B:201",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]カーテンが開いているか、[n]閉まっているか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whether the curtain is open or closed.\""
   },
   {
    "id": "S_24B:202",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は龍居の指摘にコクリと[n]うなずく。",
-   "en": ""
+   "en": "Chieri gives a little nod at Tatsui's observation."
   },
   {
    "id": "S_24B:203",
@@ -1529,28 +1529,28 @@
     "敦也"
    ],
    "jp": "敦也「[S4]だけど、それをだれが？　何のために？　なんでさ。何だか[n]さっぱりわかんねーよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]But who's doing it? And what for? And why? Man, I don't get this at all.\""
   },
   {
    "id": "S_24B:204",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだな。そこを聞きたい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Indeed. That is what I'd like to hear.\""
   },
   {
    "id": "S_24B:205",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]はい。これは、このカーテンが『ここ』にある。という事が大きな[n]ヒントになります」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. The big hint is the fact that this curtain is 'here', of all places.\""
   },
   {
    "id": "S_24B:206",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]この場所に意味がある？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You mean this location has a meaning?\""
   },
   {
    "id": "S_24B:207",
@@ -1560,42 +1560,42 @@
     "智恵理"
    ],
    "jp": "智恵理「[S4]はい。この窓の向こうを[n]見てください。[W120][n]　向かいの第３校舎…、それもここから見えるところには、普通は誰もいない[n]視聴覚室と理科室が２階と１階に。[W360][n]そして３階には？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. Please look out of this window. [W120]In the part of School Building 3 that we can see from here, there are the AV room and the science room, on the second and first floors. Normally, nobody is there. [W360]And on the third floor?\""
   },
   {
    "id": "S_24B:208",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]図書室…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The library...\""
   },
   {
    "id": "S_24B:209",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ええ。そして[n]この階段を降りたところには[n]保健室があります。[W198][n]　この関係と昨日の図書室での出来事が大きなヒントになりました」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes. And at the bottom of these stairs is the nurse's office. [W198]That connection, and what happened in the library yesterday, gave me the big hint.\""
   },
   {
    "id": "S_24B:210",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の頭に豆電球がともった。[n]『ピーン！』という効果音とともに。",
-   "en": ""
+   "en": "A little light bulb goes on over Tatsui's head. Complete with a 'ding!' sound effect."
   },
   {
    "id": "S_24B:211",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか！　『彼』と『彼女』の[n]コミュニケーションのためか！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Of course! It's there so 'he' and 'she' can communicate!\""
   },
   {
    "id": "S_24B:212",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]そうです」",
-   "en": ""
+   "en": "Chieri: \"[S4]That's right.\""
   },
   {
    "id": "S_24B:213",
@@ -1605,56 +1605,56 @@
     "敦也"
    ],
    "jp": "敦也「[S4]え？　なによ？　なんなんだよ？　２人だけで納得するなよ。オレにも[n]分かるように教えてくれよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Huh? What? What is it!? Don't just get it between the two of you! Explain it so I can get it, too!\""
   },
   {
    "id": "S_24B:214",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]つまり、楢橋先生と司書さんは[n]付き合っているという事だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]In other words, Ms. Narahashi and the librarian are dating.\""
   },
   {
    "id": "S_24B:215",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]は？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Huh?\""
   },
   {
    "id": "S_24B:216",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]まだ、確証はありませんが[n]多分…」",
-   "en": ""
+   "en": "Chieri: \"[S4]We have no proof yet, but most likely...\""
   },
   {
    "id": "S_24B:217",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんでカーテンの話からそこに[n]飛ぶワケ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]How do you jump from a curtain to that!?\""
   },
   {
    "id": "S_24B:218",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]かいつまんで説明するとだな、[n]昨日、智恵理くんは図書室で指を切ってしまった。[W216]",
-   "en": ""
+   "en": "Tatsui: \"[S4]To put it briefly: yesterday, Chieri-kun cut her finger in the library. [W216]"
   },
   {
    "id": "S_24B:219",
    "box": "story",
    "speaker": "",
    "jp": "　ちょうど僕はそこに居合わせたわけ[n]だが、司書さんは何の確認もせずに[n]『保健室は閉まっている』と言った。[W232][n]　図書室から保健室を確認する事は可能だが、閉まっているかどうかまでは[n]分からない」",
-   "en": ""
+   "en": "I happened to be there at the time, and without checking anything, the librarian said 'the nurse's office is closed'. [W232]You can see the nurse's office from the library, but not whether it's closed.\""
   },
   {
    "id": "S_24B:220",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]それとカーテンが…？[n]何の関係が？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]And the curtain...? What's that got to do with it?\""
   },
   {
    "id": "S_24B:221",
@@ -1664,49 +1664,49 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "智恵理「[S4]つまり、司書さんはカーテンで保健室が閉まっている事を…[W200][n]いえ、楢橋先生がそこにいない事を[n]確認したんです」",
-   "en": ""
+   "en": "Chieri: \"[S4]In other words, the curtain told the librarian that the nurse's office was closed... [W200]No, it told him that Ms. Narahashi wasn't there.\""
   },
   {
    "id": "S_24B:222",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]はあ、なるほど」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Huh. Okay, I see.\""
   },
   {
    "id": "S_24B:223",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]このカーテンは保健室に[n]楢橋先生がいるかいないかを[n]伝えるための物だったんです」",
-   "en": ""
+   "en": "Chieri: \"[S4]The purpose of this curtain was to show whether or not Ms. Narahashi is in the nurse's office.\""
   },
   {
    "id": "S_24B:224",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]しかし、なんでまたそんな[n]回りくどい事をせにゃならんのかね？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]But why would anybody go to all that trouble?\""
   },
   {
    "id": "S_24B:225",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]保健室と図書室は離れていますし…、２人が付き合っている事をあまり知られたくないのかもしれません」",
-   "en": ""
+   "en": "Chieri: \"[S4]The nurse's office and the library are far apart... and perhaps they don't want too many people to know that they're dating.\""
   },
   {
    "id": "S_24B:226",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]そのとおり。[n]知られたくなかったんですよ」",
-   "en": ""
+   "en": "\"[S4]Exactly right. We didn't want people to know.\""
   },
   {
    "id": "S_24B:227",
    "box": "story",
    "speaker": "",
    "jp": "　角から楢橋先生が現れた。",
-   "en": ""
+   "en": "Ms. Narahashi appears from around the corner."
   },
   {
    "id": "S_24B:228",
@@ -1716,14 +1716,14 @@
     "智恵理"
    ],
    "jp": "智恵理「[S4]あ…、すみません。[n]勝手な事を」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... I'm sorry. Saying all that without asking...\""
   },
   {
    "id": "S_24B:229",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]別に謝らなくてもいいのよ。[n]全部あなたの言う通りだから」",
-   "en": ""
+   "en": "Narahashi: \"[S4]You don't have to apologize. It's all just the way you said.\""
   },
   {
    "id": "S_24B:230",
@@ -1733,7 +1733,7 @@
     "楢橋"
    ],
    "jp": "龍居「[S4]やっぱり、生徒に知られたくないから…ですか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So it's because... you didn't want the students to know?\""
   },
   {
    "id": "S_24B:231",
@@ -1743,231 +1743,231 @@
     "楢橋"
    ],
    "jp": "楢橋「[S4]そういう訳じゃないんだ[n]けどね…。教頭先生がね…、[n]職場内恋愛にうるさいのよ」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Well, it isn't quite that... It's the vice principal, you see. Very strict about romance in the workplace.\""
   },
   {
    "id": "S_24B:232",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の問いに楢橋は苦笑する。",
-   "en": ""
+   "en": "Narahashi smiles wryly at Tatsui's question."
   },
   {
    "id": "S_24B:233",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah.\""
   },
   {
    "id": "S_24B:234",
    "box": "story",
    "speaker": "",
    "jp": "　最近にしてはめずらしい、両端が[n]釣り上がった眼鏡をかけた[n]ヒステリックにわめき散らす…",
-   "en": ""
+   "en": "Glasses with upswept corners, a rare sight these days, and a voice shrieking in hysterics..."
   },
   {
    "id": "S_24B:235",
    "box": "story",
    "speaker": "",
    "jp": "…５０代の女性の姿が思い浮かんだ。",
-   "en": ""
+   "en": "...The figure of a woman in her fifties comes to mind."
   },
   {
    "id": "S_24B:236",
    "box": "story",
    "speaker": "",
    "jp": "　前述の叶先生と双へきをなす人物だ。",
-   "en": ""
+   "en": "She ranks right alongside the aforementioned Mr. Kanae."
   },
   {
    "id": "S_24B:237",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]ま、それでこんな回りくどい事をしてるってわけなんですよ」",
-   "en": ""
+   "en": "Narahashi: \"[S4]And, well, that's why we go about it in such a roundabout way.\""
   },
   {
    "id": "S_24B:238",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]そりゃ納得だね」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Well, that explains it.\""
   },
   {
    "id": "S_24B:239",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]ごめんね、海内くん。君の愛に[n]こたえられなくて」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Sorry, Umiuchi-kun. I can't return your love.\""
   },
   {
    "id": "S_24B:240",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なに言ってるんですか。[n]愛とは、障害があればあるほど[n]燃え上がるものですよ。[W236][n]どうです？　今日辺り、食事でも」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What are you saying? The more obstacles in its way, the hotter love burns. [W236]What do you say? Dinner, perhaps, this very evening?\""
   },
   {
    "id": "S_24B:241",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は楢橋の手を取り、じっと目を[n]見つめる。",
-   "en": ""
+   "en": "Atsuya takes Narahashi's hand and gazes deep into her eyes."
   },
   {
    "id": "S_24B:242",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]あはは…。ところで」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Ahaha... By the way...\""
   },
   {
    "id": "S_24B:243",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]はい？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yes?\""
   },
   {
    "id": "S_24B:244",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]もう、授業始まって[n]いるんだけどね…」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Class has already started, you know...\""
   },
   {
    "id": "S_24B:245",
    "box": "story",
    "speaker": "",
    "jp": "　と、腕時計を示す。",
-   "en": ""
+   "en": "With that, she shows him her watch."
   },
   {
    "id": "S_24B:246",
    "box": "story",
    "speaker": "",
    "jp": "　それを見て、龍居も自分の腕時計を[n]見る。",
-   "en": ""
+   "en": "Seeing this, Tatsui looks at his own watch, too."
   },
   {
    "id": "S_24B:247",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ！　いかん。謎解きに夢中に[n]なりすぎた」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah! This is bad. I got too absorbed in solving the mystery.\""
   },
   {
    "id": "S_24B:248",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]急がないと…」",
-   "en": ""
+   "en": "Chieri: \"[S4]We have to hurry...\""
   },
   {
    "id": "S_24B:249",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]そんなもので、僕のこの[n]燃え上がる心は冷めはしませんよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]A trifle like that could never cool this burning heart of mine.\""
   },
   {
    "id": "S_24B:250",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は更に顔を近づける。[n]…というよりこれはキスをしようと[n]しているのではないだろうか？",
-   "en": ""
+   "en": "Atsuya bows his head even closer. ...Or rather, isn't this an attempt to kiss her hand?"
   },
   {
    "id": "S_24B:251",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]こら。手を放しなさいってば」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Hey. Let go of my hand, I said.\""
   },
   {
    "id": "S_24B:252",
    "box": "story",
    "speaker": "",
    "jp": "　楢橋先生はそれに合わせて顔を引くが手を掴まれているせいで一定以上は[n]離れられない。",
-   "en": ""
+   "en": "Ms. Narahashi shrinks back as he closes in, but with her hand held fast, there is only so far she can go."
   },
   {
    "id": "S_24B:253",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]生徒会長が付いていながら、人の恋路を邪魔させるわけには[n]いかん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Not while the student council president is here! I cannot let you stand in the way of other people's romance!\""
   },
   {
    "id": "S_24B:254",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]です」",
-   "en": ""
+   "en": "Chieri: \"[S4]...What he said.\""
   },
   {
    "id": "S_24B:255",
    "box": "story",
    "speaker": "",
    "jp": "　龍居と智恵理、２人は敦也の両腕を[n]引っ張って引き剥がす。",
-   "en": ""
+   "en": "Tatsui and Chieri each grab one of Atsuya's arms and peel him off her."
   },
   {
    "id": "S_24B:256",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あ、くそ。何だおまえら。はなせこんちくしょ！」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Ah, dammit! What's with you two!? Lemme go, you rotten...!\""
   },
   {
    "id": "S_24B:257",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほら、いくぞ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Come on, we're going.\""
   },
   {
    "id": "S_24B:258",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]サボりはいけません」",
-   "en": ""
+   "en": "Chieri: \"[S4]Cutting class is not allowed.\""
   },
   {
    "id": "S_24B:259",
    "box": "story",
    "speaker": "",
    "jp": "　ズルズルズル。",
-   "en": ""
+   "en": "Drag, drag, drag."
   },
   {
    "id": "S_24B:260",
    "box": "story",
    "speaker": "",
    "jp": "　両腕を引かれ、後ろ向きに去っていく敦也。",
-   "en": ""
+   "en": "Pulled along by both arms, Atsuya departs backward."
   },
   {
    "id": "S_24B:261",
    "box": "story",
    "speaker": "",
    "jp": "　楢橋先生はにこやかに手を振って[n]いる。",
-   "en": ""
+   "en": "Ms. Narahashi waves to him with a cheerful smile."
   },
   {
    "id": "S_24B:262",
    "box": "story",
    "speaker": "楢橋",
    "jp": "楢橋「[S4]さよぉなら～」",
-   "en": ""
+   "en": "Narahashi: \"[S4]Goodbyeee!\""
   },
   {
    "id": "S_24B:263",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あいる、びぃ、ばぁ～っく！」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Aaah'll... be... baaack!\""
   },
   {
    "id": "S_24B:264",
@@ -1981,84 +1981,84 @@
     "＃７　放課後　廊下"
    ],
    "jp": "龍居「[S4]あ、華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Kazuki.\""
   },
   {
    "id": "S_24B:265",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あら、お兄様。何か[n]ご用かしら？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Oh? Dear Brother. Is there something you require of me?\""
   },
   {
    "id": "S_24B:266",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、用は別に無いけど…。[n]なにか忘れているような気がして…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, nothing in particular... It's just, I have a feeling I'm forgetting something...\""
   },
   {
    "id": "S_24B:267",
    "box": "story",
    "speaker": "",
    "jp": "　華月、鼻で笑い、",
-   "en": ""
+   "en": "Kazuki gives a little snort of laughter."
   },
   {
    "id": "S_24B:268",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]やっぱり、一ヶ月に１回は[n]わたくしと戦わないと[n]落ち着きませんか？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]So you cannot feel at ease, after all, unless you do battle with me once a month?\""
   },
   {
    "id": "S_24B:269",
    "box": "story",
    "speaker": "",
    "jp": "　龍居、左の手の平を右の拳で[n]「[S4]ぽん」とたたき、",
-   "en": ""
+   "en": "Tatsui brings his right fist down on his left palm with a '[S4]thump'."
   },
   {
    "id": "S_24B:270",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうか。お前と戦って[n]いないんだった。…どこか調子、[n]悪いのか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, that's it. I haven't fought you yet. ...Are you feeling unwell or something?\""
   },
   {
    "id": "S_24B:271",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]オッホッホ。今月は「[S4]準備期間」ですわ。ま、来月をお楽しみに、[n]というところですわね。それでは、[X][n]ごきげんよう」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ohohoho. This month is a '[S4]preparation period'. Do look forward to next month, shall we say. And with that, [X]farewell.\""
   },
   {
    "id": "S_24B:272",
    "box": "story",
    "speaker": "",
    "jp": "　金髪をなびかせては華月は去って[n]いった。",
-   "en": ""
+   "en": "Her golden hair streaming behind her, Kazuki takes her leave."
   },
   {
    "id": "S_24B:273",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　来月は何かあるのか？[n]　あ、おい、華月…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Is something going to happen next month? Ah, hey, Kazuki...\""
   },
   {
    "id": "S_24B:274",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ありまくりです…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, there's plenty...\""
   },
   {
    "id": "S_24B:275",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うおわ！　い、いつのまに…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Uwah! H-how long have you been there...?\""
   }
  ]
 }

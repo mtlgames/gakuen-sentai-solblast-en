@@ -15,42 +15,42 @@
     "敦也　仮"
    ],
    "jp": "　朝　生徒会室へと続く廊下",
-   "en": ""
+   "en": "Morning. The corridor to the student council room."
   },
   {
    "id": "S_07B:2",
    "box": "story",
    "speaker": "",
    "jp": "　変だと思った。",
-   "en": ""
+   "en": "Something is odd."
   },
   {
    "id": "S_07B:3",
    "box": "story",
    "speaker": "",
    "jp": "　みんなの自分を見る目が[n]変だと思った。[n]　いや、正確には好奇の目か。",
-   "en": ""
+   "en": "There is something odd about the way everyone is looking at him. Or, to be precise, something curious."
   },
   {
    "id": "S_07B:4",
    "box": "story",
    "speaker": "",
    "jp": "　だがしかしもう慣れた視線でもある。[n]　気にしないようにして生徒会室へと[n]向かった。",
-   "en": ""
+   "en": "Then again, he is long used to being looked at. He pays it no mind and heads for the student council room."
   },
   {
    "id": "S_07B:5",
    "box": "story",
    "speaker": "",
    "jp": "　今日は少々遅めに学校に来た。[n]　美織はすでに生徒会室にいるだろう。",
-   "en": ""
+   "en": "He is running a little late today. Miori will be in the student council room already."
   },
   {
    "id": "S_07B:6",
    "box": "story",
    "speaker": "",
    "jp": "　ドアノブに手をかける。鍵はかかっていない。美織が中にいるのだろう。",
-   "en": ""
+   "en": "He puts his hand on the doorknob. It isn't locked. Miori must be inside."
   },
   {
    "id": "S_07B:7",
@@ -60,175 +60,175 @@
     "生徒会室"
    ],
    "jp": "龍居「[S04]おはよう」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Good morning.\""
   },
   {
    "id": "S_07B:8",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]おはようございます」",
-   "en": ""
+   "en": "Miori: \"[S04]Good morning.\""
   },
   {
    "id": "S_07B:9",
    "box": "story",
    "speaker": "",
    "jp": "　いつもの返事だ。",
-   "en": ""
+   "en": "The usual reply."
   },
   {
    "id": "S_07B:10",
    "box": "story",
    "speaker": "",
    "jp": "　いや、少し違う。",
-   "en": ""
+   "en": "No, not quite the usual."
   },
   {
    "id": "S_07B:11",
    "box": "story",
    "speaker": "",
    "jp": "　感情がこもっていない。いや、ほんの少しの怒気を感じた。",
-   "en": ""
+   "en": "There is no feeling in it. Or rather, there is: the very faintest trace of anger."
   },
   {
    "id": "S_07B:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]?\""
   },
   {
    "id": "S_07B:13",
    "box": "story",
    "speaker": "",
    "jp": "　ほんの少し疑問に思いながらも[n]そのまま自分の席につく。",
-   "en": ""
+   "en": "Very faintly puzzled, he takes his seat all the same."
   },
   {
    "id": "S_07B:14",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]龍居さん」",
-   "en": ""
+   "en": "Miori: \"[S04]Tatsui-san.\""
   },
   {
    "id": "S_07B:15",
    "box": "story",
    "speaker": "",
    "jp": "　美織が龍居の机の前に立つ。",
-   "en": ""
+   "en": "Miori comes and stands in front of his desk."
   },
   {
    "id": "S_07B:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Yes, what is it?\""
   },
   {
    "id": "S_07B:17",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]こんな噂、ご存知ですか？」",
-   "en": ""
+   "en": "Miori: \"[S04]Have you heard this rumor, by any chance?\""
   },
   {
    "id": "S_07B:18",
    "box": "story",
    "speaker": "",
    "jp": "　「噂」には慣れている。[n]　龍居は落ち着いたものだ。",
-   "en": ""
+   "en": "Tatsui is used to 'rumors'. He remains perfectly calm."
   },
   {
    "id": "S_07B:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]どんな噂？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What sort of rumor?\""
   },
   {
    "id": "S_07B:20",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]生徒会長はころころと女をとっかえひっかえして遊んでいる。[W176][n]生徒会長に泣かされた女は数知れず、[n]ｅｔｃ、ｅｔｃ…」",
-   "en": ""
+   "en": "Miori: \"[S04]The student council president rolls merrily along from one girl to the next. [W176]The girls he has reduced to tears are past counting, etc., etc...\""
   },
   {
    "id": "S_07B:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]いつもの事じゃないか。いちいち気にしていたらきりがないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]But they always say that. If I let every little rumor bother me, there would be no end to it.\""
   },
   {
    "id": "S_07B:22",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]ソルブラストは生徒会長が手を出すために集めたというのは？」",
-   "en": ""
+   "en": "Miori: \"[S04]And the one that says the president only assembled Solblast so that he could flirt with its members?\""
   },
   {
    "id": "S_07B:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]根も葉もない事だよ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]There isn't a grain of truth in it.\""
   },
   {
    "id": "S_07B:24",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]その割にはあっちと仲良くなったり、こっちと仲良くなったりと隊長としての客観性には欠けませんか？」",
-   "en": ""
+   "en": "Miori: \"[S04]And yet you're close to one girl, and then you're close to another. Isn't that a little lacking in objectivity, for a captain?\""
   },
   {
    "id": "S_07B:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]う…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Urk...\""
   },
   {
    "id": "S_07B:26",
    "box": "story",
    "speaker": "",
    "jp": "　そこまで言われると龍居も少々苦しくなってくる。",
-   "en": ""
+   "en": "Put like that, it begins to get a little uncomfortable even for Tatsui."
   },
   {
    "id": "S_07B:27",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]反論できないんですか？[n]　それじゃ、こんな噂が流れても文句は言えませんね」",
-   "en": ""
+   "en": "Miori: \"[S04]You can't deny it, can you? Then I'm afraid you can't complain when people spread rumors like these.\""
   },
   {
    "id": "S_07B:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]…やけに突っかかるじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S04]...You're being remarkably sharp with me.\""
   },
   {
    "id": "S_07B:29",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]いーえ！　いつもの通りです」",
-   "en": ""
+   "en": "Miori: \"[S04]Not at all! Everything is just as usual.\""
   },
   {
    "id": "S_07B:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]一体今日はどうしたんだい？[n]　美織くん。大体、噂にしたって昨日今日の事じゃないんじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Whatever is the matter today, Miori-kun? It isn't as though these rumors only started yesterday.\""
   },
   {
    "id": "S_07B:31",
    "box": "story",
    "speaker": "",
    "jp": "　美織は「きっ」と龍居をにらむ。",
-   "en": ""
+   "en": "Miori shoots him a fierce glare."
   },
   {
    "id": "S_07B:32",
@@ -240,63 +240,63 @@
     "＃２Ａ開始"
    ],
    "jp": "美織「[S04]今度は火燐さんですか？」",
-   "en": ""
+   "en": "Miori: \"[S04]So it's Karin-san this time, is it?\""
   },
   {
    "id": "S_07B:33",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]何を言って…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What on earth are you...\""
   },
   {
    "id": "S_07B:34",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]この前まで違う人と仲が良かったかと思えば今度は火燐さんと。[W190][T]こんなんじゃ噂を信じるなって言う方が無理じゃないですか！[n]　わたしは…！！」",
-   "en": ""
+   "en": "Miori: \"[S04]Only the other day you were close to somebody else, and now it's Karin-san. [W190]How can you ask anyone not to believe the rumors!? I... I...!!\""
   },
   {
    "id": "S_07B:35",
    "box": "story",
    "speaker": "",
    "jp": "　美織は走り去ってしまった。",
-   "en": ""
+   "en": "Miori runs out of the room."
   },
   {
    "id": "S_07B:36",
    "box": "story",
    "speaker": "",
    "jp": "　その目には光るものが見えたような[n]気がした。",
-   "en": ""
+   "en": "He thinks he saw something glisten in her eyes."
   },
   {
    "id": "S_07B:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]美織くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Miori-kun!\""
   },
   {
    "id": "S_07B:38",
    "box": "story",
    "speaker": "",
    "jp": "「[S04]ここで追わないってのは、[n]そういう意思表示だって事なのかね？」",
-   "en": ""
+   "en": "\"[S04]Not going after her, huh? So do we take that as a statement of intent?\""
   },
   {
    "id": "S_07B:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]敦也…。また、どこから」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Atsuya... Where did you pop up from this time?\""
   },
   {
    "id": "S_07B:40",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]それよりも、いいのかな？[n]　追わなくて」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Never mind that. You sure about this, man? Not going after her?\""
   },
   {
    "id": "S_07B:41",
@@ -308,7 +308,7 @@
     "＃２ＡＢ●追わない"
    ],
    "jp": "すぐ追う[n]追わない",
-   "en": ""
+   "en": "Go after her right away[n]Don't go after her"
   },
   {
    "id": "S_07B:42",
@@ -320,63 +320,63 @@
     "＃２Ｂ泉"
    ],
    "jp": "美織「[S04]今度は泉さんですか？」",
-   "en": ""
+   "en": "Miori: \"[S04]So it's Izumi-san this time, is it?\""
   },
   {
    "id": "S_07B:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]何を言って…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What on earth are you...\""
   },
   {
    "id": "S_07B:44",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]この前まで違う人と仲が良かったかと思えば今度は泉さんと。[W190][n]こんなんじゃ噂を信じるなって言う方が無理じゃないですか！[n]　わたしは…！！」",
-   "en": ""
+   "en": "Miori: \"[S04]Only the other day you were close to somebody else, and now it's Izumi-san. [W190]How can you ask anyone not to believe the rumors!? I... I...!!\""
   },
   {
    "id": "S_07B:45",
    "box": "story",
    "speaker": "",
    "jp": "　美織は走り去ってしまった。",
-   "en": ""
+   "en": "Miori runs out of the room."
   },
   {
    "id": "S_07B:46",
    "box": "story",
    "speaker": "",
    "jp": "　その目には光るものが見えたような[n]気がした。",
-   "en": ""
+   "en": "He thinks he saw something glisten in her eyes."
   },
   {
    "id": "S_07B:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]美織くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Miori-kun!\""
   },
   {
    "id": "S_07B:48",
    "box": "story",
    "speaker": "",
    "jp": "「[S04]ここで追わないってのは、[n]そういう意思表示だって事なのかね？」",
-   "en": ""
+   "en": "\"[S04]Not going after her, huh? So do we take that as a statement of intent?\""
   },
   {
    "id": "S_07B:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]敦也…。また、どこから」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Atsuya... Where did you pop up from this time?\""
   },
   {
    "id": "S_07B:50",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]それよりも、いいのかな？[n]　追わなくて」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Never mind that. You sure about this, man? Not going after her?\""
   },
   {
    "id": "S_07B:51",
@@ -388,7 +388,7 @@
     "＃２ＡＢ●追わない"
    ],
    "jp": "すぐ追う[n]追わない",
-   "en": ""
+   "en": "Go after her right away[n]Don't go after her"
   },
   {
    "id": "S_07B:52",
@@ -400,63 +400,63 @@
     "＃２Ｃ京子"
    ],
    "jp": "美織「[S04]今度は京子さんですか？」",
-   "en": ""
+   "en": "Miori: \"[S04]So it's Kyoko-san this time, is it?\""
   },
   {
    "id": "S_07B:53",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]何を言って…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What on earth are you...\""
   },
   {
    "id": "S_07B:54",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]この前まで違う人と仲が良かったかと思えば今度は京子さんと。[W190][n]こんなんじゃ噂を信じるなって言う方が無理じゃないですか！[n]　わたしは…！！」",
-   "en": ""
+   "en": "Miori: \"[S04]Only the other day you were close to somebody else, and now it's Kyoko-san. [W190]How can you ask anyone not to believe the rumors!? I... I...!!\""
   },
   {
    "id": "S_07B:55",
    "box": "story",
    "speaker": "",
    "jp": "　美織は走り去ってしまった。",
-   "en": ""
+   "en": "Miori runs out of the room."
   },
   {
    "id": "S_07B:56",
    "box": "story",
    "speaker": "",
    "jp": "　その目には光るものが見えたような[n]気がした。",
-   "en": ""
+   "en": "He thinks he saw something glisten in her eyes."
   },
   {
    "id": "S_07B:57",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]美織くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Miori-kun!\""
   },
   {
    "id": "S_07B:58",
    "box": "story",
    "speaker": "",
    "jp": "「[S04]ここで追わないってのは、[n]そういう意思表示だって事なのかね？」",
-   "en": ""
+   "en": "\"[S04]Not going after her, huh? So do we take that as a statement of intent?\""
   },
   {
    "id": "S_07B:59",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]敦也…。また、どこから」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Atsuya... Where did you pop up from this time?\""
   },
   {
    "id": "S_07B:60",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]それよりも、いいのかな？[n]　追わなくて」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Never mind that. You sure about this, man? Not going after her?\""
   },
   {
    "id": "S_07B:61",
@@ -468,7 +468,7 @@
     "＃２ＡＢ●追わない"
    ],
    "jp": "すぐ追う[n]追わない",
-   "en": ""
+   "en": "Go after her right away[n]Don't go after her"
   },
   {
    "id": "S_07B:62",
@@ -480,63 +480,63 @@
     "＃２Ｄ翠麗"
    ],
    "jp": "美織「[S04]今度は翠麗さんですか？」",
-   "en": ""
+   "en": "Miori: \"[S04]So it's Tsuiri-san this time, is it?\""
   },
   {
    "id": "S_07B:63",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]何を言って…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What on earth are you...\""
   },
   {
    "id": "S_07B:64",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]この前まで違う人と仲が良かったかと思えば今度は翠麗さんと。[W190][n]こんなんじゃ噂を信じるなって言う方が無理じゃないですか！[n]　わたしは…！！」",
-   "en": ""
+   "en": "Miori: \"[S04]Only the other day you were close to somebody else, and now it's Tsuiri-san. [W190]How can you ask anyone not to believe the rumors!? I... I...!!\""
   },
   {
    "id": "S_07B:65",
    "box": "story",
    "speaker": "",
    "jp": "　美織は走り去ってしまった。",
-   "en": ""
+   "en": "Miori runs out of the room."
   },
   {
    "id": "S_07B:66",
    "box": "story",
    "speaker": "",
    "jp": "　その目には光るものが見えたような[n]気がした。",
-   "en": ""
+   "en": "He thinks he saw something glisten in her eyes."
   },
   {
    "id": "S_07B:67",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]美織くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Miori-kun!\""
   },
   {
    "id": "S_07B:68",
    "box": "story",
    "speaker": "",
    "jp": "「[S04]ここで追わないってのは、[n]そういう意思表示だって事なのかね？」",
-   "en": ""
+   "en": "\"[S04]Not going after her, huh? So do we take that as a statement of intent?\""
   },
   {
    "id": "S_07B:69",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]敦也…。また、どこから」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Atsuya... Where did you pop up from this time?\""
   },
   {
    "id": "S_07B:70",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]それよりも、いいのかな？[n]　追わなくて」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Never mind that. You sure about this, man? Not going after her?\""
   },
   {
    "id": "S_07B:71",
@@ -548,7 +548,7 @@
     "＃２ＡＢ●追わない"
    ],
    "jp": "すぐ追う[n]追わない",
-   "en": ""
+   "en": "Go after her right away[n]Don't go after her"
   },
   {
    "id": "S_07B:72",
@@ -560,70 +560,70 @@
     "＃２Ｅ智恵理"
    ],
    "jp": "美織「[S04]今度は桜井さんですか？」",
-   "en": ""
+   "en": "Miori: \"[S04]So it's Sakurai-san this time, is it?\""
   },
   {
    "id": "S_07B:73",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]何を言って…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What on earth are you...\""
   },
   {
    "id": "S_07B:74",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]この前まで違う人と仲が良かったかと思えば今度は桜井さんと。[W190][n]こんなんじゃ噂を信じるなって言う方が無理じゃないですか！[n]　わたしは…！！」",
-   "en": ""
+   "en": "Miori: \"[S04]Only the other day you were close to somebody else, and now it's Sakurai-san. [W190]How can you ask anyone not to believe the rumors!? I... I...!!\""
   },
   {
    "id": "S_07B:75",
    "box": "story",
    "speaker": "",
    "jp": "　美織は走り去ってしまった。",
-   "en": ""
+   "en": "Miori runs out of the room."
   },
   {
    "id": "S_07B:76",
    "box": "story",
    "speaker": "",
    "jp": "　その目には光るものが見えたような[n]気がした。",
-   "en": ""
+   "en": "He thinks he saw something glisten in her eyes."
   },
   {
    "id": "S_07B:77",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]美織くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Miori-kun!\""
   },
   {
    "id": "S_07B:78",
    "box": "story",
    "speaker": "",
    "jp": "「[S04]ここで追わないってのは、[n]そういう意思表示だって事なのかね？」",
-   "en": ""
+   "en": "\"[S04]Not going after her, huh? So do we take that as a statement of intent?\""
   },
   {
    "id": "S_07B:79",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]敦也…。また、どこから」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Atsuya... Where did you pop up from this time?\""
   },
   {
    "id": "S_07B:80",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]それよりも、いいのかな？[n]　追わなくて」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Never mind that. You sure about this, man? Not going after her?\""
   },
   {
    "id": "S_07B:81",
    "box": "choice",
    "speaker": "",
    "jp": "すぐ追う[n]追わない",
-   "en": ""
+   "en": "Go after her right away[n]Don't go after her"
   },
   {
    "id": "S_07B:82",
@@ -634,63 +634,63 @@
     "＃２ＡＢ"
    ],
    "jp": "龍居「[S04]いや…。やめとこう。いまの僕がいくら弁明したところでも何の説得力もないから」",
-   "en": ""
+   "en": "Tatsui: \"[S04]No... Let's leave it. However hard I tried to explain myself now, it wouldn't carry any weight.\""
   },
   {
    "id": "S_07B:83",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]お、良く分かってるね。えらい[n]えらい」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Ooh, you actually get it. Good boy, good boy.\""
   },
   {
    "id": "S_07B:84",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]茶化す所じゃないだろう」",
-   "en": ""
+   "en": "Tatsui: \"[S04]This is no time for jokes.\""
   },
   {
    "id": "S_07B:85",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]いやあ、なぜかシリアスなシーンになると落着かなくてね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Yeah, well, I dunno why, but I get all fidgety when a scene turns serious.\""
   },
   {
    "id": "S_07B:86",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんだそりゃ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What's that supposed to mean?\""
   },
   {
    "id": "S_07B:87",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]ま、とにかく。美織ちゃんはあきらめろ、と」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Anyway, long story short: give up on Miori-chan.\""
   },
   {
    "id": "S_07B:88",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]今のところはね」",
-   "en": ""
+   "en": "Tatsui: \"[S04]For the time being.\""
   },
   {
    "id": "S_07B:89",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]往生際が悪いやつだな」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Man, you just don't know when you're beaten.\""
   },
   {
    "id": "S_07B:90",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]さ、授業が始まるぞ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Come on, class is starting.\""
   },
   {
    "id": "S_07B:91",
@@ -700,112 +700,112 @@
     "＃２ＡＡ"
    ],
    "jp": "　龍居は生徒会室を出ようとする。",
-   "en": ""
+   "en": "Tatsui makes to leave the student council room."
   },
   {
    "id": "S_07B:92",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]かと言って今更追っても手後れ[n]だけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Not that it'll do you any good to chase her now. Too late, man.\""
   },
   {
    "id": "S_07B:93",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]じゃあ、どうしろって言うんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Then what do you want me to do?\""
   },
   {
    "id": "S_07B:94",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]そもそも、あっちこっちと[n]フラフラしている男に弁明されても[n]しんぴょう性なんか無いし」",
-   "en": ""
+   "en": "Atsuya: \"[S04]I mean, c'mon, a guy who drifts from girl to girl can explain all he likes. He's got zero credibility.\""
   },
   {
    "id": "S_07B:95",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]別にフラフラしてなんか…！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]I'm not drifting anywhere...!\""
   },
   {
    "id": "S_07B:96",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は誰が好きなワケ？[n]　火燐ちゃん？　美織ちゃん？　[n]それともだれか他の娘？」",
-   "en": ""
+   "en": "Atsuya: \"[S04]So who is it you like, huh? Karin-chan? Miori-chan? Or is it some other girl?\""
   },
   {
    "id": "S_07B:97",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]…誰が好き…とか…そういう…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]...Who I like... Well, that's... I mean...\""
   },
   {
    "id": "S_07B:98",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は隊長としてドライに接してきたワケ？　オレにはそうは見えなかったけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Oh, so you've kept it strictly business, as their captain? 'Cause it sure didn't look that way to me.\""
   },
   {
    "id": "S_07B:99",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]どうすればいいって言うんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What am I supposed to do, then?\""
   },
   {
    "id": "S_07B:100",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]ま、少なくとも美織ちゃんはあきらめろ、ってことだ」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Well, for starters, give up on Miori-chan.\""
   },
   {
    "id": "S_07B:101",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんだよ。あきらめるって」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Give up? What do you mean, give up?\""
   },
   {
    "id": "S_07B:102",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]おまえも少しは期待していた[n]んじゃないの？　都合のいい事をさ。[n]それをすっぱり忘れろってこと。[W160][n]ま、美織ちゃんはオレが頂くけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]C'mon, you had your hopes up a bit, didn't you? That it'd all work out nicely for you. Well, forget it, all of it. [W160]And hey, Miori-chan's gonna be mine.\""
   },
   {
    "id": "S_07B:103",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なに勝手なこと言ってるんだ！[n]　大体、おまえの方が信頼出来ないじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Don't go deciding that on your own! Besides, you're the one who can't be trusted!\""
   },
   {
    "id": "S_07B:104",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]オレは１人と決めたら一途なんだよ。[n]じゃね～」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Once I pick a girl, she's the only one for me, man. See yaaa!\""
   },
   {
    "id": "S_07B:105",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、待て！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hey, wait!\""
   },
   {
    "id": "S_07B:106",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は誰もいなくなった生徒会室で[n]ぽつねんとたたずんでいた。",
-   "en": ""
+   "en": "Tatsui is left standing in the empty student council room, all by himself."
   },
   {
    "id": "S_07B:107",
@@ -815,112 +815,112 @@
     "＃２ＢＡ泉"
    ],
    "jp": "　龍居は生徒会室を出ようとする。",
-   "en": ""
+   "en": "Tatsui makes to leave the student council room."
   },
   {
    "id": "S_07B:108",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]かと言って今更追っても手後れ[n]だけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Not that it'll do you any good to chase her now. Too late, man.\""
   },
   {
    "id": "S_07B:109",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]じゃあ、どうしろって言うんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Then what do you want me to do?\""
   },
   {
    "id": "S_07B:110",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]そもそも、あっちこっちと[n]フラフラしている男に弁明されても[n]しんぴょう性なんか無いし」",
-   "en": ""
+   "en": "Atsuya: \"[S04]I mean, c'mon, a guy who drifts from girl to girl can explain all he likes. He's got zero credibility.\""
   },
   {
    "id": "S_07B:111",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]別にフラフラしてなんか…！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]I'm not drifting anywhere...!\""
   },
   {
    "id": "S_07B:112",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は誰が好きなワケ？[n]　泉ちゃん？　美織ちゃん？　[n]それともだれか他の娘？」",
-   "en": ""
+   "en": "Atsuya: \"[S04]So who is it you like, huh? Izumi-chan? Miori-chan? Or is it some other girl?\""
   },
   {
    "id": "S_07B:113",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]…誰が好き…とか…そういう…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]...Who I like... Well, that's... I mean...\""
   },
   {
    "id": "S_07B:114",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は隊長としてドライに接してきたワケ？　オレにはそうは見えなかったけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Oh, so you've kept it strictly business, as their captain? 'Cause it sure didn't look that way to me.\""
   },
   {
    "id": "S_07B:115",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]どうすればいいって言うんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What am I supposed to do, then?\""
   },
   {
    "id": "S_07B:116",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]ま、少なくとも美織ちゃんはあきらめろ、ってことだ」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Well, for starters, give up on Miori-chan.\""
   },
   {
    "id": "S_07B:117",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんだよ。あきらめるって」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Give up? What do you mean, give up?\""
   },
   {
    "id": "S_07B:118",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]おまえも少しは期待していた[n]んじゃないの？　都合のいい事をさ。[n]それをすっぱり忘れろってこと。[W160][n]ま、美織ちゃんはオレが頂くけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]C'mon, you had your hopes up a bit, didn't you? That it'd all work out nicely for you. Well, forget it, all of it. [W160]And hey, Miori-chan's gonna be mine.\""
   },
   {
    "id": "S_07B:119",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なに勝手なこと言ってるんだ！[n]　大体、おまえの方が信頼出来ないじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Don't go deciding that on your own! Besides, you're the one who can't be trusted!\""
   },
   {
    "id": "S_07B:120",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]オレは１人と決めたら一途なんだよ。[n]じゃね～」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Once I pick a girl, she's the only one for me, man. See yaaa!\""
   },
   {
    "id": "S_07B:121",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、待て！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hey, wait!\""
   },
   {
    "id": "S_07B:122",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は誰もいなくなった生徒会室で[n]ぽつねんとたたずんでいた。",
-   "en": ""
+   "en": "Tatsui is left standing in the empty student council room, all by himself."
   },
   {
    "id": "S_07B:123",
@@ -930,112 +930,112 @@
     "＃２ＣＡ京子"
    ],
    "jp": "　龍居は生徒会室を出ようとする。",
-   "en": ""
+   "en": "Tatsui makes to leave the student council room."
   },
   {
    "id": "S_07B:124",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]かと言って今更追っても手後れ[n]だけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Not that it'll do you any good to chase her now. Too late, man.\""
   },
   {
    "id": "S_07B:125",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]じゃあ、どうしろって言うんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Then what do you want me to do?\""
   },
   {
    "id": "S_07B:126",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]そもそも、あっちこっちと[n]フラフラしている男に弁明されても[n]しんぴょう性なんか無いし」",
-   "en": ""
+   "en": "Atsuya: \"[S04]I mean, c'mon, a guy who drifts from girl to girl can explain all he likes. He's got zero credibility.\""
   },
   {
    "id": "S_07B:127",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]別にフラフラしてなんか…！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]I'm not drifting anywhere...!\""
   },
   {
    "id": "S_07B:128",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は誰が好きなワケ？[n]　京子ちゃん？　美織ちゃん？　[n]それともだれか他の娘？」",
-   "en": ""
+   "en": "Atsuya: \"[S04]So who is it you like, huh? Kyoko-chan? Miori-chan? Or is it some other girl?\""
   },
   {
    "id": "S_07B:129",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]…誰が好き…とか…そういう…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]...Who I like... Well, that's... I mean...\""
   },
   {
    "id": "S_07B:130",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は隊長としてドライに接してきたワケ？　オレにはそうは見えなかったけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Oh, so you've kept it strictly business, as their captain? 'Cause it sure didn't look that way to me.\""
   },
   {
    "id": "S_07B:131",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]どうすればいいって言うんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What am I supposed to do, then?\""
   },
   {
    "id": "S_07B:132",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]ま、少なくとも美織ちゃんはあきらめろ、ってことだ」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Well, for starters, give up on Miori-chan.\""
   },
   {
    "id": "S_07B:133",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんだよ。あきらめるって」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Give up? What do you mean, give up?\""
   },
   {
    "id": "S_07B:134",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]おまえも少しは期待していた[n]んじゃないの？　都合のいい事をさ。[n]それをすっぱり忘れろってこと。[W160][n]ま、美織ちゃんはオレが頂くけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]C'mon, you had your hopes up a bit, didn't you? That it'd all work out nicely for you. Well, forget it, all of it. [W160]And hey, Miori-chan's gonna be mine.\""
   },
   {
    "id": "S_07B:135",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なに勝手なこと言ってるんだ！[n]　大体、おまえの方が信頼出来ないじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Don't go deciding that on your own! Besides, you're the one who can't be trusted!\""
   },
   {
    "id": "S_07B:136",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]オレは１人と決めたら一途なんだよ。[n]じゃね～」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Once I pick a girl, she's the only one for me, man. See yaaa!\""
   },
   {
    "id": "S_07B:137",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、待て！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hey, wait!\""
   },
   {
    "id": "S_07B:138",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は誰もいなくなった生徒会室で[n]ぽつねんとたたずんでいた。",
-   "en": ""
+   "en": "Tatsui is left standing in the empty student council room, all by himself."
   },
   {
    "id": "S_07B:139",
@@ -1047,112 +1047,112 @@
     "＃２ＤＡ"
    ],
    "jp": "　龍居は生徒会室を出ようとする。",
-   "en": ""
+   "en": "Tatsui makes to leave the student council room."
   },
   {
    "id": "S_07B:140",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]かと言って今更追っても手後れ[n]だけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Not that it'll do you any good to chase her now. Too late, man.\""
   },
   {
    "id": "S_07B:141",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]じゃあ、どうしろって言うんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Then what do you want me to do?\""
   },
   {
    "id": "S_07B:142",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]そもそも、あっちこっちと[n]フラフラしている男に弁明されても[n]しんぴょう性なんか無いし」",
-   "en": ""
+   "en": "Atsuya: \"[S04]I mean, c'mon, a guy who drifts from girl to girl can explain all he likes. He's got zero credibility.\""
   },
   {
    "id": "S_07B:143",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]別にフラフラしてなんか…！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]I'm not drifting anywhere...!\""
   },
   {
    "id": "S_07B:144",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は誰が好きなワケ？[n]　翠麗ちゃん？　美織ちゃん？　[n]それともだれか他の娘？」",
-   "en": ""
+   "en": "Atsuya: \"[S04]So who is it you like, huh? Tsuiri-chan? Miori-chan? Or is it some other girl?\""
   },
   {
    "id": "S_07B:145",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]…誰が好き…とか…そういう…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]...Who I like... Well, that's... I mean...\""
   },
   {
    "id": "S_07B:146",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は隊長としてドライに接してきたワケ？　オレにはそうは見えなかったけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Oh, so you've kept it strictly business, as their captain? 'Cause it sure didn't look that way to me.\""
   },
   {
    "id": "S_07B:147",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]どうすればいいって言うんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What am I supposed to do, then?\""
   },
   {
    "id": "S_07B:148",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]ま、少なくとも美織ちゃんはあきらめろ、ってことだ」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Well, for starters, give up on Miori-chan.\""
   },
   {
    "id": "S_07B:149",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんだよ。あきらめるって」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Give up? What do you mean, give up?\""
   },
   {
    "id": "S_07B:150",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]おまえも少しは期待していた[n]んじゃないの？　都合のいい事をさ。[n]それをすっぱり忘れろってこと。[W160][n]ま、美織ちゃんはオレが頂くけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]C'mon, you had your hopes up a bit, didn't you? That it'd all work out nicely for you. Well, forget it, all of it. [W160]And hey, Miori-chan's gonna be mine.\""
   },
   {
    "id": "S_07B:151",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なに勝手なこと言ってるんだ！[n]　大体、おまえの方が信頼出来ないじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Don't go deciding that on your own! Besides, you're the one who can't be trusted!\""
   },
   {
    "id": "S_07B:152",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]オレは１人と決めたら一途なんだよ。[n]じゃね～」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Once I pick a girl, she's the only one for me, man. See yaaa!\""
   },
   {
    "id": "S_07B:153",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、待て！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hey, wait!\""
   },
   {
    "id": "S_07B:154",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は誰もいなくなった生徒会室で[n]ぽつねんとたたずんでいた。",
-   "en": ""
+   "en": "Tatsui is left standing in the empty student council room, all by himself."
   },
   {
    "id": "S_07B:155",
@@ -1162,112 +1162,112 @@
     "＃２ＥＡ知恵理"
    ],
    "jp": "　龍居は生徒会室を出ようとする。",
-   "en": ""
+   "en": "Tatsui makes to leave the student council room."
   },
   {
    "id": "S_07B:156",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]かと言って今更追っても手後れ[n]だけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Not that it'll do you any good to chase her now. Too late, man.\""
   },
   {
    "id": "S_07B:157",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]じゃあ、どうしろって言うんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Then what do you want me to do?\""
   },
   {
    "id": "S_07B:158",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]そもそも、あっちこっちと[n]フラフラしている男に弁明されても[n]しんぴょう性なんか無いし」",
-   "en": ""
+   "en": "Atsuya: \"[S04]I mean, c'mon, a guy who drifts from girl to girl can explain all he likes. He's got zero credibility.\""
   },
   {
    "id": "S_07B:159",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]別にフラフラしてなんか…！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]I'm not drifting anywhere...!\""
   },
   {
    "id": "S_07B:160",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は誰が好きなワケ？[n]　知恵理ちゃん？　美織ちゃん？　[n]それともだれか他の娘？」",
-   "en": ""
+   "en": "Atsuya: \"[S04]So who is it you like, huh? Chieri-chan? Miori-chan? Or is it some other girl?\""
   },
   {
    "id": "S_07B:161",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]…誰が好き…とか…そういう…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]...Who I like... Well, that's... I mean...\""
   },
   {
    "id": "S_07B:162",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]じゃあ、君は隊長としてドライに接してきたワケ？　オレにはそうは見えなかったけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Oh, so you've kept it strictly business, as their captain? 'Cause it sure didn't look that way to me.\""
   },
   {
    "id": "S_07B:163",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]どうすればいいって言うんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]What am I supposed to do, then?\""
   },
   {
    "id": "S_07B:164",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]ま、少なくとも美織ちゃんはあきらめろ、ってことだ」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Well, for starters, give up on Miori-chan.\""
   },
   {
    "id": "S_07B:165",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんだよ。あきらめるって」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Give up? What do you mean, give up?\""
   },
   {
    "id": "S_07B:166",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]おまえも少しは期待していた[n]んじゃないの？　都合のいい事をさ。[n]それをすっぱり忘れろってこと。[W160][n]ま、美織ちゃんはオレが頂くけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S04]C'mon, you had your hopes up a bit, didn't you? That it'd all work out nicely for you. Well, forget it, all of it. [W160]And hey, Miori-chan's gonna be mine.\""
   },
   {
    "id": "S_07B:167",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なに勝手なこと言ってるんだ！[n]　大体、おまえの方が信頼出来ないじゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Don't go deciding that on your own! Besides, you're the one who can't be trusted!\""
   },
   {
    "id": "S_07B:168",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]オレは１人と決めたら一途なんだよ。[n]じゃね～」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Once I pick a girl, she's the only one for me, man. See yaaa!\""
   },
   {
    "id": "S_07B:169",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、待て！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hey, wait!\""
   },
   {
    "id": "S_07B:170",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は誰もいなくなった生徒会室で[n]ぽつねんとたたずんでいた。",
-   "en": ""
+   "en": "Tatsui is left standing in the empty student council room, all by himself."
   },
   {
    "id": "S_07B:171",
@@ -1280,21 +1280,21 @@
     "廊下Ａ"
    ],
    "jp": "　廊下",
-   "en": ""
+   "en": "The corridor."
   },
   {
    "id": "S_07B:172",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]そう言えばこの噂ってどこから流れてきてるんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Come to think of it, where are all these rumors coming from?\""
   },
   {
    "id": "S_07B:173",
    "box": "story",
    "speaker": "",
    "jp": "「[S04]ウチです」",
-   "en": ""
+   "en": "\"[S04]That'd be me.\""
   },
   {
    "id": "S_07B:174",
@@ -1304,56 +1304,56 @@
     "はなだのテーマ"
    ],
    "jp": "龍居「[S04]花田くん。しかし、なぜ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hanada-kun. But... why?\""
   },
   {
    "id": "S_07B:175",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]なんででしょうなあ…。[n]子供っぽいのかもしれませんな…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Why, huh? Wish I knew... Maybe I'm just a big kid...\""
   },
   {
    "id": "S_07B:176",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]?\""
   },
   {
    "id": "S_07B:177",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]はは…、今のは気にせんといて。[n]ま、迷惑やろうから、もうやめます[n]わ」",
-   "en": ""
+   "en": "Hanada: \"[S04]Haha... Never ya mind what I just said. Well, it must be a real bother to ya, so I'll quit doin' it.\""
   },
   {
    "id": "S_07B:178",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、ああ…頼むよ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Y-yes... Please do.\""
   },
   {
    "id": "S_07B:179",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]ほな…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Well, then...\""
   },
   {
    "id": "S_07B:180",
    "box": "story",
    "speaker": "",
    "jp": "　いつも元気な花田が今日は妙に元気がない。",
-   "en": ""
+   "en": "Hanada is always so full of energy, but today she is strangely subdued."
   },
   {
    "id": "S_07B:181",
    "box": "story",
    "speaker": "",
    "jp": "　全く、今日はなにからなにまで変な事だらけだ。",
-   "en": ""
+   "en": "Honestly, everything about today is strange, from start to finish."
   },
   {
    "id": "S_07B:182",
@@ -1365,7 +1365,7 @@
     "＃３ＡＢ●「S04こんな日はおとなしくしてやり過ごそう…」"
    ],
    "jp": "「花田くん、気になるな」[n]「今日は大人しくしてやり過ごそう…」",
-   "en": ""
+   "en": "\"I'm worried about Hanada-kun.\"[n]\"Today I'd better just lie low...\""
   },
   {
    "id": "S_07B:183",
@@ -1378,42 +1378,42 @@
     "廊下Ａ"
    ],
    "jp": "龍居「[S04]そう言えばこの噂ってどこから流れてきているんだ？　まさか敦也。[n]おまえが…？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Come to think of it, where are all these rumors coming from? Atsuya, don't tell me you're the one who...\""
   },
   {
    "id": "S_07B:184",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]おい、よせよ。オレがそんな噂[n]流したってなにも利がないだろう」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Hey, c'mon, man. What would I get out of spreading rumors like that?\""
   },
   {
    "id": "S_07B:185",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]無いとはいえないが…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]I can't say you'd get nothing...\""
   },
   {
    "id": "S_07B:186",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]信じろよ。オレじゃない」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Trust me, man. It wasn't me.\""
   },
   {
    "id": "S_07B:187",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]じゃあ、誰が…？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Then who...?\""
   },
   {
    "id": "S_07B:188",
    "box": "story",
    "speaker": "",
    "jp": "「[S04]ウチですわ」",
-   "en": ""
+   "en": "\"[S04]That'd be me.\""
   },
   {
    "id": "S_07B:189",
@@ -1423,119 +1423,119 @@
     "はなだのテーマ"
    ],
    "jp": "龍居「[S04]花田くん。しかし、なぜ？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hanada-kun. But... why?\""
   },
   {
    "id": "S_07B:190",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]ネタでっち上げてそれをスクープするのかい？」",
-   "en": ""
+   "en": "Atsuya: \"[S04]So you cook up a story, and then you scoop it yourself?\""
   },
   {
    "id": "S_07B:191",
    "box": "story",
    "speaker": "",
    "jp": "　花田は一瞬、敦也をにらみつけるが、ため息をついて、",
-   "en": ""
+   "en": "For an instant Hanada glares at Atsuya, but then she sighs."
   },
   {
    "id": "S_07B:192",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]いや、えーんですわ。ウチはそうゆう事をやってきたんやもんね。[n]言われて当然や」",
-   "en": ""
+   "en": "Hanada: \"[S04]Nah, that's fair. I've been doin' that kinda thing all along, ain't I? Can't blame ya for sayin' it.\""
   },
   {
    "id": "S_07B:193",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]花田くん、もう一度聞くよ。なぜこんな噂を流すんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hanada-kun, let me ask you once more. Why are you spreading these rumors?\""
   },
   {
    "id": "S_07B:194",
    "box": "story",
    "speaker": "",
    "jp": "　花田は終始伏し目がちだ。",
-   "en": ""
+   "en": "Hanada keeps her eyes lowered the whole time."
   },
   {
    "id": "S_07B:195",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]何ででしょうなあ…。子供っぽいのかもしれませんな…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Why, huh? Wish I knew... Maybe I'm just a big kid...\""
   },
   {
    "id": "S_07B:196",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]え？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Pardon?\""
   },
   {
    "id": "S_07B:197",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]はは…、今のは気にせんといて。ま、迷惑やろうから、もうやめます[n]わ」",
-   "en": ""
+   "en": "Hanada: \"[S04]Haha... Never ya mind what I just said. Well, it must be a real bother to ya, so I'll quit doin' it.\""
   },
   {
    "id": "S_07B:198",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Y-yes...\""
   },
   {
    "id": "S_07B:199",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]ほな…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Well, then...\""
   },
   {
    "id": "S_07B:200",
    "box": "story",
    "speaker": "",
    "jp": "　いつも元気な花田が、今日は妙に元気がない。",
-   "en": ""
+   "en": "Hanada is always so full of energy, but today she is strangely subdued."
   },
   {
    "id": "S_07B:201",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]龍居、これは追うべきだぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Tatsui, this one you go after, man.\""
   },
   {
    "id": "S_07B:202",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]え？　なにを？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Huh? Go after what?\""
   },
   {
    "id": "S_07B:203",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]いいから行けって」",
-   "en": ""
+   "en": "Atsuya: \"[S04]Just go already.\""
   },
   {
    "id": "S_07B:204",
    "box": "story",
    "speaker": "",
    "jp": "　そういって敦也は龍居の背中を押し[n]出した。",
-   "en": ""
+   "en": "And with that, Atsuya gives him a push in the back."
   },
   {
    "id": "S_07B:205",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]追えと言ったり、追うなと[n]言ったり…。まったく勝手な奴だ…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]One minute it's 'go after her', the next it's 'don't go after her'... He really does just as he pleases...\""
   },
   {
    "id": "S_07B:206",
@@ -1547,7 +1547,7 @@
     "廊下Ｃ"
    ],
    "jp": "龍居「[S04]花田くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Hanada-kun!\""
   },
   {
    "id": "S_07B:207",
@@ -1557,49 +1557,49 @@
     "はなだのテーマ"
    ],
    "jp": "　とぼとぼと歩いている（龍居にはそう見えた）花田を呼び止める。",
-   "en": ""
+   "en": "He calls out to Hanada, who is trudging along (or so it looks to Tatsui)."
   },
   {
    "id": "S_07B:208",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]会長はん…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Prez-han...\""
   },
   {
    "id": "S_07B:209",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]一体どうしたんだい？　君らしくないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Whatever is the matter? This isn't like you.\""
   },
   {
    "id": "S_07B:210",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]ウチらしくない…か。会長はん、後でええですか？」",
-   "en": ""
+   "en": "Hanada: \"[S04]Ain't like me... huh? Prez-han, can ya spare me a minute later on?\""
   },
   {
    "id": "S_07B:211",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]何か僕に？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Is there something you want from me?\""
   },
   {
    "id": "S_07B:212",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]うん…まあ…。ほな、授業始まるから」",
-   "en": ""
+   "en": "Hanada: \"[S04]Yeah... kinda... Well, class is startin', so I'll be off.\""
   },
   {
    "id": "S_07B:213",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]あ、ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Y-yes...\""
   },
   {
    "id": "S_07B:214",
@@ -1613,126 +1613,126 @@
     "＃４　休み時間　屋上"
    ],
    "jp": "花田「[S04]すんまへんな。わざわざ」",
-   "en": ""
+   "en": "Hanada: \"[S04]Sorry 'bout this. Draggin' ya all the way up here.\""
   },
   {
    "id": "S_07B:215",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]いや。気にする事ないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Not at all. Think nothing of it.\""
   },
   {
    "id": "S_07B:216",
    "box": "story",
    "speaker": "",
    "jp": "　花田はゆっくりと鉄柵に向かって歩き始める。",
-   "en": ""
+   "en": "Hanada starts walking slowly toward the iron railing."
   },
   {
    "id": "S_07B:217",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]早いもんですわ。お互いもう、[n]あと２月で卒業ですわ。なんか意味も無く焦ってきまへんか？」",
-   "en": ""
+   "en": "Hanada: \"[S04]Time sure flies. Just two more months, and you and me graduate. Don't it make ya kinda antsy, for no good reason?\""
   },
   {
    "id": "S_07B:218",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]そうかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Does it?\""
   },
   {
    "id": "S_07B:219",
    "box": "story",
    "speaker": "",
    "jp": "　花田は鉄柵に寄りかかる。",
-   "en": ""
+   "en": "Hanada leans against the railing."
   },
   {
    "id": "S_07B:220",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]ところで、会長はんはほんまに…本気で人を好きになれる？」",
-   "en": ""
+   "en": "Hanada: \"[S04]By the way, Prez-han, could ya honest-to-goodness... could ya really and truly fall for somebody?\""
   },
   {
    "id": "S_07B:221",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]難しい質問だね。そうだな…[n]分からない、としか今の僕には[n]言えない」",
-   "en": ""
+   "en": "Tatsui: \"[S04]That's a difficult question. Let me see... 'I don't know' is the only answer I can give you at present.\""
   },
   {
    "id": "S_07B:222",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]ウチな…今までこんなんなった事なかったから分からんかったんやけど、えらい嫉妬深い人間だったらしいんや」",
-   "en": ""
+   "en": "Hanada: \"[S04]Y'see, I... I ain't ever been like this before, so I had no idea, but turns out I'm one awful jealous person.\""
   },
   {
    "id": "S_07B:223",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]好きな人がいるって事？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]You mean there is someone you like?\""
   },
   {
    "id": "S_07B:224",
    "box": "story",
    "speaker": "",
    "jp": "　花田は視線を下に向けたままコクリとうなずく。",
-   "en": ""
+   "en": "Her eyes still on the ground, Hanada gives a little nod."
   },
   {
    "id": "S_07B:225",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]好きかどうかなんて意識した事もあれへんのに、もう、その人が他の女と仲良うしているの見るとカーッって来て[W100]な。[W244][n]そんで、女になんか寄り付かれんように悪い噂流したりして…」",
-   "en": ""
+   "en": "Hanada: \"[S04]I never even stopped to think if I like him or not, but now, when I see him gettin' friendly with some other girl, I just go hot all over, [W100]y'know? [W244]And then I go spreadin' nasty rumors, so no girl'll come near him...\""
   },
   {
    "id": "S_07B:226",
    "box": "story",
    "speaker": "",
    "jp": "　しばし沈黙したのち顔を上げる。[n]いつもの花田に戻っていた。",
-   "en": ""
+   "en": "After a short silence, she lifts her head. The usual Hanada is back."
   },
   {
    "id": "S_07B:227",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]ヤな女やなーッ！ウチって。[n]こんなんやから気付いてもらえへんねんな」",
-   "en": ""
+   "en": "Hanada: \"[S04]Sheesh, what a rotten girl I am! With me actin' like this, no wonder he don't notice.\""
   },
   {
    "id": "S_07B:228",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]...\""
   },
   {
    "id": "S_07B:229",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]こんなん、好きな女の子に[n]ちょっかい出す子供と同じやね。[W132][n]ウチもガキやわ。第一こんなんウチに似合わへん！[W222]",
-   "en": ""
+   "en": "Hanada: \"[S04]I'm no better than some little boy who teases the girl he likes. [W132]What a brat, huh? 'Sides, this stuff don't suit me one bit!\"[W222]"
   },
   {
    "id": "S_07B:230",
    "box": "story",
    "speaker": "",
    "jp": "　やっぱ、ウチはスクープを狙っていた方がしっくり来る。[W162][n]…うん。[W38][n]なんか、好き勝手言うたらすっきりしたわ。おおきに、会長はん。[n]残りも少ないけどよろしゅうに」",
-   "en": ""
+   "en": "\"Yeah, chasin' scoops is what fits me best. [W162]...Yup. [W38]Y'know, I feel a whole lot better now I've had my say. Thanks a bunch, Prez-han. There ain't much time left, but I'm countin' on ya.\""
   },
   {
    "id": "S_07B:231",
    "box": "story",
    "speaker": "",
    "jp": "　花田は出入り口に向かって歩き[n]始める。",
-   "en": ""
+   "en": "Hanada starts walking toward the door."
   },
   {
    "id": "S_07B:232",
@@ -1745,7 +1745,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "「君の想いはいつか届くよ」[n]「僕も君に言いたい事があるんだ」",
-   "en": ""
+   "en": "\"Your feelings will reach him someday.\"[n]\"I have something to tell you, too.\""
   },
   {
    "id": "S_07B:233",
@@ -1755,7 +1755,7 @@
     "＃４Ａ"
    ],
    "jp": "花田「[S04]はは、そんなんアンタに言われても嬉しゅうないわ！　ま、そうですな。気長に待ってみますわ。ほな！」",
-   "en": ""
+   "en": "Hanada: \"[S04]Haha, hearin' that from you don't cheer me up one bit! But yeah, I guess so. I'll just sit tight and wait. Well, I'll be off then!\""
   },
   {
    "id": "S_07B:234",
@@ -1766,7 +1766,7 @@
     "＃４Ｂ"
    ],
    "jp": "花田「[S04]何です？」",
-   "en": ""
+   "en": "Hanada: \"[S04]What is it?\""
   },
   {
    "id": "S_07B:235",
@@ -1778,7 +1778,7 @@
     "＃４ＢＢ●「S04僕は、君に嫌われていると思っていたよ」"
    ],
    "jp": "「素顔もかわいいよ」[n]「僕は君に嫌われていると思っていた」",
-   "en": ""
+   "en": "\"The real you is cute, too.\"[n]\"I thought you hated me.\""
   },
   {
    "id": "S_07B:236",
@@ -1789,28 +1789,28 @@
     "＃４ＢＡ"
    ],
    "jp": "　花田の表情がニヤーッと緩む。",
-   "en": ""
+   "en": "Hanada's face melts into a great big grin."
   },
   {
    "id": "S_07B:237",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]おだてたってなにも出ませんで！　まーったく、会長はんはリポーターまで口説きますか。[W258][n]ちょっと小ネタにさせてもらいますわ。ほな、皆さんにもよろしゅう」",
-   "en": ""
+   "en": "Hanada: \"[S04]Flattery'll get ya nowhere! Sheesh, Prez-han, now you're even sweet-talkin' the reporters? [W258]I'll be makin' a little news item outta this. Well, say hi to everybody for me!\""
   },
   {
    "id": "S_07B:238",
    "box": "story",
    "speaker": "",
    "jp": "　花田は足取りも軽やかに去って[n]いった。",
-   "en": ""
+   "en": "Hanada walks off with a spring in her step."
   },
   {
    "id": "S_07B:239",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]いや、ネタにされるのは[n]ちょっと…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Er, I would rather not be made into a news item...\""
   },
   {
    "id": "S_07B:240",
@@ -1822,126 +1822,126 @@
     "花田　泣き"
    ],
    "jp": "花田「[S04]あ、やっぱりそんなん見えてたんや…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Ah, so that's how it looked to ya, huh...\""
   },
   {
    "id": "S_07B:241",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]僕は君が大好きだけれどね」",
-   "en": ""
+   "en": "Tatsui: \"[S04]I do love you, though, you know.\""
   },
   {
    "id": "S_07B:242",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]そんな軽い言い方でも…ウチ…[n]ウチ…泣いてまうで」",
-   "en": ""
+   "en": "Hanada: \"[S04]Even when ya say it all light like that... I... I'm gonna end up cryin', y'know.\""
   },
   {
    "id": "S_07B:243",
    "box": "story",
    "speaker": "",
    "jp": "　花田の目から涙があふれてくる。",
-   "en": ""
+   "en": "Tears well up in Hanada's eyes."
   },
   {
    "id": "S_07B:244",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]お、おい。花田くん」",
-   "en": ""
+   "en": "Tatsui: \"[S04]H-hey. Hanada-kun.\""
   },
   {
    "id": "S_07B:245",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は慌てて駆け寄る。",
-   "en": ""
+   "en": "He hurries over to her."
   },
   {
    "id": "S_07B:246",
    "box": "story",
    "speaker": "",
    "jp": "　花田はまぶたと鼻を真っ赤にしながら[n]両手でごしごしと涙を拭う。",
-   "en": ""
+   "en": "Her eyelids and nose bright red, Hanada scrubs at her tears with both hands."
   },
   {
    "id": "S_07B:247",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]なんや、ウチってこんな[n]キャラクターやったかいな…。いかん、年取ると涙もろくなって…。[X]",
-   "en": ""
+   "en": "Hanada: \"[S04]What's goin' on, was I always this kinda character...? This ain't good. Ya get old, ya get all weepy...\"[X]"
   },
   {
    "id": "S_07B:248",
    "box": "story",
    "speaker": "",
    "jp": "は、鼻水まで止まらん…[n]やだ、見んといてーな。[n]ウチ、今すっごい不細工や」",
-   "en": ""
+   "en": "\"Ugh, now my nose won't quit runnin', either... Aw, don't look at me. I'm such an ugly mess right now.\""
   },
   {
    "id": "S_07B:249",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]不細工な訳ないだろ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]You could never be ugly.\""
   },
   {
    "id": "S_07B:250",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]そういうカッコイイセリフ[n]やめてーな。涙とまらん様なるやないかァ…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Quit it with the cool lines, will ya? Now I ain't ever gonna stop cryin'...\""
   },
   {
    "id": "S_07B:251",
    "box": "story",
    "speaker": "",
    "jp": "　花田はヘアバンドをとり思いっきり[n]鼻をかんだ。",
-   "en": ""
+   "en": "Hanada pulls off her headband and blows her nose on it with all her might."
   },
   {
    "id": "S_07B:252",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]あ！　ウチのお気に入りが！[n]　しもた～…。鼻水だらけや…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Ah! That's my favorite one! Aw, nooo... It's all covered in snot...\""
   },
   {
    "id": "S_07B:253",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は思わず吹き出す。",
-   "en": ""
+   "en": "Tatsui bursts out laughing in spite of himself."
   },
   {
    "id": "S_07B:254",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]笑わんといてーなァ。[n]やっぱりウチはこうゆうん[n]似合わへんねんな～…」",
-   "en": ""
+   "en": "Hanada: \"[S04]Don't laaaugh! See, I knew it, this kinda thing just ain't meee...\""
   },
   {
    "id": "S_07B:255",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]ゴメン。なんかあまりに[n]…ブフーッ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Sorry. It's just that it was so... Pffffft!\""
   },
   {
    "id": "S_07B:256",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]笑いすぎやで！　もう…アハ…[n]ハハハ！」",
-   "en": ""
+   "en": "Hanada: \"[S04]You're laughin' too hard! Sheesh... Aha... Hahaha!\""
   },
   {
    "id": "S_07B:257",
    "box": "story",
    "speaker": "",
    "jp": "　笑いが笑いを呼び二人はひたすら笑い転げた。",
-   "en": ""
+   "en": "One laugh sets off another, until the two of them are simply helpless with laughter."
   },
   {
    "id": "S_07B:258",
@@ -1954,70 +1954,70 @@
     "屋上"
    ],
    "jp": "華月「[S04]これできれいに終わるほど甘くはありませんわよ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S04]Do not suppose that I shall let this end so prettily!!\""
   },
   {
    "id": "S_07B:259",
    "box": "story",
    "speaker": "",
    "jp": "　華月がまたまたロボットの上に立って現れた。",
-   "en": ""
+   "en": "Kazuki has appeared, standing on top of a robot yet again."
   },
   {
    "id": "S_07B:260",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]華月！　もしかして、ずっと見てたのか…？」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Kazuki! Don't tell me you were watching the whole time...?\""
   },
   {
    "id": "S_07B:261",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S04]うるさいですわ！　なんだかわたくし、とォっても気分が悪いですわ！　お兄様！　覚悟なさい！！」",
-   "en": ""
+   "en": "Kazuki: \"[S04]Do be quiet! For some reason I am in a perfectly dreeeadful mood! Dear Brother! Do prepare yourself!!\""
   },
   {
    "id": "S_07B:262",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]いかん！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]This is bad!\""
   },
   {
    "id": "S_07B:263",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]チャンスや！」",
-   "en": ""
+   "en": "Hanada: \"[S04]This is my chance!\""
   },
   {
    "id": "S_07B:264",
    "box": "story",
    "speaker": "",
    "jp": "　２人とも同じタイミングで携帯電話を取り出す。",
-   "en": ""
+   "en": "Both of them whip out their cell phones at the very same moment."
   },
   {
    "id": "S_07B:265",
    "box": "story",
    "speaker": "",
    "jp": "　そしてお互い顔を見合わせ、それからニヤッと笑った。",
-   "en": ""
+   "en": "They look at each other. Then they grin."
   },
   {
    "id": "S_07B:266",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]美織くん！[n]　ソルブラスト出動だ！」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Miori-kun! Solblast, move out!\""
   },
   {
    "id": "S_07B:267",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S04]藤井！[n]　チャンスや早よ来！[n]　あとマイクも持ってきてな」",
-   "en": ""
+   "en": "Hanada: \"[S04]Fujii! It's our big chance, get up here quick! Oh, and bring the mike, too!\""
   },
   {
    "id": "S_07B:268",
@@ -2030,119 +2030,119 @@
     "屋上"
    ],
    "jp": "　戦闘後　屋上",
-   "en": ""
+   "en": "After the battle. The roof."
   },
   {
    "id": "S_07B:269",
    "box": "story",
    "speaker": "",
    "jp": "　これでめでたし、めでたし…[n]　と、いったところだろうか？",
-   "en": ""
+   "en": "And so all's well that ends well... or is it?"
   },
   {
    "id": "S_07B:270",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]わたしの怒りはまだ収まっていませんよ！」",
-   "en": ""
+   "en": "Miori: \"[S04]I am still very angry, I'll have you know!\""
   },
   {
    "id": "S_07B:271",
    "box": "story",
    "speaker": "",
    "jp": "　腰に手をあてた美織が仁王立ちを[n]している。",
-   "en": ""
+   "en": "Miori stands before him like a temple guardian, hands on her hips."
   },
   {
    "id": "S_07B:272",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]そうだった…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Ah, yes. There was that...\""
   },
   {
    "id": "S_07B:273",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S04]Did you say something?\""
   },
   {
    "id": "S_07B:274",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]いや、なんでも…。そうだ、お詫びのしるしとして今日は何でも好きなものおごってあげるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]No, nothing... I know! To make it up to you, I'll treat you to anything you like today.\""
   },
   {
    "id": "S_07B:275",
    "box": "story",
    "speaker": "",
    "jp": "　美織は疑いのまなざしを向ける。",
-   "en": ""
+   "en": "Miori gives him a suspicious look."
   },
   {
    "id": "S_07B:276",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]なんでも？」",
-   "en": ""
+   "en": "Miori: \"[S04]Anything?\""
   },
   {
    "id": "S_07B:277",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]なんでも」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Anything.\""
   },
   {
    "id": "S_07B:278",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]本当に？」",
-   "en": ""
+   "en": "Miori: \"[S04]Really?\""
   },
   {
    "id": "S_07B:279",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]本当だ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Really.\""
   },
   {
    "id": "S_07B:280",
    "box": "story",
    "speaker": "",
    "jp": "　それを聞くと美織の顔に笑みが浮かんだ。[n]いくぶんいやらしい笑みだが…。",
-   "en": ""
+   "en": "At that, a smile spreads across Miori's face. A somewhat wicked smile, it must be said..."
   },
   {
    "id": "S_07B:281",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S04]うふふ…。今日はお腹が破裂するまで付き合ってもらいますよ」",
-   "en": ""
+   "en": "Miori: \"[S04]Heehee... Then today you're going to keep me company until my stomach bursts.\""
   },
   {
    "id": "S_07B:282",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]う…」",
-   "en": ""
+   "en": "Tatsui: \"[S04]Urk...\""
   },
   {
    "id": "S_07B:283",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S04]こんなんで仲直り出来るなんて[n]おまえは幸せだ」",
-   "en": ""
+   "en": "Atsuya: \"[S04]If that's all it takes to make up, you're one lucky guy, man.\""
   },
   {
    "id": "S_07B:284",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S04]おまえ…、神出鬼没すぎるぞ」",
-   "en": ""
+   "en": "Tatsui: \"[S04]And you... You pop up out of nowhere far too often.\""
   }
  ]
 }

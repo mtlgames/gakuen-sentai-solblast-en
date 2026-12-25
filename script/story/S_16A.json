@@ -14,7 +14,7 @@
     "知恵理"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_16A:2",
@@ -24,168 +24,168 @@
     "ちえりのテーマ"
    ],
    "jp": "「[S4]会長さん…」",
-   "en": ""
+   "en": "\"[S4]Mr. President...\""
   },
   {
    "id": "S_16A:3",
    "box": "story",
    "speaker": "",
    "jp": "　帰り支度を始めていた龍居は、[n]彼を呼ぶ声に振り向いた。",
-   "en": ""
+   "en": "Tatsui, who has started getting ready to go home, turns around at the voice."
   },
   {
    "id": "S_16A:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]智恵理くん…！[n]　いつからそこに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri-kun...! How long have you been there?\""
   },
   {
    "id": "S_16A:5",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]１０分ぐらい前から…」",
-   "en": ""
+   "en": "Chieri: \"[S4]About ten minutes...\""
   },
   {
    "id": "S_16A:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What...?\""
   },
   {
    "id": "S_16A:7",
    "box": "story",
    "speaker": "",
    "jp": "　決して鈍くはない龍居が１０分間も[n]気配に気付かなかったとは、[n]まるで忍者のような少女である。",
-   "en": ""
+   "en": "Tatsui is by no means slow, yet for ten whole minutes he never sensed her presence. The girl is like a ninja."
   },
   {
    "id": "S_16A:8",
    "box": "story",
    "speaker": "",
    "jp": "　彼女が暗殺者なら龍居の命は[n]もう無いだろう。",
-   "en": ""
+   "en": "Were she an assassin, he would no longer be among the living."
   },
   {
    "id": "S_16A:9",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]お話…あるんですけど…」",
-   "en": ""
+   "en": "Chieri: \"[S4]There's something... I'd like to talk about...\""
   },
   {
    "id": "S_16A:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ。なんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, y-yes. What is it?\""
   },
   {
    "id": "S_16A:11",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]泉さんのこと[n]なんですけど…」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's about Izumi-san...\""
   },
   {
    "id": "S_16A:12",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の顔に『またか』という表情が[n]浮かぶが、１秒もしないうちに[n]いつもの顔に戻る。",
-   "en": ""
+   "en": "The words 'Not again' appear on Tatsui's face, but in less than a second it is back to normal."
   },
   {
    "id": "S_16A:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]泉くんがなにか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What about Izumi-kun?\""
   },
   {
    "id": "S_16A:14",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]泉さん、すぐ姿を消します。[n]絶対怪しいです」",
-   "en": ""
+   "en": "Chieri: \"[S4]Izumi-san is forever vanishing. It's definitely suspicious.\""
   },
   {
    "id": "S_16A:15",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はため息をついた。",
-   "en": ""
+   "en": "Tatsui heaves a sigh."
   },
   {
    "id": "S_16A:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、君が疑うのも分からない[n]ではない。けど、泉くんにもなにか[n]事情があるのかもしれないだろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I can't say I don't see why you doubt her. But Izumi-kun may have reasons of her own, don't you think?\""
   },
   {
    "id": "S_16A:17",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]でも、会長さんにまで[n]秘密にしているなんて、仲間として[n]信頼してないってことじゃないですか」",
-   "en": ""
+   "en": "Chieri: \"[S4]But if she keeps it secret even from you, Mr. President, doesn't that mean she doesn't trust us as teammates?\""
   },
   {
    "id": "S_16A:18",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理の言うことにも[n]理が無い訳ではない。",
-   "en": ""
+   "en": "What Chieri says is not without a certain logic."
   },
   {
    "id": "S_16A:19",
    "box": "story",
    "speaker": "",
    "jp": "確かに泉が一ノ瀬と友人だったことを[n]隠していたこともそういうことなのかもしれなかったが…。",
-   "en": ""
+   "en": "Izumi did hide the fact that she and Ichinose were friends, and that may well have been for the same reason, but..."
   },
   {
    "id": "S_16A:20",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]だから…」",
-   "en": ""
+   "en": "Chieri: \"[S4]And so...\""
   },
   {
    "id": "S_16A:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だから？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And so?\""
   },
   {
    "id": "S_16A:22",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理、両の手を握り締め、",
-   "en": ""
+   "en": "Chieri clenches both her fists."
   },
   {
    "id": "S_16A:23",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]泉さんを調べましょう！[n]…秘密で」",
-   "en": ""
+   "en": "Chieri: \"[S4]Let's investigate Izumi-san! ...In secret.\""
   },
   {
    "id": "S_16A:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、うん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, all right...\""
   },
   {
    "id": "S_16A:25",
    "box": "story",
    "speaker": "",
    "jp": "　妙に力のこもった智恵理の主張に、[n]龍居は返事をしてしまっていた。",
-   "en": ""
+   "en": "There is such curious force in Chieri's appeal that Tatsui has said yes before he knows it."
   },
   {
    "id": "S_16A:26",
@@ -198,14 +198,14 @@
     "S0T　休み時間　生徒会室E"
    ],
    "jp": "智恵理「[S4]会長さん、[n]どこから調べましょう？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Mr. President, where shall we start our investigation?\""
   },
   {
    "id": "S_16A:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～む」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm.\""
   },
   {
    "id": "S_16A:28",
@@ -218,7 +218,7 @@
     "＃２Ｃ●「S4泉くんの教室にしよう」"
    ],
    "jp": "「渡り廊下なんてどうかな」[n]「やはり化学室…かな」[n]「泉くんの教室にしよう」",
-   "en": ""
+   "en": "\"How about the covered walkway?\"[n]\"The chemistry room after all... perhaps?\"[n]\"Let's try Izumi-kun's classroom.\""
   },
   {
    "id": "S_16A:29",
@@ -229,105 +229,105 @@
     "わたり廊下Ａ"
    ],
    "jp": "智恵理「[S4]あの、[n]どうして渡り廊下なんですか？」",
-   "en": ""
+   "en": "Chieri: \"[S4]May I ask why the covered walkway?\""
   },
   {
    "id": "S_16A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、なぜか泉くんとは[n]ここでよく会うんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, for some reason I often run into Izumi-kun here.\""
   },
   {
    "id": "S_16A:31",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]…あ、来ました！」",
-   "en": ""
+   "en": "Chieri: \"[S4]...Ah, here she comes!\""
   },
   {
    "id": "S_16A:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほんとによく会うな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I really do run into her often...\""
   },
   {
    "id": "S_16A:33",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]隠れないと！」",
-   "en": ""
+   "en": "Chieri: \"[S4]We have to hide!\""
   },
   {
    "id": "S_16A:34",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うわ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whoa!\""
   },
   {
    "id": "S_16A:35",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理に近くの茂みに[n]引きずりこまれた。",
-   "en": ""
+   "en": "Chieri drags him into some nearby bushes."
   },
   {
    "id": "S_16A:36",
    "box": "story",
    "speaker": "",
    "jp": "　そこに泉がやってくる。",
-   "en": ""
+   "en": "Along comes Izumi."
   },
   {
    "id": "S_16A:37",
    "box": "story",
    "speaker": "",
    "jp": "辺りをキョロキョロと見回してから、[n]渡り廊下を外れて校舎の裏へと[n]入っていった。",
-   "en": ""
+   "en": "After a good look all around her, she leaves the covered walkway and disappears behind the school building."
   },
   {
    "id": "S_16A:38",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あの方角には使われていない校舎が…」",
-   "en": ""
+   "en": "Chieri: \"[S4]There's a disused school building in that direction...\""
   },
   {
    "id": "S_16A:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ビンゴかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Bingo, perhaps?\""
   },
   {
    "id": "S_16A:40",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]追いましょう。会長さん」",
-   "en": ""
+   "en": "Chieri: \"[S4]Let's go after her, Mr. President.\""
   },
   {
    "id": "S_16A:41",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やはり、[n]やめといた方がよくないかな…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Don't you think it might be better to leave it after all...?\""
   },
   {
    "id": "S_16A:42",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]いまさら何言ってるんです！[n]早く！　見失っちゃいます！」",
-   "en": ""
+   "en": "Chieri: \"[S4]It's too late to say that now! Hurry! We're going to lose her!\""
   },
   {
    "id": "S_16A:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～ん…、いいのかなあ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm... I wonder if this is really all right...\""
   },
   {
    "id": "S_16A:44",
@@ -339,91 +339,91 @@
     "＃２Ｂ　化学室"
    ],
    "jp": "　化学室",
-   "en": ""
+   "en": "The chemistry room."
   },
   {
    "id": "S_16A:45",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]誰もいない…な」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Nobody here... it seems.\""
   },
   {
    "id": "S_16A:46",
    "box": "story",
    "speaker": "",
    "jp": "　今日は授業の予定がないのか、[n]カーテンが閉められ[n]しんと静まり返っている。",
-   "en": ""
+   "en": "Perhaps there are no lessons scheduled here today. The curtains are drawn, and all is perfectly silent."
   },
   {
    "id": "S_16A:47",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]なにか手がかりがないか[n]探しましょう」",
-   "en": ""
+   "en": "Chieri: \"[S4]Let's look for clues.\""
   },
   {
    "id": "S_16A:48",
    "box": "story",
    "speaker": "",
    "jp": "　そう言って薄暗い部屋を探り始める。",
-   "en": ""
+   "en": "With that, she starts searching the dimly lit room."
   },
   {
    "id": "S_16A:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい、智恵理くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, now, Chieri-kun...\""
   },
   {
    "id": "S_16A:50",
    "box": "story",
    "speaker": "",
    "jp": "　一通り探し終えた智恵理が龍居の所にやってくる。",
-   "en": ""
+   "en": "Once she has searched the whole place, Chieri comes over to Tatsui."
   },
   {
    "id": "S_16A:51",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]準備室の方になら、[n]何かあるかもしれません」",
-   "en": ""
+   "en": "Chieri: \"[S4]There may be something in the preparation room.\""
   },
   {
    "id": "S_16A:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ま、まだ探すのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Y-you're going to search some more?\""
   },
   {
    "id": "S_16A:53",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]当然です！[n]何かつかむまで探します」",
-   "en": ""
+   "en": "Chieri: \"[S4]Naturally! I'll keep searching until we have something.\""
   },
   {
    "id": "S_16A:54",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はため息をついて智恵理の後に[n]ついて準備室へと入っていった。",
-   "en": ""
+   "en": "With a sigh, Tatsui follows Chieri into the preparation room."
   },
   {
    "id": "S_16A:55",
    "box": "story",
    "speaker": "",
    "jp": "…………………",
-   "en": ""
+   "en": "....................."
   },
   {
    "id": "S_16A:56",
    "box": "story",
    "speaker": "",
    "jp": "　－数分後－",
-   "en": ""
+   "en": "— Several minutes later —"
   },
   {
    "id": "S_16A:57",
@@ -433,42 +433,42 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "智恵理「[S4]会長さん、これを…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Mr. President, look at this...\""
   },
   {
    "id": "S_16A:58",
    "box": "story",
    "speaker": "",
    "jp": "　そう言って差し出した智恵理の[n]手の中には、直径１０ｃｍ程の[n]背の低い缶が乗っている。",
-   "en": ""
+   "en": "On the hand that Chieri holds out to him sits a flat can, some ten centimeters across."
   },
   {
    "id": "S_16A:59",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]猫のエサ…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Cat food...?\""
   },
   {
    "id": "S_16A:60",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]どういう意味が[n]あるんでしょう…？」",
-   "en": ""
+   "en": "Chieri: \"[S4]What could it mean...?\""
   },
   {
    "id": "S_16A:61",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]んぅむ…。[n]　そうだ、渡り廊下に行ってみよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hrmmm... I know, let's try the covered walkway.\""
   },
   {
    "id": "S_16A:62",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]え？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Pardon?\""
   },
   {
    "id": "S_16A:63",
@@ -480,56 +480,56 @@
     "＃２Ｃ　泉のクラス"
    ],
    "jp": "　泉のクラス",
-   "en": ""
+   "en": "Izumi's classroom."
   },
   {
    "id": "S_16A:64",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、君。[n]清伊泉くんはいるかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, excuse me. Would Izumi Kiyoi-kun be here?\""
   },
   {
    "id": "S_16A:65",
    "box": "story",
    "speaker": "生徒",
    "jp": "生徒「[S4]え？　さあ？[n]休み時間になるといつも[n]いなくなるからわかんないな」",
-   "en": ""
+   "en": "Student: \"[S4]Huh? Dunno. She's always gone as soon as break starts, so I couldn't tell you.\""
   },
   {
    "id": "S_16A:66",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いつも？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Always?\""
   },
   {
    "id": "S_16A:67",
    "box": "story",
    "speaker": "生徒",
    "jp": "生徒「[S4]うん、いつも」",
-   "en": ""
+   "en": "Student: \"[S4]Yeah, always.\""
   },
   {
    "id": "S_16A:68",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]むう…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmm...\""
   },
   {
    "id": "S_16A:69",
    "box": "story",
    "speaker": "生徒",
    "jp": "生徒「[S4]用はそれだけ？」",
-   "en": ""
+   "en": "Student: \"[S4]Was that all you wanted?\""
   },
   {
    "id": "S_16A:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、ありがとう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, thank you.\""
   },
   {
    "id": "S_16A:71",
@@ -539,14 +539,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "智恵理「[S4]どこに行ってるんでしょう？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Where could she be going?\""
   },
   {
    "id": "S_16A:72",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Let me think...\""
   },
   {
    "id": "S_16A:73",
@@ -558,7 +558,7 @@
     "＃２Ｂ●「S4やはり化学室…かな」"
    ],
    "jp": "「渡り廊下なんてどうかな」[n]「やはり化学室…かな」",
-   "en": ""
+   "en": "\"How about the covered walkway?\"[n]\"The chemistry room after all... perhaps?\""
   },
   {
    "id": "S_16A:74",
@@ -568,56 +568,56 @@
     "＃３"
    ],
    "jp": "「[S4]二人ともさっきから何をしてるんですか！[?]」",
-   "en": ""
+   "en": "\"[S4]What have you two been doing all this time!?\""
   },
   {
    "id": "S_16A:75",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理に無理矢理腕を引っ張られて[n]いる情けない体勢のまま、[n]龍居は首だけを声の方向に向けた。",
-   "en": ""
+   "en": "Still in the undignified position of being dragged along by the arm by Chieri, Tatsui turns just his head toward the voice."
   },
   {
    "id": "S_16A:76",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、美織くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Miori-kun.\""
   },
   {
    "id": "S_16A:77",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]先ほどから見てましたけど、[n]そんな所に隠れて泉さんのあとをつける[n]なんて。恥ずかしくないんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]I've been watching you for a while now. Hiding in a place like that and following Izumi-san around... Aren't you ashamed of yourselves?\""
   },
   {
    "id": "S_16A:78",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、いや、[n]これにはいろいろと事情が…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, no, you see, there are all sorts of circumstances behind this...\""
   },
   {
    "id": "S_16A:79",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]言い訳は聞きません！」",
-   "en": ""
+   "en": "Miori: \"[S4]I won't listen to excuses!\""
   },
   {
    "id": "S_16A:80",
    "box": "story",
    "speaker": "",
    "jp": "　断固たる態度を取る美織。",
-   "en": ""
+   "en": "Miori takes a resolute stand."
   },
   {
    "id": "S_16A:81",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]…百合沢さん」",
-   "en": ""
+   "en": "Chieri: \"[S4]...Yurisawa-san.\""
   },
   {
    "id": "S_16A:82",
@@ -628,7 +628,7 @@
     "１口パク起動"
    ],
    "jp": "美織「[S4]何ですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]What is it?\""
   },
   {
    "id": "S_16A:83",
@@ -639,35 +639,35 @@
     "０口パク起動"
    ],
    "jp": "智恵理「[S4]わたしたちは仲間です。[n]なのに泉さんはわたしたちに悩みの[n]一つも打ち明けてはくれません。[W210][n]もし、いま彼女が悩んでいるのなら[n]助けてあげるのが私たち仲間の役目[n]ではないでしょうか？」",
-   "en": ""
+   "en": "Chieri: \"[S4]We are teammates. And yet Izumi-san won't confide a single one of her worries to us. [W210]If something is troubling her right now, isn't it our duty as her teammates to help her?\""
   },
   {
    "id": "S_16A:84",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_16A:85",
    "box": "story",
    "speaker": "",
    "jp": "　理にかなっているような、ないような主張ではあるが必要以上に真剣な智恵理の瞳にみつめられ…、",
-   "en": ""
+   "en": "It is an argument that may or may not make sense, but with Chieri's needlessly earnest eyes gazing at her..."
   },
   {
    "id": "S_16A:86",
    "box": "story",
    "speaker": "",
    "jp": "いや、にらまれては美織も[n]言葉を詰まらせるだけであった。",
-   "en": ""
+   "en": "No, make that glaring at her. Even Miori can only be lost for words."
   },
   {
    "id": "S_16A:87",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]それに…、[n]百合沢さんも知りたくありませんか？[n]泉さんの秘密」",
-   "en": ""
+   "en": "Chieri: \"[S4]Besides... wouldn't you like to know too, Yurisawa-san? Izumi-san's secret.\""
   },
   {
    "id": "S_16A:88",
@@ -678,7 +678,7 @@
     "１口パク起動"
    ],
    "jp": "美織「[S4]う…」",
-   "en": ""
+   "en": "Miori: \"[S4]Ugh...\""
   },
   {
    "id": "S_16A:89",
@@ -689,7 +689,7 @@
     "０口パク起動"
    ],
    "jp": "智恵理「[S4]気になってるでしょう？」",
-   "en": ""
+   "en": "Chieri: \"[S4]You're curious, aren't you?\""
   },
   {
    "id": "S_16A:90",
@@ -700,7 +700,7 @@
     "１口パク起動"
    ],
    "jp": "美織「[S4]でも…」",
-   "en": ""
+   "en": "Miori: \"[S4]But...\""
   },
   {
    "id": "S_16A:91",
@@ -711,7 +711,7 @@
     "０口パク起動"
    ],
    "jp": "智恵理「[S4]彼女が時折、[n]垣間見せる本当の姿を…、[W80][n]知りたいでしょう？」",
-   "en": ""
+   "en": "Chieri: \"[S4]The true self she lets us glimpse, just now and then... [W80]You'd like to know it, wouldn't you?\""
   },
   {
    "id": "S_16A:92",
@@ -722,7 +722,7 @@
     "１口パク起動"
    ],
    "jp": "美織「[S4]…少し」",
-   "en": ""
+   "en": "Miori: \"[S4]...A little.\""
   },
   {
    "id": "S_16A:93",
@@ -733,28 +733,28 @@
     "０口パク起動"
    ],
    "jp": "智恵理「[S4]なら、早く行きましょう。[n]見失ってしまいます」",
-   "en": ""
+   "en": "Chieri: \"[S4]Then let's hurry. We're going to lose her.\""
   },
   {
    "id": "S_16A:94",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君もダメだったか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So you caved too...\""
   },
   {
    "id": "S_16A:95",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]は？」",
-   "en": ""
+   "en": "Miori: \"[S4]Pardon?\""
   },
   {
    "id": "S_16A:96",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、何でもないよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, it's nothing.\""
   },
   {
    "id": "S_16A:97",
@@ -764,14 +764,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　そうつぶやくと２人は両手を胸の前に合わせてたらし、[n]猫背になってつま先立ちで歩く…",
-   "en": ""
+   "en": "With that murmur, the two of them let their hands dangle in front of their chests, hunch their backs and walk on tiptoe..."
   },
   {
    "id": "S_16A:98",
    "box": "story",
    "speaker": "",
    "jp": "『コソどろの歩き方』で先を行く[n]智恵理の真似をしながら[n]後をついていった。",
-   "en": ""
+   "en": "...following along behind Chieri and copying her as she leads the way in the 'Sneak-Thief Walk'."
   },
   {
    "id": "S_16A:99",
@@ -785,245 +785,245 @@
     "智恵理"
    ],
    "jp": "　校舎裏",
-   "en": ""
+   "en": "Behind the school building."
   },
   {
    "id": "S_16A:100",
    "box": "story",
    "speaker": "",
    "jp": "　校舎の陰から顔だけを突き出し、[n]様子を見ている智恵理が[n]激しく手招きをしている。",
-   "en": ""
+   "en": "Only her head poking out from behind the building, Chieri is keeping watch and beckoning wildly to them."
   },
   {
    "id": "S_16A:101",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]いました！[n]泉さんがいます！」",
-   "en": ""
+   "en": "Chieri: \"[S4]She's here! Izumi-san is here!\""
   },
   {
    "id": "S_16A:102",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ここまで来ておいてなんだけど、気が進まないなあ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I know we've come this far, but I can't say I feel right about this...\""
   },
   {
    "id": "S_16A:103",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]やっぱり、[n]誰にも人に知られたくない[n]秘密があるから…」",
-   "en": ""
+   "en": "Miori: \"[S4]Everybody has secrets they don't want anyone to know, after all, so...\""
   },
   {
    "id": "S_16A:104",
    "box": "story",
    "speaker": "",
    "jp": "　２人が怖じ気づいていると[n]智恵理がすさまじい形相で振り向いた。",
-   "en": ""
+   "en": "As the two of them lose their nerve, Chieri whips around with a terrifying look on her face."
   },
   {
    "id": "S_16A:105",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]何言ってるんです！[n]ここまで来たら共犯ですよ！」",
-   "en": ""
+   "en": "Chieri: \"[S4]What are you saying!? You've come this far, so you're accomplices now!\""
   },
   {
    "id": "S_16A:106",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]トホホ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, brother...\""
   },
   {
    "id": "S_16A:107",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]とにかく見てください。[n]さっきからしゃがんで何かしている[n]様子なんですけど、[W170][n]ここからだとよく見えないんですよ」",
-   "en": ""
+   "en": "Chieri: \"[S4]Anyway, please take a look. She's been crouching there doing something for a while now, [W170]but I can't see it very well from here.\""
   },
   {
    "id": "S_16A:108",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どれどれ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Let's see, now...\""
   },
   {
    "id": "S_16A:109",
    "box": "story",
    "speaker": "",
    "jp": "　龍居も校舎から顔だけだして[n]覗いてみる。",
-   "en": ""
+   "en": "Tatsui, too, pokes just his head out from behind the building and takes a peek."
   },
   {
    "id": "S_16A:110",
    "box": "story",
    "speaker": "",
    "jp": "　泉はこちらに背を向けて何かを[n]している様子だ。",
-   "en": ""
+   "en": "Izumi has her back to them and appears to be doing something."
   },
   {
    "id": "S_16A:111",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]どうなってるんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]What's going on?\""
   },
   {
    "id": "S_16A:112",
    "box": "story",
    "speaker": "",
    "jp": "　美織も龍居の上から顔を突き出す。",
-   "en": ""
+   "en": "Miori pokes her head out as well, above Tatsui's."
   },
   {
    "id": "S_16A:113",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何をしてるんだろう？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What can she be doing?\""
   },
   {
    "id": "S_16A:114",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]気付かれないように[n]近づいてみましょう」",
-   "en": ""
+   "en": "Chieri: \"[S4]Let's get closer without letting her notice.\""
   },
   {
    "id": "S_16A:115",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい、無茶言うなよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, now, don't ask the impossible.\""
   },
   {
    "id": "S_16A:116",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]行きます」",
-   "en": ""
+   "en": "Chieri: \"[S4]I'm going.\""
   },
   {
    "id": "S_16A:117",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと智恵理はまた[n]『あの』歩き方で泉に近づいていく。",
-   "en": ""
+   "en": "With that, Chieri closes in on Izumi, once again using 'that' walk."
   },
   {
    "id": "S_16A:118",
    "box": "story",
    "speaker": "",
    "jp": "　龍居もため息をついてから[n]同じ歩き方で後に続いた。",
-   "en": ""
+   "en": "Tatsui heaves a sigh and follows her, walking the same way."
   },
   {
    "id": "S_16A:119",
    "box": "story",
    "speaker": "",
    "jp": "　２人は泉の後方３、４ｍのところまで[n]近づいた。[n]泉はまだ気付いていないようだ。",
-   "en": ""
+   "en": "The two of them get to within three or four meters of Izumi's back. She doesn't seem to have noticed them yet."
   },
   {
    "id": "S_16A:120",
    "box": "story",
    "speaker": "",
    "jp": "　手のひらを少し丸めて耳に当て、[n]ぐっと耳を近づけてみると[n]泉の声が聞こえてきた。",
-   "en": ""
+   "en": "They cup their hands behind their ears and strain to listen, and Izumi's voice reaches them."
   },
   {
    "id": "S_16A:121",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]おいしいでちゅか～？[n]そぉう、よかったわね～。あ、ほらほらそんなに慌てちゃダメでしょ？[W640][n]まだいっぱいあるから、[n]ゆっくり食べなさい。[n]ほら、おくち、ア～ンしてぇー。」",
-   "en": ""
+   "en": "Izumi: \"[S4]Is it yummy-wummy? It iiis? Oh, goody-goody! Ah, now, now, no gobbling it up like that, okay? [W640]There's still lots and lots, so you eat it nice and slow. Come on, open wide, say aaah!\""
   },
   {
    "id": "S_16A:122",
    "box": "story",
    "speaker": "",
    "jp": "　聞き耳を立てている２人の表情が[n]みるみる奇妙なモノに変わっていく。",
-   "en": ""
+   "en": "As they listen in, the expressions on their two faces grow stranger by the second."
   },
   {
    "id": "S_16A:123",
    "box": "story",
    "speaker": "",
    "jp": "（人違いをしているのか？）",
-   "en": ""
+   "en": "(Do we have the wrong person?)"
   },
   {
    "id": "S_16A:124",
    "box": "story",
    "speaker": "",
    "jp": "　そんな疑問にかられた２人はお互いの顔をみつめてから、[n]もう一度泉の背中へと視線を移した。",
-   "en": ""
+   "en": "Seized by this doubt, the two of them look at each other, then turn their eyes to Izumi's back once more."
   },
   {
    "id": "S_16A:125",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あの…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Um...\""
   },
   {
    "id": "S_16A:126",
    "box": "story",
    "speaker": "",
    "jp": "　つい、我慢しきれずに龍居は[n]声をかけてしまった。",
-   "en": ""
+   "en": "Unable to contain himself, Tatsui has spoken up."
   },
   {
    "id": "S_16A:127",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]きゃああッッ！！！」",
-   "en": ""
+   "en": "Izumi: \"[S4]EEEEEEK!!!\""
   },
   {
    "id": "S_16A:128",
    "box": "story",
    "speaker": "",
    "jp": "　その途端、[n]泉はすさまじい悲鳴を上げた。",
-   "en": ""
+   "en": "At that, Izumi lets out a tremendous scream."
   },
   {
    "id": "S_16A:129",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うわあ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whoa!\""
   },
   {
    "id": "S_16A:130",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]きゃあ！」",
-   "en": ""
+   "en": "Chieri: \"[S4]Eek!\""
   },
   {
    "id": "S_16A:131",
    "box": "story",
    "speaker": "",
    "jp": "　あまりの悲鳴に２人も驚いてしまった[n]が、すぐに落ち着くと驚いた表情のまま凍り付いている泉の腕に抱かれた、",
-   "en": ""
+   "en": "The tremendous scream makes the two of them jump. But as they calm down, they notice, in the arms of Izumi, who is frozen in shock..."
   },
   {
    "id": "S_16A:132",
    "box": "story",
    "speaker": "",
    "jp": "泉と同じ表情で固まっている[n]『存在』に気付いた。",
-   "en": ""
+   "en": "...an 'entity', frozen stiff with the very same look on its face as Izumi."
   },
   {
    "id": "S_16A:133",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]猫…？」",
-   "en": ""
+   "en": "Chieri: \"[S4]A cat...?\""
   },
   {
    "id": "S_16A:134",
@@ -1033,140 +1033,140 @@
     "いずみのテーマ"
    ],
    "jp": "龍居「[S4]そういうことか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So that's what this is.\""
   },
   {
    "id": "S_16A:135",
    "box": "story",
    "speaker": "",
    "jp": "　その猫が正気に戻り、[n]泉の腕から抜け出すと泉も我に返った。",
-   "en": ""
+   "en": "The cat is first to recover its wits. As it slips out of her arms, Izumi comes to herself, too."
   },
   {
    "id": "S_16A:136",
    "box": "story",
    "speaker": "",
    "jp": "そして、間を空けずに顔が[n]真っ赤に染まっていく。",
-   "en": ""
+   "en": "And without a moment's delay, her face begins to turn bright red."
   },
   {
    "id": "S_16A:137",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]わたッ…！　わたッ…！[n]わたし…！[n]うああぶあぶあぶあぶ…！！」",
-   "en": ""
+   "en": "Izumi: \"[S4]I-I'm...! I-I...! I...! Wa-wawa-bwa-bwabwabwa...!!\""
   },
   {
    "id": "S_16A:138",
    "box": "story",
    "speaker": "",
    "jp": "　意味不明の事を口走りながら、[n]頭を振り、手をバタバタさせる。",
-   "en": ""
+   "en": "Babbling words that make no sense, she shakes her head and flaps her hands about."
   },
   {
    "id": "S_16A:139",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、泉くん落ち着いて。[n]何もしないから」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, Izumi-kun, calm down. We're not going to do anything to you.\""
   },
   {
    "id": "S_16A:140",
    "box": "story",
    "speaker": "",
    "jp": "　耳まで赤く染まった表情が[n]妙な歪み方をしたかと思うと、[n]今度は大粒の涙を流し始めた。",
-   "en": ""
+   "en": "Her face, red to the tips of her ears, twists in a peculiar way, and the next thing they know, great big tears come rolling down it."
   },
   {
    "id": "S_16A:141",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]い、泉くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I-Izumi-kun?\""
   },
   {
    "id": "S_16A:142",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]ごべんだざいぃ～」",
-   "en": ""
+   "en": "Izumi: \"[S4]I'b sorryyy...\""
   },
   {
    "id": "S_16A:143",
    "box": "story",
    "speaker": "",
    "jp": "　予想外の行動に龍居はただ[n]おろおろするばかりである。",
-   "en": ""
+   "en": "At this unexpected turn, Tatsui can do nothing but dither helplessly."
   },
   {
    "id": "S_16A:144",
    "box": "story",
    "speaker": "",
    "jp": "見れば智恵理と美織もおろおろと[n]その場で回っている。",
-   "en": ""
+   "en": "He looks over to find Chieri and Miori dithering, too, running around in circles on the spot."
   },
   {
    "id": "S_16A:145",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いいい泉くん…、[n]泣きやんでくれ。たのむよォ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I-I-Izumi-kun... Please stop crying. I'm begging you...\""
   },
   {
    "id": "S_16A:146",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]うああ～ん」",
-   "en": ""
+   "en": "Izumi: \"[S4]Waaaaah!\""
   },
   {
    "id": "S_16A:147",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理と美織は[n]いまだに回っている。",
-   "en": ""
+   "en": "Chieri and Miori are still going around in circles."
   },
   {
    "id": "S_16A:148",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どどどどおしたら[n]いいんだよお…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wh-wh-wh-what am I supposed to dooo...?\""
   },
   {
    "id": "S_16A:149",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]婦女子を泣かせるとは、[n]お兄様！　あなたはそこまで[n]落ちたのですか！！」",
-   "en": ""
+   "en": "\"[S4]To make a lady weep! Dear Brother! Have you truly sunk so low!?\""
   },
   {
    "id": "S_16A:150",
    "box": "story",
    "speaker": "",
    "jp": "　声の方を見上げると、[n]校舎の屋上に仁王立ちの華月が。",
-   "en": ""
+   "en": "They look up toward the voice, and there on the roof of the school building, feet planted wide, stands Kazuki."
   },
   {
    "id": "S_16A:151",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、だから、[n]これには訳が…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, you see, there is a reason for this...\""
   },
   {
    "id": "S_16A:152",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]問答無用！　五藤！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]I shall hear no excuses! Goto!\""
   },
   {
    "id": "S_16A:153",
    "box": "story",
    "speaker": "五藤",
    "jp": "五藤「[S4]は」",
-   "en": ""
+   "en": "Goto: \"[S4]Yes.\""
   },
   {
    "id": "S_16A:154",
@@ -1176,7 +1176,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　わきに控えた五藤がコントローラーのようなモノのスイッチを入れると、[n]その後ろからロボットが現れた。",
-   "en": ""
+   "en": "Goto, waiting at her side, flips a switch on something like a controller, and from behind them a robot appears."
   },
   {
    "id": "S_16A:155",
@@ -1187,28 +1187,28 @@
     "０口パク起動"
    ],
    "jp": "華月「[S4]行くわよ！　お兄様！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Here I come, dear Brother!\""
   },
   {
    "id": "S_16A:156",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うぅむ、なんとも難儀な時に…。しょうがない、ソルブラスト、出動！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm, what a thoroughly awkward time for this... It can't be helped. Solblast, move out!\""
   },
   {
    "id": "S_16A:157",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…、はい！」",
-   "en": ""
+   "en": "Chieri: \"[S4]Ah... Yes, sir!\""
   },
   {
    "id": "S_16A:158",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]う…」",
-   "en": ""
+   "en": "Izumi: \"[S4]Sniff...\""
   },
   {
    "id": "S_16A:159",
@@ -1222,203 +1222,203 @@
     "一ノ瀬"
    ],
    "jp": "　放課後　渡り廊下",
-   "en": ""
+   "en": "After school. The covered walkway."
   },
   {
    "id": "S_16A:160",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]泉くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Izumi-kun.\""
   },
   {
    "id": "S_16A:161",
    "box": "story",
    "speaker": "",
    "jp": "　ぼんやりとたたずむ泉に声をかける。",
-   "en": ""
+   "en": "He calls out to Izumi, who is standing there lost in thought."
   },
   {
    "id": "S_16A:162",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…会長…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...President...\""
   },
   {
    "id": "S_16A:163",
    "box": "story",
    "speaker": "",
    "jp": "　また泉の瞳に涙があふれ出す。",
-   "en": ""
+   "en": "Tears well up in her eyes again."
   },
   {
    "id": "S_16A:164",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]わたし、[n]みんなのことだましてた…。[n]わたし…」[X]",
-   "en": ""
+   "en": "Izumi: \"[S4]I've been... deceiving everyone... I...\"[X]"
   },
   {
    "id": "S_16A:165",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]……」",
-   "en": ""
+   "en": "Tatsui: \"[S4]......\""
   },
   {
    "id": "S_16A:166",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]そこからは[n]わたしが話そう」",
-   "en": ""
+   "en": "\"[S4]I'll tell you the rest.\""
   },
   {
    "id": "S_16A:167",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]一ノ瀬くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ichinose-kun.\""
   },
   {
    "id": "S_16A:168",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]一美…」",
-   "en": ""
+   "en": "Izumi: \"[S4]Kazumi...\""
   },
   {
    "id": "S_16A:169",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]泉は本当は内気で引込み思案で人と話すのが苦手な、[n]でも普通の女の子なんだ。[W200][n]だけど、昔からそんな性格が災いして[n]いじめられたりしてきたんだ」",
-   "en": ""
+   "en": "Ichinose: \"[S4]Izumi is really shy. Withdrawn. Bad at talking to people. But she's an ordinary girl. [W200]That nature has always brought her trouble. She was bullied for it.\""
   },
   {
    "id": "S_16A:170",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それで、[n]人を遠ざけるように…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And so she started keeping people at a distance...?\""
   },
   {
    "id": "S_16A:171",
    "box": "story",
    "speaker": "一ノ瀬",
    "jp": "一ノ瀬「[S4]無理して人と付き合おうと[n]するからトラブルが起きるのであれば、[W100]こちらからは話しかけず[W80][n]必要最小限の応対にとどめ、[W30][n]自分を主張することも[n]しなければいい…と」",
-   "en": ""
+   "en": "Ichinose: \"[S4]Forcing yourself to mix with people causes trouble. [W100]So never speak to them first. [W80]Answer only as much as you must. [W30]And don't assert yourself... That's what she decided.\""
   },
   {
    "id": "S_16A:172",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだったのか…。[n]ところであの猫は？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So that's how it was... By the way, what about that cat?\""
   },
   {
    "id": "S_16A:173",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]わたしは猫がとても大好きなの。[n]でも、わたしの家は昔からマンションやアパートで飼うことが出来なくて…」",
-   "en": ""
+   "en": "Izumi: \"[S4]I, um, I really love cats. But we've always lived in apartments, and, I mean, we were never allowed to keep one...\""
   },
   {
    "id": "S_16A:174",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それで学校で飼ってたのか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And so you were keeping it at school.\""
   },
   {
    "id": "S_16A:175",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]ごめんなさい…」",
-   "en": ""
+   "en": "Izumi: \"[S4]I'm sorry...\""
   },
   {
    "id": "S_16A:176",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ハハ…、校則に[n]『学校でペットを飼ってはいけない』[n]なんてモノはないからね。[W160][n]気にしなくていいよ、そんなこと」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha... There is no school rule that says 'Pets may not be kept at school', you know. [W160]Don't let a thing like that worry you.\""
   },
   {
    "id": "S_16A:177",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]でもわたし、みんなを…」",
-   "en": ""
+   "en": "Izumi: \"[S4]But I... I deceived everyone...\""
   },
   {
    "id": "S_16A:178",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それも、だよ。[n]どんな泉くんであろうと泉くんには違いないんだ。[W150][n]それに僕たちは仲間だ。[W30][n]もっと信用してくれよ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Don't let that worry you either. Whatever sort of Izumi-kun you may be, you're still Izumi-kun. [W150]Besides, we're teammates. [W30]Do trust us a little more, won't you?\""
   },
   {
    "id": "S_16A:179",
    "box": "story",
    "speaker": "",
    "jp": "　ようやく涙が止まる。",
-   "en": ""
+   "en": "At long last, her tears stop."
   },
   {
    "id": "S_16A:180",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]うん…。そう…ね。[n]そうだよね」",
-   "en": ""
+   "en": "Izumi: \"[S4]Yeah... I... suppose so. Yeah, you're right.\""
   },
   {
    "id": "S_16A:181",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]と、いうわけだ！[n]みんないるんだろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And there you have it! You're all here, aren't you?\""
   },
   {
    "id": "S_16A:182",
    "box": "story",
    "speaker": "",
    "jp": "　龍居がまわりに向けて[n]そう呼びかけるとそこら中の茂みから[n]隊員たちが現れた。",
-   "en": ""
+   "en": "As Tatsui calls out to their surroundings, the members of the team emerge from every bush in sight."
   },
   {
    "id": "S_16A:183",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くんまで…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Even you, Miori-kun...\""
   },
   {
    "id": "S_16A:184",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ごめんなさい…。[n]盗み聞きはいけないと[n]思ったんですけど…」",
-   "en": ""
+   "en": "Miori: \"[S4]I'm sorry... I did think that eavesdropping was wrong, but...\""
   },
   {
    "id": "S_16A:185",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ま、気になるものは[n]しょうがないやね」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Well, if ya gotta know, ya gotta know, right?\""
   },
   {
    "id": "S_16A:186",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]疑ってごめんなさい…」",
-   "en": ""
+   "en": "Chieri: \"[S4]I'm sorry I doubted you...\""
   },
   {
    "id": "S_16A:187",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]みんなトモダチですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Everyone is friends!\""
   },
   {
    "id": "S_16A:188",
@@ -1428,28 +1428,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "火燐「[S4]そうだよ。ぼくたちはみんな友達じゃないか。[W100][n]たとえ泉ちゃんが宇宙人でもぼくたちが友達なのに変わりはないよ」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! We're all friends, aren't we? [W100]Even if you were an alien, Izumi-chan, we'd still be friends, and nothing's gonna change that!\""
   },
   {
    "id": "S_16A:189",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そのとおり！[n]ぼくたちはみんな仲間で友達だ！[n]これからもね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Exactly! We are all teammates, and we are all friends! And we always will be.\""
   },
   {
    "id": "S_16A:190",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]みんな、ありがとう…。[n]これからも…、[n]これからもよろしくね！」",
-   "en": ""
+   "en": "Izumi: \"[S4]Everyone, thank you... From now on, too... I hope we'll be friends from now on, too!\""
   },
   {
    "id": "S_16A:191",
    "box": "story",
    "speaker": "",
    "jp": "　泉が、今まで見せたことのない[n]最高の笑顔を向けた。",
-   "en": ""
+   "en": "And Izumi gives them the very best smile, one she has never shown them before."
   }
  ]
 }

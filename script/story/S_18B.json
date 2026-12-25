@@ -11,21 +11,21 @@
     "京子仮"
    ],
    "jp": "龍居「[S4]ただし、明日ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tomorrow, though.\""
   },
   {
    "id": "S_18B:2",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]オーケー、オーケー。[n]方法は明日伝える。[n]んじゃ、また明日」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Okay, okay. I'll tell ya tomorrow how we're gonna do it. See ya then.\""
   },
   {
    "id": "S_18B:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はいはい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, yes.\""
   },
   {
    "id": "S_18B:4",
@@ -35,63 +35,63 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　京子は満足そうな表情で[n]去っていった。",
-   "en": ""
+   "en": "Kyoko walks off, looking thoroughly satisfied."
   },
   {
    "id": "S_18B:5",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]一体、[n]どういうつもりなんでしょう？」",
-   "en": ""
+   "en": "Miori: \"[S4]What in the world do you think she's after?\""
   },
   {
    "id": "S_18B:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん～…。[n]彼女の真意は測り兼ねるが、[n]おそらく…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm... Her true intentions are hard to fathom, but perhaps...\""
   },
   {
    "id": "S_18B:7",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]おそらく？」",
-   "en": ""
+   "en": "Miori: \"[S4]Perhaps?\""
   },
   {
    "id": "S_18B:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]全力を尽くして戦った者達は[n]『強敵』と書いて『とも』と呼ぶ、[n]になる…[W200][n]という事が言いたいんじゃない[n]だろうか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Those who have fought each other with all their might become friends: it's spelled 'rival', but it's read 'friend'... [W200]That, perhaps, is what she is trying to say?\""
   },
   {
    "id": "S_18B:9",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]『強敵』と書いて[n]『とも』って…、なんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]It's spelled 'rival', but it's read 'friend'...? What does that mean?\""
   },
   {
    "id": "S_18B:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん。僕も詳しくは分からないんだけど、敦也が言っていたんだ。[W120][n]『強敵同士ほど、戦った後には強い[n]友情が生まれるものだ』って」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, I don't know the details myself, but Atsuya once told me: [W120]'The mightier the rivals, the stronger the friendship that is born when the fight is over.'\""
   },
   {
    "id": "S_18B:11",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]…。[n][V4549,4654]わたしにはよくわかりません…」",
-   "en": ""
+   "en": "Miori: \"[S4]... [V4549,4654]I'm afraid I don't really understand...\""
   },
   {
    "id": "S_18B:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、なんか難しいような、[n]そうでないような話だよね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, it's rather difficult, and then again, perhaps it isn't.\""
   },
   {
    "id": "S_18B:13",
@@ -106,14 +106,14 @@
     "（突然京子キャラＩＮ）"
    ],
    "jp": "　朝　校門",
-   "en": ""
+   "en": "Morning. The school gate."
   },
   {
    "id": "S_18B:14",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あら、京子さん」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, Kyoko-san.\""
   },
   {
    "id": "S_18B:15",
@@ -124,28 +124,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "京子「[S4]会長、勝負しろォ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Prez, fight meee!\""
   },
   {
    "id": "S_18B:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]朝から、[n]一体何を言ってるんだい？[n]きみは」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What on earth are you talking about, at this hour of the morning?\""
   },
   {
    "id": "S_18B:17",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]とにかく、勝負だ！[n]勝負！！[n]勝負勝負ショーブ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Never mind that, fight me! Fight!! Fight, fight, FIIIGHT!!\""
   },
   {
    "id": "S_18B:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まったくもう…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good grief...\""
   },
   {
    "id": "S_18B:19",
@@ -157,7 +157,7 @@
     "＃２Ｂ●「S4わかった。勝負するよ」"
    ],
    "jp": "「君とは勝負する理由がないよ」[n]「わかった。勝負するよ」",
-   "en": ""
+   "en": "\"I have no reason to fight you.\"[n]\"All right. I'll fight you.\""
   },
   {
    "id": "S_18B:20",
@@ -168,21 +168,21 @@
     "京子　仮"
    ],
    "jp": "京子「[S4]くぬぅ～！！！なんでだよお！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Grrrrr!!! Why nooot!?\""
   },
   {
    "id": "S_18B:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それじゃ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well then, goodbye.\""
   },
   {
    "id": "S_18B:22",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]アタシはあきらめないぞォ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]I ain't givin' up, ya hear!!\""
   },
   {
    "id": "S_18B:23",
@@ -198,28 +198,28 @@
     "あつやのテーマ"
    ],
    "jp": "　昼休み　龍居の教室",
-   "en": ""
+   "en": "Lunch break. Tatsui's classroom."
   },
   {
    "id": "S_18B:24",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いーじゃん。[n]受けてやれよ、勝負」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Aw, why not, man? Take her up on it. Fight her.\""
   },
   {
    "id": "S_18B:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]自分は関係ないからって…。[n]第一、理由がない」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Easy for you to say, it's not your problem... And anyway, there's no reason to.\""
   },
   {
    "id": "S_18B:26",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]わかってないなぁ。[n]いーか？[n]彼女はなぁ…うわ！」",
-   "en": ""
+   "en": "Atsuya: \"[S4]You just don't get it, do you? Listen, man. The thing about her is... Whoa!\""
   },
   {
    "id": "S_18B:27",
@@ -229,35 +229,35 @@
     "日常４（スパイロキョウコ）"
    ],
    "jp": "　敦也を押しのけて京子が現れた。",
-   "en": ""
+   "en": "Kyoko appears, shoving Atsuya out of the way."
   },
   {
    "id": "S_18B:28",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]勝負だ！勝負ショーブ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Fight me! Fight, FIIIGHT!!\""
   },
   {
    "id": "S_18B:29",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ひどいなぁ、京子ちゃん」",
-   "en": ""
+   "en": "Atsuya: \"[S4]That's cold, Kyoko-chan.\""
   },
   {
    "id": "S_18B:30",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]アンタはいいの！」[X][6057,6073][X]",
-   "en": ""
+   "en": "Kyoko: \"[S4]You stay outta this!\"[X][6057,6073][X]"
   },
   {
    "id": "S_18B:31",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]うわ！」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Whoa!\""
   },
   {
    "id": "S_18B:32",
@@ -267,35 +267,35 @@
     "（再び敦也ＯＵＴ）"
    ],
    "jp": "　京子の『馬キック』がさく裂する。",
-   "en": ""
+   "en": "Kyoko's 'mule kick' lands with devastating force."
   },
   {
    "id": "S_18B:33",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ショーブショーブショーブ[n]ショーブショーブショーブーッッ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Fight, fight, fight, fight, fight, FIIIIIIGHT!!\""
   },
   {
    "id": "S_18B:34",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の顔が京子のつばで[n]グチャグチャになる。",
-   "en": ""
+   "en": "Tatsui's face is drenched in Kyoko's spit."
   },
   {
    "id": "S_18B:35",
    "box": "story",
    "speaker": "",
    "jp": "　ハンカチで顔を拭いながら[n]龍居は大きなため息を一つ、ついた。",
-   "en": ""
+   "en": "Wiping it with a handkerchief, he heaves one long, deep sigh."
   },
   {
    "id": "S_18B:36",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まったくもお…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good griiief...\""
   },
   {
    "id": "S_18B:37",
@@ -307,7 +307,7 @@
     "＃５Ｂ●「S4わかった。するよ。勝負します」"
    ],
    "jp": "「しないものはしない！」[n]「わかった。するよ。勝負します」",
-   "en": ""
+   "en": "\"When I say no, I mean no!\"[n]\"All right. I'll do it. I'll fight you.\""
   },
   {
    "id": "S_18B:38",
@@ -318,21 +318,21 @@
     "京子　仮"
    ],
    "jp": "京子「[S4]うぐぬぬぬ…。[n]くそぉ…。[n]お、おぼえてろお！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Grrrngh... Dammit... Y-You'll pay for thiiis!\""
   },
   {
    "id": "S_18B:39",
    "box": "story",
    "speaker": "",
    "jp": "　泣きそうな顔になりながら[n]京子は立ち去った。",
-   "en": ""
+   "en": "Kyoko storms off, looking close to tears."
   },
   {
    "id": "S_18B:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]チンピラかね、きみは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What are you, a two-bit thug...?\""
   },
   {
    "id": "S_18B:41",
@@ -342,14 +342,14 @@
     "敦也　仮"
    ],
    "jp": "敦也「[S4]願いを聞き届けて[n]もらえないとは、彼女もかわいそうに」",
-   "en": ""
+   "en": "Atsuya: \"[S4]To have her one wish denied... Ah, the poor girl.\""
   },
   {
    "id": "S_18B:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おまえも、無責任な…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You're not exactly helping, either...\""
   },
   {
    "id": "S_18B:43",
@@ -361,28 +361,28 @@
     "京子　仮"
    ],
    "jp": "龍居「[S4]ただし、明日ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tomorrow, though.\""
   },
   {
    "id": "S_18B:44",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]オーケー、オーケー。[n]方法は明日伝える。[n]んじゃ、また明日」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Okay, okay. I'll tell ya tomorrow how we're gonna do it. See ya then.\""
   },
   {
    "id": "S_18B:45",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はいはい」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, yes.\""
   },
   {
    "id": "S_18B:46",
    "box": "story",
    "speaker": "",
    "jp": "　京子は満足そうな表情で[n]去っていった。",
-   "en": ""
+   "en": "Kyoko walks off, looking thoroughly satisfied."
   },
   {
    "id": "S_18B:47",
@@ -392,7 +392,7 @@
     "あつやのテーマ"
    ],
    "jp": "龍居「[S4]一体、どういうつもりなんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What in the world is she after?\""
   },
   {
    "id": "S_18B:48",
@@ -402,56 +402,56 @@
     "敦也　仮"
    ],
    "jp": "敦也「[S4]ん～…。[n]彼女の真意は測り兼ねるが、[n]おそらく…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hmmm... Her true intentions are hard to fathom, but perhaps...\""
   },
   {
    "id": "S_18B:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おそらく？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Perhaps?\""
   },
   {
    "id": "S_18B:50",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]全力を尽くして戦った者達は[n]『強敵』と書いて『とも』と呼ぶ、[n]になる…[W200][n]という事が言いたいんじゃ[n]ないだろうか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Those who have fought each other with all their might become friends: it's spelled 'rival', but it's read 'friend'... [W200]That, perhaps, is what she's trying to say?\""
   },
   {
    "id": "S_18B:51",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]『強敵』と書いて[n]『とも』って…、なんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's spelled 'rival', but it's read 'friend'...? What's that?\""
   },
   {
    "id": "S_18B:52",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]うむ。古来より『強敵同士ほど、戦った後には強い友情が[n]生まれるものだ』って言ってね」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Indeed. As the ancients say: 'The mightier the rivals, the stronger the friendship that is born when the fight is over.'\""
   },
   {
    "id": "S_18B:53",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…。なんだよ、それ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...What on earth is that...?\""
   },
   {
    "id": "S_18B:54",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]友情、努力、勝利だよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Friendship, effort, victory, man.\""
   },
   {
    "id": "S_18B:55",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何、言ってるのか分からんよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I have no idea what you're talking about.\""
   },
   {
    "id": "S_18B:56",
@@ -466,35 +466,35 @@
     "＃６　放課後　生徒会室"
    ],
    "jp": "　放課後　生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_18B:57",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、[n]なにか暗いですけど？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, you seem a little gloomy. Is something wrong?\""
   },
   {
    "id": "S_18B:58",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん…。もうそろそろ[n]『アレ』が来るタイミングかな、[n]って…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes... I was just thinking it's about time for 'that' to turn up...\""
   },
   {
    "id": "S_18B:59",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]『アレ』？」",
-   "en": ""
+   "en": "Miori: \"[S4]'That'?\""
   },
   {
    "id": "S_18B:60",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう『アレ』」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, 'that'.\""
   },
   {
    "id": "S_18B:61",
@@ -504,21 +504,21 @@
     "日常４（スパイロキョウコ）"
    ],
    "jp": "　その時、龍居のセリフとタイミングをあわせるかのように扉が勢い良く[n]開いた。",
-   "en": ""
+   "en": "At that moment, as if timed to match Tatsui's line, the door flies open."
   },
   {
    "id": "S_18B:62",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]勝負だ！！[n]コンチクショー！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Fight me!! Dammit all!!\""
   },
   {
    "id": "S_18B:63",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君も飽きないねえ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You never tire of this, do you...?\""
   },
   {
    "id": "S_18B:64",
@@ -530,7 +530,7 @@
     "＃２Ｂ●「S4わかった。君の熱意に負けました」"
    ],
    "jp": "「やらないものはやりません」[n]「わかった。君の熱意に負けました」",
-   "en": ""
+   "en": "\"When I say I won't, I won't.\"[n]\"All right. Your enthusiasm wins.\""
   },
   {
    "id": "S_18B:65",
@@ -541,77 +541,77 @@
     "京子　仮"
    ],
    "jp": "京子「[S4]フッフッフ…。そーかい、[n]とことんアタシとは[n]戦わないってんだね？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Heh heh heh... So that's how it is. Ya ain't gonna fight me no matter what, huh?\""
   },
   {
    "id": "S_18B:66",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]理由も何もないのに[n]君と戦う事は出来ません」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I cannot fight you without any reason whatsoever.\""
   },
   {
    "id": "S_18B:67",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]アンタがそのつもりなら…[n]うりゃ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Well, if that's how ya want it... Hi-yah!\""
   },
   {
    "id": "S_18B:68",
    "box": "story",
    "speaker": "",
    "jp": "　そう言ったが早いか京子は[n]龍居の後ろに回り込み、[n]チョークスリーパーを仕掛けた。",
-   "en": ""
+   "en": "The words are barely out before Kyoko slips behind Tatsui and clamps him in a sleeper hold."
   },
   {
    "id": "S_18B:69",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]グウ！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Gurk!?\""
   },
   {
    "id": "S_18B:70",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ほおら！　『うん』と言わないと落とすよ！！[n]ほら！ほら！！ほらあ！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]C'mooon! Say yes or I'll choke ya out!! C'mon! C'mon!! C'mooon!!\""
   },
   {
    "id": "S_18B:71",
    "box": "story",
    "speaker": "",
    "jp": "　あまりの苦しさに耐え兼ねて、[n]龍居は京子の腕をタップした。",
-   "en": ""
+   "en": "Unable to bear it any longer, Tatsui taps out on Kyoko's arm."
   },
   {
    "id": "S_18B:72",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ゲホッゲホッ！[n]　な、なんてことをするんだ。[n]きみは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kaff, kaff! Wh-What a thing to do. Honestly, you...\""
   },
   {
    "id": "S_18B:73",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]さあ、返答は？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]So, what's yer answer?\""
   },
   {
    "id": "S_18B:74",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]わかった…。勝負するよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]All right... I'll fight you.\""
   },
   {
    "id": "S_18B:75",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]よおし」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Attaboy.\""
   }
  ]
 }

@@ -13,7 +13,7 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　朝　階段",
-   "en": ""
+   "en": "Morning. The stairs."
   },
   {
    "id": "S_06K:2",
@@ -23,112 +23,112 @@
     "C1,5,1 *キャラクター表示"
    ],
    "jp": "美織「[S4]おはようございます。龍居さん」",
-   "en": ""
+   "en": "Miori: \"[S4]Good morning, Tatsui-san.\""
   },
   {
    "id": "S_06K:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、美織くん。おはよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, Miori-kun. Good morning.\""
   },
   {
    "id": "S_06K:4",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]１２月…ですね」",
-   "en": ""
+   "en": "Miori: \"[S4]It's December... isn't it?\""
   },
   {
    "id": "S_06K:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうだね。[n]もう、そんな季節か」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, so it is. That time of year already.\""
   },
   {
    "id": "S_06K:6",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の顔をじっと見つめる美織。",
-   "en": ""
+   "en": "Miori gazes intently at Tatsui's face."
   },
   {
    "id": "S_06K:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕の顔がどうかした？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is there something on my face?\""
   },
   {
    "id": "S_06K:8",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、[n]何か忘れていませんか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, aren't you forgetting something?\""
   },
   {
    "id": "S_06K:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　忘れ物…は、無いはずだけど？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? I don't think... I've left anything behind.\""
   },
   {
    "id": "S_06K:10",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]もう！　違いますよぉ！」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, honestly! That's not what I mean!\""
   },
   {
    "id": "S_06K:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いったい、何なんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it, then?\""
   },
   {
    "id": "S_06K:12",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]クリスマス…で何か思い出しませんか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Doesn't Christmas... remind you of anything?\""
   },
   {
    "id": "S_06K:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]クリスマス？　ああ、そうか…。でも、まだ早いんじゃないかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Christmas? Ah, of course... But isn't it still a little early?\""
   },
   {
    "id": "S_06K:14",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]いいんです！[n]　やっぱり忘れてる…」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, never mind! I knew it, you've forgotten...\""
   },
   {
    "id": "S_06K:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　何？[n]　何かあったのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? What? Did something happen?\""
   },
   {
    "id": "S_06K:16",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]何でもありません！[n]　先、行ってますね」",
-   "en": ""
+   "en": "Miori: \"[S4]It's nothing at all! I'll go on ahead.\""
   },
   {
    "id": "S_06K:17",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと、[n]美織は駆け足で行ってしまった。",
-   "en": ""
+   "en": "With that, Miori hurries off at a run."
   },
   {
    "id": "S_06K:18",
@@ -138,7 +138,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]一体どうしたんだ？[n]　美織くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What on earth is the matter? Miori-kun...\""
   }
  ]
 }

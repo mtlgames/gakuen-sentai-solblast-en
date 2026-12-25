@@ -14,42 +14,42 @@
     "日常１"
    ],
    "jp": "　午前　休み時間　龍居の教室",
-   "en": ""
+   "en": "Morning break. Tatsui's classroom."
   },
   {
    "id": "S_11A:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]出来ない？　どういう事だ？　[n]出来ないって」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You can't? What do you mean, you can't?\""
   },
   {
    "id": "S_11A:3",
    "box": "story",
    "speaker": "",
    "jp": "　ここは龍居の教室。携帯電話をかける龍居がいる。",
-   "en": ""
+   "en": "This is Tatsui's classroom, and here is Tatsui, on his cell phone."
   },
   {
    "id": "S_11A:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…ああ。[W30]ああ、[W20]ああ。[W10]わかった。ああ、しょうがない、自分で[n]用意するよ。それじゃ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Yes. [W30]Yes, [W20]yes. [W10]I see. Yes, it can't be helped, I'll arrange something myself. Goodbye.\""
   },
   {
    "id": "S_11A:5",
    "box": "story",
    "speaker": "",
    "jp": "　困ったような表情で龍居は携帯の[n]スイッチを切った。",
-   "en": ""
+   "en": "Looking troubled, Tatsui switches off his phone."
   },
   {
    "id": "S_11A:6",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]どうしたのかな？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Now what could be the matter?\""
   },
   {
    "id": "S_11A:7",
@@ -59,105 +59,105 @@
     "あつやのテーマ"
    ],
    "jp": "　龍居の親友（自称）の海内敦也[n]（うみうち　あつや）が横合いから顔を突き出す。",
-   "en": ""
+   "en": "Atsuya Umiuchi, Tatsui's best friend (self-styled), pokes his face in from the side."
   },
   {
    "id": "S_11A:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]昼食が用意できないそうだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]They can't make my lunch, it seems.\""
   },
   {
    "id": "S_11A:9",
    "box": "story",
    "speaker": "",
    "jp": "　敦也は大袈裟に残念そうな表情を[n]作る。",
-   "en": ""
+   "en": "Atsuya puts on a look of wildly exaggerated regret."
   },
   {
    "id": "S_11A:10",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]あら～。おこぼれに預かろうとしていたのに。残念。[n]　でも、またなんで？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Awww. And here I was, counting on the leftovers. Too bad. But how come?\""
   },
   {
    "id": "S_11A:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月がダイエットしていてね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki's on a diet.\""
   },
   {
    "id": "S_11A:12",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんか、カンケーあんの？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]And that's got what to do with it?\""
   },
   {
    "id": "S_11A:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]他人が食べているのを見ると、[n]余計にお腹がすくとかで、[W70]今、[W20]僕の家[n]全体がダイエット食中心の食生活になっているんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Watching other people eat makes her even hungrier, or so she says. [W70]So now [W20]my entire household is living mainly on diet food.\""
   },
   {
    "id": "S_11A:14",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]は～ん…。それで、おまえの私的スタッフによる昼食も妨害された…と。[W130]でも、それってただの嫌がらせとも言うんじゃ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Ohhh... And so the lunch by your private staff got sabotaged, too. [W130]But, man, isn't that what they call plain old harassment?\""
   },
   {
    "id": "S_11A:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]別にそれはいいんだけど、あの[n]学食に行かねばならないと思うと…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I don't mind that so much. But when I think that I'll have to go to that cafeteria...\""
   },
   {
    "id": "S_11A:16",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]今日は『中華のジャック』も休みだしな」",
-   "en": ""
+   "en": "Atsuya: \"[S4]And 'Jack's Chinese' is closed today, too.\""
   },
   {
    "id": "S_11A:17",
    "box": "story",
    "speaker": "",
    "jp": "　しょぼくれる龍居をみて敦也は[n]にやりと笑みを浮かべる。",
-   "en": ""
+   "en": "Seeing Tatsui so crestfallen, Atsuya breaks into a smirk."
   },
   {
    "id": "S_11A:18",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ま、いいんじゃないの？[n]たまには下々の生活を体験するのもさ。生徒会長殿？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Well, why not? Do you good to see how the common folk live once in a while. Right, Your Excellency the President?\""
   },
   {
    "id": "S_11A:19",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は敦也を力なく見上げる。",
-   "en": ""
+   "en": "Tatsui looks up at him weakly."
   },
   {
    "id": "S_11A:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]嫌な言い方…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What a nasty way to put it...\""
   },
   {
    "id": "S_11A:21",
    "box": "story",
    "speaker": "",
    "jp": "　なにか、良い手は[n]ないものだろうか…。",
-   "en": ""
+   "en": "Isn't there some way out of this...?"
   },
   {
    "id": "S_11A:22",
@@ -170,7 +170,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "少し遠いがベニーズまで足を伸ばすか？いや、力を温存しよう",
-   "en": ""
+   "en": "It's a bit far, but why not go to Benny's?[n]No, better to save my strength."
   },
   {
    "id": "S_11A:23",
@@ -180,77 +180,77 @@
     "＃２Ａ"
    ],
    "jp": "龍居「[S4]ベニーズに…」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]We could go to Benny's...\"[X]"
   },
   {
    "id": "S_11A:24",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]今日は休み」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Closed today.\""
   },
   {
    "id": "S_11A:25",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が全てを言い終わらないうちに[n]敦也が無情な宣告をする。",
-   "en": ""
+   "en": "Atsuya hands down the merciless verdict before Tatsui has even finished."
   },
   {
    "id": "S_11A:26",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…え？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Huh?\""
   },
   {
    "id": "S_11A:27",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]だから、今日はベニーズは休み[n]だって。チェック済み」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Like I said, Benny's is closed today. Already checked.\""
   },
   {
    "id": "S_11A:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だって今日は定休日じゃない[n]はずじゃ…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But today isn't their regular day off, is it...?\""
   },
   {
    "id": "S_11A:29",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]知らないよ。[W20]ま、案外華月ちゃんの仕業かもしれないけどね」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Beats me. [W20]Then again, maybe it's Kazuki-chan's doing.\""
   },
   {
    "id": "S_11A:30",
    "box": "story",
    "speaker": "",
    "jp": "　ありうる話である。龍居にはうなる事しかできなかった。",
-   "en": ""
+   "en": "That is entirely possible. All Tatsui can do is groan."
   },
   {
    "id": "S_11A:31",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]覚悟を決めなさいって」",
-   "en": ""
+   "en": "Atsuya: \"[S4]C'mon, accept your fate.\""
   },
   {
    "id": "S_11A:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]行くしかないのか…。[W20]あそこに」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So I have no choice... [W20]but to go there.\""
   },
   {
    "id": "S_11A:33",
    "box": "story",
    "speaker": "",
    "jp": "　今の龍居に出来る事は、来るべき[n]『その時』のために力を温存する事[n]しかなかった。",
-   "en": ""
+   "en": "All Tatsui can do now is save his strength for 'the hour' that is to come."
   },
   {
    "id": "S_11A:34",
@@ -261,28 +261,28 @@
     "＃２Ｂ"
    ],
    "jp": "龍居「[S4]とほほ…。地獄を見ねばならないのか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, brother... Must I go through hell?\""
   },
   {
    "id": "S_11A:35",
    "box": "story",
    "speaker": "",
    "jp": "　敦也も芝居じみたうなずき方を[n]しながら同意する。",
-   "en": ""
+   "en": "Atsuya agrees, with a theatrical nod."
   },
   {
    "id": "S_11A:36",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]まったくだ。腹は潤っても心が[n]乾くからね。あれは」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Too true. That place fills your belly, but it leaves your heart parched.\""
   },
   {
    "id": "S_11A:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]地獄を見れば心が乾く、か…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Go through hell, and your heart is parched...\""
   },
   {
    "id": "S_11A:38",
@@ -297,336 +297,336 @@
     "日常３（ボブ）"
    ],
    "jp": "　昼休み直前　龍居の教室",
-   "en": ""
+   "en": "Just before lunch break. Tatsui's classroom."
   },
   {
    "id": "S_11A:39",
    "box": "story",
    "speaker": "佐藤",
    "jp": "佐藤「[S4]…と言う訳なんです。みんな[n]分かった？」",
-   "en": ""
+   "en": "Ms. Sato: \"[S4]...And that's how it was. Did everyone understand?\""
   },
   {
    "id": "S_11A:40",
    "box": "story",
    "speaker": "",
    "jp": "　佐藤先生が首をかしげながら[n]生徒たちに向かってニッコリと微笑む。",
-   "en": ""
+   "en": "Ms. Sato tilts her head and beams at her students."
   },
   {
    "id": "S_11A:41",
    "box": "story",
    "speaker": "",
    "jp": "が、みなそわそわして佐藤先生の話を半分も聞いていないようだ。",
-   "en": ""
+   "en": "But they are all fidgeting, and don't seem to be taking in even half of what she says."
   },
   {
    "id": "S_11A:42",
    "box": "story",
    "speaker": "",
    "jp": "　それでもお構いなしに佐藤先生は話を続ける。神経が太いのか天然なのか…。",
-   "en": ""
+   "en": "Ms. Sato carries on regardless. Does she have nerves of steel, or is she just a born airhead...?"
   },
   {
    "id": "S_11A:43",
    "box": "story",
    "speaker": "佐藤",
    "jp": "佐藤「[S4]そうそう。今日のお勧め[n]コーナーは…、これ！」",
-   "en": ""
+   "en": "Ms. Sato: \"[S4]Oh, yes. Today's recommendation corner is... this!\""
   },
   {
    "id": "S_11A:44",
    "box": "story",
    "speaker": "",
    "jp": "　そういって佐藤先生は[n]教卓の下から文庫本を取り出した。",
-   "en": ""
+   "en": "So saying, Ms. Sato takes a paperback out from under her desk."
   },
   {
    "id": "S_11A:45",
    "box": "story",
    "speaker": "",
    "jp": "そして、それを顔の横に掲げながら[n]ニコニコと説明を始める。",
-   "en": ""
+   "en": "Then she holds it up beside her face and, all smiles, begins to explain."
   },
   {
    "id": "S_11A:46",
    "box": "story",
    "speaker": "佐藤",
    "jp": "佐藤「[S4]今日のお勧めは、『大和物語』。[X][n][V4067,4317]これは、１０世紀に出た短編集でね、なかなか面白い伝説とか書かれているから初めての人にも面白いと思うの。[X][n][V4318,4486]良かったら読んでみてね。[n]　和歌とか好きだったら結構どきどきしちゃうかも」",
-   "en": ""
+   "en": "Ms. Sato: \"[S4]Today I recommend 'Tales of Yamato'. [X][V4067,4317]It's a collection of short stories from the 10th century, and it has some lovely old legends in it, so I think even beginners will enjoy it. [X][V4318,4486]Do read it if you like. If you're fond of poetry, it might even set your heart aflutter.\""
   },
   {
    "id": "S_11A:47",
    "box": "story",
    "speaker": "",
    "jp": "　古典文学をまるで新刊のように言う。",
-   "en": ""
+   "en": "She talks about classical literature as if it had just hit the shelves."
   },
   {
    "id": "S_11A:48",
    "box": "story",
    "speaker": "",
    "jp": "　彼女のファンたちは[n]『だからこそイイ！』と、[n]皆くちをそろえて言う。",
-   "en": ""
+   "en": "Her fans all say the same thing: 'That's exactly what's so great about her!'"
   },
   {
    "id": "S_11A:49",
    "box": "story",
    "speaker": "",
    "jp": "『容姿だけでファンにはならない』と。",
-   "en": ""
+   "en": "'We're not fans just because of her looks,' they say."
   },
   {
    "id": "S_11A:50",
    "box": "story",
    "speaker": "",
    "jp": "　そして彼女のファンはかなり多い。[n]この龍居のクラスにもかなりの数が[n]いる。男子生徒の２／３がそうだろう。",
-   "en": ""
+   "en": "And she has a great many fans. There are plenty in Tatsui's class, too: some two thirds of the boys."
   },
   {
    "id": "S_11A:51",
    "box": "story",
    "speaker": "",
    "jp": "　そのせいか、彼女の担当するクラスの古文の成績は比較的高い。",
-   "en": ""
+   "en": "Perhaps that is why the classes she teaches get fairly good marks in classics."
   },
   {
    "id": "S_11A:52",
    "box": "story",
    "speaker": "",
    "jp": "　だが、しかし、それほどの人気教師の授業でも、今は誰も聞いていなかった。",
-   "en": ""
+   "en": "And yet, popular as this teacher is, right now no one is listening to her lesson."
   },
   {
    "id": "S_11A:53",
    "box": "story",
    "speaker": "",
    "jp": "　いま、この教室にいるのは、[n]スタートを目前に控えたスプリンターたちなのだ。",
-   "en": ""
+   "en": "For the people in this classroom now are sprinters, moments away from the start."
   },
   {
    "id": "S_11A:54",
    "box": "story",
    "speaker": "",
    "jp": "　ある者は時計を見つめ[n]ブツブツとカウントダウンをし、",
-   "en": ""
+   "en": "Some stare at the clock, muttering a countdown under their breath."
   },
   {
    "id": "S_11A:55",
    "box": "story",
    "speaker": "",
    "jp": "またあるものは額に汗を浮かべながらその時をじっと待っている。",
-   "en": ""
+   "en": "Others wait motionless for the moment to come, sweat beading on their foreheads."
   },
   {
    "id": "S_11A:56",
    "box": "story",
    "speaker": "",
    "jp": "　それどころか、体操着姿になり出口に向けクラウチングスタートの姿勢を取るものさえいる。",
-   "en": ""
+   "en": "Some have even changed into their gym clothes and are down in a crouching start, facing the door."
   },
   {
    "id": "S_11A:57",
    "box": "story",
    "speaker": "",
    "jp": "　辺りには異様な気配…、いや殺気が[n]充満していた。",
-   "en": ""
+   "en": "The room is filled with a strange tension... No, with bloodlust."
   },
   {
    "id": "S_11A:58",
    "box": "story",
    "speaker": "",
    "jp": "　なぜか？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "S_11A:59",
    "box": "story",
    "speaker": "",
    "jp": "　答えを先に述べるなら、こうだ。",
-   "en": ""
+   "en": "To skip straight to the answer, it is this."
   },
   {
    "id": "S_11A:60",
    "box": "story",
    "speaker": "",
    "jp": "　『学食に行くため』",
-   "en": ""
+   "en": "'To go to the cafeteria.'"
   },
   {
    "id": "S_11A:61",
    "box": "story",
    "speaker": "",
    "jp": "　それだけだ。",
-   "en": ""
+   "en": "That is all."
   },
   {
    "id": "S_11A:62",
    "box": "story",
    "speaker": "",
    "jp": "　どこの学校でも、授業終了と同時に学食に走る生徒の姿は見る事が出来る。",
-   "en": ""
+   "en": "At any school, you can see students run for the cafeteria the moment class ends."
   },
   {
    "id": "S_11A:63",
    "box": "story",
    "speaker": "",
    "jp": "　だが、これほどまでの緊張感はないだろう。",
-   "en": ""
+   "en": "But surely nowhere else is it as tense as this."
   },
   {
    "id": "S_11A:64",
    "box": "story",
    "speaker": "",
    "jp": "　理由はいくつかある。",
-   "en": ""
+   "en": "There are several reasons."
   },
   {
    "id": "S_11A:65",
    "box": "story",
    "speaker": "",
    "jp": "　まずひとつは、生徒数に対して学食[n]（売店を含む）のキャパシティが[n]圧倒的に不足している事。",
-   "en": ""
+   "en": "The first is that, for the number of students, the capacity of the cafeteria (shop included) is hopelessly inadequate."
   },
   {
    "id": "S_11A:66",
    "box": "story",
    "speaker": "",
    "jp": "　全生徒数の３０％もサポートして[n]いるかどうか…。",
-   "en": ""
+   "en": "It may not provide for even 30% of the student body..."
   },
   {
    "id": "S_11A:67",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、これにも理由はある。[n]売れ残りを最小限にしたいためだ。",
-   "en": ""
+   "en": "But there is a reason for this, too: they want to keep unsold food to a minimum."
   },
   {
    "id": "S_11A:68",
    "box": "story",
    "speaker": "",
    "jp": "　もうひとつは、学食のホールは比較的広めではあるが、それでも全生徒を[n]収容するには足りなすぎるのである。",
-   "en": ""
+   "en": "Another is that the cafeteria hall, though fairly spacious, is still far too small to hold every student."
   },
   {
    "id": "S_11A:69",
    "box": "story",
    "speaker": "",
    "jp": "　当然、運良く食事を確保できたとしても席がなく、立ち食いをせねばならないことになることもしばしばだ。",
-   "en": ""
+   "en": "So naturally, even those lucky enough to secure a meal often find no seat and have to eat standing up."
   },
   {
    "id": "S_11A:70",
    "box": "story",
    "speaker": "",
    "jp": "　そうなると、場所を選ばないパンを[n]買う。と言う選択肢が出てくる。",
-   "en": ""
+   "en": "That leaves the option of buying bread, which can be eaten anywhere."
   },
   {
    "id": "S_11A:71",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、これも絶対数が足りない。[n]あっと言う間に無くなってしまう。",
-   "en": ""
+   "en": "But there is nowhere near enough of that either. It is gone in the blink of an eye."
   },
   {
    "id": "S_11A:72",
    "box": "story",
    "speaker": "",
    "jp": "　そして、学園自体が山の上にあるため近くの店に行く。という事も出来ない。",
-   "en": ""
+   "en": "And as the academy itself stands on a mountain, going to a shop nearby is out of the question, too."
   },
   {
    "id": "S_11A:73",
    "box": "story",
    "speaker": "",
    "jp": "　唯一の店が『中華のジャック』[n]である。",
-   "en": ""
+   "en": "The one and only place is 'Jack's Chinese'."
   },
   {
    "id": "S_11A:74",
    "box": "story",
    "speaker": "",
    "jp": "　なぜ『ジャック』なのかは分からない[n]が（オヤジがフランス人の「ジャック」だからと言う説が一般的）、",
-   "en": ""
+   "en": "Why 'Jack', nobody knows (the leading theory is that the old man who runs it is a Frenchman called 'Jacques')."
   },
   {
    "id": "S_11A:75",
    "box": "story",
    "speaker": "",
    "jp": "　家族経営の小さな定食屋のキャパシティはたかが知れている。",
-   "en": ""
+   "en": "But there is only so much that a small, family-run diner can handle."
   },
   {
    "id": "S_11A:76",
    "box": "story",
    "speaker": "",
    "jp": "　結果、学食は飢えた生徒たちの戦場と化すのである。",
-   "en": ""
+   "en": "As a result, the cafeteria turns into a battlefield of starving students."
   },
   {
    "id": "S_11A:77",
    "box": "story",
    "speaker": "",
    "jp": "　上級生も下級生も、それどころか男女も無い。そこにいるのは食事を確保するために戦う戦士しかいないのである。",
-   "en": ""
+   "en": "Older or younger, even boy or girl, it makes no difference. There are only warriors there, fighting to secure a meal."
   },
   {
    "id": "S_11A:78",
    "box": "story",
    "speaker": "佐藤",
    "jp": "佐藤「[S4]それじゃー、今日はここまで[n]かな」",
-   "en": ""
+   "en": "Ms. Sato: \"[S4]Well then, I suppose that's all for today.\""
   },
   {
    "id": "S_11A:79",
    "box": "story",
    "speaker": "",
    "jp": "　佐藤先生の声に重なるように[n]スピーカーから雑音が流れてくる。あと[n]１．５秒でチャイムが鳴る…。",
-   "en": ""
+   "en": "As if to overlap with her voice, static comes from the speaker. In 1.5 seconds, the bell will ring..."
   },
   {
    "id": "S_11A:80",
    "box": "story",
    "speaker": "佐藤",
    "jp": "佐藤「[S4]はい。終わりまーす。日直さん、おねがーい」",
-   "en": ""
+   "en": "Ms. Sato: \"[S4]All right. We're finished. Class monitor, if you pleeease.\""
   },
   {
    "id": "S_11A:81",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、日直の掛け声は『起立』ではなかった。",
-   "en": ""
+   "en": "But the class monitor's call is not 'Rise'."
   },
   {
    "id": "S_11A:82",
    "box": "story",
    "speaker": "日直",
    "jp": "日直「[S4]ＧＯ！！」",
-   "en": ""
+   "en": "Class Monitor: \"[S4]GO!!\""
   },
   {
    "id": "S_11A:83",
    "box": "story",
    "speaker": "",
    "jp": "　次の瞬間。教室には竜巻が舞って[n]いた。",
-   "en": ""
+   "en": "The next instant, a tornado is whirling through the classroom."
   },
   {
    "id": "S_11A:84",
    "box": "story",
    "speaker": "",
    "jp": "　佐藤教諭はニコニコしながら、誰へ[n]ともなく言った。",
-   "en": ""
+   "en": "Still smiling, Ms. Sato speaks to nobody in particular."
   },
   {
    "id": "S_11A:85",
    "box": "story",
    "speaker": "佐藤",
    "jp": "佐藤「[S4]みんな元気ねえ」",
-   "en": ""
+   "en": "Ms. Sato: \"[S4]Everyone's so lively.\""
   },
   {
    "id": "S_11A:86",
@@ -639,140 +639,140 @@
     "廊下Ｃ"
    ],
    "jp": "　数十秒後　廊下",
-   "en": ""
+   "en": "Some tens of seconds later. The corridor."
   },
   {
    "id": "S_11A:87",
    "box": "story",
    "speaker": "",
    "jp": "　龍居のダッシュは良かった。ハズだ。",
-   "en": ""
+   "en": "Tatsui got off to a good start. Or so he thought."
   },
   {
    "id": "S_11A:88",
    "box": "story",
    "speaker": "",
    "jp": "　そして１００ｍを９秒台で走る龍居の足に追いつくものはいない。[n]…ハズだった。",
-   "en": ""
+   "en": "And nobody can catch up with Tatsui, who runs the 100 meters in nine-point-something seconds. ...Or so he thought."
   },
   {
    "id": "S_11A:89",
    "box": "story",
    "speaker": "",
    "jp": "　だが、いま龍居の前には幾人もの[n]生徒が学食へと向かって走っている。",
-   "en": ""
+   "en": "Yet now there are any number of students ahead of him, all running for the cafeteria."
   },
   {
    "id": "S_11A:90",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]フライングを規制したほうが[n]いいな…。それにしても…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]We ought to regulate false starts... But even so...\""
   },
   {
    "id": "S_11A:91",
    "box": "story",
    "speaker": "",
    "jp": "　と、龍居は傍らに目を向ける。",
-   "en": ""
+   "en": "With that, Tatsui glances to his side."
   },
   {
    "id": "S_11A:92",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]よっ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yo.\""
   },
   {
    "id": "S_11A:93",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の視線に気付いたのか敦也が[n]片手をあげる。",
-   "en": ""
+   "en": "Perhaps noticing his gaze, Atsuya raises a hand."
   },
   {
    "id": "S_11A:94",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうしてこいつはついてこれるんだろう…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]How is it that this fellow can keep up with me...?\""
   },
   {
    "id": "S_11A:95",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の足が鈍っているのではない[n]証拠に、教室を出てからもう何人も[n]追い抜いてきている。",
-   "en": ""
+   "en": "It's not that Tatsui has slowed down. The proof: he has already overtaken a good many people since leaving the classroom."
   },
   {
    "id": "S_11A:96",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]愛しの龍居様と一緒にいたいからに決まってんじゃん」",
-   "en": ""
+   "en": "Atsuya: \"[S4]'Cause I wanna be with my darling Tatsui-sama, of course.\""
   },
   {
    "id": "S_11A:97",
    "box": "story",
    "speaker": "",
    "jp": "　そういってウィンクをして見せる。",
-   "en": ""
+   "en": "And he throws in a wink."
   },
   {
    "id": "S_11A:98",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]気色の悪い事を言うな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Don't say such creepy things.\""
   },
   {
    "id": "S_11A:99",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は限界までスピードを上げる事にした。",
-   "en": ""
+   "en": "Tatsui decides to push his speed to the limit."
   },
   {
    "id": "S_11A:100",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これで…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That should...\""
   },
   {
    "id": "S_11A:101",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]まてよ龍居。冷たいなあ、もう」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Wait up, Tatsui. Man, you're so cold.\""
   },
   {
    "id": "S_11A:102",
    "box": "story",
    "speaker": "",
    "jp": "　が、敦也は平然と龍居についてきて[n]いる。",
-   "en": ""
+   "en": "But Atsuya keeps right up with him, not even winded."
   },
   {
    "id": "S_11A:103",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おまえ…。バケモノか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You... Are you some kind of monster?\""
   },
   {
    "id": "S_11A:104",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ひどいこと言うな。人のこと[n]言えんだろうに」",
-   "en": ""
+   "en": "Atsuya: \"[S4]That's a mean thing to say. Look who's talking, man.\""
   },
   {
    "id": "S_11A:105",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ま、たしかに…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, true enough...\""
   },
   {
    "id": "S_11A:106",
@@ -782,112 +782,112 @@
     "学食"
    ],
    "jp": "　そうこうしているうちに学食へと[n]つく。",
-   "en": ""
+   "en": "In the midst of all this, they arrive at the cafeteria."
   },
   {
    "id": "S_11A:107",
    "box": "story",
    "speaker": "",
    "jp": "　しかし、すでにそこは戦場と化して[n]いた。",
-   "en": ""
+   "en": "But it has already turned into a battlefield."
   },
   {
    "id": "S_11A:108",
    "box": "story",
    "speaker": "",
    "jp": "　売店の売り場には人が殺到していて[n]売店そのものが見えない。",
-   "en": ""
+   "en": "The counter is so mobbed that the shop itself can't be seen."
   },
   {
    "id": "S_11A:109",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あそこに入っていくのか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm to go in there...?\""
   },
   {
    "id": "S_11A:110",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は途方に暮れる。",
-   "en": ""
+   "en": "Tatsui is at a loss."
   },
   {
    "id": "S_11A:111",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ほら、急がないとなくなっちゃうぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]C'mon, hurry up or it'll all be gone.\""
   },
   {
    "id": "S_11A:112",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の肩をぽんと叩いて敦也は集団の中に飛び込んでいった。",
-   "en": ""
+   "en": "Atsuya gives him a pat on the shoulder and plunges into the crowd."
   },
   {
    "id": "S_11A:113",
    "box": "story",
    "speaker": "",
    "jp": "　そう。プールに飛び込むかのように[n]飛び込んでいったのだ。『とうっ』[n]なんて言って。",
-   "en": ""
+   "en": "Yes, he plunges in just as if he were diving into a pool. He even says 'Hup!'"
   },
   {
    "id": "S_11A:114",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しょうがない。覚悟を決めるさ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Can't be helped. I'll accept my fate.\""
   },
   {
    "id": "S_11A:115",
    "box": "story",
    "speaker": "",
    "jp": "　龍居も集団の中に突っ込んでいく。",
-   "en": ""
+   "en": "Tatsui charges into the crowd as well."
   },
   {
    "id": "S_11A:116",
    "box": "story",
    "speaker": "",
    "jp": "・[W60][n]・[W60][n]・[W60]",
-   "en": ""
+   "en": ".[W60][n].[W60][n].[W60]"
   },
   {
    "id": "S_11A:117",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ぬわあ！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Nuwaaah!!\""
   },
   {
    "id": "S_11A:118",
    "box": "story",
    "speaker": "",
    "jp": "　数十秒後、龍居は集団の中から吐き[n]出された。",
-   "en": ""
+   "en": "Some tens of seconds later, the crowd spits Tatsui out."
   },
   {
    "id": "S_11A:119",
    "box": "story",
    "speaker": "",
    "jp": "　その手には何も無い。",
-   "en": ""
+   "en": "His hands are empty."
   },
   {
    "id": "S_11A:120",
    "box": "story",
    "speaker": "",
    "jp": "　売り場に行きつく前に押し戻された[n]のだ。",
-   "en": ""
+   "en": "He was pushed back before he could even reach the counter."
   },
   {
    "id": "S_11A:121",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]とほほ…今日は昼食抜きか…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, brother... No lunch for me today, then...\""
   },
   {
    "id": "S_11A:122",
@@ -897,231 +897,231 @@
     "かりんのテーマ"
    ],
    "jp": "「[S4]あれー？　会長さん、[n]どうしたの？　そんなとこに座り[n]込んじゃって」",
-   "en": ""
+   "en": "\"[S4]Huuuh? Mr. President, what's up? Whatcha sitting down there for?\""
   },
   {
    "id": "S_11A:123",
    "box": "story",
    "speaker": "",
    "jp": "　見上げると、両手にいくつものパンの袋を抱えた火燐が立っていた。",
-   "en": ""
+   "en": "He looks up. There stands Karin, her arms full of bags of bread."
   },
   {
    "id": "S_11A:124",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Karin-kun...\""
   },
   {
    "id": "S_11A:125",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は龍居のしょぼくれた顔を見ると状況を理解したのかぱっと笑った。",
-   "en": ""
+   "en": "One look at his crestfallen face, and Karin seems to understand. She breaks into a bright smile."
   },
   {
    "id": "S_11A:126",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]あ、会長さん、お昼買えなかったんだね？」",
-   "en": ""
+   "en": "Karin: \"[S4]Oh, Mr. President, you couldn't get any lunch, huh?\""
   },
   {
    "id": "S_11A:127",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はうなずく。",
-   "en": ""
+   "en": "Tatsui nods."
   },
   {
    "id": "S_11A:128",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ん」",
-   "en": ""
+   "en": "Karin: \"[S4]Here.\""
   },
   {
    "id": "S_11A:129",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]?\""
   },
   {
    "id": "S_11A:130",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は龍居にパンを預ける。",
-   "en": ""
+   "en": "Karin hands her bread to Tatsui."
   },
   {
    "id": "S_11A:131",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ぼくが変わりに買ってきて[n]あげるよ。ちょっと待ってて」",
-   "en": ""
+   "en": "Karin: \"[S4]I'll go buy some for you! Wait here a sec!\""
   },
   {
    "id": "S_11A:132",
    "box": "story",
    "speaker": "",
    "jp": "　言うが早いか、火燐は集団の中へと[n]消えていった。",
-   "en": ""
+   "en": "No sooner said than done: Karin vanishes into the crowd."
   },
   {
    "id": "S_11A:133",
    "box": "story",
    "speaker": "",
    "jp": "・[W60][n]・[W60][n]・[W60]",
-   "en": ""
+   "en": ".[W60][n].[W60][n].[W60]"
   },
   {
    "id": "S_11A:134",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]はい。お待ちどうさま」",
-   "en": ""
+   "en": "Karin: \"[S4]Here ya go! Thanks for waiting!\""
   },
   {
    "id": "S_11A:135",
    "box": "story",
    "speaker": "",
    "jp": "　数十秒後。またもや、両手に[n]いくつものパンを抱えた火燐が龍居の[n]目の前に立っていた。",
-   "en": ""
+   "en": "Some tens of seconds later, there stands Karin in front of him, her arms once again full of bread."
   },
   {
    "id": "S_11A:136",
    "box": "story",
    "speaker": "",
    "jp": "　不思議な事に、その姿には少しの[n]乱れも無い。",
-   "en": ""
+   "en": "Strangely enough, there isn't a hair out of place on her."
   },
   {
    "id": "S_11A:137",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はやい…ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That was... quick.\""
   },
   {
    "id": "S_11A:138",
    "box": "story",
    "speaker": "",
    "jp": "　いいながら龍居はのろくさと立ち[n]上がる。",
-   "en": ""
+   "en": "As he says it, Tatsui gets sluggishly to his feet."
   },
   {
    "id": "S_11A:139",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]コツがあるんだ」",
-   "en": ""
+   "en": "Karin: \"[S4]There's a knack to it.\""
   },
   {
    "id": "S_11A:140",
    "box": "story",
    "speaker": "",
    "jp": "　コツ…。あの集団の中を一糸乱さず[n]抜けてくるコツ…。",
-   "en": ""
+   "en": "A knack... A knack for slipping through that crowd without so much as a ruffle..."
   },
   {
    "id": "S_11A:141",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]知りたいような知りたくない[n]ような…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'd like to know, and yet I'd rather not...\""
   },
   {
    "id": "S_11A:142",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ん？なに？」",
-   "en": ""
+   "en": "Karin: \"[S4]Hm? What?\""
   },
   {
    "id": "S_11A:143",
    "box": "story",
    "speaker": "",
    "jp": "　火燐が龍居の顔を覗き込んでくる。",
-   "en": ""
+   "en": "Karin peers into his face."
   },
   {
    "id": "S_11A:144",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、いや、何でもないよ。[n]独り言」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, no, it's nothing. I was talking to myself.\""
   },
   {
    "id": "S_11A:145",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふーん。ところで、これ、外で[n]食べない？　今日は天気もいいし」",
-   "en": ""
+   "en": "Karin: \"[S4]Huh. Hey, wanna eat these outside? The weather's so nice today, and all.\""
   },
   {
    "id": "S_11A:146",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ、そうだね。そう[n]しようか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, y-yes, good idea. Let's do that.\""
   },
   {
    "id": "S_11A:147",
    "box": "story",
    "speaker": "",
    "jp": "　そういってから、龍居はあらためて[n]火燐の抱えている「自分の分」を見た。",
-   "en": ""
+   "en": "Having said so, Tatsui takes another look at 'his share', there in Karin's arms."
   },
   {
    "id": "S_11A:148",
    "box": "story",
    "speaker": "",
    "jp": "　胸の部分を埋め尽くすほどの量。",
-   "en": ""
+   "en": "There is enough of it to hide her from the chin down."
   },
   {
    "id": "S_11A:149",
    "box": "story",
    "speaker": "",
    "jp": "　龍居自身も、先ほど火燐に預けられたパンを山ほど抱えている。",
-   "en": ""
+   "en": "Tatsui himself is also holding the mountain of bread that she handed him earlier."
   },
   {
    "id": "S_11A:150",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の口から当然の疑問がもれる。",
-   "en": ""
+   "en": "The obvious question slips from his lips."
   },
   {
    "id": "S_11A:151",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これ…、どっちが僕の分？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Which of these... is my share?\""
   },
   {
    "id": "S_11A:152",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]どっちでもいいよ。どっちも同じだけ買ってきたし。さ、いこ」",
-   "en": ""
+   "en": "Karin: \"[S4]Either one! I got the same for both of us. C'mon, let's go!\""
   },
   {
    "id": "S_11A:153",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は平然とこたえる。",
-   "en": ""
+   "en": "Karin answers without batting an eye."
   },
   {
    "id": "S_11A:154",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, y-yes.\""
   },
   {
    "id": "S_11A:155",
@@ -1132,210 +1132,210 @@
     "廊下Ｂ"
    ],
    "jp": "　廊下",
-   "en": ""
+   "en": "The corridor."
   },
   {
    "id": "S_11A:156",
    "box": "story",
    "speaker": "",
    "jp": "　歩きながら龍居は、２人の抱えているパンの山を交互に見る。",
-   "en": ""
+   "en": "As they walk, Tatsui looks from one mountain of bread to the other."
   },
   {
    "id": "S_11A:157",
    "box": "story",
    "speaker": "",
    "jp": "　そしてまた、当然の疑問がもれる。",
-   "en": ""
+   "en": "And once again, the obvious question slips out."
   },
   {
    "id": "S_11A:158",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これ…、１人で食べるのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is all this... for one person?\""
   },
   {
    "id": "S_11A:159",
    "box": "story",
    "speaker": "",
    "jp": "　またもや火燐は平然とこたえる。",
-   "en": ""
+   "en": "Once again, Karin answers without batting an eye."
   },
   {
    "id": "S_11A:160",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]そだよ。あ、でも今日はちょっと少ないかな。混んでたからね」",
-   "en": ""
+   "en": "Karin: \"[S4]Yup! Oh, but it's kinda on the small side today. It was crowded, y'see.\""
   },
   {
    "id": "S_11A:161",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これで少ない…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]This is the small side...?\""
   },
   {
    "id": "S_11A:162",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん。さっき食べたラーメンも大盛りじゃなかったから、今日は持たないかなー」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah. And the ramen I had just now wasn't a large, either, so I dunno if I'll last the day.\""
   },
   {
    "id": "S_11A:163",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さっき食べたラーメン…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]The ramen you had just now...?\""
   },
   {
    "id": "S_11A:164",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん。まず、食堂で一食、[n]食べてから、ゆっくりパンを食べる。[n]これが、いつものぼくのお昼だよ」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! First I have a meal in the cafeteria, and then I take my time and eat my bread. That's my lunch, every day!\""
   },
   {
    "id": "S_11A:165",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これが毎日…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Every day, all this...?\""
   },
   {
    "id": "S_11A:166",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん。なんか変？」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah. Is that weird?\""
   },
   {
    "id": "S_11A:167",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は、龍居の驚きが理解出来ないと言った風にきょとんとしている。",
-   "en": ""
+   "en": "Karin looks blank, as if she can't understand what he is so surprised about."
   },
   {
    "id": "S_11A:168",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はだんだん、自分がひどく間抜けな質問をしているような気がしてきた。",
-   "en": ""
+   "en": "Tatsui starts to feel that he is asking a terribly stupid question."
   },
   {
    "id": "S_11A:169",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]会長さん、なんか元気ないね。[n]ちゃんと食べてる？」",
-   "en": ""
+   "en": "Karin: \"[S4]Mr. President, you don't look so peppy. Are you eating right?\""
   },
   {
    "id": "S_11A:170",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は自信がなくなっていた。",
-   "en": ""
+   "en": "Tatsui is losing confidence."
   },
   {
    "id": "S_11A:171",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]もしかして僕は小食だった[n]のか…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Can it be that I've been a light eater all along...?\""
   },
   {
    "id": "S_11A:172",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]だめだよ会長さん。ちゃんと食べなきゃ。たくさん食べないと元気でないよ？」",
-   "en": ""
+   "en": "Karin: \"[S4]That's no good, Mr. President! You gotta eat right. If you don't eat lots, you won't have any energy!\""
   },
   {
    "id": "S_11A:173",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ああ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, y-yes...\""
   },
   {
    "id": "S_11A:174",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]んー、そだ！」",
-   "en": ""
+   "en": "Karin: \"[S4]Hmmm... I know!\""
   },
   {
    "id": "S_11A:175",
    "box": "story",
    "speaker": "",
    "jp": "　火燐の顔が思いっきり明るくなる。[n]一瞬、周りが明るくなったような気が[n]したほどだ。",
-   "en": ""
+   "en": "Karin's face lights up. For a moment, it really seems as if everything around them has grown brighter."
   },
   {
    "id": "S_11A:176",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]今度からぼくと同じの食べよ！[n]　うん、それなら…」",
-   "en": ""
+   "en": "Karin: \"[S4]From now on, eat the same as me! Yeah, that way...\""
   },
   {
    "id": "S_11A:177",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょ、ちょっと待って。[n]おなじのって…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]W-wait a moment. By the same, you mean...\""
   },
   {
    "id": "S_11A:178",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]だから、ぼくと同じの」",
-   "en": ""
+   "en": "Karin: \"[S4]I mean the same as me!\""
   },
   {
    "id": "S_11A:179",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]食堂で一食、食べて…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]One meal in the cafeteria...\""
   },
   {
    "id": "S_11A:180",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah.\""
   },
   {
    "id": "S_11A:181",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]その後、これだけのパンを…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And after that, all this bread...?\""
   },
   {
    "id": "S_11A:182",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah.\""
   },
   {
    "id": "S_11A:183",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕が食べる？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Eaten by me?\""
   },
   {
    "id": "S_11A:184",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん。そだよ」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah. That's right!\""
   },
   {
    "id": "S_11A:185",
@@ -1347,7 +1347,7 @@
     "＃５Ｂ●「S4すまない。許してくれ」"
    ],
    "jp": "「努力して…みます」[n]「すまない。許してくれ」",
-   "en": ""
+   "en": "\"I'll... do my best.\"[n]\"I'm sorry. Forgive me.\""
   },
   {
    "id": "S_11A:186",
@@ -1357,28 +1357,28 @@
     "＃５Ａ"
    ],
    "jp": "火燐「[S4]うん。会長さんもいっぱい食べなきゃ！　力でないぞお」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! You gotta eat lots, too, Mr. President! Or you won't have any strength!\""
   },
   {
    "id": "S_11A:187",
    "box": "story",
    "speaker": "",
    "jp": "　何やら火燐は、とてもやる気になっているようだ。",
-   "en": ""
+   "en": "For some reason, Karin seems to be all fired up."
   },
   {
    "id": "S_11A:188",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは…は…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ha ha... ha...\""
   },
   {
    "id": "S_11A:189",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は気が遠くなっていくのを[n]実感していた。",
-   "en": ""
+   "en": "Tatsui can actually feel himself growing faint."
   },
   {
    "id": "S_11A:190",
@@ -1389,56 +1389,56 @@
     "＃５Ｂ"
    ],
    "jp": "火燐「[S4]あー…。そうだよね。普通は[n]そうだよね。ぼく、いつもみんなに食べ過ぎだって言われているもんね。[W200][n]なんか、１人で盛り上がっちゃったね。ゴメンね」",
-   "en": ""
+   "en": "Karin: \"[S4]Ohhh... Yeah, I guess so. That's how it is for normal people. Everybody always tells me I eat too much. [W200]I kinda got carried away all by myself, huh? Sorry.\""
   },
   {
    "id": "S_11A:191",
    "box": "story",
    "speaker": "",
    "jp": "　火燐の表情が、見る見る曇っていく。　",
-   "en": ""
+   "en": "Before his eyes, Karin's face clouds over."
   },
   {
    "id": "S_11A:192",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、自分が極端な小食でなかった事にほっとしながらも、自分がとても[n]ひどい事をしているような気分に",
-   "en": ""
+   "en": "Tatsui is relieved to learn that he isn't an extremely light eater after all, and yet he begins to feel"
   },
   {
    "id": "S_11A:193",
    "box": "story",
    "speaker": "",
    "jp": "なってきた。",
-   "en": ""
+   "en": "that he is doing something very cruel."
   },
   {
    "id": "S_11A:194",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、でもそんなに気を落とさないで。えーと、ほら、食べる量は元気の量に比例するんじゃないかな。[W180][n]だから、火燐くんはいっぱい必要なんだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, but please, don't be so downhearted. Let me see... Surely how much one eats is in proportion to how much energy one has. [W180]So you simply need a lot, Karin-kun.\""
   },
   {
    "id": "S_11A:195",
    "box": "story",
    "speaker": "",
    "jp": "　まるで分からない理屈だが、火燐は[n]うなずき、にっこりと微笑んだ。",
-   "en": ""
+   "en": "The logic makes no sense whatsoever, but Karin nods and gives him a big smile."
   },
   {
    "id": "S_11A:196",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]えへへ、そだね。あ、でもそれは食べなきゃだめだよ。会長さんの分[n]なんだから」",
-   "en": ""
+   "en": "Karin: \"[S4]Ehehe, yeah! Oh, but you still gotta eat that, Mr. President. It's your share!\""
   },
   {
    "id": "S_11A:197",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だめ…ですか。やっぱり」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I... must, then. I thought so.\""
   },
   {
    "id": "S_11A:198",
@@ -1451,441 +1451,441 @@
     "＃６　中庭（？）　芝生の上"
    ],
    "jp": "　中庭",
-   "en": ""
+   "en": "The courtyard."
   },
   {
    "id": "S_11A:199",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]んんんんーっ。しやわせぇ～」",
-   "en": ""
+   "en": "Karin: \"[S4]Mmmmmm! I'm sho habbyyy!\""
   },
   {
    "id": "S_11A:200",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]『し・あ・わ・せ』。[W60][n]　日本語は正しく使いましょう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]'So hap-py.' [W60]Let us speak our language properly.\""
   },
   {
    "id": "S_11A:201",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeah.\""
   },
   {
    "id": "S_11A:202",
    "box": "story",
    "speaker": "",
    "jp": "　はもはもとメロンパンをほお張る[n]火燐は、えらくふにゃけている。",
-   "en": ""
+   "en": "Munching away with her cheeks full of melon bread, Karin has gone all limp and gooey."
   },
   {
    "id": "S_11A:203",
    "box": "story",
    "speaker": "",
    "jp": "　とろ～んとした目は、今にも眠って[n]しまいそうな感じがする。",
-   "en": ""
+   "en": "Her eyes are glazed, and she looks ready to fall asleep at any moment."
   },
   {
    "id": "S_11A:204",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]食べながら眠ってしまったら、[n]まるで乳幼児だな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Falling asleep in the middle of a meal... You'd be just like a toddler.\""
   },
   {
    "id": "S_11A:205",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ。[n]なんか、言ったかにゃ？」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeah. Didja shay shomethin', nyeah?\""
   },
   {
    "id": "S_11A:206",
    "box": "story",
    "speaker": "",
    "jp": "　すでに火燐は最後の一つに取り[n]掛かっている。",
-   "en": ""
+   "en": "Karin is already starting on the last one."
   },
   {
    "id": "S_11A:207",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや。なにも言ってない[n]『にゃ』」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No. I didn't say a thing, 'nyeah'.\""
   },
   {
    "id": "S_11A:208",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は最後の一口を飲み込む。",
-   "en": ""
+   "en": "Karin swallows the last bite."
   },
   {
    "id": "S_11A:209",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]真似するなあ」",
-   "en": ""
+   "en": "Karin: \"[S4]Don't copy meee.\""
   },
   {
    "id": "S_11A:210",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは。今にも眠っちゃいそう[n]だったからね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha. Well, you looked as if you were about to drop off.\""
   },
   {
    "id": "S_11A:211",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ぼく、そんな事しないもん！」",
-   "en": ""
+   "en": "Karin: \"[S4]I'd never do that!\""
   },
   {
    "id": "S_11A:212",
    "box": "story",
    "speaker": "",
    "jp": "　そう言ってるうちにもまぶたが[n]降りてくる。",
-   "en": ""
+   "en": "Even as she says it, her eyelids are coming down."
   },
   {
    "id": "S_11A:213",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ほえ…」",
-   "en": ""
+   "en": "Karin: \"[S4]Fweh...\""
   },
   {
    "id": "S_11A:214",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい、ほんとに寝ないでくれよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, now, please don't really fall asleep.\""
   },
   {
    "id": "S_11A:215",
    "box": "story",
    "speaker": "",
    "jp": "　そのまま後ろに倒れそうになる火燐を支える。",
-   "en": ""
+   "en": "He catches her as she is about to topple over backward."
   },
   {
    "id": "S_11A:216",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふああ～…。[n]　このまま眠れたら天国なのに…」",
-   "en": ""
+   "en": "Karin: \"[S4]Fwaaah... It'd be heaven if I could just go to sleep like this...\""
   },
   {
    "id": "S_11A:217",
    "box": "story",
    "speaker": "",
    "jp": "　大きな口を開けてあくびをする。",
-   "en": ""
+   "en": "She opens her mouth wide in a yawn."
   },
   {
    "id": "S_11A:218",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]生徒会長が付いていながら、[n]授業をサボらせるわけにはいかないからね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I can't very well let you skip class while the student council president is with you.\""
   },
   {
    "id": "S_11A:219",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]会長さんも寝ちゃおうよ…。[n]ふああ～…ふ」",
-   "en": ""
+   "en": "Karin: \"[S4]You go to sleep too, Mr. President... Fwaaah... fuh.\""
   },
   {
    "id": "S_11A:220",
    "box": "story",
    "speaker": "",
    "jp": "　更に口を大きく開けてあくびをする。目に涙が浮かぶ。",
-   "en": ""
+   "en": "She yawns again, her mouth open even wider. Tears come to her eyes."
   },
   {
    "id": "S_11A:221",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しょうのない娘だな。ほら、[n]しっかり…ん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What am I to do with you? Come now, pull yourself... Hm?\""
   },
   {
    "id": "S_11A:222",
    "box": "story",
    "speaker": "",
    "jp": "　２人に影がかかる。龍居は振り向く。",
-   "en": ""
+   "en": "A shadow falls over the two of them. Tatsui turns around."
   },
   {
    "id": "S_11A:223",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Kazuki.\""
   },
   {
    "id": "S_11A:224",
    "box": "story",
    "speaker": "",
    "jp": "　華月が腰に手をあてて、立っている。",
-   "en": ""
+   "en": "There stands Kazuki, hands on her hips."
   },
   {
    "id": "S_11A:225",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あ～ら。お２人とも仲がよろしい[n]事…。それにしても…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Well, welll. How very friendly you two are... Be that as it may...\""
   },
   {
    "id": "S_11A:226",
    "box": "story",
    "speaker": "",
    "jp": "　視線を、龍居の傍らにうずたかく[n]積まれているパンの山へと移す。",
-   "en": ""
+   "en": "She shifts her gaze to the mountain of bread piled high beside Tatsui."
   },
   {
    "id": "S_11A:227",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]これは何ですの？　こんなに[n]たくさん…。お兄様、こんなに食べないじゃありませんか。[W165][n]　それとも、わたくしへのあてつけ？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]And what, pray, is this? Such a quantity... Dear Brother, you never eat this much. [W165]Or is it meant as a jab at me?\""
   },
   {
    "id": "S_11A:228",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おまえ、それは被害妄想って[n]ものだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki, that is what is known as a persecution complex.\""
   },
   {
    "id": "S_11A:229",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeah.\""
   },
   {
    "id": "S_11A:230",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は寝ぼけながら相づちを打つ。",
-   "en": ""
+   "en": "Half asleep, Karin chimes in."
   },
   {
    "id": "S_11A:231",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]いーえ！　そうだわ！　そうに違いないわ！　ダイエットなんかムダだって言いたいんですわ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Nooo! That is it! It must be! You wish to say that my diet is a waste of effort!!\""
   },
   {
    "id": "S_11A:232",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeah.\""
   },
   {
    "id": "S_11A:233",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]んな！？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Wha-!?\""
   },
   {
    "id": "S_11A:234",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい。変なところで相づち[n]打たないでくれよ、火燐くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, now. Please don't chime in at the wrong moments, Karin-kun.\""
   },
   {
    "id": "S_11A:235",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あなた、わたくしはやせる事[n]なんかできないとでも？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]You there, do you mean to say that I could never see a diet through?\""
   },
   {
    "id": "S_11A:236",
    "box": "story",
    "speaker": "",
    "jp": "　華月が小刻みに震えている。",
-   "en": ""
+   "en": "Kazuki is quivering."
   },
   {
    "id": "S_11A:237",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeah.\""
   },
   {
    "id": "S_11A:238",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょっと待て、華月。[n]　彼女は寝ぼけて…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wait a moment, Kazuki. She's half asleep...\""
   },
   {
    "id": "S_11A:239",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]このわたくしが太っている[n]と…？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That I, of all people, have no willpower...?\""
   },
   {
    "id": "S_11A:240",
    "box": "story",
    "speaker": "",
    "jp": "　気のせいか髪が逆立ってきた[n]ような…。",
-   "en": ""
+   "en": "Is it his imagination, or is her hair starting to stand on end...?"
   },
   {
    "id": "S_11A:241",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeah.\""
   },
   {
    "id": "S_11A:242",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]落ち着け、華月」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Calm down, Kazuki.\""
   },
   {
    "id": "S_11A:243",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]デブでみにくいわたくしがダイエットだなんて片腹痛いと…？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That for a hopeless glutton such as I to go on a diet is simply laughable...?\""
   },
   {
    "id": "S_11A:244",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ～。もうだめだよぉ～」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeaaah. It's no uuuse...\""
   },
   {
    "id": "S_11A:245",
    "box": "story",
    "speaker": "",
    "jp": "　ちなみにこの後、『もう食べられないよぉ～』と続くが、当然華月には[n]聞こえていない。",
-   "en": ""
+   "en": "This, by the way, goes on with '...I can't eat another biiite', but Kazuki, of course, does not hear that."
   },
   {
    "id": "S_11A:246",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]もうだめですって！？[n]　くうう～…！　なんて失礼な…！！[n]　許せませんわ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]No use, you say!? Grrr...! The insolence...!! It is unforgivable!!\""
   },
   {
    "id": "S_11A:247",
    "box": "story",
    "speaker": "",
    "jp": "　指を鳴らす。",
-   "en": ""
+   "en": "She snaps her fingers."
   },
   {
    "id": "S_11A:248",
    "box": "story",
    "speaker": "",
    "jp": "　と、同時に華月の後ろに『例の３人』があらわれる。一ノ瀬、二藤、三条だ。",
-   "en": ""
+   "en": "At that very moment, 'those three' appear behind her. Ichinose, Nito and Sanjo, that is."
   },
   {
    "id": "S_11A:249",
    "box": "story",
    "speaker": "",
    "jp": "　まるで、舞台の袖から現れたかの[n]ような唐突さである。",
-   "en": ""
+   "en": "It is as sudden as if they had stepped out from the wings of a stage."
   },
   {
    "id": "S_11A:250",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]すばやい…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That was quick...\""
   },
   {
    "id": "S_11A:251",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は変なところに感心している。",
-   "en": ""
+   "en": "Tatsui is impressed by the oddest things."
   },
   {
    "id": "S_11A:252",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]出撃よ！　アレをお出し[n]なさい！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]To battle! Bring that out!\""
   },
   {
    "id": "S_11A:253",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]は」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Yes, ma'am.\""
   },
   {
    "id": "S_11A:254",
    "box": "story",
    "speaker": "",
    "jp": "　三条は懐から携帯電話大の物を取り[n]出すと、その真ん中についている大きな赤いボタンを押した。",
-   "en": ""
+   "en": "Sanjo takes something the size of a cell phone from inside her jacket and presses the big red button in the middle of it."
   },
   {
    "id": "S_11A:255",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]その小娘に礼儀と言う物を教えて差し上げますわ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]I shall teach that chit of a girl some manners!\""
   },
   {
    "id": "S_11A:256",
    "box": "story",
    "speaker": "",
    "jp": "　龍居らの頭上に影がかかる。[n]　『ＫＳ団』自慢の戦闘メカだ。",
-   "en": ""
+   "en": "A shadow falls over their heads. It is the pride of the KS Gang, their battle mecha."
   },
   {
    "id": "S_11A:257",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月、お腹がすいて、気が立っているのか…？　ともかく…！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki, are you on edge because you're hungry...? At any rate...!\""
   },
   {
    "id": "S_11A:258",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、すっかり気持ちよさそうに[n]眠り込んでいる火燐を引き起こした。",
-   "en": ""
+   "en": "Tatsui pulls up Karin, who is now sleeping blissfully."
   },
   {
    "id": "S_11A:259",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん！　出動だ！　おーい、起きてくれ、火燐くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Karin-kun! Solblast, move out! Hellooo, please wake up, Karin-kun!\""
   },
   {
    "id": "S_11A:260",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ふにゃ」",
-   "en": ""
+   "en": "Karin: \"[S4]Mnyeah.\""
   },
   {
    "id": "S_11A:261",
@@ -1898,105 +1898,105 @@
     "中庭"
    ],
    "jp": "　戦闘後　中庭",
-   "en": ""
+   "en": "After the battle. The courtyard."
   },
   {
    "id": "S_11A:262",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]きぃ～！！　おぼえて[n]なさいよ～！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Eeeek!! You shall be sorry for thiiis!!\""
   },
   {
    "id": "S_11A:263",
    "box": "story",
    "speaker": "",
    "jp": "　古典的なセリフをはいて華月は走り去った。[n]　当然、部下３人も一緒にだ。",
-   "en": ""
+   "en": "With that classic line, Kazuki runs off. Her three henchwomen, of course, go with her."
   },
   {
    "id": "S_11A:264",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月の奴、あのセリフわかって[n]使ってるのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Does Kazuki have any idea what kind of line that is, I wonder?\""
   },
   {
    "id": "S_11A:265",
    "box": "story",
    "speaker": "",
    "jp": "　変身を解いた火燐がととと、と龍居の側に駆け寄ってくる。",
-   "en": ""
+   "en": "Out of her transformation, Karin comes pattering up to Tatsui."
   },
   {
    "id": "S_11A:266",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ねー、ねー、会長さん。[n]華月ちゃん、いつ来たの？」",
-   "en": ""
+   "en": "Karin: \"[S4]Hey, hey, Mr. President! When did Kazuki-chan get here?\""
   },
   {
    "id": "S_11A:267",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_11A:268",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]なんか、気が付いたらぼく変身していたけど。あ、もしかして、ぼく眠っちゃったの？[W170][n]　うわ、はずかしーっ。もう、だからぼく『お子様』って言われちゃうんだな。[n]とほほだよぉ…」",
-   "en": ""
+   "en": "Karin: \"[S4]I kinda came to and I was all transformed. Oh, did I maybe fall asleep? [W170]Waah, how embarrassing! Man, no wonder everybody calls me a 'little kid'. Oh, brother...\""
   },
   {
    "id": "S_11A:269",
    "box": "story",
    "speaker": "",
    "jp": "　くるくると変わる火燐の表情を[n]見ているうちに、龍居も楽しく[n]なってきた。",
-   "en": ""
+   "en": "Watching Karin's expression change from one moment to the next, Tatsui begins to enjoy himself, too."
   },
   {
    "id": "S_11A:270",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほら、火燐くん。授業始まるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Come along, Karin-kun. Class is about to start.\""
   },
   {
    "id": "S_11A:271",
    "box": "story",
    "speaker": "",
    "jp": "　予鈴が鳴る。",
-   "en": ""
+   "en": "The warning bell rings."
   },
   {
    "id": "S_11A:272",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]なんか、お昼休みすごく短かった感じ～」",
-   "en": ""
+   "en": "Karin: \"[S4]Lunch break felt sooo short today.\""
   },
   {
    "id": "S_11A:273",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]だからと言って、授業中に眠らないようにね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That's no reason to fall asleep in class, mind you.\""
   },
   {
    "id": "S_11A:274",
    "box": "story",
    "speaker": "",
    "jp": "　火燐は頬を「ぷくっ」と膨らませる。",
-   "en": ""
+   "en": "Karin puffs out her cheeks."
   },
   {
    "id": "S_11A:275",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]眠んないもん！！」",
-   "en": ""
+   "en": "Karin: \"[S4]I'm not gonna fall asleep!!\""
   }
  ]
 }

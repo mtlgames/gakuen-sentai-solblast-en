@@ -13,49 +13,49 @@
     "黄昏"
    ],
    "jp": "敦也「[S4]この学校も今日で最後か…。[n]お前ともお別れだな…」",
-   "en": ""
+   "en": "Atsuya: \"[S4]So today's our last day at this school... Guess it's goodbye for you and me too...\""
   },
   {
    "id": "S_10D:2",
    "box": "story",
    "speaker": "",
    "jp": "　めずらしく神妙な表情の敦也が[n]龍居を見つめる。",
-   "en": ""
+   "en": "Atsuya gazes at Tatsui with an unusually solemn look on his face."
   },
   {
    "id": "S_10D:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何を言ってるんだ、まったく…。[n]僕と同じ大学に行くくせに」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What are you talking about? Honestly... You're going to the same university as me.\""
   },
   {
    "id": "S_10D:4",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いや～。苦労したぜ。[n]何といっても『日本の最高学府』[n]だからなァ。[W200][n]　オレもちょ～っと本気を出さざるを[n]えなかったぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Maaan, that was hard work. I mean, we're talking about 'Japan's top university' here. [W200]Even I had to get juuust a little bit serious.\""
   },
   {
    "id": "S_10D:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まったく…。[n]　僕にくっついていくって理由だけで[n]合格してしまうんだから…[W180][n]僕はお前の方が恐ろしいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Honestly... You got in for no other reason than to tag along after me... [W180]If you ask me, you're the frightening one.\""
   },
   {
    "id": "S_10D:6",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ま、な。お、龍居、[n]お客さんだぜ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Well, y'know. Oh, Tatsui, you've got a visitor.\""
   },
   {
    "id": "S_10D:7",
    "box": "story",
    "speaker": "",
    "jp": "　教室の入り口にだれか立っている。",
-   "en": ""
+   "en": "Someone is standing at the classroom door."
   },
   {
    "id": "S_10D:8",
@@ -76,140 +76,140 @@
     "あつや"
    ],
    "jp": "龍居「[S4]どうしたんだい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it?\""
   },
   {
    "id": "S_10D:9",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗の頬がかすかに赤い。それを[n]見せないようにするためか[n]うつむきかげんで話し始める。",
-   "en": ""
+   "en": "Tsuiri's cheeks are faintly red. Perhaps to keep him from seeing it, she looks down as she begins to speak."
   },
   {
    "id": "S_10D:10",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さん、卒業式ですネ…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President, today is the graduation ceremony...\""
   },
   {
    "id": "S_10D:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes.\""
   },
   {
    "id": "S_10D:12",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さン…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President...\""
   },
   {
    "id": "S_10D:13",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes?\""
   },
   {
    "id": "S_10D:14",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]あの…、卒業式終わったら裏庭に来てくださイ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Um... when the graduation ceremony is over, please come to the back garden.\""
   },
   {
    "id": "S_10D:15",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗はチラチラと上目遣いで[n]龍居の反応を見ている。",
-   "en": ""
+   "en": "Tsuiri keeps glancing up at Tatsui to see how he takes it."
   },
   {
    "id": "S_10D:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、わかった。裏庭に、[n]だね？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, all right. The back garden, is it?\""
   },
   {
    "id": "S_10D:17",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ハイでス。えと、じゃ、[n]またでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yes! Um, well, see you later!\""
   },
   {
    "id": "S_10D:18",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗は駆け足で去っていった。",
-   "en": ""
+   "en": "Tsuiri runs off."
   },
   {
    "id": "S_10D:19",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]ふ～ん…。[n]ベーシックなスタイルだねェ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hmmm... The classic approach, I see.\""
   },
   {
    "id": "S_10D:20",
    "box": "story",
    "speaker": "",
    "jp": "　後ろから敦也が龍居の肩に腕を[n]回しながら現れた。",
-   "en": ""
+   "en": "Atsuya appears from behind and drapes an arm around Tatsui's shoulders."
   },
   {
    "id": "S_10D:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]敦也！　聞いていたのか！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Atsuya! Were you listening!?\""
   },
   {
    "id": "S_10D:22",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]そりゃあ、ねえ？　こんな日に[n]教室にやってきて呼び出しをかけるってことは、そういう事だからねえ。[W180][n]　気になりますよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Well, sure, y'know? Coming to your classroom on a day like this and asking you to meet her, that means it's that kind of thing. [W180]One does get curious.\""
   },
   {
    "id": "S_10D:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]『そういう事』って[n]どういう事だよ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And what is 'that kind of thing' supposed to mean?\""
   },
   {
    "id": "S_10D:24",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]おとぼけも大概に[n]しときなさいよ？[W95][n]ほんとは分かってんだろ。[n]彼女の言いたいこと」",
-   "en": ""
+   "en": "Atsuya: \"[S4]C'mon, enough playing dumb, okay? [W95]You know, don't you? What she wants to tell you.\""
   },
   {
    "id": "S_10D:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Urk...\""
   },
   {
    "id": "S_10D:26",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]かわいいじゃないのさ。[n]あんなに顔、真っ赤にしてさ。[W138][n]多分、きのう一生懸命考えたり[n]してたんだぜ？　その一生懸命に[n]お前はどう答えるんだよ？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Isn't that sweet? Her face all red like that. [W138]I bet she spent all of yesterday thinking it over as hard as she could. She's giving it all she's got, man. So how are you gonna answer her?\""
   },
   {
    "id": "S_10D:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_10D:28",
@@ -223,63 +223,63 @@
     "生徒会室"
    ],
    "jp": "龍居「[S4]この部屋で仕事をするのも今日が最後か…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So today is the last day I'll be working in this room...\""
   },
   {
    "id": "S_10D:29",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、元気ありませんね。[n]どうしたんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, you don't seem very cheerful. What's the matter?\""
   },
   {
    "id": "S_10D:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやなに、ちょっと感傷に浸ってみたくなってね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, it's nothing. I just felt like being a little sentimental.\""
   },
   {
    "id": "S_10D:31",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]この一年、早かったですね」",
-   "en": ""
+   "en": "Miori: \"[S4]This year went by so quickly, didn't it?\""
   },
   {
    "id": "S_10D:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It did indeed.\""
   },
   {
    "id": "S_10D:33",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]卒業といえば、華月さんも[n]卒業ですね」",
-   "en": ""
+   "en": "Miori: \"[S4]Speaking of graduating, Kazuki-san is graduating too, isn't she?\""
   },
   {
    "id": "S_10D:34",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She is indeed.\""
   },
   {
    "id": "S_10D:35",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]華月さん、慌てて襲ってきたり[n]して…」",
-   "en": ""
+   "en": "Miori: \"[S4]Kazuki-san might be in such a hurry that she comes to attack us...\""
   },
   {
    "id": "S_10D:36",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ありうるねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]She might indeed.\""
   },
   {
    "id": "S_10D:37",
@@ -289,84 +289,84 @@
     "（ドガーン）"
    ],
    "jp": "　毎度のことながらロボットの上に[n]華月が仁王立ちになっている。",
-   "en": ""
+   "en": "As on every other occasion, Kazuki stands towering on top of a robot."
   },
   {
    "id": "S_10D:38",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様ーッ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brotherrr!!\""
   },
   {
    "id": "S_10D:39",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]あら」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, my.\""
   },
   {
    "id": "S_10D:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織くん、勘がいいねえ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You have good instincts, Miori-kun.\""
   },
   {
    "id": "S_10D:41",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]そんな、偶然ですよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Oh, no, it's just a coincidence.\""
   },
   {
    "id": "S_10D:42",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様！　わたくしたちにはもう時間がございませんわ！　最後の[n]勝負です！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother! There is no time left for the two of us! This shall be our final battle!!\""
   },
   {
    "id": "S_10D:43",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、ソルブラストの[n]出動を」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, please send out Solblast.\""
   },
   {
    "id": "S_10D:44",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだね…。最後の勝負…か」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes... Our final battle... is it?\""
   },
   {
    "id": "S_10D:45",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと龍居は華月を指差す。",
-   "en": ""
+   "en": "With that, Tatsui points at Kazuki."
   },
   {
    "id": "S_10D:46",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]望む所だ！　今日こそ決着を[n]つけよう！　我がライバル、華月よ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That is just what I was hoping for! Today we settle this once and for all! Kazuki, my rival!\""
   },
   {
    "id": "S_10D:47",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そう来なくては！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]That is the spirit!\""
   },
   {
    "id": "S_10D:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ソルブラスト、出動だ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Solblast, move out!\""
   },
   {
    "id": "S_10D:49",
@@ -383,49 +383,49 @@
     "黄昏"
    ],
    "jp": "華月「[S4]お兄様、今回はわたくしの[n]負けですわ。でも、あきらめた訳では[n]ありません。[W242][n]　いつの日か必ずお兄様に勝って[n]見せますわ」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother, this time the defeat is mine. But do not imagine that I have given up. [W242]One day, without fail, I shall triumph over you, dear Brother.\""
   },
   {
    "id": "S_10D:50",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、楽しみに待ってるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. I'll look forward to it.\""
   },
   {
    "id": "S_10D:51",
    "box": "story",
    "speaker": "",
    "jp": "　それに答えるかの様に[n]華月がにっこりと微笑む。",
-   "en": ""
+   "en": "As if in reply, Kazuki gives him a sweet smile."
   },
   {
    "id": "S_10D:52",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]それでは、ごきげんよう！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]And now, I bid you farewell!\""
   },
   {
    "id": "S_10D:53",
    "box": "story",
    "speaker": "",
    "jp": "　華月が去っていくのと[n]入れ替わるように[n]美織が駆け寄ってきた。",
-   "en": ""
+   "en": "As Kazuki leaves, Miori comes running up in her place."
   },
   {
    "id": "S_10D:54",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、卒業式が[n]始まりますよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, the graduation ceremony is about to start.\""
   },
   {
    "id": "S_10D:55",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、今行く」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I'm coming.\""
   },
   {
    "id": "S_10D:56",
@@ -439,168 +439,168 @@
     "裏庭が無いのでとりあえず校庭"
    ],
    "jp": "龍居「[S4]翠麗くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tsuiri-kun.\""
   },
   {
    "id": "S_10D:57",
    "box": "story",
    "speaker": "",
    "jp": "　大きな桜の木の下で翠麗が待って[n]いる。",
-   "en": ""
+   "en": "Under the big cherry tree, Tsuiri is waiting."
   },
   {
    "id": "S_10D:58",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗は龍居の呼びかけに気付いて[n]大きく手を振っている。",
-   "en": ""
+   "en": "She hears Tatsui call to her and gives him a big wave."
   },
   {
    "id": "S_10D:59",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さん、待ってたでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President, Tsuiri was waiting for you!\""
   },
   {
    "id": "S_10D:60",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]待たせたね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I've kept you waiting.\""
   },
   {
    "id": "S_10D:61",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗はプルプルと頭を振る。",
-   "en": ""
+   "en": "Tsuiri shakes her head hard."
   },
   {
    "id": "S_10D:62",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さん、あのね、翠麗ね、[n]その…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President, you know, Tsuiri... um...\""
   },
   {
    "id": "S_10D:63",
    "box": "story",
    "speaker": "",
    "jp": "　いつもの翠麗だったらここですぐに[n]次の言葉が飛んでくるはずなのだが、[n]なかなか次の言葉がでてこない。",
-   "en": ""
+   "en": "The usual Tsuiri would come flying out with the next words at once. This time, they are slow to arrive."
   },
   {
    "id": "S_10D:64",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]翠麗くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tsuiri-kun...\""
   },
   {
    "id": "S_10D:65",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、会長さんに言う事ある[n]ですヨ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri has a thing to say to Mr. President.\""
   },
   {
    "id": "S_10D:66",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕もだよ。翠麗くん[W20][n]僕は君の事が…！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And I to you. Tsuiri-kun, [W20]I love—\""
   },
   {
    "id": "S_10D:67",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗の顔がいきなり明るくなった。",
-   "en": ""
+   "en": "All of a sudden, Tsuiri's face lights up."
   },
   {
    "id": "S_10D:68",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、アイドルになるでス！[n]　デビューするでス！　日本全国、[n]みんなとお友達になるですヨ！！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri will be an idol! She will make her debut! She will be friends with everybody, in all of Japan!!\""
   },
   {
    "id": "S_10D:69",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は口を尖らせたまま[n]硬直している。",
-   "en": ""
+   "en": "Tatsui has gone rigid, his lips still puckered."
   },
   {
    "id": "S_10D:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]す……。え？　アイドル？[n]　デビュー？　どういう事？　え？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...you. Huh? An idol? Your debut? What does this mean? Huh?\""
   },
   {
    "id": "S_10D:71",
    "box": "story",
    "speaker": "",
    "jp": "　今の龍居の顔は百人が観たら百人とも『まぬけ面』と言うような状態だ。",
-   "en": ""
+   "en": "If a hundred people saw Tatsui's face right now, all one hundred would call it 'a stupid look'."
   },
   {
    "id": "S_10D:72",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、スカウトされたでス。[n]デビューするですよ。[n]ＣＤ出すですヨー！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]A scout found Tsuiri! She will make her debut. She will have a CD!\""
   },
   {
    "id": "S_10D:73",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗はうれしそうにまくしたてる。[n]龍居はいっきに脱力した。",
-   "en": ""
+   "en": "Tsuiri rattles it all off, overjoyed. All the strength drains out of Tatsui at once."
   },
   {
    "id": "S_10D:74",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ…、そう…か。おめでとう。はは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah... I... see. Congratulations. Haha...\""
   },
   {
    "id": "S_10D:75",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さん、どしたですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President, what is wrong?\""
   },
   {
    "id": "S_10D:76",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]い、いや。何でもないよ。そうか翠麗くんはアイドルデビューか…。[n]すごいな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]N-no, it's nothing. I see, so you're making your debut as an idol, Tsuiri-kun... That's wonderful...\""
   },
   {
    "id": "S_10D:77",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]グフ～。みんなと友達になる[n]でス。ウニが割れるですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Gufufuuu. Tsuiri will be friends with everybody. She is rolling up her sheep!\""
   },
   {
    "id": "S_10D:78",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それはたぶん、『腕が鳴る』だと思うんだけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I believe that would be 'rolling up her sleeves'...\""
   },
   {
    "id": "S_10D:79",
    "box": "story",
    "speaker": "",
    "jp": "　その後、バラエティアイドル[n]『ツイリィ』は日本全国の人気者に[n]なったとさ。",
-   "en": ""
+   "en": "And so it was that the variety idol 'Tsuiree' became the darling of all Japan."
   }
  ]
 }

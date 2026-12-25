@@ -10,28 +10,28 @@
     "廊下Ａ"
    ],
    "jp": "　大会当日　廊下",
-   "en": ""
+   "en": "The day of the tournament. A corridor."
   },
   {
    "id": "S_13B:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]華月…？[n]どこに行くんだろう？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Kazuki...? Where could she be going?\""
   },
   {
    "id": "S_13B:3",
    "box": "story",
    "speaker": "",
    "jp": "　何気なく外を見てみると、華月が歩いていくのが見えた。",
-   "en": ""
+   "en": "Glancing idly out of the window, he has spotted Kazuki walking along outside."
   },
   {
    "id": "S_13B:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あっちの方には、[n]確か放置されている部室練ぐらいしか[n]ないと思ったけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]As far as I recall, there's nothing over that way but the abandoned clubhouse...\""
   },
   {
    "id": "S_13B:5",
@@ -43,7 +43,7 @@
     "＃３Ｂ●それよりも火燐の応援に行く"
    ],
    "jp": "追ってみる[n]それよりも火燐の応援に行く",
-   "en": ""
+   "en": "Follow her[n]Go and cheer for Karin instead"
   },
   {
    "id": "S_13B:6",
@@ -53,21 +53,21 @@
     "＃３Ａ"
    ],
    "jp": "　華月は、[n]まわりに注意を払うでもなく、進んでいく。",
-   "en": ""
+   "en": "Kazuki walks on, paying no attention whatsoever to her surroundings."
   },
   {
    "id": "S_13B:7",
    "box": "story",
    "speaker": "",
    "jp": "　プレハブの部室練の前に来ると、[n]その中の左端の部屋に入っていった。",
-   "en": ""
+   "en": "She reaches the prefab clubhouse and goes into the room at the far left."
   },
   {
    "id": "S_13B:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なるほど。[n]ここが新しいアジトと言う訳か」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. So this is their new hideout.\""
   },
   {
    "id": "S_13B:9",
@@ -79,42 +79,42 @@
     "生徒会室"
    ],
    "jp": "　生徒会室",
-   "en": ""
+   "en": "The student council room."
   },
   {
    "id": "S_13B:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…と、いうわけで今回は[n]火燐くんは参加出来ない。[n]その代わりに僕がサポートとして入る」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...And so, Karin-kun cannot take part this time. I shall be filling in for her.\""
   },
   {
    "id": "S_13B:11",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]あんた、[n]生身じゃ役に立たないんじゃないの？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Ain't ya kinda useless without a suit, though?\""
   },
   {
    "id": "S_13B:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]心配無用。[n]こんな事もあろうかと、僕専用の[n]バトルスーツを用意しておいた」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Have no fear. I thought something like this might happen, so I had a battle suit prepared for my own personal use.\""
   },
   {
    "id": "S_13B:13",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]用意がいいこと」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Well, ain't you organized.\""
   },
   {
    "id": "S_13B:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さあ、行こう！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, let us go!\""
   },
   {
    "id": "S_13B:15",
@@ -126,49 +126,49 @@
     "教室内Ｂ（上記に該当するものがないため仮に教室Ｂ）"
    ],
    "jp": "　放置された部室練",
-   "en": ""
+   "en": "The abandoned clubhouse."
   },
   {
    "id": "S_13B:16",
    "box": "story",
    "speaker": "",
    "jp": "　校内の敷地のはずれに、[n]ぽつんと立っているプレハブ小屋。",
-   "en": ""
+   "en": "A prefab hut, standing all alone at the edge of the school grounds."
   },
   {
    "id": "S_13B:17",
    "box": "story",
    "speaker": "",
    "jp": "　それが、[n]何かの機械の作動音とともに、[n]展開図のように開いていく。",
-   "en": ""
+   "en": "With the whir of some machine, it begins to open out flat, like a paper model being unfolded."
   },
   {
    "id": "S_13B:18",
    "box": "story",
    "speaker": "",
    "jp": "　その中から、ずんぐりしたロボットがせり上がってきた。",
-   "en": ""
+   "en": "From inside, a squat, dumpy robot rises into view."
   },
   {
    "id": "S_13B:19",
    "box": "story",
    "speaker": "",
    "jp": "相変わらず、[n]華月はその上に立っている。",
-   "en": ""
+   "en": "And on top of it, as ever, stands Kazuki."
   },
   {
    "id": "S_13B:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]待て！　華月！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Stop right there, Kazuki!\""
   },
   {
    "id": "S_13B:21",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]お兄様！　なぜ、[n]ここが！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Dear Brother! How did you find this place!?\""
   },
   {
    "id": "S_13B:22",
@@ -178,21 +178,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]格闘大会を[n]邪魔するつもりだろうが、[n]そうはいかん！　ここで防ぐ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You mean to disrupt the martial arts tournament, but I won't allow it! We stop you here!\""
   },
   {
    "id": "S_13B:23",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]四戸を応援しようと思ったのに…こうなったら、しょうがありませんわ！　ＮＫＲ－３！　行きなさい！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]And I had merely intended to cheer for Shido... Very well, you leave me no choice! NKR-3! Go!\""
   },
   {
    "id": "S_13B:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]行くぞ、みんな！[n]ソルチャージ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Let's go, everyone! Sol Charge!\""
   },
   {
    "id": "S_13B:25",
@@ -206,42 +206,42 @@
     "教室内Ｂ（上記に該当するものがないため仮に教室Ｂ）"
    ],
    "jp": "　戦闘後",
-   "en": ""
+   "en": "After the battle."
   },
   {
    "id": "S_13B:26",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]覚えてなさいよ～！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]You shall be sorry for thiiis!\""
   },
   {
    "id": "S_13B:27",
    "box": "story",
    "speaker": "",
    "jp": "　毎度の負けゼリフを残して[n]華月は去っていった。",
-   "en": ""
+   "en": "With her usual parting shot, Kazuki is gone."
   },
   {
    "id": "S_13B:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]もう少し、[n]まわりに注意するように[n]教えるべきかな…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Perhaps I ought to teach her to pay a little more attention to her surroundings...?\""
   },
   {
    "id": "S_13B:29",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん。[n]火燐さんの試合が、もうすぐ始まりますよ」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, Karin-san's match is about to start.\""
   },
   {
    "id": "S_13B:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おっと、[n]応援に行かなくては」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh! I must go and cheer for her.\""
   },
   {
    "id": "S_13B:31",
@@ -253,7 +253,7 @@
     "走れ（バトル前）"
    ],
    "jp": "アナウンス「[S4]これより[n]決勝戦を行います」",
-   "en": ""
+   "en": "Announcer: \"[S4]We will now begin the final match.\""
   },
   {
    "id": "S_13B:32",
@@ -263,21 +263,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "四戸「[S4]ヘッヘッヘ…、[n]棄権してもいいんだぜ？[n]代表には、もうなってんだからな」",
-   "en": ""
+   "en": "Shido: \"[S4]Heh heh heh... Ya can still drop out, y'know. You've already got your ticket to nationals.\""
   },
   {
    "id": "S_13B:33",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ぼくは、負けるのは[n]恐くないよ。ただ、自分がどこまで[n]やれるか試してみたいだけだ」",
-   "en": ""
+   "en": "Karin: \"[S4]I'm not scared of losing. I just want to see how far I can go.\""
   },
   {
    "id": "S_13B:34",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]その意気や、良し。[n]て、とこか？[n]負けて泣くなよォ？」",
-   "en": ""
+   "en": "Shido: \"[S4]'A fine spirit. Well said.' That how it goes? Don't come cryin' when ya lose, yeah?\""
   },
   {
    "id": "S_13B:35",
@@ -287,7 +287,7 @@
     "１口パク停止"
    ],
    "jp": "審判「[S4]両者、開始位置に…、[n]はじめ！」",
-   "en": ""
+   "en": "Referee: \"[S4]Fighters, to your marks...[n]Begin!\""
   },
   {
    "id": "S_13B:36",
@@ -303,14 +303,14 @@
     "１口パク起動"
    ],
    "jp": "四戸「[S4]ヘ…へへ…、見事…、[n]と、言っておくぜ。まさか、[n]このオレに勝つとはな…」",
-   "en": ""
+   "en": "Shido: \"[S4]Heh... heheh... 'Splendid'... is what I'll say. Never figured ya'd beat me, of all people...\""
   },
   {
    "id": "S_13B:37",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]お互い、全力を出したんだ。[n]　ぼくの方が、ほんの少し運がよかっただけだよ」",
-   "en": ""
+   "en": "Karin: \"[S4]We both gave it everything we had. I was just a tiny bit luckier, that's all.\""
   },
   {
    "id": "S_13B:38",
@@ -321,7 +321,7 @@
     "１口パク起動"
    ],
    "jp": "四戸「[S4]ハッ、ご謙遜か…。[n]　お前の実力がオレを上回った。[n]それだけだ。[W120][n]…情けねェ…、[n]負け犬は去ることにするか…」",
-   "en": ""
+   "en": "Shido: \"[S4]Hah, modest, are ya... You were better than me. That's all there is to it. [W120]...Pathetic... Guess this beaten dog'll be on his way...\""
   },
   {
    "id": "S_13B:39",
@@ -332,7 +332,7 @@
     "０口パク起動"
    ],
    "jp": "火燐「[S4]四戸…」",
-   "en": ""
+   "en": "Karin: \"[S4]Shido...\""
   },
   {
    "id": "S_13B:40",
@@ -343,7 +343,7 @@
     "１口パク起動"
    ],
    "jp": "四戸「[S4]せいぜい、全国大会まで[n]腕を磨いておきな！[n]　次は泣かせてやるからよォ！」",
-   "en": ""
+   "en": "Shido: \"[S4]You just keep those skills sharp till nationals! Next time I'm gonna make ya cry!\""
   },
   {
    "id": "S_13B:41",
@@ -354,7 +354,7 @@
     "０口パク起動"
    ],
    "jp": "火燐「[S4]うん！　全国大会でも、[n]いい試合しようね！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! Let's have another great match at nationals!\""
   },
   {
    "id": "S_13B:42",
@@ -365,77 +365,77 @@
     "１口パク起動"
    ],
    "jp": "四戸「[S4]ケッ！[n]青春してんじゃねーっての」",
-   "en": ""
+   "en": "Shido: \"[S4]Tch! Save it for the school drama, will ya?\""
   },
   {
    "id": "S_13B:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん、やったね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You did it, Karin-kun.\""
   },
   {
    "id": "S_13B:44",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん！　でも、[n]まだまだ全国大会があるからね！[n]どんな強い人たちがいるか楽しみだな」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! But there's still nationals to go! I can't wait to see what kinda strong people are gonna be there!\""
   },
   {
    "id": "S_13B:45",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君なら、いい試合ができるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sure you will give them a fine match.\""
   },
   {
    "id": "S_13B:46",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]エヘヘ、ありがと。……」",
-   "en": ""
+   "en": "Karin: \"[S4]Ehehe, thanks. ......\""
   },
   {
    "id": "S_13B:47",
    "box": "story",
    "speaker": "",
    "jp": "　火燐がくずれ落ちるようにその場にへたりこむ。",
-   "en": ""
+   "en": "Karin crumples and sinks to the floor on the spot."
   },
   {
    "id": "S_13B:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうかしたのかい？[n]　どこか怪我でも？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's the matter? Are you hurt somewhere?\""
   },
   {
    "id": "S_13B:49",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]お腹すいちゃった」",
-   "en": ""
+   "en": "Karin: \"[S4]I'm hungry.\""
   },
   {
    "id": "S_13B:50",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは、火燐くんらしいな。[n]よし、今日は、僕のおごりだ。[n]何でも好きなものを食べてくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha, that's just like you, Karin-kun. Very well, today is my treat. Eat anything you like.\""
   },
   {
    "id": "S_13B:51",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]やりい！[n]さすが、会長！[n]気前いいな！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Score! That's our Prez! What a big spender!\""
   },
   {
    "id": "S_13B:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う、京子くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Urk, Kyoko-kun...\""
   },
   {
    "id": "S_13B:53",
@@ -445,14 +445,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "翠麗「[S4]みんなにおごってくれる[n]ですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President treats everyone?\""
   },
   {
    "id": "S_13B:54",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、わかったよ。[n]みんなにおごろう。[n]今日は優勝パーティーだ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, all right. I'll treat everyone. Today we hold a victory party!\""
   },
   {
    "id": "S_13B:55",
@@ -464,77 +464,77 @@
     "黄昏"
    ],
    "jp": "　残念ながら火燐は負けてしまった。",
-   "en": ""
+   "en": "Sadly, Karin has lost."
   },
   {
    "id": "S_13B:56",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S10]……[S0]」",
-   "en": ""
+   "en": "Karin: \"[S10]......[S0]\""
   },
   {
    "id": "S_13B:57",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん、元気だして」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Cheer up, Karin-kun.\""
   },
   {
    "id": "S_13B:58",
    "box": "story",
    "speaker": "",
    "jp": "　くるっと振り向いた火燐は、[n]いつもの火燐だ。",
-   "en": ""
+   "en": "Karin whirls around, and she is the same Karin as always."
   },
   {
    "id": "S_13B:59",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]エヘヘ、[n]落ち込んでるように見えた？[W120][n]　だ～いじょうぶ！　はっきりした目標が出来たんだもん。[n]落ち込んでなんかいられないよ！」",
-   "en": ""
+   "en": "Karin: \"[S4]Ehehe, did I look like I was down? [W120]I'm fiiine! I've got a real goal now, and I've got no time to mope!\""
   },
   {
    "id": "S_13B:60",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか…。よし！[n]　今日は全国大会出場決定[n]パーティーをしよう！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see... Very well! Today, let's have a party to celebrate your place in the nationals!\""
   },
   {
    "id": "S_13B:61",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん！　ぼくも、[n]お腹すいちゃった！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! And I'm hungry, too!\""
   },
   {
    "id": "S_13B:62",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]おっ、気前いいですなァ。[n]ウチも混ぜて下さいよ」",
-   "en": ""
+   "en": "Hanada: \"[S4]Ooh, ain't you generous! Lemme in on that too, will ya?\""
   },
   {
    "id": "S_13B:63",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]花田くん、いったいどこから…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hanada-kun, where on earth did you...\""
   },
   {
    "id": "S_13B:64",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]フッフッフ。[n]かつてのライバルの私も[n]祝福してやろう」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Heh heh heh. I, your former rival, shall grant you my congratulations as well.\""
   },
   {
    "id": "S_13B:65",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]三条くんまで…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sanjo-kun, not you too...\""
   },
   {
    "id": "S_13B:66",
@@ -546,14 +546,14 @@
     "二藤in"
    ],
    "jp": "二藤「[S4]友達になりたいから混ぜて、[n]って言やいいじゃん」",
-   "en": ""
+   "en": "Nito: \"[S4]Y'know, you could just say, 'I wanna be friends, so let me join in.'\""
   },
   {
    "id": "S_13B:67",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]私は、天王丸とは仲良くなりたくないのだ！」",
-   "en": ""
+   "en": "Sanjo: \"[S4]I have no desire to be friends with Tennomaru!\""
   },
   {
    "id": "S_13B:68",
@@ -565,14 +565,14 @@
     "一ノ瀬in"
    ],
    "jp": "一ノ瀬「[S4]火燐ちゃんと[n]仲良くなりたいだけ…」",
-   "en": ""
+   "en": "Ichinose: \"[S4]I only want to be Karin-chan's friend...\""
   },
   {
    "id": "S_13B:69",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう、[n]はっきり言わなくても…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You needn't put it quite so plainly...\""
   },
   {
    "id": "S_13B:70",
@@ -584,14 +584,14 @@
     "一ノ瀬off"
    ],
    "jp": "火燐「[S4]いっぱい、[n]いた方が楽しいよ！」",
-   "en": ""
+   "en": "Karin: \"[S4]The more people, the more fun!\""
   },
   {
    "id": "S_13B:71",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]お金を出すのは、[n]僕なんだけどな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm the one who's paying, though...\""
   },
   {
    "id": "S_13B:72",
@@ -601,7 +601,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "京子「[S4]かたいこと言うなって。[n]お金持ちなんだからさ」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Aw, don't be so stiff. You're loaded, ain't ya?\""
   },
   {
    "id": "S_13B:73",
@@ -612,14 +612,14 @@
     "０口パク起動"
    ],
    "jp": "火燐「[S4]さ、みんな行こ[!!]」",
-   "en": ""
+   "en": "Karin: \"[S4]Okay, everybody, let's go!\""
   },
   {
    "id": "S_13B:74",
    "box": "story",
    "speaker": "",
    "jp": "　火燐くんの笑顔が見れるなら…、[n]いいか。",
-   "en": ""
+   "en": "Well, if it means seeing Karin-kun smile... why not?"
   },
   {
    "id": "S_13B:75",
@@ -632,7 +632,7 @@
     "＃３Ｂ　もう一つの展開"
    ],
    "jp": "　決勝戦",
-   "en": ""
+   "en": "The final match."
   },
   {
    "id": "S_13B:76",
@@ -642,21 +642,21 @@
     "走れ（バトル前）"
    ],
    "jp": "アナウンス「[S4]これより、[n]決勝戦を行います」",
-   "en": ""
+   "en": "Announcer: \"[S4]We will now begin the final match.\""
   },
   {
    "id": "S_13B:77",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん、がんばって」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good luck, Karin-kun.\""
   },
   {
    "id": "S_13B:78",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん」",
-   "en": ""
+   "en": "Karin: \"[S4]Yup.\""
   },
   {
    "id": "S_13B:79",
@@ -670,35 +670,35 @@
    "box": "story",
    "speaker": "",
    "jp": "　火燐が、振り向いて行こうとした途端に轟音とともに壁が崩れた。",
-   "en": ""
+   "en": "Karin turns to go. At that very moment, with a thunderous roar, the wall comes crashing down."
   },
   {
    "id": "S_13B:81",
    "box": "story",
    "speaker": "",
    "jp": "　もうもうと舞う土煙の中から、おなじみのロボットと[n]華月一味が現れた。",
-   "en": ""
+   "en": "Out of the billowing clouds of dust come the familiar robot and Kazuki's gang."
   },
   {
    "id": "S_13B:82",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]オーッホッホッホ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ohohoho!\""
   },
   {
    "id": "S_13B:83",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]こらー！　なんてことするんだ！[n]みんなに迷惑じゃないか！」",
-   "en": ""
+   "en": "Karin: \"[S4]Heeey! What do you think you're doing!? You're making trouble for everybody!\""
   },
   {
    "id": "S_13B:84",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]あ～ら、[n]みんなに迷惑なことをするのが、[n]私たちの役目ですわ」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ohhh my, but making trouble for everybody is precisely our role.\""
   },
   {
    "id": "S_13B:85",
@@ -708,7 +708,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "火燐「[S4]みんな、この日のために[n]一生懸命、練習してきたんだぞ！[n]　それを邪魔するなんて！」",
-   "en": ""
+   "en": "Karin: \"[S4]Everybody's been training super hard for today! And you go and wreck it!\""
   },
   {
    "id": "S_13B:86",
@@ -719,7 +719,7 @@
     "１口パク停止"
    ],
    "jp": "華月「[S4]なら、私たちをとっとと倒してしまえば良いことですわ。[W120][n]　最も、そう簡単にできるかどうかは別ですけど」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Then you need only make haste and defeat us. [W120]Though whether that will prove so simple is, of course, another matter.\""
   },
   {
    "id": "S_13B:87",
@@ -730,21 +730,21 @@
     "０口パク起動"
    ],
    "jp": "火燐「[S4]よーし！　わかったよ！[n]　みんな！　ソルチャージだ！」",
-   "en": ""
+   "en": "Karin: \"[S4]Okaaay! You asked for it! Everybody! Sol Charge!\""
   },
   {
    "id": "S_13B:88",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]四戸！[n]こちらも行きますわよ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Shido! We shall begin as well!\""
   },
   {
    "id": "S_13B:89",
    "box": "story",
    "speaker": "四戸",
    "jp": "四戸「[S4]ウィース」",
-   "en": ""
+   "en": "Shido: \"[S4]'Kaaay.\""
   },
   {
    "id": "S_13B:90",
@@ -758,7 +758,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　その後、大会は続けられ、華月と[n]ともに逃走した四戸は棄権扱いと[n]なり、火燐の優勝が決定した。",
-   "en": ""
+   "en": "The tournament goes on. Shido, who fled along with Kazuki, is ruled to have withdrawn, and Karin is declared the champion."
   },
   {
    "id": "S_13B:91",
@@ -768,35 +768,35 @@
     "黄昏"
    ],
    "jp": "火燐「[S4]…」",
-   "en": ""
+   "en": "Karin: \"[S4]...\""
   },
   {
    "id": "S_13B:92",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]火燐くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Karin-kun.\""
   },
   {
    "id": "S_13B:93",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]会長さん、ぼくはちゃんと戦いたかったよ…。[W120][n]　勝っても負けてもいいんだ。[n]　自分の力を試したかったんだ…」",
-   "en": ""
+   "en": "Karin: \"[S4]Mr. President, I wanted a real fight... [W120]I didn't care if I won or lost. I wanted to test my own strength...\""
   },
   {
    "id": "S_13B:94",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]すまない」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry.\""
   },
   {
    "id": "S_13B:95",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ううん。[n]会長さんのせいじゃ…、ないよ」",
-   "en": ""
+   "en": "Karin: \"[S4]No. It's not... your fault, Mr. President.\""
   },
   {
    "id": "S_13B:96",
@@ -806,42 +806,42 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]火燐くん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Karin-kun...\""
   },
   {
    "id": "S_13B:97",
    "box": "story",
    "speaker": "",
    "jp": "　うつむいていた火燐が、突然、[n]顔を上げた。その顔はいつもの[n]火燐にもどっていた。",
-   "en": ""
+   "en": "Karin, who has been staring at the ground, suddenly looks up. Her face is that of the usual Karin again."
   },
   {
    "id": "S_13B:98",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]でも、自分の力は、これから[n]全国大会で試せばいいんだもんね！[W200][n]ぼく、いっぱい動いたから、お腹すいちゃったよ。[W100][n]会長さん、なんか食べに行こうよ！[n]　ね？」",
-   "en": ""
+   "en": "Karin: \"[S4]But I can just test my strength at nationals, right!? [W200]I moved around so much, now I'm hungry. [W100]Let's go eat something, Mr. President! Okay?\""
   },
   {
    "id": "S_13B:99",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうだね。よし、[n]今日は優勝祝いだし、[n]ぼくのおごりにしよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, let's. Very well, today we celebrate your victory, so it will be my treat.\""
   },
   {
    "id": "S_13B:100",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]やぁったぁ！[n]　よーし、いっぱい、たべるぞぉ！[n]　会長さん、校門まで競争しよ！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yaaay! All right, I'm gonna eat sooo much! Mr. President, race you to the school gate!\""
   },
   {
    "id": "S_13B:101",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]よし！　負けないぞ！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Very well! I won't lose!\""
   }
  ]
 }

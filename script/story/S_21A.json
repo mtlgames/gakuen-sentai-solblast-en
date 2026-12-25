@@ -16,21 +16,21 @@
     "（ガヤ　フェードアウトしていくのと同時に花田のセリフＩＮ）"
    ],
    "jp": "　昼休み　テレビ画面",
-   "en": ""
+   "en": "Lunch break. On the TV screen."
   },
   {
    "id": "S_21A:2",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]…と、言う訳で今週は『学園のアイドルたち』というテーマでお送りしています。[W108][n]　まず最初のアイドルは、[W58][n]学園の女生徒に絶大な人気を誇る、[n]天王丸華月さんにお話を伺ってみたい[n]と思います。[W220][n]　よろしくお願いします」",
-   "en": ""
+   "en": "Hanada: \"[S4]...And so, this week we bring you a special on the theme of 'Our School Idols'. [W108]For our very first idol, [W58]we would like to speak with a young lady who is hugely popular with the girls of our academy, Kazuki Tennomaru-san. [W220]Thank you for joining us.\""
   },
   {
    "id": "S_21A:3",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]そんなにわたくしの話が[n]聞きたいというなら、よろしくってよ」",
-   "en": ""
+   "en": "Kazuki: \"[S4]If you wish so very much to hear me speak, then I shall permit it.\""
   },
   {
    "id": "S_21A:4",
@@ -41,7 +41,7 @@
     "０口パク起動"
    ],
    "jp": "花田「[S4]え～…、華月さんは…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Er... Kazuki-san, you are...\""
   },
   {
    "id": "S_21A:5",
@@ -55,84 +55,84 @@
     "（場面転換　龍居の教室）"
    ],
    "jp": "敦也「[S4]はー…。[n]学園のアイドルだってよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Haaah... School idols, they say.\""
   },
   {
    "id": "S_21A:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Mm...\""
   },
   {
    "id": "S_21A:7",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]まー、確かに華月ちゃんは[n]人気あるもんな。[W80][n]　知ってるか？[n]今、三紀ちゃんとこと華月ファン[n]クラブって冷戦状態にあるらしいぞ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Well, sure, Kazuki-chan's popular all right. [W80]Did you hear? Word is, Miki-chan's bunch and the Kazuki Fan Club are in a cold war right now.\""
   },
   {
    "id": "S_21A:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]んー…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Mmm...\""
   },
   {
    "id": "S_21A:9",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]おい、[n]まだ出前のこと悔やんでんのか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Hey, man, are you still moping about that lunch delivery?\""
   },
   {
    "id": "S_21A:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おかしいなあ…。[n]確率論から言っても今日は偶数番目に[n]来るはずだったのに……」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's odd... Going by probability, too, today's should have come on an even number...\""
   },
   {
    "id": "S_21A:11",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]本命が来ないから人生は[n]面白いんだよ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]The favorite doesn't always come in. That's what makes life fun, man.\""
   },
   {
    "id": "S_21A:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれ？　どうして華月が[n]出てるんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? What's Kazuki doing on TV?\""
   },
   {
    "id": "S_21A:13",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]お前なあ…。[n]学園のアイドル特集だってさ。[n]今週の『天ワイ』は」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Oh, c'mon, man... It's a school idol special. This week's 'Ama-Wide', I mean.\""
   },
   {
    "id": "S_21A:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]アイドル？　アイドルね…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Idols? Idols, hm...\""
   },
   {
    "id": "S_21A:15",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんだよ、アイドルに[n]引っかかる事でもあるのか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]What, is there something about idols that's bugging you?\""
   },
   {
    "id": "S_21A:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]んー…[n]何かあったような気がするんだけど…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Mmm... I've a feeling there was something...\""
   },
   {
    "id": "S_21A:17",
@@ -142,28 +142,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "敦也「[S4]あー、それは多分あれの[n]ことじゃないかな」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Ohhh. I'm guessing it's probably about that over there.\""
   },
   {
    "id": "S_21A:18",
    "box": "story",
    "speaker": "",
    "jp": "　そういって敦也が視線を向けると[n]同時に、扉が勢い良く開いた。",
-   "en": ""
+   "en": "The moment Atsuya says this and turns to look, the door flies open."
   },
   {
    "id": "S_21A:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、そうだった」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, yes. That was it.\""
   },
   {
    "id": "S_21A:20",
    "box": "story",
    "speaker": "",
    "jp": "　そこには、息を切らしながらも[n]満面笑みの翠麗が立っていた。",
-   "en": ""
+   "en": "There stands Tsuiri, out of breath, but beaming all over her face."
   },
   {
    "id": "S_21A:21",
@@ -177,217 +177,217 @@
     "はなだのテーマ"
    ],
    "jp": "　生徒会室",
-   "en": ""
+   "en": "The student council room."
   },
   {
    "id": "S_21A:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ま、そういう訳なんだが」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, that's how matters stand.\""
   },
   {
    "id": "S_21A:23",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]はあ、なるほど。[n]おっしゃりたい事はわかりましたわ。[W120][n]翠麗はんをウチの番組でプッシュして[n]『学園公認アイドル』にしよ、[n]ゆうことですね」",
-   "en": ""
+   "en": "Hanada: \"[S4]Huh, I see. I getcha. [W120]Ya want us to push Tsuiri-han on our show an' make her the 'Official School Idol', is that it?\""
   },
   {
    "id": "S_21A:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]要約すればそういう事だね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That would be the gist of it, yes.\""
   },
   {
    "id": "S_21A:25",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]はあ…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Huh...\""
   },
   {
    "id": "S_21A:26",
    "box": "story",
    "speaker": "",
    "jp": "　花田の反応は思いのほか悪い。",
-   "en": ""
+   "en": "Hanada is less keen than expected."
   },
   {
    "id": "S_21A:27",
    "box": "story",
    "speaker": "",
    "jp": "　こういう『企画』には乗ってくると[n]思ったんだが…。",
-   "en": ""
+   "en": "He thought she would jump at a 'project' like this, but..."
   },
   {
    "id": "S_21A:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何か問題でも？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is there some problem?\""
   },
   {
    "id": "S_21A:29",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]えーと…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Well, y'see...\""
   },
   {
    "id": "S_21A:30",
    "box": "story",
    "speaker": "",
    "jp": "　ちらりと龍居の傍らに立つ翠麗に目を向ける。それに気付いた翠麗が[n]『ニッ』と笑う。",
-   "en": ""
+   "en": "She glances at Tsuiri, who is standing at Tatsui's side. Tsuiri notices and flashes her a grin."
   },
   {
    "id": "S_21A:31",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]ちょお、[n]二人だけで話したいんやけど」",
-   "en": ""
+   "en": "Hanada: \"[S4]Could we talk a sec, just the two of us?\""
   },
   {
    "id": "S_21A:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]わかった。翠麗くん、[n]ちょっと席を外してくれるかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Very well. Tsuiri-kun, would you mind stepping outside for a moment?\""
   },
   {
    "id": "S_21A:33",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ハイでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Okay!\""
   },
   {
    "id": "S_21A:34",
    "box": "story",
    "speaker": "",
    "jp": "　ととと、と軽やかに部屋を出ていく。",
-   "en": ""
+   "en": "Pit-a-pat, she skips lightly out of the room."
   },
   {
    "id": "S_21A:35",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それで？　問題は？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]So? What is the problem?\""
   },
   {
    "id": "S_21A:36",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]いや、問題、[n]言うほどのものでもないんやけど…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Nah, it ain't really what ya'd call a problem, but...\""
   },
   {
    "id": "S_21A:37",
    "box": "story",
    "speaker": "",
    "jp": "　花田は、少し話すのをためらったが[n]そのまま続けた。",
-   "en": ""
+   "en": "Hanada hesitates a little, but then goes on."
   },
   {
    "id": "S_21A:38",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]会長はん、あの娘、[n]巷でなんていわれてるか[n]知ってはります？」",
-   "en": ""
+   "en": "Hanada: \"[S4]Prez-han, d'ya know what folks around here are callin' that girl?\""
   },
   {
    "id": "S_21A:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No?\""
   },
   {
    "id": "S_21A:40",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]彼女、『トモダチ通り魔』[n]言われてるんですよ。[W100][n]もう、だれかれかまわず目ェさえあえば『トモダチになろ』て」",
-   "en": ""
+   "en": "Hanada: \"[S4]They're callin' her the 'Friendship Slasher'. [W100]Don't matter who ya are, soon as she catches yer eye, it's 'Let's be friends!'\""
   },
   {
    "id": "S_21A:41",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]評判悪いのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is she disliked?\""
   },
   {
    "id": "S_21A:42",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]いや、まあ、女子には[n]おおむね好評のようやけど…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Well, nah, the girls seem to like her, by an' large, but...\""
   },
   {
    "id": "S_21A:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]男子には不評、と」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But the boys do not, I take it.\""
   },
   {
    "id": "S_21A:44",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]う～ん、正直言うとウチが[n]好かんのですわ。あーいうのは」",
-   "en": ""
+   "en": "Hanada: \"[S4]Hmmm, to tell ya the truth, it's me that don't like it. That sorta act.\""
   },
   {
    "id": "S_21A:45",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、そこをなんとか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, do see what you can do, please.\""
   },
   {
    "id": "S_21A:46",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]まー、会長はんには、[n]ええニュースソースになって[n]もらってるってのもあるし…[W200][n]いいでしょ。やりましょ」",
-   "en": ""
+   "en": "Hanada: \"[S4]Well, ya do make a mighty fine news source for me, Prez-han, so... [W200]All right. Let's do it.\""
   },
   {
    "id": "S_21A:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ありがとう。感謝するよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Thank you. I'm much obliged.\""
   },
   {
    "id": "S_21A:48",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]で、何やります？　確かあの娘、新体操部やありませんでした？[W120][n]ユニフォームで出たら受ける[n]かもしれまへんで？」",
-   "en": ""
+   "en": "Hanada: \"[S4]So, what'll we do? Ain't that girl in the Rhythmic Gymnastics Club? [W120]Might be a hit if she did the whole show twirlin' a ribbon!\""
   },
   {
    "id": "S_21A:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、そういうのは…、[n]彼女なんて言うかなぁ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, that sort of thing is... I wonder what she would say.\""
   },
   {
    "id": "S_21A:50",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]冗談ですて。そやなあ、[n]部活体験コーナーなんてのが[n]無難なとこちゃいますかね。[W180][n]彼女に体験リポーターになって[n]もらう、と」",
-   "en": ""
+   "en": "Hanada: \"[S4]Just kiddin'! Lemme see, a club tryout corner'd be a safe bet, I reckon. [W180]We get her to be our tryout reporter.\""
   },
   {
    "id": "S_21A:51",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、いいんじゃないかな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I think that would do nicely.\""
   },
   {
    "id": "S_21A:52",
@@ -397,28 +397,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "花田「[S4]ほな、それで行きましょか」",
-   "en": ""
+   "en": "Hanada: \"[S4]Then that's what we'll go with!\""
   },
   {
    "id": "S_21A:53",
    "box": "story",
    "speaker": "",
    "jp": "　ちょうど待ちきれなくなった翠麗が、扉の影から顔だけ突き出した。",
-   "en": ""
+   "en": "Just then Tsuiri, who can wait no longer, pokes her head around the door."
   },
   {
    "id": "S_21A:54",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]おはなし、まだですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]You are still talking?\""
   },
   {
    "id": "S_21A:55",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、ちょうど終わった所だよ。それじゃ、具体的な話をしようか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, we've just this moment finished. Now then, let's discuss the details.\""
   },
   {
    "id": "S_21A:56",
@@ -431,98 +431,98 @@
     "＃３　十数分後　引き続き生徒会室"
    ],
    "jp": "　十数分後　生徒会室",
-   "en": ""
+   "en": "Ten-odd minutes later. The student council room."
   },
   {
    "id": "S_21A:57",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]なあ、会長はん。[n]ウチ、ちょおっと気になる事[n]思い出したんやけど」[X][W20]",
-   "en": ""
+   "en": "Hanada: \"[S4]Say, Prez-han. I just remembered somethin' that's botherin' me a wee bit.\"[X][W20]"
   },
   {
    "id": "S_21A:58",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]奇遇だね。僕もだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What a coincidence. So did I.\""
   },
   {
    "id": "S_21A:59",
    "box": "story",
    "speaker": "",
    "jp": "　２人そろって翠麗の方へ顔を向ける。",
-   "en": ""
+   "en": "The two of them turn to Tsuiri as one."
   },
   {
    "id": "S_21A:60",
    "box": "story",
    "speaker": "",
    "jp": "花田　龍居「[S4]翠麗くん（はん）。[n]得意なスポーツは？」",
-   "en": ""
+   "en": "Hanada and Tatsui: \"[S4]Tsuiri-kun (-han). What sports are you good at?\""
   },
   {
    "id": "S_21A:61",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗はその質問に当たり前、[n]という表情で答えた。",
-   "en": ""
+   "en": "Tsuiri answers with a look that says, 'But of course.'"
   },
   {
    "id": "S_21A:62",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、運動なんでも得意でス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri is good at all the sports!\""
   },
   {
    "id": "S_21A:63",
    "box": "story",
    "speaker": "",
    "jp": "花田　龍居「[S4]……」",
-   "en": ""
+   "en": "Hanada and Tatsui: \"[S4]......\""
   },
   {
    "id": "S_21A:64",
    "box": "story",
    "speaker": "",
    "jp": "　しばしの沈黙が流れる。",
-   "en": ""
+   "en": "A short silence follows."
   },
   {
    "id": "S_21A:65",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]会長はん、もしかしてこの企画、なりたたんのと違います？」",
-   "en": ""
+   "en": "Hanada: \"[S4]Prez-han, could it be this here project ain't gonna work at all?\""
   },
   {
    "id": "S_21A:66",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、待て。[n]ここで結論を出すのは早計だ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, wait. It would be premature to draw a conclusion here.\""
   },
   {
    "id": "S_21A:67",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]なんか、ダメですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Is something bad?\""
   },
   {
    "id": "S_21A:68",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやいや、気にしなくていいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, no, don't let it worry you.\""
   },
   {
    "id": "S_21A:69",
    "box": "story",
    "speaker": "",
    "jp": "　花田の方に向き直る。",
-   "en": ""
+   "en": "He turns back to Hanada."
   },
   {
    "id": "S_21A:70",
@@ -532,28 +532,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]これはこれでやりようが[n]あるだろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]There must be some way to make this work as it is, surely?\""
   },
   {
    "id": "S_21A:71",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]そう言わはってもねえ…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Easy for ya to say, but...\""
   },
   {
    "id": "S_21A:72",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、とにかく始めは[n]どこの部活にしようか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, in any case, which club shall we start with?\""
   },
   {
    "id": "S_21A:73",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]うーん…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Hmmm...\""
   },
   {
    "id": "S_21A:74",
@@ -565,7 +565,7 @@
     "＃４Ｂ●「S4なにか文化系の部活の方がいいかな」"
    ],
    "jp": "「テニス部なんかどうかな」[n]「なにか文化系の部活の方がいいかな」",
-   "en": ""
+   "en": "\"How about the tennis club?\"[n]\"Perhaps a cultural club would be better.\""
   },
   {
    "id": "S_21A:75",
@@ -576,21 +576,21 @@
     "テニスコート"
    ],
    "jp": "　テニスコート",
-   "en": ""
+   "en": "The tennis court."
   },
   {
    "id": "S_21A:76",
    "box": "story",
    "speaker": "",
    "jp": "　おおーッ！！",
-   "en": ""
+   "en": "Ooooh!!"
   },
   {
    "id": "S_21A:77",
    "box": "story",
    "speaker": "",
    "jp": "　ボールがコートにはじける音と[n]同時にどよめきが湧き起こった。",
-   "en": ""
+   "en": "A ball smacks into the court, and at the same moment a roar goes up."
   },
   {
    "id": "S_21A:78",
@@ -600,189 +600,189 @@
     "ついりのテーマ"
    ],
    "jp": "翠麗「[S4]楽しかったでス！[n]ありがとございましタ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]That was fun! Thank you very much!\""
   },
   {
    "id": "S_21A:79",
    "box": "story",
    "speaker": "",
    "jp": "　ラケットを抱えた翠麗が、[n]向かいのコートの選手に礼をする。",
-   "en": ""
+   "en": "Tsuiri, hugging her racket, bows to the player on the other side of the court."
   },
   {
    "id": "S_21A:80",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]いっや～。[n]まさか負けるとはなぁ…」",
-   "en": ""
+   "en": "Nito: \"[S4]Oh, maaan. Never thought I'd lose...\""
   },
   {
    "id": "S_21A:81",
    "box": "story",
    "speaker": "",
    "jp": "　頭を掻きながらバツの悪そうな選手は二藤二美絵である。",
-   "en": ""
+   "en": "The player sheepishly scratching her head is Fumie Nito."
   },
   {
    "id": "S_21A:82",
    "box": "story",
    "speaker": "",
    "jp": "　天照学園のグラフともヒンギスとも[n]言われている彼女と戦って翠麗は[n]勝ってしまったのだ。",
-   "en": ""
+   "en": "They call her Amaterasu Academy's own Graf, or its Hingis. And Tsuiri has played her and won."
   },
   {
    "id": "S_21A:83",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗の戦前の、『テニスはテレビで[n]見るくらい』というセリフは[n]いったいなんだったのか？",
-   "en": ""
+   "en": "Before the match, Tsuiri said she 'only sees tennis on TV'. What on earth was that about?"
   },
   {
    "id": "S_21A:84",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]なんで、勝ててまうんや…。[n]あの娘…」",
-   "en": ""
+   "en": "Hanada: \"[S4]How come she went an' won...? That girl...\""
   },
   {
    "id": "S_21A:85",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うぅ～む…。[n]まさかこれほどとは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm... I never imagined she was this good...\""
   },
   {
    "id": "S_21A:86",
    "box": "story",
    "speaker": "",
    "jp": "　当の本人はそんな二人を[n]気にする風もなく、[n]二藤との会話が弾んでいるようだ。",
-   "en": ""
+   "en": "The girl herself pays the two of them no mind. She seems to be having a lively chat with Nito."
   },
   {
    "id": "S_21A:87",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]アンタ、マジでアタシとテニス[n]やんない？　二人でウィンブルドンの[n]センターコートを目指そうよ！」",
-   "en": ""
+   "en": "Nito: \"[S4]Hey, seriously, why not play tennis with me? Let's aim for Centre Court at Wimbledon, you and me!\""
   },
   {
    "id": "S_21A:88",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]今日は、[n]たまたま調子良かったですヨ。[n]まぐれでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Today Tsuiri just had a good day. It was luck!\""
   },
   {
    "id": "S_21A:89",
    "box": "story",
    "speaker": "二藤",
    "jp": "二藤「[S4]そんな事ないって。[n]まぐれでもここまで出来りゃ[n]上出来だよ」",
-   "en": ""
+   "en": "Nito: \"[S4]No way. Even if it was luck, y'know, playing that well is really something.\""
   },
   {
    "id": "S_21A:90",
    "box": "story",
    "speaker": "",
    "jp": "　二藤のあまりの誉めぶりに、[n]翠麗は盛んに照れている。",
-   "en": ""
+   "en": "Nito praises her so much that Tsuiri gets terribly bashful."
   },
   {
    "id": "S_21A:91",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]会長はん。ま、これはこれで[n]いいけど。あれ、そろそろまずいんと[n]ちゃいますか？」",
-   "en": ""
+   "en": "Hanada: \"[S4]Prez-han. This is fine an' all, but don't ya think that over there's startin' to look bad?\""
   },
   {
    "id": "S_21A:92",
    "box": "story",
    "speaker": "",
    "jp": "　花田が促す先に視線を向ける。",
-   "en": ""
+   "en": "He looks where Hanada is pointing."
   },
   {
    "id": "S_21A:93",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]かなーり、きてるカンジですよ」",
-   "en": ""
+   "en": "Hanada: \"[S4]I'd say they're gettin' reaaal steamed.\""
   },
   {
    "id": "S_21A:94",
    "box": "story",
    "speaker": "",
    "jp": "　花田の言葉どおり、[n]数人のテニス部員が翠麗に[n]険悪な視線を向けている。",
-   "en": ""
+   "en": "Just as Hanada says, several members of the tennis club are giving Tsuiri dirty looks."
   },
   {
    "id": "S_21A:95",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]このままだと、『みんなと友達』どころやなくなるんとちゃいますか？」",
-   "en": ""
+   "en": "Hanada: \"[S4]At this rate, she can kiss 'friends with everybody' goodbye, don't ya think?\""
   },
   {
    "id": "S_21A:96",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～む、そうだな。[n]…翠麗くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm, you have a point. ...Tsuiri-kun!\""
   },
   {
    "id": "S_21A:97",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ハ～イ！　なんですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yeees! What is it?\""
   },
   {
    "id": "S_21A:98",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]収録も終わったし、[n]そろそろ撤収しよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]We have all the footage we need, so let's be on our way.\""
   },
   {
    "id": "S_21A:99",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]はい、わかったでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yes, Tsuiri understands!\""
   },
   {
    "id": "S_21A:100",
    "box": "story",
    "speaker": "",
    "jp": "　二藤にラケットを手渡し、[n]ととと、と走ってくる。",
-   "en": ""
+   "en": "She hands the racket to Nito and comes running, pit-a-pat."
   },
   {
    "id": "S_21A:101",
    "box": "story",
    "speaker": "",
    "jp": "　そして満足そうな笑顔で、",
-   "en": ""
+   "en": "Then, with a contented smile:"
   },
   {
    "id": "S_21A:102",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、人気でますカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Will Tsuiri be popular now?\""
   },
   {
    "id": "S_21A:103",
    "box": "story",
    "speaker": "",
    "jp": "　と聞いた。[n]龍居は慌てて翠麗の口をふさぐ。",
-   "en": ""
+   "en": "she asks. Tatsui hastily claps a hand over her mouth."
   },
   {
    "id": "S_21A:104",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]不用意なセリフを…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Of all the careless things to say...\""
   },
   {
    "id": "S_21A:105",
@@ -792,14 +792,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　先ほどの部員たちの視線は、[n]翠麗を射抜かんばかりになっていた。",
-   "en": ""
+   "en": "The looks from the club members are now all but running Tsuiri through."
   },
   {
    "id": "S_21A:106",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]前途多難…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]We have a rocky road ahead...\""
   },
   {
    "id": "S_21A:107",
@@ -812,21 +812,21 @@
     "S0T　薄暗い教室（占い愛好会部室）E"
    ],
    "jp": "　占い愛好会部室",
-   "en": ""
+   "en": "The clubroom of the Fortune-Telling Society."
   },
   {
    "id": "S_21A:108",
    "box": "story",
    "speaker": "",
    "jp": "　ろうそくだけが灯された薄暗い教室で女生徒たちが水晶球を取り囲み何やら[n]ブツブツとつぶやいている。",
-   "en": ""
+   "en": "In a dim classroom lit only by candles, a group of girls sit around a crystal ball, muttering something under their breath."
   },
   {
    "id": "S_21A:109",
    "box": "story",
    "speaker": "",
    "jp": "　その中で一人、[n]妙に落ち着きがない生徒がいる。[n]翠麗だ。",
-   "en": ""
+   "en": "One of them is oddly restless. It is Tsuiri."
   },
   {
    "id": "S_21A:110",
@@ -836,70 +836,70 @@
     "ついりのテーマ"
    ],
    "jp": "翠麗「[S4]会長さ～ん、翠麗、[n]飽きたですよォ…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. Presideeent, Tsuiri is bored...\""
   },
   {
    "id": "S_21A:111",
    "box": "story",
    "speaker": "",
    "jp": "　ひそひそ声で翠麗が[n]龍居に助けを求める。",
-   "en": ""
+   "en": "In a whisper, Tsuiri begs Tatsui for help."
   },
   {
    "id": "S_21A:112",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]静かに！[n]いま、週に一度の大事な未来予測中[n]なんですから！」",
-   "en": ""
+   "en": "Chieri: \"[S4]Quiet, please! We are in the middle of our important weekly future prediction!\""
   },
   {
    "id": "S_21A:113",
    "box": "story",
    "speaker": "",
    "jp": "　正式名称『未来予測委員会』への[n]突撃体験リポーター。",
-   "en": ""
+   "en": "Our tryout reporter's surprise visit to the society officially named the 'Future Prediction Committee'."
   },
   {
    "id": "S_21A:114",
    "box": "story",
    "speaker": "",
    "jp": "　運動は全て得意、という翠麗が運動部の体験リポーターをしても、ヘタを[n]すれば部員よりうまくこなしかねない。",
-   "en": ""
+   "en": "Tsuiri is good at every sport. Have her try out a sports club, and she may well do better than its own members."
   },
   {
    "id": "S_21A:115",
    "box": "story",
    "speaker": "",
    "jp": "そう考えて文系の部活動を[n]ターゲットにしたのだが…。",
-   "en": ""
+   "en": "With that in mind, they targeted a cultural club instead, but..."
   },
   {
    "id": "S_21A:116",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]あきまへんね、これ」",
-   "en": ""
+   "en": "Hanada: \"[S4]This ain't no good, is it?\""
   },
   {
    "id": "S_21A:117",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おいおい、花田くん。[n]まずいだろ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, now, Hanada-kun. You can't say that here.\""
   },
   {
    "id": "S_21A:118",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]かまへんやろ。[n]誰も聞いてないようやし」",
-   "en": ""
+   "en": "Hanada: \"[S4]Who's gonna mind? Don't look like anybody's listenin'.\""
   },
   {
    "id": "S_21A:119",
    "box": "story",
    "speaker": "",
    "jp": "　確かに、『未来予測』中で、[n]部員たちはこちらのことを[n]まるで気にしていない。",
-   "en": ""
+   "en": "True enough, the members are busy with their 'future prediction' and take no notice of them at all."
   },
   {
    "id": "S_21A:120",
@@ -909,42 +909,42 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "花田「[S4]まあ確かに、翠麗はんは[n]苦労した。せやけど、たーだ、[n]足がしびれていく様を撮ってもなあ…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Well, sure, Tsuiri-han's had a hard time of it. But just filmin' her feet goin' numb, that ain't exactly...\""
   },
   {
    "id": "S_21A:121",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ…、ね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well... no.\""
   },
   {
    "id": "S_21A:122",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さ～ん、[n]翠麗、足痛いでス…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. Presideeent, Tsuiri's feet hurt...\""
   },
   {
    "id": "S_21A:123",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗はすでに涙目になっている。",
-   "en": ""
+   "en": "There are already tears in Tsuiri's eyes."
   },
   {
    "id": "S_21A:124",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しょうがない。[n]あとでまとめの部分を撮って[n]終わりとしよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It can't be helped. We'll shoot a closing segment later and leave it at that.\""
   },
   {
    "id": "S_21A:125",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]こんなんでも、[n]番組せなあかんのか…。[n]気ぃ遠なる」",
-   "en": ""
+   "en": "Hanada: \"[S4]An' we gotta make a show outta this...? I feel faint.\""
   }
  ]
 }

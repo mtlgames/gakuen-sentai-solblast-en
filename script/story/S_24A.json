@@ -16,77 +16,77 @@
     "＃１　放課後　図書室　受け付けカウンター"
    ],
    "jp": "　放課後　図書室",
-   "en": ""
+   "en": "After school. The library."
   },
   {
    "id": "S_24A:2",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]また滑り込みセーフだね。[n]天王丸君」",
-   "en": ""
+   "en": "Librarian: \"[S4]Safe by a hair yet again, Tennomaru-kun.\""
   },
   {
    "id": "S_24A:3",
    "box": "story",
    "speaker": "",
    "jp": "　いつもの事ではあるが、閉館ぎりぎりの時間に息を切らせて駆け込んできた[n]龍居を見て司書はそう言った。",
-   "en": ""
+   "en": "So says the librarian at the sight of Tatsui, who has, as always, come running in out of breath just before closing time."
   },
   {
    "id": "S_24A:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは…、すみません」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha... I'm sorry about this.\""
   },
   {
    "id": "S_24A:5",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]冗談だよ。君が忙しいのは[n]分かっているから」",
-   "en": ""
+   "en": "Librarian: \"[S4]I'm only joking. I know how busy you are.\""
   },
   {
    "id": "S_24A:6",
    "box": "story",
    "speaker": "",
    "jp": "　司書はにっこりと微笑む。",
-   "en": ""
+   "en": "The librarian gives him a friendly smile."
   },
   {
    "id": "S_24A:7",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は返却の手続きを[n]しようと受け付けのカウンターに[n]本を出した。",
-   "en": ""
+   "en": "Tatsui puts his book on the counter to return it."
   },
   {
    "id": "S_24A:8",
    "box": "story",
    "speaker": "",
    "jp": "司書が慣れた手つきで[n]図書カードに返却印を押す。",
-   "en": ""
+   "en": "With a practiced hand, the librarian stamps the library card."
   },
   {
    "id": "S_24A:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]こんな時間まで[n]ごくろうさまです」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You have my respect, working until this hour.\""
   },
   {
    "id": "S_24A:10",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]いやなに、『お客さん』は[n]まだいるからね」",
-   "en": ""
+   "en": "Librarian: \"[S4]Oh, it's nothing. I still have a 'customer', you see.\""
   },
   {
    "id": "S_24A:11",
    "box": "story",
    "speaker": "",
    "jp": "　振り返り、辺りを見回すと本棚の[n]隙間から見覚えのある大きなピンクの[n]リボンが見えた。",
-   "en": ""
+   "en": "Tatsui turns to look around, and through a gap in the bookshelves he sees a big pink ribbon that he knows."
   },
   {
    "id": "S_24A:12",
@@ -96,301 +96,301 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]ああ、なるほど」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, I see.\""
   },
   {
    "id": "S_24A:13",
    "box": "story",
    "speaker": "",
    "jp": "　そのリボンの主、智恵理が両手で[n]何冊かの本を抱えながらカウンターに[n]やって来た。",
-   "en": ""
+   "en": "The owner of the ribbon, Chieri, comes up to the counter with several books in her arms."
   },
   {
    "id": "S_24A:14",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…、会長さん」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... Mr. President.\""
   },
   {
    "id": "S_24A:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ。智恵理くんは部活帰り？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hello. On your way home from your club, Chieri-kun?\""
   },
   {
    "id": "S_24A:16",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、はい…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, y-yes...\""
   },
   {
    "id": "S_24A:17",
    "box": "story",
    "speaker": "",
    "jp": "　なぜか顔を赤らめて[n]龍居から目をそらす。",
-   "en": ""
+   "en": "For some reason she blushes and looks away from him."
   },
   {
    "id": "S_24A:18",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ん…しょ」",
-   "en": ""
+   "en": "Chieri: \"[S4]Mm... hup.\""
   },
   {
    "id": "S_24A:19",
    "box": "story",
    "speaker": "",
    "jp": "　カウンターに乗せた本は、恋愛物からＳＦ、哲学、純文学、古典など[n]ジャンルもバラバラな本が並んでいる。",
-   "en": ""
+   "en": "The books she sets on the counter are of every possible genre: romance, science fiction, philosophy, literary fiction, classics..."
   },
   {
    "id": "S_24A:20",
    "box": "story",
    "speaker": "",
    "jp": "　司書はすばやく、しかし焦る[n]様子はなく手続きを終えていく。",
-   "en": ""
+   "en": "The librarian works through them quickly, yet without any sign of haste."
   },
   {
    "id": "S_24A:21",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あの…、すみません。[n]いつも遅くまで…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... I'm sorry. I always... stay so late...\""
   },
   {
    "id": "S_24A:22",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]なに、気にする事はないよ。[n]時間いっぱいまで読みたい本を[n]選べばいい」",
-   "en": ""
+   "en": "Librarian: \"[S4]Oh, don't you worry about that. Take all the time there is to choose the books you want to read.\""
   },
   {
    "id": "S_24A:23",
    "box": "story",
    "speaker": "",
    "jp": "　司書は作業から目を外さず言う。",
-   "en": ""
+   "en": "He says this without taking his eyes off his work."
   },
   {
    "id": "S_24A:24",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]そのための図書室なんだからね。…はい」",
-   "en": ""
+   "en": "Librarian: \"[S4]That's what a library is for, after all. ...Here you are.\""
   },
   {
    "id": "S_24A:25",
    "box": "story",
    "speaker": "",
    "jp": "　にっこりと微笑みながら智恵理に本を手渡す。",
-   "en": ""
+   "en": "With a friendly smile, he hands Chieri her books."
   },
   {
    "id": "S_24A:26",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…、はい。[n]すみません…[W125]痛っ…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh... yes. I'm sorry... [W125]Ow...\""
   },
   {
    "id": "S_24A:27",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は小さくうめいて本を[n]落としてしまった。",
-   "en": ""
+   "en": "With a small cry, Chieri drops the books."
   },
   {
    "id": "S_24A:28",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]どうしたの？　大丈夫？」",
-   "en": ""
+   "en": "Librarian: \"[S4]What's wrong? Are you all right?\""
   },
   {
    "id": "S_24A:29",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は右手の中指を[n]握り締めている。",
-   "en": ""
+   "en": "Chieri is clutching the middle finger of her right hand."
   },
   {
    "id": "S_24A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]紙で切ったのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Did you cut yourself on the paper?\""
   },
   {
    "id": "S_24A:31",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理はコクンとうなずく。と、[n]ハッとしたようにしゃがみこんだ。",
-   "en": ""
+   "en": "Chieri gives a little nod. Then, with a start, she crouches down."
   },
   {
    "id": "S_24A:32",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]ごめんなさい…！　本が！」",
-   "en": ""
+   "en": "Chieri: \"[S4]I'm sorry...! The books!\""
   },
   {
    "id": "S_24A:33",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]そんなことより君のケガは…」",
-   "en": ""
+   "en": "Librarian: \"[S4]Never mind them, what about your finger...\""
   },
   {
    "id": "S_24A:34",
    "box": "story",
    "speaker": "",
    "jp": "　司書はカウンターから出てきた。",
-   "en": ""
+   "en": "The librarian comes out from behind the counter."
   },
   {
    "id": "S_24A:35",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]ちょっと見せて」",
-   "en": ""
+   "en": "Librarian: \"[S4]Let me have a look.\""
   },
   {
    "id": "S_24A:36",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]…あ。大した事[n]ないですから…」",
-   "en": ""
+   "en": "Chieri: \"[S4]...Oh. It's, it's nothing much, so...\""
   },
   {
    "id": "S_24A:37",
    "box": "story",
    "speaker": "",
    "jp": "　司書は智恵理の手を取り、傷を見る。",
-   "en": ""
+   "en": "The librarian takes Chieri's hand and looks at the cut."
   },
   {
    "id": "S_24A:38",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]僕のせいなんだから…保健室は[n]閉まっちゃっているしな…、[W100]あ、[n]ちょっと待ってて」",
-   "en": ""
+   "en": "Librarian: \"[S4]It's my fault, after all... and the nurse's office is closed... [W100]Ah, wait just a moment.\""
   },
   {
    "id": "S_24A:39",
    "box": "story",
    "speaker": "",
    "jp": "　司書は準備室に入っていき、自分の[n]カバンを携えて戻ってきた。",
-   "en": ""
+   "en": "He goes into the back room and returns with his own bag."
   },
   {
    "id": "S_24A:40",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]はい。手を出して」",
-   "en": ""
+   "en": "Librarian: \"[S4]Here. Give me your hand.\""
   },
   {
    "id": "S_24A:41",
    "box": "story",
    "speaker": "",
    "jp": "　そう言ってカバンからバンソウコウを差し出す。",
-   "en": ""
+   "en": "With that, he takes a bandage out of the bag and holds it out."
   },
   {
    "id": "S_24A:42",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…」",
-   "en": ""
+   "en": "Chieri: \"[S4]Ah...\""
   },
   {
    "id": "S_24A:43",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理はなぜか手を[n]引っ込めてしまう。",
-   "en": ""
+   "en": "For some reason, Chieri pulls her hand back."
   },
   {
    "id": "S_24A:44",
    "box": "story",
    "speaker": "",
    "jp": "　司書は何かに気付いたような[n]顔をしてから笑い始めた。",
-   "en": ""
+   "en": "The librarian looks as if something has dawned on him, and then he begins to laugh."
   },
   {
    "id": "S_24A:45",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]ああ、そうか。桜井さんは[n]子供じゃないんだもんね。[n]ごめんごめん」",
-   "en": ""
+   "en": "Librarian: \"[S4]Ah, of course. You're not a child anymore, are you, Sakurai-san? Sorry, sorry.\""
   },
   {
    "id": "S_24A:46",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]いえ、あの、違うんです。[n]…ごめんなさい」",
-   "en": ""
+   "en": "Chieri: \"[S4]No, um, it's not that. ...I'm sorry.\""
   },
   {
    "id": "S_24A:47",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理は司書から差し出された[n]バンソウコウを手にとり、[n]自分の指にクルクルと巻いた。",
-   "en": ""
+   "en": "Chieri takes the bandage he is holding out and winds it round and round her finger herself."
   },
   {
    "id": "S_24A:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大丈夫？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Are you all right?\""
   },
   {
    "id": "S_24A:49",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、はい。大丈夫です」",
-   "en": ""
+   "en": "Chieri: \"[S4]Oh, yes. I'm all right.\""
   },
   {
    "id": "S_24A:50",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は拾い集めた本を[n]智恵理に手渡す。",
-   "en": ""
+   "en": "Tatsui has gathered up the books and hands them to her."
   },
   {
    "id": "S_24A:51",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あの…、ごめんなさい」",
-   "en": ""
+   "en": "Chieri: \"[S4]Um... I'm sorry.\""
   },
   {
    "id": "S_24A:52",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理はそれらを自分のカバンに[n]入れながら司書の方に謝る。",
-   "en": ""
+   "en": "As she puts them into her bag, Chieri apologizes to the librarian."
   },
   {
    "id": "S_24A:53",
    "box": "story",
    "speaker": "",
    "jp": "　それが何に対しての謝罪かは[n]わからなかったが、司書は明るく笑ってこういった。",
-   "en": ""
+   "en": "What exactly she is apologizing for is unclear, but the librarian laughs brightly and says,"
   },
   {
    "id": "S_24A:54",
    "box": "story",
    "speaker": "司書",
    "jp": "司書「[S4]なに、気にしない、気にしない。さ、もう暗くなってきている事だし、[n]帰ろう」",
-   "en": ""
+   "en": "Librarian: \"[S4]Oh, never mind, never mind. Come, it's getting dark already. Let's go home.\""
   }
  ]
 }

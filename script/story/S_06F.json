@@ -11,14 +11,14 @@
     "日常１（ド根性）"
    ],
    "jp": "　放課後　廊下",
-   "en": ""
+   "en": "After school. The corridor."
   },
   {
    "id": "S_06F:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さあて[n]京子くんへのプレゼントか…。[n]何にしようかな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now then, a present for Kyoko-kun... What shall I get her?\""
   },
   {
    "id": "S_06F:3",
@@ -32,14 +32,14 @@
     "＃Ｄ●「っていうか、そんなことしてる暇はない」"
    ],
    "jp": "ブレスレット[n]ルーズソックス[n]もっとよく考えよう",
-   "en": ""
+   "en": "A bracelet[n]Loose socks[n]Think it over some more"
   },
   {
    "id": "S_06F:4",
    "box": "choice",
    "speaker": "急須",
    "jp": "急須[n]「そんなことしてる暇はない」[n]もっとよく考えよう",
-   "en": ""
+   "en": "A teapot[n]\"I don't have time for this.\"[n]Think it over some more"
   },
   {
    "id": "S_06F:5",
@@ -50,7 +50,7 @@
     "＃Ａ　廊下　通行人若干あり"
    ],
    "jp": "龍居「[S4]こんな所だろうか？[n]　あ、京子くん。ちょうど良い所へ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Will this do, I wonder? Ah, Kyoko-kun. You've come at just the right time.\""
   },
   {
    "id": "S_06F:6",
@@ -60,112 +60,112 @@
     "日常４（スパイロキョウコ）"
    ],
    "jp": "京子「[S4]なにかね？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]And what might this be about?\""
   },
   {
    "id": "S_06F:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい、プレゼント。[n]クリスマスの」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here, a present. For Christmas.\""
   },
   {
    "id": "S_06F:8",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は小さな包みを京子に手渡した。",
-   "en": ""
+   "en": "Tatsui hands Kyoko a small package."
   },
   {
    "id": "S_06F:9",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]うむ、ご苦労。[n]開けて良いかね？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Hm, well done, my good man. Might one open it?\""
   },
   {
    "id": "S_06F:10",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうぞ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Please do.\""
   },
   {
    "id": "S_06F:11",
    "box": "story",
    "speaker": "",
    "jp": "　中身を見た京子の表情が、[n]ほんの一瞬、驚きの表情になった。[n]が、すぐに元に戻る。",
-   "en": ""
+   "en": "When Kyoko sees what's inside, a look of surprise crosses her face for the briefest of moments. But it's gone again at once."
   },
   {
    "id": "S_06F:12",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]う、うむ。大変満足である。[n]さすがお金持ち、ゴージャスであるな」",
-   "en": ""
+   "en": "Kyoko: \"[S4]H-Hm, yes. One is most satisfied. Trust the rich. Simply gorgeous, what?\""
   },
   {
    "id": "S_06F:13",
    "box": "story",
    "speaker": "",
    "jp": "　プレゼントを強要しておきながら、[n]うろたえている様である。",
-   "en": ""
+   "en": "For someone who demanded a present in the first place, she seems rather flustered."
   },
   {
    "id": "S_06F:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい。京子さんに気に入っていただこうと探しました」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, ma'am. I searched for something that would be to your liking, Kyoko-san.\""
   },
   {
    "id": "S_06F:15",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]う、うむ。じゃ、じゃな。[n]サンキュー。[W172][n]…やっべー。[W20]こんなんシャレんなんねーよ…。[W20]　うわ…このダイヤ、マジもん？[W20]まったく、[W20]限度ってもんが[n]ねーのかな…？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]H-Hm, yes. W-Well then. Thanks. [W172]...Oh, maaan. [W20]This ain't even funny... [W20]Whoa... These diamonds for real? [W20]Sheesh, [W20]ain't he ever heard of a limit...?\""
   },
   {
    "id": "S_06F:16",
    "box": "story",
    "speaker": "",
    "jp": "　京子は、しばらく歩くといきなり振り向いた。",
-   "en": ""
+   "en": "Kyoko walks a little way, then suddenly turns around."
   },
   {
    "id": "S_06F:17",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]もう返せって言っても[n]返さないよ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Ya can't have it back now, even if ya ask!\""
   },
   {
    "id": "S_06F:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、[n]気にしないでもらってくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, please, think nothing of it. It's yours.\""
   },
   {
    "id": "S_06F:19",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]う、うん」",
-   "en": ""
+   "en": "Kyoko: \"[S4]O-Okay.\""
   },
   {
    "id": "S_06F:20",
    "box": "story",
    "speaker": "",
    "jp": "　それでもチラチラと龍居の方を気にしながら京子は去っていった。",
-   "en": ""
+   "en": "Even so, she keeps stealing glances at Tatsui as she walks away."
   },
   {
    "id": "S_06F:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]意外とかわいげもある…かな？」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Perhaps she has her endearing side after all...?\"[X]"
   },
   {
    "id": "S_06F:22",
@@ -179,14 +179,14 @@
     "＃Ｂ　廊下　通行人若干あり"
    ],
    "jp": "　放課後　廊下",
-   "en": ""
+   "en": "After school. The corridor."
   },
   {
    "id": "S_06F:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]こんな所だろうか？[n]　あ、京子くん。ちょうど良い所へ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Will this do, I wonder? Ah, Kyoko-kun. You've come at just the right time.\""
   },
   {
    "id": "S_06F:24",
@@ -196,98 +196,98 @@
     "日常４（スパイロキョウコ）"
    ],
    "jp": "京子「[S4]なにかね？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]And what might this be about?\""
   },
   {
    "id": "S_06F:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい、プレゼント。[n]クリスマスの」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here, a present. For Christmas.\""
   },
   {
    "id": "S_06F:26",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、ラッピングされた紙包みを[n]京子に手渡した。",
-   "en": ""
+   "en": "Tatsui hands Kyoko a gift-wrapped paper package."
   },
   {
    "id": "S_06F:27",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]うむ。ご苦労。[n]開けて良いかね？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Hm, well done, my good man. Might one open it?\""
   },
   {
    "id": "S_06F:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうぞ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Please do.\""
   },
   {
    "id": "S_06F:29",
    "box": "story",
    "speaker": "",
    "jp": "　中身を見た京子の表情が[n]なんとも言えないものになる。",
-   "en": ""
+   "en": "When Kyoko sees what's inside, an indescribable look comes over her face."
   },
   {
    "id": "S_06F:30",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]う、う～む…。[n]ルーズソックスか…。[n]なんとも微妙なものを…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]H-Hmmm... Loose socks, huh... Now that's a tricky one...\""
   },
   {
    "id": "S_06F:31",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]気に…入らなかった？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You don't... like them?\""
   },
   {
    "id": "S_06F:32",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]あ、いや、その、なんてゆーか…えーと、うれしい。うん、うれしいよ！　サンキュー！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Ah, no, I mean, it's, whaddaya call it... Uhh, I'm happy. Yeah, I'm real happy! Thanks!\""
   },
   {
    "id": "S_06F:33",
    "box": "story",
    "speaker": "",
    "jp": "　無理に笑顔を作ろうとしているようで口の端が引きつっている。",
-   "en": ""
+   "en": "She seems to be trying to force a smile. The corners of her mouth are twitching."
   },
   {
    "id": "S_06F:34",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なにか、[n]代わりのものにしようか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Shall I get you something else instead?\""
   },
   {
    "id": "S_06F:35",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]あ！　いいのいいの！[n]　これでいいよ！　明日はいてくるよ！[n]　んじゃ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Ah! Nah, it's fine, it's fine! These are fine! I'll wear 'em tomorrow! See ya!\""
   },
   {
    "id": "S_06F:36",
    "box": "story",
    "speaker": "",
    "jp": "　京子は、器用に後ろ走りで[n]去っていった。",
-   "en": ""
+   "en": "Kyoko makes off, running backwards with remarkable skill."
   },
   {
    "id": "S_06F:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]靴下にすべきではなかったのだろうか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Perhaps I shouldn't have gone with socks?\""
   },
   {
    "id": "S_06F:38",
@@ -301,182 +301,182 @@
     "廊下"
    ],
    "jp": "龍居「[S4]こんな所だろうか？[n]　あ、京子くん。ちょうど良い所へ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Will this do, I wonder? Ah, Kyoko-kun. You've come at just the right time.\""
   },
   {
    "id": "S_06F:39",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]なにかね？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]And what might this be about?\""
   },
   {
    "id": "S_06F:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい、プレゼント。[n]クリスマスの」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here, a present. For Christmas.\""
   },
   {
    "id": "S_06F:41",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はラッピングされた[n]小箱を京子に手渡した。",
-   "en": ""
+   "en": "Tatsui hands Kyoko a small gift-wrapped box."
   },
   {
    "id": "S_06F:42",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]うむ。ご苦労。[n]開けて良いかね？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Hm, well done, my good man. Might one open it?\""
   },
   {
    "id": "S_06F:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうぞ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Please do.\""
   },
   {
    "id": "S_06F:44",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]こりゃまたシヴイ箱だねえ」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Well, well, now that's one classy box.\""
   },
   {
    "id": "S_06F:45",
    "box": "story",
    "speaker": "",
    "jp": "　なんて言いながら箱を開けた京子の表情が何とも言えないものになる。",
-   "en": ""
+   "en": "With these words she opens the box, and an indescribable look comes over her face."
   },
   {
    "id": "S_06F:46",
    "box": "story",
    "speaker": "",
    "jp": "　それを言葉で表すのならば、[n]暖かい笑みを浮かべたまま固まってしまったのだ。",
-   "en": ""
+   "en": "If one were to describe it: she has frozen solid with a warm smile still on her lips."
   },
   {
    "id": "S_06F:47",
    "box": "story",
    "speaker": "",
    "jp": "　そのままの表情で龍居に尋ねる。",
-   "en": ""
+   "en": "Her expression unchanged, she puts a question to Tatsui."
   },
   {
    "id": "S_06F:48",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]これは、なあに？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]And what is thiiis?\""
   },
   {
    "id": "S_06F:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なにって、急須だよ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it? It's a teapot, of course.\""
   },
   {
    "id": "S_06F:50",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]きゅうす？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]A teapot?\""
   },
   {
    "id": "S_06F:51",
    "box": "story",
    "speaker": "",
    "jp": "　京子、首をかしげる。",
-   "en": ""
+   "en": "Kyoko tilts her head."
   },
   {
    "id": "S_06F:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう。お茶を煎れる急須。[n]こうやって」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. A teapot, for making tea. Like this.\""
   },
   {
    "id": "S_06F:53",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は手でお茶を煎れる仕種をする。",
-   "en": ""
+   "en": "Tatsui mimes pouring tea."
   },
   {
    "id": "S_06F:54",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]こうやってお茶を入れる？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]For makin' tea like this?\""
   },
   {
    "id": "S_06F:55",
    "box": "story",
    "speaker": "",
    "jp": "　京子も、手でお茶を入れる[n]仕種をする。",
-   "en": ""
+   "en": "Kyoko mimes pouring tea, too."
   },
   {
    "id": "S_06F:56",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That's right.\""
   },
   {
    "id": "S_06F:57",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]きゅうす～？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]A teapooot?\""
   },
   {
    "id": "S_06F:58",
    "box": "story",
    "speaker": "",
    "jp": "　京子は首をかしげた状態のまま顔だけ[n]嫌そ～な表情になった。",
-   "en": ""
+   "en": "Her head stays tilted. Only her face changes, to a look of utter disguuust."
   },
   {
    "id": "S_06F:59",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう。[n]それでおいしいお茶をのんでくれ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. I hope you'll enjoy some delicious tea with it.\""
   },
   {
    "id": "S_06F:60",
    "box": "story",
    "speaker": "",
    "jp": "　京子は引きつった笑いを浮かべるだけだ。",
-   "en": ""
+   "en": "All Kyoko can manage is a strained smile."
   },
   {
    "id": "S_06F:61",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]あは…あはは……急須…ね。[n]あはは…はあ…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Aha... ahaha... A teapot... huh. Ahaha... haah...\""
   },
   {
    "id": "S_06F:62",
    "box": "story",
    "speaker": "",
    "jp": "　そして脱力。",
-   "en": ""
+   "en": "And then all the strength drains out of her."
   },
   {
    "id": "S_06F:63",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうしたの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's wrong?\""
   },
   {
    "id": "S_06F:64",
@@ -486,28 +486,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "京子「[S4]い、いや。何でもない！　うん、プレゼントご苦労であった。[n]そ、そんじゃ、また…。」",
-   "en": ""
+   "en": "Kyoko: \"[S4]N-Nah. It's nothin'! Hm, yes, well done with the present. S-So, uh, see ya...\""
   },
   {
    "id": "S_06F:65",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]なんで急須かなあ…？[n]　やっぱ、金持ちの考える事は分かんねえなあ…。[W259][n]　何でかなあ…？　[n]　これ、値打ち物なのか…？[n]　いや、でもなあ…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Why a teapot...? Man, I just don't get how rich people think... [W259]But why...? Is this thing worth somethin'...? Nah, but still...\""
   },
   {
    "id": "S_06F:66",
    "box": "story",
    "speaker": "",
    "jp": "　京子は盛んに首をひねりながら去っていく。",
-   "en": ""
+   "en": "Kyoko walks away, tilting her head this way and that."
   },
   {
    "id": "S_06F:67",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何かまずかったんだろうか…？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Did I do something wrong...?\""
   },
   {
    "id": "S_06F:68",
@@ -518,14 +518,14 @@
     "廊下"
    ],
    "jp": "　放課後　廊下",
-   "en": ""
+   "en": "After school. The corridor."
   },
   {
    "id": "S_06F:69",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はて？[n]　今日はなにかあったような、[n]無かったような…？　何だったかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, let me see. I have a feeling there was something today, or then again, perhaps there wasn't...? What was it?\""
   },
   {
    "id": "S_06F:70",
@@ -535,70 +535,70 @@
     "日常４（スパイロキョウコ）"
    ],
    "jp": "京子「[S4]オイッス！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Heyooo!!\""
   },
   {
    "id": "S_06F:71",
    "box": "story",
    "speaker": "",
    "jp": "　相変わらずハイテンションに[n]登場する京子である。",
-   "en": ""
+   "en": "Kyoko makes her entrance, in high spirits as ever."
   },
   {
    "id": "S_06F:72",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やあ、京子くん」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, Kyoko-kun.\""
   },
   {
    "id": "S_06F:73",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ん！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Mm!\""
   },
   {
    "id": "S_06F:74",
    "box": "story",
    "speaker": "",
    "jp": "　そういって京子は右手を[n]龍居に向かって差し出す。",
-   "en": ""
+   "en": "With that, Kyoko holds out her right hand to Tatsui."
   },
   {
    "id": "S_06F:75",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…？　え？　なに？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...? Hm? What is it?\""
   },
   {
    "id": "S_06F:76",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]なんだよ。照れるなって。[n]ほら、出しちゃいな」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Aw, c'mon. Don't be shy. Go on, hand it over.\""
   },
   {
    "id": "S_06F:77",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]は？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Pardon?\""
   },
   {
    "id": "S_06F:78",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ほら、恥ずかしがらないで。[n]いいから、出しちゃいなよ。[n]たぁっぷりと」",
-   "en": ""
+   "en": "Kyoko: \"[S4]C'mon, no need to be embarrassed. Just hand over the goods. The whooole haul.\""
   },
   {
    "id": "S_06F:79",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]えーと…。何を？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Errr... What goods?\""
   },
   {
    "id": "S_06F:80",
@@ -608,63 +608,63 @@
     "S0T京子「S4なにをって…、XC0,2,5S10R"
    ],
    "jp": "京子「[S4]なにをって…、[n]アンタまさか忘れてるんじゃ…！？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]'What goods', he says... Don't tell me ya forgot...!?\""
   },
   {
    "id": "S_06F:81",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　忘れ物？　何が？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Forgot? Did I leave something behind?\""
   },
   {
    "id": "S_06F:82",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ク…ッ！　おま…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Gh...! Why, you...\""
   },
   {
    "id": "S_06F:83",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]えーと…、何かあったかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Errr... Was there something today?\""
   },
   {
    "id": "S_06F:84",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]こここコンチクショーめェ…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]C-C-Con... Con-found youuu...\""
   },
   {
    "id": "S_06F:85",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　コンスタンチノーブル？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Constantinople?\""
   },
   {
    "id": "S_06F:86",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]アタシを…、[W20][n]アタシを散々弄んで、[W40][n][S1]ボロ雑巾のように捨てるのねーッ！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]You toyed... [W20]You toyed with my poor heart, [W40][S1]and now you're tossin' me aside like an old raaag!\""
   },
   {
    "id": "S_06F:87",
    "box": "story",
    "speaker": "",
    "jp": "　京子は昔の少女マンガよろしく涙を[n]きらめかせ花をしょいながら[n]走り去っていった。",
-   "en": ""
+   "en": "Tears sparkling, flowers blooming behind her like the heroine of an old shoujo manga, Kyoko runs away."
   },
   {
    "id": "S_06F:88",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]な…、何がなんだか…」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wh-What in the world was that...?\"[X]"
   }
  ]
 }

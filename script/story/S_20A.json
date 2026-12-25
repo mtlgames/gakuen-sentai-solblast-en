@@ -12,7 +12,7 @@
     "生徒会室（みおりのテーマ）"
    ],
    "jp": "　放課後　第５生徒会室　会議中",
-   "en": ""
+   "en": "After school. Student Council Room 5. A meeting is in progress."
   },
   {
    "id": "S_20A:2",
@@ -23,56 +23,56 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "美織「[S4]今、渡した資料には、皆さん[n]目を通しておいて下さい。えーと…、[n]会長、何かありますか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Please look through the documents I've just handed out, everyone. Um... President, do you have anything to add?\""
   },
   {
    "id": "S_20A:3",
    "box": "story",
    "speaker": "",
    "jp": "　居並ぶ役員たちの目が、[n]一斉に龍居へと注がれる。",
-   "en": ""
+   "en": "The eyes of all the assembled officers turn to Tatsui at once."
   },
   {
    "id": "S_20A:4",
    "box": "story",
    "speaker": "",
    "jp": "が、本人は何かの資料に熱中している[n]ようで、美織の呼びかけに気付かない。",
-   "en": ""
+   "en": "The man himself, however, is absorbed in some document or other and doesn't notice Miori calling him."
   },
   {
    "id": "S_20A:5",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]会長！」",
-   "en": ""
+   "en": "Miori: \"[S4]President!\""
   },
   {
    "id": "S_20A:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　ああ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Ah, yes.\""
   },
   {
    "id": "S_20A:7",
    "box": "story",
    "speaker": "",
    "jp": "　ようやく気付いた龍居は、[n]その資料から目線だけを上げて",
-   "en": ""
+   "en": "Noticing at last, Tatsui raises only his eyes from the document."
   },
   {
    "id": "S_20A:8",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]特に、なにもありません。[n]お疲れ様」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Nothing in particular. Thank you all for your hard work.\""
   },
   {
    "id": "S_20A:9",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]じゃ、じゃあ、[n]今日はこれで閉会とします。[n]お疲れ様でした」",
-   "en": ""
+   "en": "Miori: \"[S4]W-Well then, that concludes today's meeting. Thank you, everyone.\""
   },
   {
    "id": "S_20A:10",
@@ -82,63 +82,63 @@
     "（少しガヤ。軽めに）"
    ],
    "jp": "　役員が、全員退室すると[n]美織が龍居の側にやってきた。",
-   "en": ""
+   "en": "Once all the officers have left the room, Miori comes over to Tatsui."
   },
   {
    "id": "S_20A:11",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]龍居さん、[n]さっきからなにを見ているんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Tatsui-san, what is it you've been looking at all this time?\""
   },
   {
    "id": "S_20A:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、さっきはごめん。[n]　これをね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, I'm sorry about earlier. It's this.\""
   },
   {
    "id": "S_20A:13",
    "box": "story",
    "speaker": "",
    "jp": "　と、美織の方に[n]紙の束を差し向ける。",
-   "en": ""
+   "en": "With that, he holds out a bundle of papers to Miori."
   },
   {
    "id": "S_20A:14",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]アンケートですね？」",
-   "en": ""
+   "en": "Miori: \"[S4]It's the questionnaire, isn't it?\""
   },
   {
    "id": "S_20A:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、この前取ったヤツ。[n]これがね、また…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, the one we took the other day. And, you see, it's really quite...\""
   },
   {
    "id": "S_20A:16",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]何か、面白いものでも[n]あるんですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]Is there something funny in it?\""
   },
   {
    "id": "S_20A:17",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これを見てくれ。[n]この『趣味』の欄」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Take a look at this. Here, under 'Hobbies'.\""
   },
   {
    "id": "S_20A:18",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]えーと、[n]『友達を百人つくることです』？[n]これって…」",
-   "en": ""
+   "en": "Miori: \"[S4]Um, 'Making a hundred friends'? Isn't this...?\""
   },
   {
    "id": "S_20A:19",
@@ -148,42 +148,42 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　龍居が笑いをこらえつつ[n]美織の後をうける。",
-   "en": ""
+   "en": "Holding back his laughter, Tatsui finishes the thought for her."
   },
   {
    "id": "S_20A:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう、翠麗くんだよ。[n]無記名アンケートなのに[n]分かっちゃうんだよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, it's Tsuiri-kun. The questionnaire is anonymous, and yet one can tell.\""
   },
   {
    "id": "S_20A:21",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]彼女らしいといえば、[n]らしいですけど」",
-   "en": ""
+   "en": "Miori: \"[S4]Well, it certainly is just like her.\""
   },
   {
    "id": "S_20A:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかも、『趣味』だからなあ。[n]好きだなあ、そういうの」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And as a 'hobby', no less. I do like that sort of thing.\""
   },
   {
    "id": "S_20A:23",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも、なんで『友達百人』[n]なんでしょうね？」",
-   "en": ""
+   "en": "Miori: \"[S4]But why 'a hundred friends', I wonder?\""
   },
   {
    "id": "S_20A:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんでだろう？[n]　何か理由があるのかな？[n]　聞いてみたいな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Why indeed? Perhaps there is some reason for it? I would like to ask her.\""
   }
  ]
 }

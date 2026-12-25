@@ -11,7 +11,7 @@
     "いずみのテーマ"
    ],
    "jp": "　放課後・生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_14A:2",
@@ -23,56 +23,56 @@
     "＃１　放課後・生徒会室"
    ],
    "jp": "　先ほど泉が現れてから[n]どのくらいたったのだろう。",
-   "en": ""
+   "en": "How long has it been now since Izumi turned up?"
   },
   {
    "id": "S_14A:3",
    "box": "story",
    "speaker": "",
    "jp": "　机の前にいすを持ってきて座ると[n]じっと龍居の方を眺めている。",
-   "en": ""
+   "en": "She has brought a chair over to his desk, sat down, and is staring steadily at Tatsui."
   },
   {
    "id": "S_14A:4",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え～と…、泉君？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Er... Izumi-kun?\""
   },
   {
    "id": "S_14A:5",
    "box": "story",
    "speaker": "",
    "jp": "　処理の終わった書類を整理しながら[n]尋ねると、泉は表情を変えずに答えた。",
-   "en": ""
+   "en": "He asks while sorting the papers he has finished with. Izumi answers without any change of expression."
   },
   {
    "id": "S_14A:6",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…何？」",
-   "en": ""
+   "en": "Izumi: \"[S4]...What?\""
   },
   {
    "id": "S_14A:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さっきから[n]何をしているのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What is it that you've been doing all this time?\""
   },
   {
    "id": "S_14A:8",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]なにも、[W20]…邪魔？」",
-   "en": ""
+   "en": "Izumi: \"[S4]Nothing. [W20]...Am I in the way?\""
   },
   {
    "id": "S_14A:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No...\""
   },
   {
    "id": "S_14A:10",
@@ -85,7 +85,7 @@
     "＃２Ｃ●「S4何か用だったのかな？」"
    ],
    "jp": "「気になるんでね」[n]「帰ろうか？」[n]「何か用だったのかな？」",
-   "en": ""
+   "en": "\"It's just on my mind.\"[n]\"Shall we go home?\"[n]\"Did you want something?\""
   },
   {
    "id": "S_14A:11",
@@ -95,35 +95,35 @@
     "＃２Ａ"
    ],
    "jp": "泉「[S4]…、そ」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Oh.\""
   },
   {
    "id": "S_14A:12",
    "box": "story",
    "speaker": "",
    "jp": "　かすかだが声に怒気が含まれている[n]ように感じ…ないでもない。",
-   "en": ""
+   "en": "There might be a faint note of anger in her voice... or there might not."
   },
   {
    "id": "S_14A:13",
    "box": "story",
    "speaker": "",
    "jp": "　彼女は表情が乏しいせいかどうも[n]真意を測りかねる。",
-   "en": ""
+   "en": "Her face gives so little away that it is hard to tell what she really means."
   },
   {
    "id": "S_14A:14",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]なら、帰るわ」",
-   "en": ""
+   "en": "Izumi: \"[S4]Then I'll go home.\""
   },
   {
    "id": "S_14A:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah...\""
   },
   {
    "id": "S_14A:16",
@@ -135,7 +135,7 @@
     "＃２ＡＢ●「S4何か用があるんじゃないのかい？」"
    ],
    "jp": "「お疲れ。また、明日」[n]「何か用があるんじゃないのかい？」",
-   "en": ""
+   "en": "\"Good work today. See you tomorrow.\"[n]\"Didn't you need something?\""
   },
   {
    "id": "S_14A:17",
@@ -146,28 +146,28 @@
     "好感度-50"
    ],
    "jp": "泉「[S4]…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...\""
   },
   {
    "id": "S_14A:18",
    "box": "story",
    "speaker": "",
    "jp": "　扉のところで振り返り一瞥を[n]よこしてからそのまま無言で去った。",
-   "en": ""
+   "en": "At the door she turns, gives him a single glance, and leaves without a word."
   },
   {
    "id": "S_14A:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうかしたのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I wonder what's the matter?\""
   },
   {
    "id": "S_14A:20",
    "box": "story",
    "speaker": "",
    "jp": "　泉の行動に龍居は[n]首をかしげるばかりであった。",
-   "en": ""
+   "en": "Izumi's behavior leaves Tatsui utterly puzzled."
   },
   {
    "id": "S_14A:21",
@@ -179,28 +179,28 @@
     "＃２ＡＢ"
    ],
    "jp": "　数秒の沈黙の後に泉は口を開いた。",
-   "en": ""
+   "en": "After several seconds of silence, Izumi speaks."
   },
   {
    "id": "S_14A:22",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]別に。ここにいたかっただけ」",
-   "en": ""
+   "en": "Izumi: \"[S4]Not really. I just wanted to be here.\""
   },
   {
    "id": "S_14A:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それだけ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is that all?\""
   },
   {
    "id": "S_14A:24",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]悪い？」",
-   "en": ""
+   "en": "Izumi: \"[S4]Is that bad?\""
   },
   {
    "id": "S_14A:25",
@@ -210,49 +210,49 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]さっきのと今の発言は謝るよ。[n]君を怒らせるつもりはないんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I apologize for what I said, just now and before. I have no intention of making you angry.\""
   },
   {
    "id": "S_14A:26",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...\""
   },
   {
    "id": "S_14A:27",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君がまたそうしたければ[n]自由に使ってくれていいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]If you ever feel like it again, you're welcome to use this room as you please.\""
   },
   {
    "id": "S_14A:28",
    "box": "story",
    "speaker": "",
    "jp": "　泉はまた数秒の沈黙のあとに[n]口を開いた。",
-   "en": ""
+   "en": "After another several seconds of silence, Izumi speaks."
   },
   {
    "id": "S_14A:29",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…、なら、そうするわ」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Then I will.\""
   },
   {
    "id": "S_14A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん。それじゃ、また明日」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Good. Well then, see you tomorrow.\""
   },
   {
    "id": "S_14A:31",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]さよなら」",
-   "en": ""
+   "en": "Izumi: \"[S4]Goodbye.\""
   },
   {
    "id": "S_14A:32",
@@ -266,35 +266,35 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "泉「[S4]…、そうね。それじゃ、[n]さよなら」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Right. Goodbye, then.\""
   },
   {
    "id": "S_14A:33",
    "box": "story",
    "speaker": "",
    "jp": "　語気がほんの少し荒いような気が[n]しないでもない。",
-   "en": ""
+   "en": "Her tone might be just a little sharp... or it might not."
   },
   {
    "id": "S_14A:34",
    "box": "story",
    "speaker": "",
    "jp": "　彼女は表情が乏しいせいかどうも[n]真意を測りかねる。",
-   "en": ""
+   "en": "Her face gives so little away that it is hard to tell what she really means."
   },
   {
    "id": "S_14A:35",
    "box": "story",
    "speaker": "",
    "jp": "　泉はスタスタと部屋を出て行こうと[n]する。",
-   "en": ""
+   "en": "Izumi walks briskly toward the door."
   },
   {
    "id": "S_14A:36",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ああ、待って、泉君。[n]そこまで一緒に帰らないかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, wait, Izumi-kun. Won't you walk with me part of the way?\""
   },
   {
    "id": "S_14A:37",
@@ -305,35 +305,35 @@
     "＃２Ｃ"
    ],
    "jp": "………………………………………[S0]",
-   "en": ""
+   "en": "..........................................[S0]"
   },
   {
    "id": "S_14A:38",
    "box": "story",
    "speaker": "",
    "jp": "しばしの沈黙が流れる。",
-   "en": ""
+   "en": "For a while, silence reigns."
   },
   {
    "id": "S_14A:39",
    "box": "story",
    "speaker": "",
    "jp": "　回答に困っているようにも[n]見えない事も無い。",
-   "en": ""
+   "en": "She might be at a loss for an answer... or she might not."
   },
   {
    "id": "S_14A:40",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…、別に用なんて無いわ。[n]ただ、ここにいたかっただけ」",
-   "en": ""
+   "en": "Izumi: \"[S4]...I don't want anything. I just wanted to be here.\""
   },
   {
    "id": "S_14A:41",
    "box": "story",
    "speaker": "",
    "jp": "　ぶっきらぼうに言い放つ。",
-   "en": ""
+   "en": "She says it curtly."
   },
   {
    "id": "S_14A:42",
@@ -343,35 +343,35 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]そう…か、もし、[n]僕の仕事が終わるのを待っていてくれた[n]のなら悪い事をしたな、と思ってね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I... see. It's just that, if you had been waiting for me to finish my work, I'd have felt bad about it.\""
   },
   {
    "id": "S_14A:43",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]仕事は終わり？」",
-   "en": ""
+   "en": "Izumi: \"[S4]Is your work done?\""
   },
   {
    "id": "S_14A:44",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？　ああ、今日の分はね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Oh, yes. Today's share of it.\""
   },
   {
    "id": "S_14A:45",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]なら、私は帰るわ」",
-   "en": ""
+   "en": "Izumi: \"[S4]Then I'm going home.\""
   },
   {
    "id": "S_14A:46",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、泉君」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, Izumi-kun.\""
   },
   {
    "id": "S_14A:47",
@@ -383,7 +383,7 @@
     "＃２ＣＢ●「S4お疲れ。また明日」"
    ],
    "jp": "「そこまで一緒に帰らないかい？」[n]「お疲れ。また明日」",
-   "en": ""
+   "en": "\"Won't you walk with me part of the way?\"[n]\"Good work today. See you tomorrow.\""
   },
   {
    "id": "S_14A:48",
@@ -393,7 +393,7 @@
     "＃２ＣＡ"
    ],
    "jp": "泉「[S4]…、そうね。いいわ」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Right. All right.\""
   },
   {
    "id": "S_14A:49",
@@ -405,28 +405,28 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "泉「[S4]…、さよなら」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Goodbye.\""
   },
   {
    "id": "S_14A:50",
    "box": "story",
    "speaker": "",
    "jp": "　龍居のそっけない返事に、[n]しばらくの沈黙を挟んでそれだけ[n]言うと生徒会室を出ていった。",
-   "en": ""
+   "en": "At Tatsui's offhand reply she is silent for a time. Then she says that one word and leaves the student council room."
   },
   {
    "id": "S_14A:51",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…？[n]何か悪い事でも言ったかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...? Did I say something wrong?\""
   },
   {
    "id": "S_14A:52",
    "box": "story",
    "speaker": "",
    "jp": "　泉の行動に龍居は[n]首をかしげるばかりであった。",
-   "en": ""
+   "en": "Izumi's behavior leaves Tatsui utterly puzzled."
   },
   {
    "id": "S_14A:53",
@@ -439,7 +439,7 @@
     "校門前"
    ],
    "jp": "　校門前",
-   "en": ""
+   "en": "The school gate."
   },
   {
    "id": "S_14A:54",
@@ -449,98 +449,98 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "龍居「[S4]君と一緒に[n]帰るなんて初めてだね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]This is the first time we've walked home together, isn't it?\""
   },
   {
    "id": "S_14A:55",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...\""
   },
   {
    "id": "S_14A:56",
    "box": "story",
    "speaker": "",
    "jp": "　いろいろと話題を振ってみる[n]龍居だが、どうも泉は[n]聞いていないようだ。",
-   "en": ""
+   "en": "Tatsui tries one topic after another, but Izumi doesn't seem to be listening."
   },
   {
    "id": "S_14A:57",
    "box": "story",
    "speaker": "",
    "jp": "龍居（無理に誘っちゃったかな？）",
-   "en": ""
+   "en": "Tatsui: (Perhaps I shouldn't have pressed her to come?)"
   },
   {
    "id": "S_14A:58",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が話のネタをもう一度[n]探し始めた時、泉が口を開いた。",
-   "en": ""
+   "en": "Tatsui is just starting to hunt for something else to talk about when Izumi speaks."
   },
   {
    "id": "S_14A:59",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]百合沢さんは？」",
-   "en": ""
+   "en": "Izumi: \"[S4]Where's Yurisawa-san?\""
   },
   {
    "id": "S_14A:60",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Pardon?\""
   },
   {
    "id": "S_14A:61",
    "box": "story",
    "speaker": "",
    "jp": "　突然の話題に龍居は戸惑う。",
-   "en": ""
+   "en": "The sudden change of topic throws Tatsui."
   },
   {
    "id": "S_14A:62",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織君？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun?\""
   },
   {
    "id": "S_14A:63",
    "box": "story",
    "speaker": "",
    "jp": "　泉がうなずく。",
-   "en": ""
+   "en": "Izumi nods."
   },
   {
    "id": "S_14A:64",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]えーと、今日は[n]私用で帰るって…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Let me see... She said she had something to do and went home early today...\""
   },
   {
    "id": "S_14A:65",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]そう…、それじゃ。[n]私、こっちだから」",
-   "en": ""
+   "en": "Izumi: \"[S4]I see... Well, then. I go this way.\""
   },
   {
    "id": "S_14A:66",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、また明日」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Right. See you tomorrow.\""
   },
   {
    "id": "S_14A:67",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]さよなら」",
-   "en": ""
+   "en": "Izumi: \"[S4]Goodbye.\""
   },
   {
    "id": "S_14A:68",
@@ -550,21 +550,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　夕日に泉の後ろ姿が映える。",
-   "en": ""
+   "en": "Izumi's retreating figure stands out against the setting sun."
   },
   {
    "id": "S_14A:69",
    "box": "story",
    "speaker": "",
    "jp": "　それを眺めながら龍居は[n]ぼそっとつぶやいた。",
-   "en": ""
+   "en": "Watching her go, Tatsui murmurs to himself."
   },
   {
    "id": "S_14A:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あの白衣…、[n]いつも着ているのかな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That lab coat... Does she wear it all the time, I wonder...?\""
   }
  ]
 }

@@ -14,63 +14,63 @@
     "敦也"
    ],
    "jp": "　休み時間　龍居の教室",
-   "en": ""
+   "en": "Break time. Tatsui's classroom."
   },
   {
    "id": "S_22A:2",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]よお、龍居。[n]こんな話聞いた事あるか？」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Yo, Tatsui. Have you heard the story that's going around?\""
   },
   {
    "id": "S_22A:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm?\""
   },
   {
    "id": "S_22A:4",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]なんでもな、最近、[n]翠麗ちゃんがいろいろと『悪い事』を[n]してまわっている、ってはなし」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Seems that lately Tsuiri-chan's been going around doing all sorts of 'bad things'.\""
   },
   {
    "id": "S_22A:5",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだ？それ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's that about?\""
   },
   {
    "id": "S_22A:6",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]いや、あくまでも噂なんだけどさ[W60]学食のパンは買い占める。[W40]トラップを[n]仕掛けては一般生徒を引っかける…、[W70][n]と、悪逆非道の限りを尽くしている[n]らしい」",
-   "en": ""
+   "en": "Atsuya: \"[S4]Well, it's only a rumor, man, but [W60]she buys up all the bread in the cafeteria. [W40]She sets traps and catches innocent students in 'em... [W70]They say there's no end to her unspeakable evil.\""
   },
   {
    "id": "S_22A:7",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]こりゃまた、ずいぶん[n]子供じみた『悪逆非道』だな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well, that's a rather childish sort of 'unspeakable evil'...\""
   },
   {
    "id": "S_22A:8",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]しかし、バカにできんぜ。[n]最近は翠麗ちゃんの人気、[n]下降気味だし」",
-   "en": ""
+   "en": "Atsuya: \"[S4]It's no joke, though, man. Tsuiri-chan's popularity's been slipping lately.\""
   },
   {
    "id": "S_22A:9",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ふ～む…、見逃せないか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm... Then we can't let it pass.\""
   },
   {
    "id": "S_22A:10",
@@ -84,7 +84,7 @@
     "生徒会室"
    ],
    "jp": "　昼休み　生徒会室",
-   "en": ""
+   "en": "Lunch break. The student council room."
   },
   {
    "id": "S_22A:11",
@@ -94,119 +94,119 @@
     "はなだのテーマ"
    ],
    "jp": "花田「[S4]会長はん、悪いねんけどな…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Prez-han, I hate to do this to ya, but...\""
   },
   {
    "id": "S_22A:12",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なにか？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes?\""
   },
   {
    "id": "S_22A:13",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]あ～、翠麗はんのぉ…事[n]なんやけどね」",
-   "en": ""
+   "en": "Hanada: \"[S4]Uhhh, it's about... Tsuiri-han, y'see.\""
   },
   {
    "id": "S_22A:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]翠麗君が何か？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What about Tsuiri-kun?\""
   },
   {
    "id": "S_22A:15",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]え～と、やね。最近…翠麗はん、良くない噂が…ね。ありますやろ？」",
-   "en": ""
+   "en": "Hanada: \"[S4]Well, it's like this. Lately... there's these rumors 'bout Tsuiri-han. Not so nice ones. Ya know the ones?\""
   },
   {
    "id": "S_22A:16",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...\""
   },
   {
    "id": "S_22A:17",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]それでぇ…やね、[n]うちの番組のリポーターをやね…、[n]まあ、その…」",
-   "en": ""
+   "en": "Hanada: \"[S4]So, uhhh... y'see, 'bout her bein' the reporter on our show... well, I mean...\""
   },
   {
    "id": "S_22A:18",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]辞めてもらいたい…と」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You would like her to step down... is that it?\""
   },
   {
    "id": "S_22A:19",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]察してもらえると[n]うれしいですわ」",
-   "en": ""
+   "en": "Hanada: \"[S4]I'm mighty glad ya can read between the lines.\""
   },
   {
    "id": "S_22A:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しかし、翠麗君がやったという[n]確かな証拠はないんだ。[n]偽者の可能性だってある」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But there is no solid proof that Tsuiri-kun did any of it. It could even be an impostor.\""
   },
   {
    "id": "S_22A:21",
    "box": "story",
    "speaker": "",
    "jp": "（ん？　偽者？）",
-   "en": ""
+   "en": "(Hm? An impostor?)"
   },
   {
    "id": "S_22A:22",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]まあ、会長はんのおっしゃる事も分かりますけどね。うちら[n]イメージ商売なもんで…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Well, I see what ya're sayin', Prez-han. But we're in the image business, so...\""
   },
   {
    "id": "S_22A:23",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…、分かったよ。[n]伝えておこう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Very well. I shall let her know.\""
   },
   {
    "id": "S_22A:24",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]よろしくお願いしますぅ。[n]ほな…あ」",
-   "en": ""
+   "en": "Hanada: \"[S4]Much obliged to ya. Well, I'll be off then... Ah.\""
   },
   {
    "id": "S_22A:25",
    "box": "story",
    "speaker": "",
    "jp": "　扉の前に立っている翠麗。[n]元気がなさげだ。",
-   "en": ""
+   "en": "Tsuiri is standing at the door. She looks dejected."
   },
   {
    "id": "S_22A:26",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]翠麗君…！　いつから…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tsuiri-kun...! How long have you...\""
   },
   {
    "id": "S_22A:27",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]リポーターをクビってとこから」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Since the part about Tsuiri getting fired.\""
   },
   {
    "id": "S_22A:28",
@@ -216,7 +216,7 @@
     "S0T　花田は慌てて弁解する。E"
    ],
    "jp": "花田「[S4]あ…っ、クビやのうて、その…、あれ、そう！、ちょっとお休みして[n]もらお、思うてな…」",
-   "en": ""
+   "en": "Hanada: \"[S4]Ah... n-nah, not firin', it's, uh... that's it! I was just thinkin' we'd have ya take a little break...\""
   },
   {
    "id": "S_22A:29",
@@ -226,21 +226,21 @@
     "S0T　翠麗、力なく微笑む。E"
    ],
    "jp": "翠麗「[S4]い、でス。このごろ、[n]翠麗良くない噂あるでス。[n]しょうがないでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]It... is okay. These days there are bad rumors about Tsuiri. It cannot be helped.\""
   },
   {
    "id": "S_22A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]翠麗君…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tsuiri-kun...\""
   },
   {
    "id": "S_22A:31",
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]あー…、ほな、また」",
-   "en": ""
+   "en": "Hanada: \"[S4]Uhhh... well, see ya.\""
   },
   {
    "id": "S_22A:32",
@@ -250,21 +250,21 @@
     "ついりのテーマ"
    ],
    "jp": "　花田は生徒会室を出ていった。",
-   "en": ""
+   "en": "Hanada leaves the student council room."
   },
   {
    "id": "S_22A:33",
    "box": "story",
    "speaker": "",
    "jp": "　龍居、翠麗に近寄り肩に手を置く。",
-   "en": ""
+   "en": "Tatsui goes over to Tsuiri and puts a hand on her shoulder."
   },
   {
    "id": "S_22A:34",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]翠麗君、元気だして」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Cheer up, Tsuiri-kun.\""
   },
   {
    "id": "S_22A:35",
@@ -274,21 +274,21 @@
     "S0T　翠麗、龍居を見つめて…E"
    ],
    "jp": "翠麗「[S4]会長さん…、みんな翠麗のこと[n]嫌いになっちゃたでスか…。[W120][n]みんな翠麗のこと、いやな目で見るでス　翠麗、何もしてないでス…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President... does everybody hate Tsuiri now...? [W120]Everybody looks at Tsuiri with nasty eyes. Tsuiri did not do anything...\""
   },
   {
    "id": "S_22A:36",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大丈夫、大丈夫だよ。[n]そうだ。パトロールをしてみよう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's all right. Everything is all right. I know, let's go on a patrol.\""
   },
   {
    "id": "S_22A:37",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]パトロール？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Patrol?\""
   },
   {
    "id": "S_22A:38",
@@ -298,21 +298,21 @@
     "翠麗"
    ],
    "jp": "龍居「[S4]ああ、当の本人に覚えがない[n]のなら、他の人間がやった、[n]という事になる」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. If you yourself have no memory of doing it, it follows that somebody else did.\""
   },
   {
    "id": "S_22A:39",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]他の？[n]　それって翠麗の偽者ですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Somebody else? You mean an impostor of Tsuiri?\""
   },
   {
    "id": "S_22A:40",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そのとおりだ。さて…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Precisely. Now then...\""
   },
   {
    "id": "S_22A:41",
@@ -326,7 +326,7 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "「とりあえずその辺りを回ってみよう」「学食に行ってみよう」[n]「校庭の辺りを見まわってみよう」",
-   "en": ""
+   "en": "\"Let's just take a walk around.\"[n]\"Let's go to the cafeteria.\"[n]\"Let's patrol around the schoolyard.\""
   },
   {
    "id": "S_22A:42",
@@ -340,28 +340,28 @@
     "わたり廊下Ａ"
    ],
    "jp": "翠麗「[S4]ニセモノ、いないでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]The impostor is not anywhere.\""
   },
   {
    "id": "S_22A:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]う～む、[n]ただ歩き回ってもダメか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hmmm, so simply walking around won't do.\""
   },
   {
    "id": "S_22A:44",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、お腹すいたでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri is hungry.\""
   },
   {
    "id": "S_22A:45",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]しょうがない。[n]学食にでも行くか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It can't be helped. Shall we go to the cafeteria?\""
   },
   {
    "id": "S_22A:46",
@@ -376,28 +376,28 @@
     "学食"
    ],
    "jp": "　学食",
-   "en": ""
+   "en": "The cafeteria."
   },
   {
    "id": "S_22A:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]何、食べる？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What would you like to eat?\""
   },
   {
    "id": "S_22A:48",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、アンパンがいいでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri would like anpan!\""
   },
   {
    "id": "S_22A:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょっと待ってて」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wait here a moment.\""
   },
   {
    "id": "S_22A:50",
@@ -407,56 +407,56 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　列もまばらになった売店に向かう。",
-   "en": ""
+   "en": "He heads for the snack counter, where the line has thinned out."
   },
   {
    "id": "S_22A:51",
    "box": "story",
    "speaker": "",
    "jp": "　すでにピークを過ぎているせいか、[n]パンは人気薄のものしかない。",
-   "en": ""
+   "en": "Perhaps because the rush is already over, only the less popular kinds of bread are left."
   },
   {
    "id": "S_22A:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]えーと、これとこれと…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Let's see, this one and this one...\""
   },
   {
    "id": "S_22A:53",
    "box": "story",
    "speaker": "",
    "jp": "　パンを携えて龍居が戻ってくる。",
-   "en": ""
+   "en": "Tatsui comes back carrying the bread."
   },
   {
    "id": "S_22A:54",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい、アンパン」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here you are. Anpan.\""
   },
   {
    "id": "S_22A:55",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]アリガトでス。あ、おかね」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Thank you! Oh, the money.\""
   },
   {
    "id": "S_22A:56",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕のおごりでいいよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It's my treat.\""
   },
   {
    "id": "S_22A:57",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]うれしいでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri is happy!\""
   },
   {
    "id": "S_22A:58",
@@ -466,56 +466,56 @@
     "（はむ。→パンをかじった音）"
    ],
    "jp": "龍居「[S4]翠麗くんはアンパンが[n]好きなのかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do you like anpan, Tsuiri-kun?\""
   },
   {
    "id": "S_22A:59",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗、日本来て、[n]始めてアンパン食べたです。[n]アンパン、おいしいでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri came to Japan and ate anpan for the first time. Anpan is delicious!\""
   },
   {
    "id": "S_22A:60",
    "box": "story",
    "speaker": "",
    "jp": "　はむはむはむ…。[n]一心不乱にアンパンを食べる翠麗。",
-   "en": ""
+   "en": "Munch, munch, munch... Tsuiri eats her anpan with single-minded devotion."
   },
   {
    "id": "S_22A:61",
    "box": "story",
    "speaker": "",
    "jp": "ふと、その動きが止まった。[n]アンパンはまだ半分ほど残っている。",
-   "en": ""
+   "en": "Suddenly, she stops moving. About half of the anpan is still left."
   },
   {
    "id": "S_22A:62",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうしたの？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's the matter?\""
   },
   {
    "id": "S_22A:63",
    "box": "story",
    "speaker": "",
    "jp": "　何かを見ているようだ。[n]視線を前方に固定したまま動かない。",
-   "en": ""
+   "en": "She seems to be looking at something. Her eyes are fixed straight ahead, and she doesn't move."
   },
   {
    "id": "S_22A:64",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さん、あれ…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President, over there...\""
   },
   {
    "id": "S_22A:65",
    "box": "story",
    "speaker": "",
    "jp": "　と、指差す先を目で追う。",
-   "en": ""
+   "en": "His eyes follow her pointing finger."
   },
   {
    "id": "S_22A:66",
@@ -526,147 +526,147 @@
     "ニセ翠麗　ゴマカス"
    ],
    "jp": "龍居「[S4]…あ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Ah.\""
   },
   {
    "id": "S_22A:67",
    "box": "story",
    "speaker": "",
    "jp": "　そこには、（少々、目が鋭いような気がするが）翠麗がもう一人いた。",
-   "en": ""
+   "en": "There stands another Tsuiri (although her eyes do seem a little sharper)."
   },
   {
    "id": "S_22A:68",
    "box": "story",
    "speaker": "",
    "jp": "　その（ニセ）翠麗はこちらに気付いていないのか、売店まで進むと堂々と残りのパン全てが入ったケースを持ち上げた",
-   "en": ""
+   "en": "Perhaps this (fake) Tsuiri hasn't noticed them: she walks up to the snack counter and boldly lifts the case with all the remaining bread."
   },
   {
    "id": "S_22A:69",
    "box": "story",
    "speaker": "",
    "jp": "（ニセ）翠麗「[S4]このパンは翠麗が[n]ただでもらうです」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Tsuiri takes this bread for free.\""
   },
   {
    "id": "S_22A:70",
    "box": "story",
    "speaker": "",
    "jp": "　そう言うと（ニセ）翠麗は[n]駆け出した。",
-   "en": ""
+   "en": "With that, the (fake) Tsuiri breaks into a run."
   },
   {
    "id": "S_22A:71",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]待てェい！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haaalt!\""
   },
   {
    "id": "S_22A:72",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は（ニセ）翠麗の前に[n]立ちふさがる。",
-   "en": ""
+   "en": "Tatsui plants himself in front of the (fake) Tsuiri."
   },
   {
    "id": "S_22A:73",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]あなた、ダレですカ！[n]翠麗、許さないですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Who are you!? Tsuiri will not forgive you!\""
   },
   {
    "id": "S_22A:74",
    "box": "story",
    "speaker": "",
    "jp": "（ニセ）翠麗「[S4]しまった」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Oh no.\""
   },
   {
    "id": "S_22A:75",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれ、きみは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wait, you're...\""
   },
   {
    "id": "S_22A:76",
    "box": "story",
    "speaker": "",
    "jp": "　確かに、翠麗と同じような服に[n]髪型をしてはいるが、[n]身長、体型、何よりも顔が違う。",
-   "en": ""
+   "en": "True, her clothes and her hair are like Tsuiri's, but her height, her build and, above all, her face are different."
   },
   {
    "id": "S_22A:77",
    "box": "story",
    "speaker": "",
    "jp": "　切れ長の目。[n]透けるように白い肌。[n]何よりも無理して翠麗を真似たこの声。",
-   "en": ""
+   "en": "Long, narrow eyes. Skin so fair it is almost translucent. And above all, this voice, straining to imitate Tsuiri."
   },
   {
    "id": "S_22A:78",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]きみ…いや、[n]おまえ、華月だろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You there, miss... No. You're Kazuki, aren't you?\""
   },
   {
    "id": "S_22A:79",
    "box": "story",
    "speaker": "",
    "jp": "　そう言われた途端に、真っ赤に[n]なった頬を龍居は見逃さない。",
-   "en": ""
+   "en": "The moment he says it, her cheeks turn bright red. This does not escape Tatsui."
   },
   {
    "id": "S_22A:80",
    "box": "story",
    "speaker": "",
    "jp": "（ニセ）翠麗「[S4]なななな！[n]なに言うですか！[n]翠麗は翠麗ですよ！」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Wh-wh-wh-what! What are you saying! Tsuiri is Tsuiri!\""
   },
   {
    "id": "S_22A:81",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]こっちが翠麗でス！[n]アナタ、ニセモノでス！[n]訴えるですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]This one here is Tsuiri! You are a fake! Tsuiri will sue you!\""
   },
   {
    "id": "S_22A:82",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]っていうか…、華月、[n]恥ずかしくない？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Actually... Kazuki, aren't you embarrassed?\""
   },
   {
    "id": "S_22A:83",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]…クッ！」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]...Kh!\""
   },
   {
    "id": "S_22A:84",
    "box": "story",
    "speaker": "",
    "jp": "　ニセ翠麗…いや、華月は[n]脱兎のごとく逃げ出した。",
-   "en": ""
+   "en": "The Fake Tsuiri... no, Kazuki, bolts like a rabbit."
   },
   {
    "id": "S_22A:85",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]追うぞ、翠麗くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]After her, Tsuiri-kun!\""
   },
   {
    "id": "S_22A:86",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ハイでス！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yes!\""
   },
   {
    "id": "S_22A:87",
@@ -679,7 +679,7 @@
     "＃４Ｃ●「S4校庭か！？」"
    ],
    "jp": "「玄関の方だ！」[n]「渡り廊下の方か？」[n]「校庭か！？」",
-   "en": ""
+   "en": "\"To the entrance!\"[n]\"To the covered walkway, maybe?\"[n]\"The schoolyard!?\""
   },
   {
    "id": "S_22A:88",
@@ -691,196 +691,196 @@
     "校庭"
    ],
    "jp": "　校庭",
-   "en": ""
+   "en": "The schoolyard."
   },
   {
    "id": "S_22A:89",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…と、ただ校庭に出てきても[n]意味がないか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...Well, I suppose there's no point in simply coming out to the schoolyard.\""
   },
   {
    "id": "S_22A:90",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]無駄足ふんだですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]We came for nothing?\""
   },
   {
    "id": "S_22A:91",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いや、まだ無駄足と決まった[n]わけでは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]No, we can't say for certain yet that it was for nothing...\""
   },
   {
    "id": "S_22A:92",
    "box": "story",
    "speaker": "",
    "jp": "　その時、向こうの方で女生徒の[n]悲鳴が上がった。",
-   "en": ""
+   "en": "Just then, girls' screams ring out in the distance."
   },
   {
    "id": "S_22A:93",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]なんだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's that?\""
   },
   {
    "id": "S_22A:94",
    "box": "story",
    "speaker": "",
    "jp": "　見ると、女生徒のスカートを[n]まくりあげながら何者かがこちらに[n]駆けてくる。",
-   "en": ""
+   "en": "They look, and somebody comes running their way, yanking girls' ribbons undone as she goes."
   },
   {
    "id": "S_22A:95",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]スカートめくりとは、[n]また古風な」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Undoing ribbons? How old-fashioned.\""
   },
   {
    "id": "S_22A:96",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]あっ」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Ah!\""
   },
   {
    "id": "S_22A:97",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれは」",
-   "en": ""
+   "en": "Tatsui: \"[S4]That's...\""
   },
   {
    "id": "S_22A:98",
    "box": "story",
    "speaker": "",
    "jp": "　頭には２個のおだんご、[n]チャイナ風の服…。",
-   "en": ""
+   "en": "Two buns on her head, Chinese-style clothes..."
   },
   {
    "id": "S_22A:99",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]翠麗がいるでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri is over there!\""
   },
   {
    "id": "S_22A:100",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]待てェい！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haaalt!\""
   },
   {
    "id": "S_22A:101",
    "box": "story",
    "speaker": "",
    "jp": "　龍居はニセ翠麗の前に立ちふさがる。",
-   "en": ""
+   "en": "Tatsui plants himself in front of the Fake Tsuiri."
   },
   {
    "id": "S_22A:102",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]あなた、ダレですカ！[n]翠麗、許さないですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Who are you!? Tsuiri will not forgive you!\""
   },
   {
    "id": "S_22A:103",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]しまった」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Oh no.\""
   },
   {
    "id": "S_22A:104",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれ、きみは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wait, you're...\""
   },
   {
    "id": "S_22A:105",
    "box": "story",
    "speaker": "",
    "jp": "　確かに、翠麗と同じような服に[n]髪型をしてはいるが、[n]身長、体型、何よりも顔が違う。",
-   "en": ""
+   "en": "True, her clothes and her hair are like Tsuiri's, but her height, her build and, above all, her face are different."
   },
   {
    "id": "S_22A:106",
    "box": "story",
    "speaker": "",
    "jp": "　切れ長の目。[n]透けるように白い肌。[n]何よりも無理して翠麗を真似たこの声。",
-   "en": ""
+   "en": "Long, narrow eyes. Skin so fair it is almost translucent. And above all, this voice, straining to imitate Tsuiri."
   },
   {
    "id": "S_22A:107",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]きみ…いや、[n]おまえ、華月だろ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You there, miss... No. You're Kazuki, aren't you?\""
   },
   {
    "id": "S_22A:108",
    "box": "story",
    "speaker": "",
    "jp": "　そう言われた途端に、真っ赤に[n]なった頬を龍居は見逃さない。",
-   "en": ""
+   "en": "The moment he says it, her cheeks turn bright red. This does not escape Tatsui."
   },
   {
    "id": "S_22A:109",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]なななな！[n]なに言うですか！[n]翠麗は翠麗ですよ！」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Wh-wh-wh-what! What are you saying! Tsuiri is Tsuiri!\""
   },
   {
    "id": "S_22A:110",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]こっちが翠麗でス！[n]アナタ、ニセモノでス！[n]訴えるですヨ！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]This one here is Tsuiri! You are a fake! Tsuiri will sue you!\""
   },
   {
    "id": "S_22A:111",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]っていうか…、華月、[n]恥ずかしくない？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Actually... Kazuki, aren't you embarrassed?\""
   },
   {
    "id": "S_22A:112",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]…クッ！」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]...Kh!\""
   },
   {
    "id": "S_22A:113",
    "box": "story",
    "speaker": "",
    "jp": "　ニセ翠麗…いや、華月は[n]脱兎のごとく逃げ出した。",
-   "en": ""
+   "en": "The Fake Tsuiri... no, Kazuki, bolts like a rabbit."
   },
   {
    "id": "S_22A:114",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]追うぞ、翠麗くん！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]After her, Tsuiri-kun!\""
   },
   {
    "id": "S_22A:115",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ハイでス！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yes!\""
   },
   {
    "id": "S_22A:116",
@@ -893,7 +893,7 @@
     "＃４Ｄ●「S4食堂か！？」"
    ],
    "jp": "「玄関の方だ！」[n]「渡り廊下の方か？」[n]「食堂か！？」",
-   "en": ""
+   "en": "\"To the entrance!\"[n]\"To the covered walkway, maybe?\"[n]\"The cafeteria!?\""
   },
   {
    "id": "S_22A:117",
@@ -905,35 +905,35 @@
     "昇降口"
    ],
    "jp": "　玄関",
-   "en": ""
+   "en": "The entrance."
   },
   {
    "id": "S_22A:118",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]あ！　あそこでス！！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Ah! Over there!!\""
   },
   {
    "id": "S_22A:119",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]待て！　華月！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Stop! Kazuki!!\""
   },
   {
    "id": "S_22A:120",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]わたくしは翠麗ですぅ～」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Why, I am Tsuiri, of courrrse!\""
   },
   {
    "id": "S_22A:121",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]真似っこ、やめるでス！！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Stop copying Tsuiri!!\""
   },
   {
    "id": "S_22A:122",
@@ -945,7 +945,7 @@
     "＃４Ｅ●「S4屋上だ！！」"
    ],
    "jp": "「渡り廊下の方か？」[n]「屋上だ！！」",
-   "en": ""
+   "en": "\"To the covered walkway, maybe?\"[n]\"The roof!!\""
   },
   {
    "id": "S_22A:123",
@@ -956,28 +956,28 @@
     "わたり廊下Ａ"
    ],
    "jp": "　渡り廊下",
-   "en": ""
+   "en": "The covered walkway."
   },
   {
    "id": "S_22A:124",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ネタはばれてるんだ！！[n]いいかげんにしないか！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Your cover is blown!! Won't you give it up already!!\""
   },
   {
    "id": "S_22A:125",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]お兄様なんかに[n]つかまらないですぅ～」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Tsuiri will never be caught by the likes of dear Brotherrr!\""
   },
   {
    "id": "S_22A:126",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]あ、待つですヨ！！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Ah, you wait!!\""
   },
   {
    "id": "S_22A:127",
@@ -990,7 +990,7 @@
     "＃４Ｅ●「S4屋上だ！！」"
    ],
    "jp": "「玄関か！？」[n]「食堂か！？」[n]「屋上だ！！」",
-   "en": ""
+   "en": "\"The entrance!?\"[n]\"The cafeteria!?\"[n]\"The roof!!\""
   },
   {
    "id": "S_22A:128",
@@ -1001,21 +1001,21 @@
     "＃４Ｃ　校庭"
    ],
    "jp": "　校庭",
-   "en": ""
+   "en": "The schoolyard."
   },
   {
    "id": "S_22A:129",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれ？　どこだ？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm? Where is she?\""
   },
   {
    "id": "S_22A:130",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]見失ったでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]We lost her.\""
   },
   {
    "id": "S_22A:131",
@@ -1028,7 +1028,7 @@
     "＃４Ｄ●「S4食堂か！？」"
    ],
    "jp": "「玄関の方だ！」[n]「渡り廊下の方か？」[n]「食堂か！？」",
-   "en": ""
+   "en": "\"To the entrance!\"[n]\"To the covered walkway, maybe?\"[n]\"The cafeteria!?\""
   },
   {
    "id": "S_22A:132",
@@ -1039,35 +1039,35 @@
     "学食"
    ],
    "jp": "　食堂",
-   "en": ""
+   "en": "The cafeteria."
   },
   {
    "id": "S_22A:133",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]あ！　なにしてるですカ！？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Ah! What are you doing!?\""
   },
   {
    "id": "S_22A:134",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]翠麗は盗みが[n]大好きですぅ～」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Tsuiri just looooves to steal!\""
   },
   {
    "id": "S_22A:135",
    "box": "story",
    "speaker": "",
    "jp": "　ニセ翠麗が売店のパンを[n]奪い去っていく。",
-   "en": ""
+   "en": "The Fake Tsuiri makes off with the bread from the snack counter."
   },
   {
    "id": "S_22A:136",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ウソ言っちゃだめですヨ！！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]You must not tell lies!!\""
   },
   {
    "id": "S_22A:137",
@@ -1079,7 +1079,7 @@
     "＃４Ｅ●「S4屋上だ！！」"
    ],
    "jp": "「渡り廊下の方か？」[n]「屋上だ！！」",
-   "en": ""
+   "en": "\"To the covered walkway, maybe?\"[n]\"The roof!!\""
   },
   {
    "id": "S_22A:138",
@@ -1090,91 +1090,91 @@
     "敦也"
    ],
    "jp": "　屋上",
-   "en": ""
+   "en": "The roof."
   },
   {
    "id": "S_22A:139",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さあ、もう逃げ場はないぞ。[n]なぜ、そんな事をするんだ！？[n]華月！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now then, there's nowhere left to run. Why are you doing this!? Kazuki!!\""
   },
   {
    "id": "S_22A:140",
    "box": "story",
    "speaker": "ニセ翠麗",
    "jp": "ニセ翠麗「[S4]フッフッフ…。[n]ばれてしまっては仕方ありませんわね。[W120]そのとおり！[n]　わたくしは華月ですわ！！」",
-   "en": ""
+   "en": "Fake Tsuiri: \"[S4]Heh heh heh... Now that I am found out, it cannot be helped. [W120]Quite so! It is I, Kazuki!!\""
   },
   {
    "id": "S_22A:141",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]一目見た瞬間から[n]分かっている！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I knew that from the very first glance!\""
   },
   {
    "id": "S_22A:142",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]う…っ。[n]　結構、自信作でしたのよ…」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Urk... And I was so very proud of this costume...\""
   },
   {
    "id": "S_22A:143",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そんな事より、なぜ、[n]そんな事をして、翠麗くんを[n]困らせようとするんだ！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Never mind that. Why do such a thing? Why try to make trouble for Tsuiri-kun!!\""
   },
   {
    "id": "S_22A:144",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]そうでス！　ひどいでス！！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yes! So mean!!\""
   },
   {
    "id": "S_22A:145",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]フン！　アイドル気取りの[n]お調子者と、[W60]躍らされている方々の[n]頭を冷やしてさしあげようと[n]しただけですわ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Hmph! I merely wished to cool the heads of that show-off playing at being an idol, [W60]and of all those who dance to her tune!\""
   },
   {
    "id": "S_22A:146",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]なんか、ファンがメジャーに[n]なっていくアイドルを一人占めしたくてやったみたいな行動だな」",
-   "en": ""
+   "en": "\"[S4]Man, sounds like a fan who wants an idol all to herself, now that the idol's hitting the big time.\""
   },
   {
    "id": "S_22A:147",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]誰！？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Who is there!?\""
   },
   {
    "id": "S_22A:148",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]敦也！？　いつのまに！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Atsuya!? Since when have you been here!?\""
   },
   {
    "id": "S_22A:149",
    "box": "story",
    "speaker": "敦也",
    "jp": "敦也「[S4]華月ちゃんもさあ、[n]実のところ翠麗ちゃんの事、[n]気になってんじゃない？[W120][n]そのコスプレも良く出来てるしさ」",
-   "en": ""
+   "en": "Atsuya: \"[S4]C'mon, Kazuki-chan. Truth is, you're kinda interested in Tsuiri-chan yourself, aren't you? [W120]I mean, that's some quality cosplay.\""
   },
   {
    "id": "S_22A:150",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]適当な事、言わないで！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Do not talk such nonsense!!\""
   },
   {
    "id": "S_22A:151",
@@ -1184,14 +1184,14 @@
     "二藤"
    ],
    "jp": "二藤「[S4]ん～。でも、やっぱりこれは[n]ちょっとどうか、と思うね」",
-   "en": ""
+   "en": "Nito: \"[S4]Hmmm. But y'know, I do think this is kinda out of line.\""
   },
   {
    "id": "S_22A:152",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]二藤！？」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Nito!?\""
   },
   {
    "id": "S_22A:153",
@@ -1201,21 +1201,21 @@
     "一ノ瀬"
    ],
    "jp": "一ノ瀬「[S4]見損ないました…」",
-   "en": ""
+   "en": "Ichinose: \"[S4]I thought better of you...\""
   },
   {
    "id": "S_22A:154",
    "box": "story",
    "speaker": "華月",
    "jp": "華月「[S4]一ノ瀬まで！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Even you, Ichinose!!\""
   },
   {
    "id": "S_22A:155",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]と言う訳で、華月が悪い！！[n]好きなら好きとはっきり言う！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And so, Kazuki is in the wrong!! If you like her, say plainly that you like her!\""
   },
   {
    "id": "S_22A:156",
@@ -1225,28 +1225,28 @@
     "翠麗"
    ],
    "jp": "華月「[S4]勝手に結論を出さないで下さい！[W60]ええい、もう！！[n]みんなでよってたかって！[n]出でよ！！　我がしもべ！！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Pray do not draw your own conclusions! [W60]Ohhh, enough!! All of you, ganging up on me! Come forth!! My minions!!\""
   },
   {
    "id": "S_22A:157",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]会長さん！！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President!!\""
   },
   {
    "id": "S_22A:158",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ソルブラスト、出動！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Solblast, move out!!\""
   },
   {
    "id": "S_22A:159",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]おー！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yaaay!\""
   },
   {
    "id": "S_22A:160",
@@ -1261,35 +1261,35 @@
     "屋上"
    ],
    "jp": "　放課後　屋上",
-   "en": ""
+   "en": "After school. The roof."
   },
   {
    "id": "S_22A:161",
    "box": "story",
    "speaker": "",
    "jp": "　翠麗が龍居の方をじっと見詰めながらニヤニヤ（？）している。",
-   "en": ""
+   "en": "Tsuiri is gazing at Tatsui with a grin (?) on her face."
   },
   {
    "id": "S_22A:162",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕がどうかしたかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Is something the matter with me?\""
   },
   {
    "id": "S_22A:163",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]ウフフ。翠麗、うれしいでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Hee hee. Tsuiri is happy.\""
   },
   {
    "id": "S_22A:164",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]どうして？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Why is that?\""
   },
   {
    "id": "S_22A:165",
@@ -1299,56 +1299,56 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "翠麗「[S4]会長さんは始めから翠麗のこと[n]信じてくれたです。みんな、[n]うたがってたのに…」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Mr. President believed in Tsuiri from the beginning. Everybody else had doubts...\""
   },
   {
    "id": "S_22A:166",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]当然じゃないか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]But of course I did.\""
   },
   {
    "id": "S_22A:167",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]大事な隊員だから、ですカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Because Tsuiri is an important team member?\""
   },
   {
    "id": "S_22A:168",
    "box": "story",
    "speaker": "",
    "jp": "　ほんの少しの沈黙の後、[n]龍居は口を開いた。",
-   "en": ""
+   "en": "After the briefest of silences, Tatsui speaks."
   },
   {
    "id": "S_22A:169",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]翠麗くんだから、だよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Because you're Tsuiri-kun.\""
   },
   {
    "id": "S_22A:170",
    "box": "story",
    "speaker": "",
    "jp": "　その言葉を聞いた途端、[n]翠麗は龍居に飛びつき、[n]そして力の限り抱きしめてきた。",
-   "en": ""
+   "en": "The moment she hears those words, Tsuiri leaps at Tatsui and hugs him with all her might."
   },
   {
    "id": "S_22A:171",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]おい！　翠麗くん！？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hey! Tsuiri-kun!?\""
   },
   {
    "id": "S_22A:172",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]うれしいでス！[n]翠麗、ホントにうれしいでス！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]So happy! Tsuiri is really, really happy!\""
   }
  ]
 }

@@ -84,6 +84,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 佐藤 | Ms. Sato | | also as speaker's label | |
 | 鈴木 | Mr. Suzuki | | also as speaker's label | |
 | 司書 | Librarian | | male, no name | |
+| 司書さん | the librarian | | no honorific on a job | Librarian-san |
+| 食堂の人 | Cafeteria Worker / cafeteria worker | | | |
 | 書記 | Secretary | | | |
 | ニセ翠麗 | Fake Tsuiri | | Kazuki in disguise, S_22A | |
 | 叶先生 | Mr. Kanae | | science teacher, head of discipline | |
@@ -104,7 +106,7 @@ Labels for the rest: 全員 Everyone, 生徒 Student, 女生徒 Schoolgirl, 食�
 | 図書室 / 図書館 | library | | | |
 | 保健室 | nurse's office | | | |
 | 学食 / 食堂 | cafeteria | | | dining hall |
-| 渡り廊下 / わたり廊下 | covered walkway | | | |
+| 渡り廊下 / わたり廊下 | covered walkway | | plain 廊下 is always "corridor" | |
 | 踊り場 | landing | | stair landing; the word is a clue in S_24B | |
 | 格闘部 / 格闘技部 | Martial Arts Club | | | |
 | 新体操部 | Rhythmic Gymnastics Club | | | |
@@ -116,6 +118,17 @@ Labels for the rest: 全員 Everyone, 生徒 Student, 女生徒 Schoolgirl, 食�
 | 黒バラ会 | Black Rose Society | | | |
 | 中華のジャック | Jack's Chinese | | restaurant | |
 | ベニーズ | Benny's | | family restaurant, parody of Denny's | |
+| 第３校舎 | School Building 3 | | | |
+| 中庭 | courtyard | | 校庭 is schoolyard | |
+| 欠席届 / 欠席届け | absence note | | | |
+| 激辛カレーパン | Extra-Hot Curry Bun | | also on the bag drawn in EG_199 | |
+| 校庭 | schoolyard / yard | | | |
+| 屋上 | roof / rooftop | | | |
+| 化学室 | chemistry room | | | |
+| 準備室 | preparation room / back room | | | |
+| 運営本部 | headquarters | | sports festival | |
+| 情報伝達研究会 | Information Transmission Society | | | |
+| マスメディア研究委員会 | Mass Media Research Committee | | | |
 
 ## Team, gear and catchphrases
 | JP | EN | max | notes | Avoid |
@@ -142,6 +155,18 @@ Labels for the rest: 全員 Everyone, 生徒 Student, 女生徒 Schoolgirl, 食�
 | 学園のアイドル | school idol | | | |
 | ハリセン | paper fan | | giant paper fan | |
 | 体育祭 | sports festival / Sports Festival | | | |
+| エキシビジョンレース | exhibition race | | | |
+| 強化スーツ | power suit | | | |
+| 戦闘メカ | battle mech | | | |
+| マジックハンド | grabber | | on Kazuki's robots | magic hand |
+| 私設警備隊 | private guard | | | |
+| 果たし状 | letter of challenge | | | |
+| 幽霊部員 | ghost member | | | |
+| 修行の旅 | training journey | | | |
+| 学園公認アイドル | Official School Idol | | | |
+| 十一目チャーハン | Eleven-Treasure Fried Rice | | one more than the usual ten | |
+| 偽者 | impostor | | ニセ as a prefix: fake | |
+| かなだらい | washtub | | falls on heads, slapstick | |
 | 騎馬戦 | cavalry battle | | | |
 | トトカルチョ | betting pool | | | |
 | 裏庭 | back garden | | | |
