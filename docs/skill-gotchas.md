@@ -22,3 +22,4 @@
 - `translation.md` §Review: ask the story reviewers to check branches that share an answer: a repeated scene translated from one branch can stop fitting the other branch's question.
 - `graphics.md` §Edit and re-import: 3x5 pixel letters: V needs its last two rows on one column (else U), K its middle rows open (else H), and a slant breaks H, K, M and Y; upright reads better.
 - `graphics.md` §Edit and re-import: text over a photograph: cover the old lettering with a shifted copy of the photo itself, not an inpaint.
+- `graphics.md` §Edit and re-import: before clearing a sprite sheet area, scan the EXE for sprite records (x, y, u, v, w, h) that point into it: a shared glyph (the % of the hit rates) sat among the name plates and no test noticed.

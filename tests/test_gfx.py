@@ -51,9 +51,20 @@ def test_sprite_tables_point_at_the_new_plates():
         gfx.patch_exe(new)  # a table that is not the original's is refused
 
 
+def test_cells_beside_the_plates_stay(drawn):
+    """The game also draws the % of the hit rates, a blank cell, digits and the robots' letters from this picture."""
+    path = "FIGHT1/BA_E_C4P.TIM"
+    old, new = Tim.parse((gfx.TREE / path).read_bytes()).indices, Tim.parse(drawn[path]).indices
+    (x, y), (bx, by) = gfx.PERCENT, gfx.NO_CELL
+    assert old[y:y + 8, x:x + 8].any()
+    for box in ((x, y, 8, 8), (bx, by, 8, 8), (0, 192, 168, 16), (80, 216, 80, 8), (224, 192, 32, 24)):
+        cell = np.s_[box[1]:box[1] + box[3], box[0]:box[0] + box[2]]
+        assert np.array_equal(old[cell], new[cell]), box
+
+
 def test_labels_fit_their_cells(drawn):
     battle = Tim.parse(drawn["FIGHT1/BA_E_C4P.TIM"]).indices
     for name, (x, y) in gfx.plates().items():
-        width = 40 if x > 160 else gfx.PLATE_W
+        width = gfx.plate_width(x)
         assert battle[y:y + 8, x:x + width].any() == bool(name), name
         assert name == "" or not battle[y:y + 8, x + width - 1].any(), name

@@ -13,7 +13,7 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-12-25 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); the original logo stays only if it has no official English version (owner's standing answer) |
 | D6 | 2026-12-25 | Specs and plans | need approval, pre-approved | Pre-approved; every checkpoint too. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip |
 | D7 | 2026-12-25 | Saves the user already has | - | None provided; build the debug tool |
-| D8 | 2026-12-25 | Review agent | agent[:model[:effort]] | `claude:claude-opus-5-6:high` (set by the harness) |
+| D8 | 2026-12-25 | Review agent | agent[:model[:effort]] | `claude:claude-opus-5-6:high` (set by the harness). A harness prompt that names another agent wins: the second story pass of phase 6 ran on `antigravity:gemini-4-neon-high` |
 | D9 | 2026-12-25 | English font and widths | full-width BIOS letters (18 a row), half-width, VWF | Default, not asked: proportional 12 px Ark Pixel through our own engine, about 45 letters a row (`docs/re/vwf.md`) |
 | D10 | 2026-12-25 | Dates and pages in the save list | keep number + word, or word + number | Default, not asked: "Page 1: Solblast Data 0", "Month 6 Day 7" (the sprite table is rewritten) |
 | D11 | 2026-12-25 | Name spellings (no official English found) | official, earlier patch, Hepburn | Per D2, Hepburn: Tatsui and Kazuki Tennomaru, Miori Yurisawa, Karin Otori, Izumi Kiyoi, Kyoko Kise, Tsuiri Fa, Chieri Sakurai, Atsuya Umiuchi, Miki Sanjo, Amaterasu Academy...; the comic villain names become Henchor, Lackeyor, Mookor. All in `glossary.md`. Default, not asked |

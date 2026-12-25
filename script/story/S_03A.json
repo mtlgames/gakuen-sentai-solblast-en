@@ -38,7 +38,7 @@
    "box": "story",
    "speaker": "",
    "jp": "　しばらくの沈黙の後、[n]敦也が口を開いた。",
-   "en": "After a long silence, Atsuya opens his mouth."
+   "en": "After a long silence, Atsuya speaks up."
   },
   {
    "id": "S_03A:5",
@@ -80,7 +80,7 @@
    "box": "story",
    "speaker": "",
    "jp": "　視線を空に向けたまま敦也が口を開いた。",
-   "en": "His eyes still on the sky, Atsuya opens his mouth."
+   "en": "His eyes still on the sky, Atsuya speaks again."
   },
   {
    "id": "S_03A:11",
@@ -224,7 +224,7 @@
    "box": "story",
    "speaker": "花田",
    "jp": "花田「[S4]あ、ちょう、待ってーな！[n]　あんたら事件起こしてくれんと、うちら商売上がったりなんやで！[W132][n]　そーゆうんも会長はんの仕事ちゃうんかー！！こらあー、まてー！！[n]人の話し聞かんかー！！」",
-   "en": "Hanada: \"[S4]Ah, hey, hold it, will ya! If you lot don't cause us some incidents, we're goin' outta business here! [W132]Ain't that part of the Prez's job, too!? Heeey! Get back heeere!! Listen when folks are talkin' to ya!!\""
+   "en": "Hanada: \"[S4]Ah, hey, hold it, will ya! If you lot don't cause us some incidents, we're goin' outta business here! [W132]Ain't that part of Prez-han's job, too!? Heeey! Get back heeere!! Listen when folks are talkin' to ya!!\""
   },
   {
    "id": "S_03A:30",
@@ -258,7 +258,7 @@
     "＃２Ｃ●「S4おっと、美織君が待ってるな」"
    ],
    "jp": "「花田君…か」[n]「敦也…、に何か頼まれていたかな？」「おっと、美織君が待ってるな」",
-   "en": "\"Hanada-kun... hm?\"[n]\"Atsuya... Did he ask me for something?\"[n]\"Whoops, Miori-kun is waiting for me.\""
+   "en": "\"Hanada-kun... hm?\"[n]\"Atsuya... Did he ask me for something?\"[n]\"Ah, Miori-kun is waiting for me.\""
   },
   {
    "id": "S_03A:34",

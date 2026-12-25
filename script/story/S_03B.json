@@ -79,7 +79,7 @@
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]大丈夫。[n]こんなこともあろうかと、だよ」",
-   "en": "Tatsui: \"[S4]Quite all right. I came prepared, 'just in case something like this should happen'.\""
+   "en": "Tatsui: \"[S4]Quite all right. 'I thought something like this might happen, so...' you know.\""
   },
   {
    "id": "S_03B:11",
@@ -365,7 +365,7 @@
    "box": "story",
    "speaker": "",
    "jp": "　テンションの上がってきた花田を制すように声が飛んできた。",
-   "en": "As Hanada works herself up, a voice comes flying in as if to hold her back."
+   "en": "As Hanada works herself up, a voice comes flying in to cut her off."
   },
   {
    "id": "S_03B:47",
@@ -393,7 +393,7 @@
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]フン、天王丸龍居、ようやく来たか。[n]だが貴様１人で何が…」",
-   "en": "Sanjo: \"[S4]Hmph. Tatsui Tennomaru, you have come at last. But what can the likes of you do al...\""
+   "en": "Sanjo: \"[S4]Hmph. Tatsui Tennomaru, you have come at last. But what can the likes of you do alone...\""
   },
   {
    "id": "S_03B:51",

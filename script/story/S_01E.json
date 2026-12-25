@@ -429,7 +429,7 @@
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君にはソルレッドを[n]やってもらおう」[X][W20]",
-   "en": "Tatsui: \"[S4]You, I should like to be Sol Red.\"[X][W20]"
+   "en": "Tatsui: \"[S4]I should like you to be Sol Red.\"[X][W20]"
   },
   {
    "id": "S_01E:58",
@@ -486,7 +486,7 @@
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]よろしくお願いします」",
-   "en": "Chieri: \"[S4]I look forward to working with you.\""
+   "en": "Chieri: \"[S4]Nice to meet you.\""
   },
   {
    "id": "S_01E:65",

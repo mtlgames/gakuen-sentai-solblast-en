@@ -45,7 +45,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 黄瀬京子 | Kyoko Kise | | Sol Yellow, female, 3-D, アタシ | |
 | 黄瀬 | Kise | | | |
 | 京子 | Kyoko | | | Kyouko |
-| 花翠麗 | Tsuiri Fa | | Sol Green, female, 1-F, Chinese exchange student | Cuili, Suirei |
+| 花翠麗 | Tsuiri Fa | | Sol Green, female, 1-F, Chinese exchange student | Cuili, Suirei, Tsuirii, Tsuili |
 | 翠麗 | Tsuiri | | calls herself by name | Cuili, Suirei, Tsuirii, Tsuili |
 | ツイリィ | Tsuiree | | her stage name, S_10D 79 only | |
 | 桜井智恵理 | Chieri Sakurai | | Sol Pink, female, 1-G | |

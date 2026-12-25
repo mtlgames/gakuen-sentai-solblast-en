@@ -12,6 +12,8 @@ time (`python -X utf8 tools/gfx.py` writes PNGs to `work/gfx/en`); `tests/test_g
 missing there. What each says is in the code; choices that are not a plain translation: `docs/decisions.md` D13.
 Two sprite tables in the EXE changed with them (`gfx.patch_exe`): the second cell of the stat label 学力 at 0x800AA3D6, and the
 battle name plates (heroes 0x800B0380: u, v, width in 8 px; enemies 0x800B03CC: 22 rows of 7 cells; blank cell 160,192).
+Cell 160,200 of the battle picture is the % of the hit rates (59 sprite records in the EXE), so the plates leave x 160-167
+free from y 192 on. Row 7 of the enemies is テシターM, HENCHOR M.
 
 | File | Where | Japanese |
 |---|---|---|

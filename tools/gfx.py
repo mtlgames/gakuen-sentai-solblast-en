@@ -345,11 +345,11 @@ def lod05():
 
 def lod06():
     p = Page("LOD/LOD06.TIM")
-    p.clear((79, 20, 246, 64), (10, 121, 64, 161), (24, 158, 45, 166), (160, 148, 175, 154), fill=WHITE)
+    p.clear((79, 20, 246, 64), (10, 121, 64, 161), (24, 158, 45, 166), (45, 161, 57, 162), (160, 148, 175, 154), fill=WHITE)
     p.clear((88, 64, 120, 92), (100, 92, 120, 106), (115, 106, 172, 118), (125, 118, 172, 130), (138, 130, 172, 151), fill=WHITE)
     p.text("Karin's special move No. 3:\n\"Karin Jet\"", (246, 26), 11, "sans", align="right", xscale=.93)
     p.text("FWOOOSH", (134, 86), 13, angle=-50, bold=3)
-    p.text("Buncha lies,\nthe lot\nof 'em!", (36, 116), 9, leading=.9)
+    p.text("Buncha lies,\nthe lot\nof 'em!", (36, 114), 9, leading=1.05)
     return p.build()
 
 
@@ -370,17 +370,26 @@ def lod09():
 def lod10():
     p = Page("LOD/LOD10.TIM")
     p.clear((194, 55, 256, 118), (199, 118, 256, 137), (203, 137, 256, 162), (18, 94, 47, 164), fill=WHITE)
-    p.text("Don't hair-\nbands do\nthis to ya\nif your\nhair's long?", (223, 58), 9, xscale=.97)
+    p.text("Don't head-\nbands do\nthis when\nya wear 'em\ntoo long?", (223, 58), 9, xscale=.95, leading=1.15)
     p.text("Uh-oh...\ngotta fix\nthis...", (27, 104), 10, xscale=.97)
     return p.build()
 
 
 def lod11():
     p = Page("LOD/LOD11.TIM")
-    p.clear((0, 40, 19, 242), (19, 40, 32, 80), (19, 80, 26, 106), (19, 106, 22, 242), (111, 40, 126, 112), (205, 44, 238, 96),
+    a = np.asarray(p.im).astype(int)
+    blue = a[:, :, 2] - a[:, :, 0] > 30
+    p.clear((0, 40, 19, 242), (19, 40, 32, 76), (19, 106, 22, 242), (111, 40, 126, 112), (205, 44, 238, 96),
             (216, 96, 238, 134), fill=WHITE)
-    for box in ((26, 78, 33, 88), (26, 88, 29, 100)):  # beside the elbow, whose own lines are blue
-        p.erase(box, dark(75), WHITE)
+    # beside the elbow: white up to the sleeve, but for its outline (1 px) and the pencil line over it (up to 4 px, grey)
+    old = np.zeros(a.shape[:2], np.uint8)
+    for y in range(76, 106):
+        edge = next(x for x in range(19, 48) if blue[y, x:x + 4].all())
+        old[y, 19:edge - 1] = 255
+        if y < 84:
+            line = np.arange(edge - 5, edge - 1)
+            old[y, line[a[y, line].max(1) >= 90]] = 0
+    p.paint(Image.fromarray(old), WHITE)
     p.text("Hey,\nTatsui...\nour\nschool\npool's got\nno water\nslide...", (27, 128), 10, xscale=.95)
     p.text("Is that\nreally\nworth\ncrying\nabout?", (232, 50), 10)
     return p.build()
@@ -452,17 +461,47 @@ def pattern():
     return t
 
 
+# the red star on the curry bag, traced: tips and the corners between them, and the pale spot on it
+STAR = [(82, 124), (83, 134), (92.5, 129), (92, 138), (102.7, 135.5), (100, 141), (114.4, 136.8), (107, 144.6), (122.3, 149.6),
+        (110.6, 154.6), (112, 164.5), (102.3, 162), (109.4, 176.8), (90, 163.8), (87.7, 174.5), (81.5, 163.8), (69.8, 176.5),
+        (67.3, 158.8), (56, 163.8), (60.7, 155.5), (46.5, 152), (58, 145), (53, 137.6), (64, 138.5), (62.3, 132), (69, 134.7),
+        (69.4, 125), (75.6, 133.4)]
+SHINE = [(73, 133), (83, 134.5), (88.5, 135), (93.5, 143), (93, 149.5), (84, 150), (80, 142), (76, 138)]
+
+
 def curry():
     p = Page("CHR7/EG_199.TIM")
-    box = (50, 128, 122, 168)
-    a = np.asarray(p.im.crop(box)).astype(int)
-    yellow = Image.fromarray(((a[:, :, 0] > 190) & (a[:, :, 1] > 150) & (a[:, :, 2] < 110)).astype(np.uint8) * 255)
-    grown = spread(yellow, 1)
-    p.heal(ImageChops.lighter(grown, ImageChops.offset(grown, 1, 1)), box[:2])
-    box = (76, 162, 120, 192)
-    a = np.asarray(p.im.crop(box)).astype(int)
-    white = spread(Image.fromarray(((a.min(2) > 200)).astype(np.uint8) * 255), 1)
-    p.heal(ImageChops.lighter(white, ImageChops.offset(white, 1, 1)), box[:2])
+    size, big = p.im.size, 8
+
+    def area(points):
+        m = Image.new("L", (size[0] * big, size[1] * big))
+        ImageDraw.Draw(m).polygon([(x * big, y * big) for x, y in points], 255)
+        return m
+
+    def small(m):
+        return m.resize(size, Image.BOX)
+
+    star, face = area(STAR), area(STAR)
+    for _ in range(big * 5 // 4 // 2):
+        face = face.filter(ImageFilter.MinFilter(5))
+    clean = Image.new("RGB", size, (8, 0, 82))
+    clean.paste((205, 0, 41), (0, 0), small(face))
+    clean.paste((222, 131, 164), (0, 0), ImageChops.multiply(small(area(SHINE)), small(face)))
+
+    # the old letters with their shadow: inside the star they give way to the traced star, outside to what lies around it
+    a = np.asarray(p.im).astype(int)
+    yellow = (a[:, :, 0] > 190) & (a[:, :, 1] > 150) & (a[:, :, 2] < 110)
+    white = a.min(2) > 200
+    old = np.zeros(a.shape[:2], np.uint8)
+    old[128:168, 50:122] = yellow[128:168, 50:122] * 255
+    kana = np.zeros_like(old)
+    kana[162:192, 78:120] = white[162:192, 78:120] * 255
+    old, kana = (spread(Image.fromarray(m), px).point(lambda v: 255 if v else 0) for m, px in ((old, 2), (kana, 1)))
+    old, kana = (ImageChops.lighter(m, ImageChops.lighter(ImageChops.offset(m, 1, 1), ImageChops.offset(m, 1, 2))) for m in (old, kana))
+    inside = small(star).point(lambda v: 255 if v > 127 else 0)
+    p.paint(ImageChops.subtract(kana, inside), (148, 198, 0))
+    p.heal(ImageChops.subtract(old, kana))
+    p.paint(ImageChops.multiply(ImageChops.lighter(old, kana), inside), clean)
     for colour, d in ((BLACK, 1), ((255, 239, 0), 0)):
         p.text("EXTRA\nHOT!", (87 + d, 134 + d), 9, "sans", colour, angle=-12, weight=700, leading=.85)
     for colour, d in ((BLACK, 1), (WHITE, 0)):
@@ -518,18 +557,24 @@ def schedule():
 
 
 # Plates in the battle picture: heroes are one strip (the EXE holds x, y, cells of 8 px), enemies are cells of 8x8.
-PLATE_W = 56
 HEROES = ["SOL RED", "SOL BLUE", "SOL YELLOW", "SOL GREEN", "SOL PINK", "SOL ORANGE", "SOL WHITE", "CAPTAIN D", "CAPTAIN ACE"]
-ENEMIES = {"MOOKOR": (0, 3, 4, 5), "LACKEYOR": (1,), "HENCHOR": (2, 6, 7), "SHIDO": (20,)}  # rows of the cell table
+ENEMIES = {"MOOKOR": (0, 3, 4, 5), "LACKEYOR": (1,), "HENCHOR": (2, 6), "HENCHOR M": (7,), "SHIDO": (20,)}  # rows of the cell table
 HERO_TABLE, ENEMY_TABLE, ENEMY_ROWS, NO_CELL = 0x800B0380, 0x800B03CC, 22, (160, 192)
+PERCENT = (160, 200)  # the % of the hit rates: 59 sprites in the EXE draw this cell
 
 
 def plates():
-    """{name: (x, y)} in the battle picture. The robots' letters at the right edge, y 192-223, stay."""
-    spots = [(160, 136 + 8 * i) for i in range(11)]
+    """{name: (x, y)} in the battle picture. The robots' letters at the right edge, y 192-223, stay, and so does the column
+    x 160-167 beside them: the blank cell and PERCENT."""
+    spots = [(160 if i < 7 else 168, 136 + 8 * i) for i in range(11)]
     out = dict(zip([*HEROES, "LACKEYOR", "HENCHOR"], spots))
-    out["MOOKOR"], out["SHIDO"], out[""] = (216, 136), (216, 144), (216, 152)
+    out["MOOKOR"], out["SHIDO"], out[""], out["HENCHOR M"] = (216, 136), (216, 144), (216, 152), (216, 160)
     return out
+
+
+def plate_width(x):
+    """The plates in the right-hand column have 40 px, the others 56."""
+    return 40 if x == 216 else 56
 
 
 def battle():
@@ -540,14 +585,12 @@ def battle():
     core[np.isin(core, (17, 18, 19, 20, 21, 22, 23, 31))] = 30
     for (row, col), word in BATTLE.items():
         icon(idx, (32 * col, 24 * row), blank, word, (23, 23, 23, 19, 19), 31)
-    keep = idx[192:216, 224:256].copy()
-    idx[136:224, 160:256] = 0
-    idx[192:216, 224:256] = keep
+    idx[136:192, 160:256] = idx[192:224, 168:224] = idx[216:224, 224:256] = 0
     idx[208:216, 88:160] = idx[216:224, 72:80] = 0  # three names the game never draws
     for name, (x, y) in plates().items():
         if name:
             m = pixel_word(name, (1, 1, 1), (1, 2, 1, 1, 1))
-            cell = np.zeros((8, 40 if x > 160 else PLATE_W), np.uint8)
+            cell = np.zeros((8, plate_width(x)), np.uint8)
             stamp(cell, m, 1, 1, (103, 103, 97, 97, 97), 47)
             idx[y:y + 8, x:x + cell.shape[1]] = cell
     t.indices = idx
@@ -560,7 +603,9 @@ def guard_labels():
     idx = t.indices
     idx[248:256, 0:64] = 0
     for i, word in enumerate(("DEF", "IRON", "SUB", "COV")):
-        m = pixel_word(word, (1, 1, 1) if len(word) > 3 else (1, 2, 1), (1, 2, 1, 2, 1))
+        cols = (1, 1, 1) if len(word) > 3 else (1, 2, 1)
+        letters = [pixel_word(c, (1, 1, 1) if c == "V" else cols, (1, 2, 1, 2, 1)) for c in word]  # a V with a flat foot is a U
+        m = np.hstack([np.pad(a, ((0, 0), (0, 1))) for a in letters])[:, :-1]
         x = 16 * i + (16 - m.shape[1]) // 2
         for j, k in zip(*np.nonzero(m)):
             idx[248 + j, x + k] = 1
@@ -588,14 +633,14 @@ def patch_exe(exe):
     at = plates()
     for i, name in enumerate(HEROES):
         expect(HERO_TABLE + 6 * i + 4, 6)
-        put(HERO_TABLE + 6 * i, *at[name], PLATE_W // 8)
+        put(HERO_TABLE + 6 * i, *at[name], plate_width(at[name][0]) // 8)
     for row in range(ENEMY_ROWS):
         name = next((n for n, rows in ENEMIES.items() if row in rows), None)
         for i in range(7):
             cell = ENEMY_TABLE + 28 * row + 4 * i
             u, v = at[name or ""]
             if name:
-                put(cell, *((u + 8 * i, v) if i < (5 if u > 160 else 7) else at[""]))
+                put(cell, *((u + 8 * i, v) if i < plate_width(u) // 8 else at[""]))
             elif (get(cell), get(cell + 2)) == NO_CELL:
                 put(cell, *at[""])
     return bytes(new)
