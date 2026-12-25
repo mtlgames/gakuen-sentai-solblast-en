@@ -26,31 +26,33 @@ local function copy(a)
 end
 
 local shown = 0
-local function show(id, addr)
+local function show(id, addr, cov)
   copy(addr)
   S.open_box(BUF, SPEED or 1)
   S.sleep(1)
   local file, row, n = id:gsub("[^%w]", "_"), 0, 0
   while S.r16(S.BOXBUSY) ~= 0 do
     local r = S.r16(ROW)
-    if r ~= row then row = r; if r >= 2 then L.shot(string.format("%s_r%d.png", file, r)) end end
+    if r ~= row then row = r; if not NOSHOTS and r >= 2 then L.shot(string.format("%s_r%d.png", file, r)) end end
     n = n + 1
     if n > 4000 then error("box never finished: " .. id .. " " .. S.where(), 0) end
     S.sleep(1)
   end
   S.sleep(3)
-  L.shot(file .. "_end.png")
+  if not NOSHOTS then L.shot(file .. "_end.png") end
   L.log("TEXT " .. id .. " rows=" .. (S.r16(ROW) + 1))
+  if cov then L.log(string.format("TEXT %08X", cov)) end
   shown = shown + 1
 end
 
 local function view(list)
-  local loaded, ops
+  local loaded, fno, ops
   for id in list:gmatch("[^,%s]+") do
     if not loaded or (id:match("^S_") and id:sub(1, 5) ~= loaded) then
       loaded = id:match("^(S_%w+)") or "S_12A"        -- an EXE string needs some story file for its box
+      fno = S.file_no(loaded)
       S.party(true); S.date(6, 7, 0)
-      S.story(S.file_no(loaded))
+      S.story(fno)
       -- the script itself fades in and draws the box frame: let it get to its first box, unless a battle comes first
       for _, e in ipairs(S.parse()) do
         if e.op == "P" then break end      -- S_26A: the text shows without the frame
@@ -64,13 +66,14 @@ local function view(list)
       L.log("FILE " .. loaded .. " boxes=" .. #ops)
     end
     if id:match("^0x") then
-      show(id, tonumber(id))
+      local a = tonumber(id)
+      show(id, a, a)
     else
       local a, b = id:match(":(%d+)%-?(%d*)$")
       if id:match(":all$") then a, b = 1, #ops end
       a = tonumber(a); b = tonumber(b) or a
       if not a or a < 1 or b > #ops then error("no text " .. id .. ": the file has " .. #ops .. " boxes", 0) end
-      for n = a, b do show(loaded .. ":" .. n, S.r32(S.CODE) + ops[n]) end
+      for n = a, b do show(loaded .. ":" .. n, S.r32(S.CODE) + ops[n], 0x01000000 + fno * 0x10000 + n) end
     end
   end
 end

@@ -69,6 +69,14 @@ def test_wrap_keeps_the_words_and_the_limit():
         vwf.wrap("W" * 60)
 
 
+def test_wrap_avoids_one_word_last_line():
+    w = vwf.wrap("Morning, before assembly. The student council room.")
+    assert w == "Morning, before assembly. The student[n]council room."
+    assert max(vwf.rows(w)) <= vwf.WIDTH
+    w2 = vwf.wrap("The file is damaged and can't be loaded. Start anyway?[n]Yes[x144]No")
+    assert w2 == "The file is damaged and can't be loaded.[n]Start anyway?[n]Yes[x144]No"
+
+
 def test_answers_keep_the_row_of_the_cursor():
     s = windows.exe_string("0x800110B4")
     assert exetext.layout(s, "Create it?[n]Yes[x144]No") == "Create it?[n][n]Yes[x144]No"

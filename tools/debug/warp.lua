@@ -90,6 +90,12 @@ local function bpick(i, state)
   w16(CUR, i); sleep(3); key("circle", 8)
   if state then wait(bstate(state), string.format("battle state %x", state), 1500); sleep(25) end
 end
+local function focus_unit(u)
+  local ux, uy = r16(0x80194760 + 8 * u), r16(0x80194762 + 8 * u)
+  w16(0x80189F38, ux); w16(0x80189F3A, uy)
+  w16(0x80189F46, ux); w16(0x80189F48, uy)
+  w16(CUR, u); sleep(15)
+end
 local function place()  -- put every unit on a free cell; ends at "is this formation OK?"
   local dirs, k = { "up", "up", "left", "down", "down", "right" }, 0
   while r16(S.BATTLE) ~= 0x82 do
@@ -124,17 +130,82 @@ function SCENES.bt_status() to_command(); bpick(3, 0x7C) end
 function SCENES.bt_cursor_type() to_command(); bpick(4, 0x85) end
 function SCENES.bt_support() to_command(); bpick(1, 0x18) end
 function SCENES.bt_support_act() SCENES.bt_support(); key("circle", 8); sleep(40) end   -- the unit in its guard pose
+function SCENES.bt_guard_all()
+  to_units(); power()
+  -- 1=DEF, 2=IRON, 3=SUB, 4=COV (target 0 + 4); shown over units 0..3 simultaneously
+  for u = 0, 3 do w16(0x801948D2 + 0x34 * u, u + 1) end
+  sleep(30)
+end
+function SCENES.bt_plate_heroes()
+  to_units(); power()
+  for u = 0, 4 do focus_unit(u); sleep(10); L.shot(string.format("p_hero_%d.png", u)) end
+end
+local function enemy_plate(file, n, month, tag)
+  to_units(file, n, month); power()
+  focus_unit(0); bpick(0, 0xC); bpick(0, 0x21); bpick(1, 0x33); sleep(20)
+  local cnt = r16(S.ENEMIES)
+  for k = 0, math.min(cnt - 1, 4) do
+    focus_unit(6 + k); sleep(10); L.shot(string.format("%s_e%d.png", tag, k))
+  end
+end
+function SCENES.bt_enemy_lackeyor() enemy_plate("S_01E", 1, 4, "lackeyor") end
+function SCENES.bt_enemy_mookor() enemy_plate("S_02B", 1, 6, "mookor") end
+function SCENES.bt_enemy_henchor() enemy_plate("S_14B", 1, 12, "henchor") end
+function SCENES.curry_bag() run_box("S_17A", 177) end
+function SCENES.credits_roll()
+  local f = S.file_no("S_10A")
+  w16(S.FILE, f); w16(S.ENDING, f - 43); w16(S.CREDITS, 0); w16(S.MODE, 4)
+  ok = mode_is(4)
+  local n, shot = 0, 0
+  while r16(S.CREDITS) ~= 4 do
+    n = n + 1
+    if n > 12000 then error("timeout waiting for credits_roll", 0) end
+    if r16(S.CREDITS) == 3 and n % 220 == 100 then
+      shot = shot + 1
+      L.shot(string.format("cred_%02d.png", shot))
+    end
+    coroutine.yield()
+  end
+  sleep(30); L.shot(string.format("cred_%02d.png", shot + 1))
+end
 function SCENES.bt_attack()to_command(); bpick(0, 0x21) end
 -- Cells are 24 units deep: a unit in row 5 (front) has the normal attacks and its first set of specials, in row 6 (back)
 -- the second set.
 local function row_of(unit, row) w16(0x80194762 + 8 * unit, 24 * row + 12) end
+local function solo_battle(file, n, month, tag)
+  run_battle(file, n, month)
+  place()
+  sleep(20); w16(CUR, 0); sleep(2); key("circle")
+  wait(bstate(9), "unit choice", 3000); sleep(30)
+  power()
+  L.shot(tag .. "_unit.png")
+  row_of(0, 5); w16(0x800C6B78, 0); bpick(0, 0xC); row_of(0, 5); w16(0x800C6B78, 0); bpick(0, 0x21); bpick(2, 0x3E); sleep(20); L.shot(tag .. "_sp_f.png")
+  key("cross", 12); wait(bstate(0x21), "back to atk", 600); sleep(15)
+  if tag ~= "karin" then
+    bpick(1, 0x33); sleep(25); L.shot(tag .. "_enemy.png")
+    key("cross", 12); wait(bstate(0x21), "back to atk e", 600); sleep(15)
+  else
+    bpick(0, 0x26); sleep(15); key("circle", 8); sleep(30); L.shot(tag .. "_enemy.png")
+    key("cross", 12); wait(bstate(0x26), "back to lv", 600); sleep(15)
+    key("cross", 12); wait(bstate(0x21), "back to atk k", 600); sleep(15)
+  end
+  key("cross", 12); wait(bstate(0xC), "back to cmd", 600); sleep(15)
+  row_of(0, 6); w16(0x800C6B78, 1); bpick(0, 0x21); bpick(2, 0x3E); sleep(20); L.shot(tag .. "_sp_b.png")
+end
+function SCENES.bt_plate_orange() solo_battle("S_03B", 1, 11, "orange") end
+function SCENES.bt_plate_cap_ace() solo_battle("S_03D", 1, 11, "cap_ace") end
+function SCENES.bt_plate_white() solo_battle("S_04B", 1, 11, "white") end
+function SCENES.bt_plate_cap_d() solo_battle("S_13B", 1, 1, "cap_d") end
+function SCENES.bt_plate_karin() solo_battle("S_13B", 2, 1, "karin") end
 function SCENES.bt_attack_normal() to_units(); row_of(0, 5); power(); bpick(0, 0xC); bpick(0, 0x21); bpick(0, 0x26) end
 function SCENES.bt_attack_weapon() to_command(); bpick(0, 0x21); bpick(1); sleep(40) end
 -- bt_special_<unit>_<f|b>_<n>: the special-attack list of party unit 0-4 in the front or back row, cursor on entry 0-2
 -- (name, cost, description)
 local function specials(unit, row, n)
-  to_units(); row_of(unit, row == "f" and 5 or 6); power()
-  bpick(unit, 0xC); bpick(0, 0x21); bpick(2, 0x3E)
+  to_units(); power()
+  focus_unit(unit); key("circle", 8); wait(bstate(0xC), "battle state c", 1500); sleep(25)
+  row_of(unit, row == "f" and 5 or 6); w16(0x800C6B78, row == "f" and 0 or 1)
+  bpick(0, 0x21); bpick(2, 0x3E)
   for _ = 1, n do key("up", 12) end
   sleep(20)
 end
@@ -205,6 +276,30 @@ function SCENES.sched_execute_unset() schedule(6, 7); pick(2); sleep(30) end
 function SCENES.sched_train_who() schedule(6, 7); pick(3, 0x12) end
 function SCENES.sched_train_what() schedule(6, 7); pick(3, 0x12); pick(0, 0x18) end
 function SCENES.sched_develop() schedule(6, 7); pick(4, 0x34) end
+function SCENES.stress_menu()
+  -- Boot with --sav work/saves/<case>.mcd: Title > LOAD GAME > slot 1 > yes, then walk menus
+  ok = mode_is(0)
+  key("down", 20); key("circle", 20)
+  wait(at(S.SCHED, 0x6D), "title load slots", 3000); sleep(30); L.shot("s01_title_load.png")
+  key("circle", 20); wait(at(S.SCHED, 0x77), "load confirm", 1500); sleep(30); L.shot("s02_load_confirm.png")
+  key("circle", 20); wait(at(S.SCHED, 4), "loaded schedule", 3000); sleep(30); L.shot("s03_sched_main.png")
+  pick(0, 0x55); L.shot("s04_system.png")
+  key("circle", 20); wait(at(S.SCHED, 0x6D), "save slots", 3000); sleep(30); L.shot("s05_save_slots.png")
+  key("cross", 20); wait(at(S.SCHED, 0x55), "back to system", 1500); sleep(15)
+  key("cross", 20); wait(at(S.SCHED, 4), "back to main", 1500); sleep(15)
+  pick(3, 0x12); L.shot("s06_train_who.png")
+  local count = r16(S.PARTY + 10) >= 0 and 6 or 5
+  for c = 0, count - 1 do
+    pick(c, 0x18); L.shot(string.format("s07_char_%d.png", c))
+    if c == 0 then
+      pick(2, 0x24); L.shot("s08_skill_list.png")
+      key("cross", 20); wait(at(S.SCHED, 0x18), "back to train", 1500); sleep(15)
+    end
+    key("cross", 20); wait(at(S.SCHED, 0x12), "back to who", 1500); sleep(15)
+  end
+  key("cross", 20); wait(at(S.SCHED, 4), "back to main 2", 1500); sleep(15)
+  pick(4, 0x34); L.shot("s09_develop.png")
+end
 
 function SCENES.sched_train_day() schedule(6, 7); pick(3, 0x12); pick(0, 0x18); pick(0, 8) end
 function SCENES.sched_profile_karin() schedule(1, 11, 0, true); pick(3, 0x12); pick(5, 0x18) end
@@ -311,6 +406,13 @@ local function find(name)
 end
 
 local last, stopAt, reached, started
+local seen_cov, last_ptr, cached_file, cached_code, cached_t = {}, 0, -1, 0, nil
+local function log_cov(val)
+  if val and val ~= 0 and not seen_cov[val] then
+    seen_cov[val] = true
+    L.log(string.format("TEXT %08X", val))
+  end
+end
 L.on_frame(function(n)
   if not started and SCENE and SCENE ~= "" then
     started = true
@@ -331,6 +433,42 @@ L.on_frame(function(n)
     end)
   end
   S.step()
+  -- Passive text coverage logging (zero --debugger overhead)
+  if started and S.u8(0x8001BF08 + 3) == 0x27 then
+    local ptr = S.r32(0x800C6B00)
+    if ptr ~= last_ptr and ptr >= 0x80010000 and ptr < 0x80200000 then
+      last_ptr = ptr
+      local mode = r16(S.MODE)
+      local code = S.r32(S.CODE)
+      if mode == 1 and code >= 0x80010000 and ptr >= code and ptr < code + 65000 then
+        local fno = r16(S.FILE)
+        if fno ~= cached_file or code ~= cached_code then
+          cached_file, cached_code, cached_t = fno, code, {}
+          local ok_p, ops = pcall(S.parse)
+          if ok_p then
+            local k = 0
+            for _, e in ipairs(ops) do if e.op == "T" then k = k + 1; cached_t[e.text] = k end end
+          end
+        end
+        local boxn = cached_t and cached_t[ptr - code]
+        if boxn then log_cov(0x01000000 + fno * 0x10000 + boxn) end
+      else
+        log_cov(ptr)
+      end
+    end
+    local mode = r16(S.MODE)
+    if mode == 0 and r16(S.SCHED) == 0x6D then log_cov(0x8019E980) end
+    if mode == 4 and (r16(S.CREDITS) == 3 or r16(S.CREDITS) == 4) then
+      for p = 0, 4 do log_cov(S.r32(0x800AEE38 + 4 * p)) end
+    end
+    if mode == 2 and r16(S.BATTLE) == 0x3E then
+      local u = r16(0x800C6B72)
+      local back = r16(0x800C6B78)
+      local hero = r16(S.PARTY + 2 * u)
+      local idx = (r16(0x800C6B8C) == 1 and hero == 0) and (18 + back) or (hero * 2 + back)
+      if idx >= 0 and idx < 20 then log_cov(0x8019DF80 + idx * 128) end
+    end
+  end
   if TRACE then
     local w = S.where()
     if w ~= lastw then L.log(n .. " " .. w); lastw = w end

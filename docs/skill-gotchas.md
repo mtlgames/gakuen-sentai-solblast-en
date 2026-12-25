@@ -23,3 +23,7 @@
 - `graphics.md` §Edit and re-import: 3x5 pixel letters: V needs its last two rows on one column (else U), K its middle rows open (else H), and a slant breaks H, K, M and Y; upright reads better.
 - `graphics.md` §Edit and re-import: text over a photograph: cover the old lettering with a shifted copy of the photo itself, not an inpaint.
 - `graphics.md` §Edit and re-import: before clearing a sprite sheet area, scan the EXE for sprite records (x, y, u, v, w, h) that point into it: a shared glyph (the % of the hit rates) sat among the name plates and no test noticed.
+- `graphics.md` §Edit and re-import: also check decompiled code for hardcoded `(u, v, w)` sprite coordinates outside sprite tables (`FUN_80059b00` hardcoded `KARIN` at `(216, 160, w=24)` for a solo boss fight where another enemy plate had been placed).
+- `emulator-qa.md` §Visual QA: 320x240 PS1 menu/battle sheets at `--div 1 --cols 3` paired EN|JP become unreadable at sheet scale; use `--zoom 2 --cols 2` (4 tiles per sheet) so small menus and boxes stay legible.
+- `emulator-qa.md` §Visual QA: `qa_gate.py init` snapshots `git ls-files` (excluding `docs/**`, `work/**`, `tests/**`); after `git add`ing new `tools/*.py` scripts, re-run `qa_gate.py init` before checking so the new tracked files don't mark every sheet stale.
+- `emulator-qa.md` §Making long tours and string-viewer runs faster: `pool.py`'s `run_pool()` returns string statuses (`"ok"`, `"skipped"`, `"FAIL <code>"`), not integer exit codes, and `run_cmd(cmd, log, timeout)` takes no `cwd` kwarg.

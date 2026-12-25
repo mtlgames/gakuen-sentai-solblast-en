@@ -1,0 +1,21 @@
+# Strings verified unreachable in game rendering (docs/re/vwf.md): PS1 BIOS memory card manager titles.
+# Written directly into the PS1 memory card block header (verified in work/qa/cover/menus/save_done/memcard1.mcd)
+# and never rendered by game code; PCSX-Redux cannot enter the console BIOS memory card manager screen.
+0x80010B08	PS1 BIOS memory card title (Solblast Data 16); written to card header, never drawn by game code
+0x80010B24	PS1 BIOS memory card title (Solblast Data 15); written to card header, never drawn by game code
+0x80010B40	PS1 BIOS memory card title (Solblast Data 14); written to card header, never drawn by game code
+0x80010B5C	PS1 BIOS memory card title (Solblast Data 13); written to card header, never drawn by game code
+0x80010B78	PS1 BIOS memory card title (Solblast Data 12); written to card header, never drawn by game code
+0x80010B94	PS1 BIOS memory card title (Solblast Data 11); written to card header, never drawn by game code
+0x80010BB0	PS1 BIOS memory card title (Solblast Data 10); written to card header, never drawn by game code
+0x80010BCC	PS1 BIOS memory card title (Solblast Data 9); written to card header, never drawn by game code
+0x80010BE4	PS1 BIOS memory card title (Solblast Data 8); written to card header, never drawn by game code
+0x80010BFC	PS1 BIOS memory card title (Solblast Data 7); written to card header, never drawn by game code
+0x80010C14	PS1 BIOS memory card title (Solblast Data 6); written to card header, never drawn by game code
+0x80010C2C	PS1 BIOS memory card title (Solblast Data 5); written to card header, never drawn by game code
+0x80010C44	PS1 BIOS memory card title (Solblast Data 4); written to card header, never drawn by game code
+0x80010C5C	PS1 BIOS memory card title (Solblast Data 3); written to card header, never drawn by game code
+0x80010C74	PS1 BIOS memory card title (Solblast Data 2); written to card header, never drawn by game code
+0x80010C8C	PS1 BIOS memory card title (Solblast Data 1); written to card header, never drawn by game code
+0x80010CA4	PS1 BIOS memory card title (Solblast Data 0); written to card header, never drawn by game code; verified in memcard1.mcd
+0x8001231C	PS1 BIOS memory card system title (SolblastSys); written to card header, never drawn by game code

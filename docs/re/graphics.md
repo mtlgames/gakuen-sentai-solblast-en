@@ -45,7 +45,7 @@ free from y 192 on. Row 7 of the enemies is テシターM, HENCHOR M.
 | `SCHE1/EYE_C51.TIM` | schedule screen icons, 32x24 cells | 月 日 (date); 月火水木金土日; セーブ 実行 特訓 開発 通常 弱点 特殊 鉄拳 集中 反撃 見切 熱血 改良 兵器 予定; 学 体力 センス 愛 根性 運動 格闘 ヒーロー; スキル |
 | `SCHE1/W_P_C.TIM` | pattern under the story text box (4bpp, 16 palettes) | ソルブラスト, outline lettering |
 | `FIGHT1/BA_E_C4P.TIM` | battle icons, 32x24 cells | 攻撃 移動 終了 通常 行動 防御 武器 必殺 サポート かばう 身代り 合体 鉄壁 能力 はい いいえ |
-| `FIGHT1/BA_E_C4P.TIM` | battle name plates, slanted, 8 px | ソルレッド ソルブルー ソルイエロー テシター ソルグリーン カリン ソルピンク シタッパー ザカーシタッパー ザッカー ソルオレンジ ソルホワイト キャプテンD キャプテンA シド カヅキ サンジョウ キ (NKR_ SJ_ KSR_ N_ stay; テシター カリン カヅキ サンジョウ キ are never drawn, so they are left out) |
+| `FIGHT1/BA_E_C4P.TIM` | battle name plates, slanted, 8 px | ソルレッド ソルブルー ソルイエロー テシター ソルグリーン カリン ソルピンク シタッパー ザカーシタッパー ザッカー ソルオレンジ ソルホワイト キャプテンD キャプテンA シド カヅキ サンジョウ キ (NKR_ SJ_ KSR_ N_ stay; カリン is hardcoded at (216,160, w=24) in `FUN_80059b00` for Karin vs Shido; テシター カヅキ サンジョウ キ are never drawn, so they are left out) |
 | `FIGHT1/EF_P.TIM` | strip at x 0-63, y 248-255 (4bpp) | four labels, 16x8 each, shown over a unit's head while it defends: 防御 鉄壁 身代り かばう (防御 seen in game: scene `bt_support_act`; the order of the last two is read from the pixels) |
 | `CHR7/EG_199.TIM` | curry bag, S_17A only | 激辛 カレー (cut off by the picture's edge) |
 

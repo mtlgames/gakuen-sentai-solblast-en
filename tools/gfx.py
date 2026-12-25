@@ -213,8 +213,12 @@ def icon(idx, cell, blank, word, ink, halo):
         return
     n = len(word)
     cols = (2, 2, 2) if n < 3 else (2, 1, 2) if n < 5 else (1, 2, 1) if n < 6 else (1, 1, 1)
-    m = pixel_word(word, cols, (2, 3, 1, 3, 2) if n < 6 else (1, 4, 1, 4, 1))
-    stamp(idx, m, x + (33 - m.shape[1]) // 2, y + 6, ink, halo)
+    if pixel_word(word, cols).shape[1] > 22:
+        cols = (1, 1, 1)
+    wide = pixel_word(word, cols).shape[1] > 22
+    rows = (1, 2, 1, 2, 1) if wide else (2, 3, 1, 3, 2)
+    m = pixel_word(word, cols, rows)
+    stamp(idx, m, x + (33 - m.shape[1]) // 2, y + (8 if wide else 6), ink, halo)
 
 
 # ---------------------------------------------------------------- the logo
@@ -519,8 +523,8 @@ def curry():
 # ---------------------------------------------------------------- icons and name plates
 SCHEDULE = {  # row, column of the 32x24 cells
     (1, 5): "MON", (1, 6): "TUE", (1, 7): "WED", (2, 0): "THU", (2, 1): "FRI", (2, 2): "SAT", (2, 3): "SUN", (2, 5): "SAVE",
-    (2, 6): "RUN", (2, 7): "TRAIN", (3, 0): "DEVELOP", (3, 1): "NORMAL", (3, 2): "WEAK", (3, 3): "SPECIAL", (3, 4): "IRON|FIST",
-    (3, 5): "FOCUS", (3, 6): "COUNTER", (3, 7): "FORE|SIGHT", (4, 0): "HOT|BLOOD", (4, 1): "UPGRADE", (4, 2): "WEAPON", (4, 4): "PLAN"}
+    (2, 6): "RUN", (2, 7): "TRAIN", (3, 0): "DEV", (3, 1): "NORMAL", (3, 2): "WEAK", (3, 3): "SPECIAL", (3, 4): "IRON|FIST",
+    (3, 5): "FOCUS", (3, 6): "COUNTER", (3, 7): "FORE|SIGHT", (4, 0): "HOT|BLOOD", (4, 1): "UP|GRADE", (4, 2): "WEAPON", (4, 4): "PLAN"}
 STATS = [(0, "STUDY"), (16, "HEALTH"), (48, "SENSE"), (80, "LOVE"), (96, "GUTS"), (128, "SPORTS"), (160, "FIGHT"), (192, "HERO")]
 STUDY_2 = (224, 232)  # the second half of STUDY: the original shares it with the word next to it
 BATTLE = {
@@ -572,10 +576,11 @@ PERCENT = (160, 200)  # the % of the hit rates: 59 sprites in the EXE draw this 
 
 def plates():
     """{name: (x, y)} in the battle picture. The robots' letters at the right edge, y 192-223, stay, and so does the column
-    x 160-167 beside them: the blank cell and PERCENT."""
+    x 160-167 beside them: the blank cell and PERCENT. KARIN stays at (216, 160) where FUN_80059b00 hardcodes u=0xd8 v=0xa0 w=24."""
     spots = [(160 if i < 7 else 168, 136 + 8 * i) for i in range(11)]
     out = dict(zip([*HEROES, "LACKEYOR", "HENCHOR"], spots))
-    out["MOOKOR"], out["SHIDO"], out[""], out["HENCHOR M"] = (216, 136), (216, 144), (216, 152), (216, 160)
+    out["MOOKOR"], out["SHIDO"], out[""] = (216, 136), (216, 144), (216, 152)
+    out["KARIN"], out["HENCHOR M"] = (216, 160), (216, 168)
     return out
 
 

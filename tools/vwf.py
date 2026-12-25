@@ -106,29 +106,97 @@ def rows(text):
     return out + [ink]
 
 
-def wrap(text, limit=WIDTH):
-    """Break rows at spaces (or after a dash) so that none is wider than limit. A word wider than a row is an error."""
-    out, pen = "", 0
-    gap = ""        # blanks not written yet
-    word, w = "", 0  # the word being read, with the tokens inside it
+def _wrap_para(text, limit):
+    """Wrap one paragraph (no [n] or [xN]) at spaces/em-dashes, avoiding a one-word last line when it fits."""
+    items = []  # [(gap, word, w)]
+    gap, word, w = "", "", 0
+
+    def push():
+        nonlocal gap, word, w
+        if w:
+            if w > limit:
+                raise ValueError(f"wider than {limit} px: {word}")
+            items.append((gap, word, w))
+            gap = ""
+        elif word:
+            # standalone trailing token(s) with zero width: attach to previous word or keep as empty-width item
+            if items:
+                g0, wd0, w0 = items[-1]
+                items[-1] = (g0, wd0 + word, w0)
+            else:
+                items.append((gap, word, 0))
+                gap = ""
+        word, w = "", 0
+
+    for token, p in pieces(text):
+        if token:
+            word += f"[{p}]"
+        else:
+            for c in p:
+                if c == " ":
+                    push()
+                    gap += c
+                else:
+                    word, w = word + c, w + width(c)
+                    if c == "\u2014":
+                        push()
+    push()
+    if not items:
+        return gap
+
+    # Greedy line breaking
+    lines = []  # [[(gap, word, w), ...]]
+    cur, pen = [], 0
+    for g, wd, ww in items:
+        sp = sum(map(width, g))
+        if cur and pen + sp + ww > limit:
+            lines.append(cur)
+            cur, pen = [("", wd, ww)], ww
+        else:
+            if cur:
+                cur.append((g, wd, ww))
+                pen += sp + ww
+            else:
+                cur.append((g, wd, ww))
+                pen += sp + ww
+    if cur:
+        lines.append(cur)
+
+    # Widow avoidance: if the last line has a single word, pull the last word of the previous line down when it fits
+    # and doesn't strand a single word (or speaker tag) on the previous line.
+    if len(lines) >= 2 and len(lines[-1]) == 1 and len(lines[-2]) >= 3:
+        prev, last = lines[-2], lines[-1]
+        mg, mwd, mw = prev[-1]
+        _, lwd, lw = last[0]
+        join_gap = "" if mwd.endswith("\u2014") else " "
+        if mw + sum(map(width, join_gap)) + lw <= limit:
+            prev.pop()
+            lines[-1] = [("", mwd, mw), (join_gap, lwd, lw)]
+
+    return "[n]".join("".join(g + wd for g, wd, _ in line) for line in lines)
+
+
+def _wrap_greedy(text, limit):
+    """Single-pass greedy wrap for paragraphs with explicit [xN] pixel tabs."""
+    res, pen, gap, word, w = "", 0, "", "", 0
 
     def flush():
-        nonlocal out, pen, gap, word, w
+        nonlocal res, pen, gap, word, w
         if w:
             space = sum(map(width, gap))
             if w > limit:
                 raise ValueError(f"wider than {limit} px: {word}")
             if pen + space + w > limit and pen:
-                out, pen = out + "[n]", 0
+                res, pen = res + "[n]", 0
             else:
-                out, pen = out + gap, pen + space
+                res, pen = res + gap, pen + space
             gap = ""
-        out, pen, word, w = out + word, pen + w, "", 0
+        res, pen, word, w = res + word, pen + w, "", 0
 
     for token, p in pieces(text):
         if token and (p == "n" or re.fullmatch(r"x\d+", p)):
             flush()
-            out, gap = out + f"[{p}]", ""
+            res, gap = res + f"[{p}]", ""
             pen = 0 if p == "n" else max(pen, int(p[1:]))
         elif token:
             word += f"[{p}]"
@@ -142,7 +210,13 @@ def wrap(text, limit=WIDTH):
                     if c == "\u2014":
                         flush()
     flush()
-    return out
+    return res
+
+
+def wrap(text, limit=WIDTH):
+    """Break rows at spaces (or after a dash) so that none is wider than limit. A word wider than a row is an error."""
+    parts = plain(text).split("[n]")
+    return "[n]".join(_wrap_greedy(p, limit) if re.search(r"\[x\d+\]", p) else _wrap_para(p, limit) for p in parts)
 
 
 class Codec:

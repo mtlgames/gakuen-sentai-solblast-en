@@ -222,6 +222,31 @@ def rows(raw):
     return "[n]".join(decode(raw[i:i + ROW * 2]) for i in range(0, len(raw), ROW * 2))
 
 
+_CREDITS_SHIFT = None
+
+
+def credits_shifts():
+    """{(credits_string_id, row_index): x_shift_px} from the EXE's credits order table (0x800AEE4C).
+    FUN_800479ac shifts sprites with table entry > 9999 right by 8 px (used for odd-width Japanese lines)."""
+    global _CREDITS_SHIFT
+    if _CREDITS_SHIFT is not None:
+        return _CREDITS_SHIFT
+    data = (story.TREE / NAME).read_bytes()
+    ptrs = [f"0x{int.from_bytes(data[0x800AEE38 - BASE + 4 * p:0x800AEE38 - BASE + 4 * p + 4], 'little'):08X}" for p in range(5)]
+    out, off = {}, 0x800AEE4C - BASE
+    while True:
+        v = int.from_bytes(data[off:off + 2], "little", signed=True)
+        off += 2
+        if v == 9999:
+            break
+        sh = 8 if v > 9999 else 0
+        raw = v - 10000 if v > 9999 else v
+        if raw != 0xFF and (raw >> 4) < len(ptrs):
+            out[(ptrs[raw >> 4], raw & 15)] = sh
+    _CREDITS_SHIFT = out
+    return out
+
+
 def place(s, text):
     """Our text of a fixed layout for the proportional font: "|" goes to the next field, credits are centred."""
     out = []
@@ -233,12 +258,15 @@ def place(s, text):
         lines = ["|".join(names[:2]), names[2]]
     if len(lines) > (ROW if s.box == "credits" else len(FIELDS[s.box])):
         raise ValueError(f"{s.id}: too many rows")
+    shifts = credits_shifts() if s.box == "credits" else {}
     for i, line in enumerate(lines):
         if s.box == "credits":
             w = vwf.rows(line)[0]
             if w > ROW * 16:
                 raise ValueError(f"{s.id}: {w} px: {line}")
-            out.append(f"[x{(ROW * 16 - w) // 4 * 2}]{line}" if w else "")
+            sh = shifts.get((s.id, i), 0)
+            x = max(0, (ROW * 16 - w - 2 * sh) // 4 * 2)
+            out.append(f"[x{x}]{line}" if w else "")
             continue
         starts, row = FIELDS[s.box][i], ""
         fields = line.split("|")

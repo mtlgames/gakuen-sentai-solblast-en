@@ -23,6 +23,8 @@ import exetext
 import extract
 import gfx
 import marker
+import vwf
+import windows
 
 DISC = ROOT / "work/disc"
 LAYOUT = DISC / "layout.xml"
@@ -115,6 +117,67 @@ def edits(docs=None, pictures=True, writes=None):
     return files | gfx.edits()
 
 
+def story_file_numbers(exe):
+    """{story stem: index 0..84 in the EXE's story file table 0x800AD7F0}."""
+    out = {}
+    base = 0x800AD7F0 - vwf.EXE_BASE
+    for i in range(85):
+        ptr = int.from_bytes(exe[base + 4 * i:base + 4 * i + 4], "little")
+        off = ptr - vwf.EXE_BASE
+        end = exe.index(b"\0", off)
+        m = re.search(rb"(S_\w+)", exe[off:end])
+        if m:
+            out[m.group(1).decode("ascii")] = i
+    return out
+
+
+def string_addresses(orig_exe, built_exe, docs):
+    """[(id, hex_addr)] matching runtime pointers (EXE) and 0x01FFNNNN ids (story boxes)."""
+    rows = []
+    fnum = story_file_numbers(orig_exe)
+    for doc in docs.values():
+        if not doc["file"].startswith("STORY"):
+            continue
+        for e in doc["entries"]:
+            stem, n = e["id"].split(":")
+            rows.append((e["id"], f"{0x01000000 + (fnum[stem] << 16) + int(n):08X}"))
+    move_idx = 0
+    for s in exetext.strings(orig_exe):
+        old_addr = s.at + vwf.EXE_BASE
+        if s.box == "save_menu":
+            addr = vwf.SAVE_TEXT
+        elif s.box == "battle_move_cells":
+            addr = vwf.MOVES + (move_idx << vwf.MOVE_SHIFT)
+            move_idx += 1
+        elif s.box == "system_title":
+            addr = old_addr
+        elif old_addr in exetext.CODE_REFS:
+            i = s.refs[0] - vwf.EXE_BASE
+            lui = int.from_bytes(built_exe[i - 4:i], "little")
+            addiu = int.from_bytes(built_exe[i:i + 4], "little")
+            low = addiu & 0xFFFF
+            addr = ((lui & 0xFFFF) << 16) + (low - 0x10000 if low & 0x8000 else low)
+        else:
+            i = s.refs[0] - vwf.EXE_BASE
+            addr = int.from_bytes(built_exe[i:i + 4], "little")
+        rows.append((s.id, f"{addr:08X}"))
+    return rows
+
+
+def export_metadata(docs, built_exe):
+    """Write build/strings.tsv (for textcover.py) and build/text.tsv (for qa_gate.py --export)."""
+    orig_exe = (DISC / "tree" / exetext.NAME).read_bytes()
+    rows = string_addresses(orig_exe, built_exe, docs)
+    (ROOT / "build/strings.tsv").write_text(
+        "# id\taddr\n" + "".join(f"{i}\t{a}\n" for i, a in rows), encoding="utf-8", newline="\n")
+    clean = lambda t: "\\n".join(vwf.story.TOKEN.sub("", p) for p in t.split("[n]")).replace("\t", " ")  # noqa: E731
+    lines = ["#id\tgroup\tjp\ten\n"]
+    for doc in docs.values():
+        for e in doc["entries"]:
+            lines.append(f"{e['id']}\t{e['box']}\t{clean(e['jp'])}\t{clean(e['en'])}\n")
+    (ROOT / "build/text.tsv").write_text("".join(lines), encoding="utf-8", newline="\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true", help="pack with no edits and compare with the dump")
@@ -142,6 +205,8 @@ def main():
     out = ROOT / f"build/{'qa' if args.set else 'marker' if args.marker else 'solblast_en'}.bin"
     files = edits(docs)
     pack(files, out)
+    if not args.marker and not args.set:
+        export_metadata(docs, files[exetext.NAME])
     print(f"{out.with_suffix('.cue').relative_to(ROOT).as_posix()}: {len(files)} files changed")
     return 0
 

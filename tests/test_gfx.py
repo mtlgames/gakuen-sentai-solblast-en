@@ -73,6 +73,6 @@ def test_curry_bag_changes_only_around_its_letters(drawn):
 def test_labels_fit_their_cells(drawn):
     battle = Tim.parse(drawn["FIGHT1/BA_E_C4P.TIM"]).indices
     for name, (x, y) in gfx.plates().items():
-        width = gfx.plate_width(x)
+        width = 24 if name == "KARIN" else gfx.plate_width(x)
         assert battle[y:y + 8, x:x + width].any() == bool(name), name
         assert name == "" or not battle[y:y + 8, x + width - 1].any(), name
