@@ -8,10 +8,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Translation: all 9,019 entries, every batch reviewed, all 16 chapters through the story pass (`work/qa/story`, not in git).
   Pictures: 30 files redrawn by `tools/gfx.py` at build time (`docs/re/graphics.md`), seen in the game: title, loading, month
   cards, schedule and battle icons, name plates. `tools/check_translation.py` proves phase 6.
-  Phase 7 (insert, fit, check): all 50 items in `docs/polish.md` ticked (49 text polish items applied -> 63 entries with twins,
-  credit readings verified where available), all 13 changed chapters re-reviewed (`antigravity:gemini-4-neon-high`, all `ok`),
-  `tools/romdiff.py` copied into `tools/`, and `tests/test_patch.py` added to `tools/check.py` (EXE `romdiff`, hook branch-target
-  safety, pointer/relocation completeness, built leftover-Japanese scan, full disc leaf diff, and ticked polish list).
+  Phase 7 (insert, fit, check): all 51 items in `docs/polish.md` ticked (49 text polish items applied -> 63 entries with twins,
+  1 credits check verified where available, 1 waived), all 13 changed chapters re-reviewed plus 4 battle move consistency fixes
+  re-reviewed in chapter 16 (`antigravity:gemini-4-neon-high`, all `ok`), `tools/romdiff.py` copied into `tools/`, and
+  `tests/test_patch.py` added to `tools/check.py` (EXE `romdiff` with full write log and original-byte assertions on hooks and
+  `save_sprites`, live variable `0x800C6AD0` split into `NOT_TEXT`, full-EXE 32-bit MIPS hook branch-target and pointer/relocation
+  scans, built leftover-Japanese scan, full disc leaf diff, `docs/boxes.tsv` gate, and ticked polish list).
   `build/solblast_en.cue` rebuilt (115 files changed) and passes `emu.py --smoke`, `tools/check.py`, `tools/check_translation.py`,
   and `tools/check_boxes.py`.
 - **Next:** phase 8, QA in the emulator.

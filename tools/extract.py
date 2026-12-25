@@ -74,7 +74,7 @@ def rebuilt(docs, field="en"):
     return out
 
 
-def english(docs):
+def english(docs, writes=None):
     """{disc file: new bytes} of the translation: English in the proportional font, untranslated lines as they are.
     The EXE is always in it: it carries the engine."""
     found = texts(docs)
@@ -100,8 +100,8 @@ def english(docs):
             out[path] = story.rebuild(data, {int(i.split(":")[1]): t for i, t in lines.items()}, codec.encode)
             if len(out[path]) > STORY_BUFFER:
                 sys.exit(f"{path}: {len(out[path])} bytes, over the game's {STORY_BUFFER}")
-    exe, *rest = exetext.rebuild_english(exe, found.get(exetext.NAME, {}), codec, vwf.POOL)
-    out[exetext.NAME] = vwf.patch(exe, codec, *rest)
+    exe, *rest = exetext.rebuild_english(exe, found.get(exetext.NAME, {}), codec, vwf.POOL, writes=writes)
+    out[exetext.NAME] = vwf.patch(exe, codec, *rest, writes=writes)
     return out
 
 

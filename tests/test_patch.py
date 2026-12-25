@@ -3,6 +3,7 @@ leftover-Japanese scan of the built files, full disc leaf diff, and docs/polish.
 
 Needs the unpacked disc, armips and mkpsxiso (except the polish check); skipped in a clone without them.
 """
+import os
 import re
 import struct
 import shutil
@@ -21,6 +22,12 @@ import gfx  # noqa: E402
 import romdiff  # noqa: E402
 import story  # noqa: E402
 import vwf  # noqa: E402
+import windows  # noqa: E402
+
+GP = 0x800C67FC
+MIPS_LOADS = {0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26}
+MIPS_STORES = {0x28, 0x29, 0x2A, 0x2B, 0x2E, 0x30, 0x32, 0x38, 0x3A}
+MIPS_LS = MIPS_LOADS | MIPS_STORES
 
 HAS_BUILD = (
     build.CUE.is_file()
@@ -55,11 +62,53 @@ def ram_to_file(addr, orig_len):
     raise AssertionError(f"address out of EXE/BODY range: {addr:#x}")
 
 
+def mips_addr_refs(buf, targets, start=0x800, end=None):
+    """Scan 32-bit MIPS words in buf[start:end] for lui+imm/load/store and $gp-relative references to targets."""
+    end = len(buf) if end is None else end
+    hits = []
+    recent_lui = {}
+    for off in range(start, end - 3, 4):
+        pc = off + vwf.EXE_BASE
+        w = int.from_bytes(buf[off:off + 4], "little")
+        op = w >> 26
+        rs = (w >> 21) & 31
+        rt = (w >> 16) & 31
+        imm_u = w & 0xFFFF
+        imm_s = imm_u - 0x10000 if imm_u & 0x8000 else imm_u
+        if op == 0x0F and rs == 0:  # lui
+            if rt:
+                recent_lui[rt] = (pc, imm_u << 16)
+            continue
+        if op in (0x08, 0x09, 0x0D) or op in MIPS_LS:
+            if rs in recent_lui:
+                at, hi = recent_lui[rs]
+                if pc - at <= 24:
+                    val = ((hi | imm_u) if op == 0x0D else (hi + imm_s)) & 0xFFFFFFFF
+                    if val in targets:
+                        hits.append((pc, op, val))
+            if rs == 28 and op != 0x0D:  # $gp-relative
+                val = (GP + imm_s) & 0xFFFFFFFF
+                if val in targets:
+                    hits.append((pc, "gp", val))
+        if op == 0:
+            recent_lui.pop((w >> 11) & 31, None)
+        elif op in (0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E) or op in MIPS_LOADS:
+            recent_lui.pop(rt, None)
+    return hits
+
+
 @pytest.fixture(scope="module")
-def built_edits():
+def built_result():
     if not HAS_BUILD:
         pytest.skip("no dump, unpacked disc, armips, or mkpsxiso")
-    return build.edits()
+    exe_writes = []
+    files = build.edits(writes=exe_writes)
+    return files, exe_writes
+
+
+@pytest.fixture(scope="module")
+def built_edits(built_result):
+    return built_result[0]
 
 
 def test_polish_list_is_ticked():
@@ -68,33 +117,55 @@ def test_polish_list_is_ticked():
     assert unticked == [], f"unticked polish items: {unticked[:5]}"
 
 
+def test_boxes_tsv_covers_every_group(tmp_path):
+    rows = [line.split("\t") for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.lstrip().startswith("#")]
+    assert rows and all(len(r) == 5 and r[3] for r in rows), "malformed docs/boxes.tsv row"
+    measured = {r[0] for r in rows}
+    script_groups = {e["box"] for e in windows.entries()} - set(windows.TITLE)
+    assert script_groups <= measured, f"unmeasured box groups: {sorted(script_groups - measured)}"
+    skill = os.environ.get("TRANSLATE_SKILL") or os.path.expanduser(
+        "~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game")
+    boxes_py = Path(skill) / "scripts/boxes.py"
+    if boxes_py.is_file() and (ROOT / "work/qa/shots").is_dir():
+        exported = tmp_path / "text.tsv"
+        windows.export(exported, skip=windows.TITLE)
+        r = subprocess.run([sys.executable, "-X", "utf8", str(boxes_py), str(exported), "docs/boxes.tsv"],
+                           cwd=ROOT, capture_output=True, text=True)
+        assert r.returncode == 0, r.stdout + r.stderr
+
+
 @pytest.mark.skipif(not HAS_BUILD, reason="no dump, unpacked disc, armips, or mkpsxiso")
-def test_exe_romdiff_only_allowed_ranges(built_edits):
+def test_exe_romdiff_only_allowed_ranges(built_result, tmp_path):
+    built_edits, exe_writes = built_result
     orig = (story.TREE / exetext.NAME).read_bytes()
     new = built_edits[exetext.NAME]
 
-    # Assemble asm/engine.asm onto all-00 and all-FF images to prove the exact hook spans it touches.
+    # Assemble asm/engine.asm onto all-00 and all-FF images in tmp_path to prove the exact hook spans it touches.
     def asm_touch(fill):
-        vwf.WORK.mkdir(parents=True, exist_ok=True)
-        (vwf.WORK / "in.exe").write_bytes(bytes([fill]) * len(orig))
+        root = tmp_path / f"asm_{fill:02x}"
+        work = root / "work/asm"
+        work.mkdir(parents=True)
+        (work / "in.exe").write_bytes(bytes([fill]) * len(orig))
         names = {
             "BOOT": vwf.EXE_BASE + len(orig), "BOOT_SIZE": vwf.BOOT_SIZE, "BODY": vwf.BODY, "BODY_SIZE": 0x800,
             "ADV": vwf.ADV, "GLYPHS": vwf.GLYPHS, "PAIRS": vwf.PAIRS, "SAVE_TEXT": vwf.SAVE_TEXT,
             "MOVES": vwf.MOVES, "MOVES_KARIN": vwf.MOVES + (vwf.KARIN << vwf.MOVE_SHIFT), "MOVE_SHIFT": vwf.MOVE_SHIFT,
         }
         files = {"EXE_IN": "in.exe", "EXE_OUT": "out.exe", "BOOT_BIN": "boot.bin", "BODY_BIN": "body.bin"}
-        (vwf.WORK / "layout.inc").write_text(
+        (work / "layout.inc").write_text(
             "".join(f"{k} equ {v:#x}\n" for k, v in names.items())
             + "".join(f'{k} equ "work/asm/{v}"\n' for k, v in files.items()), encoding="ascii")
-        r = subprocess.run([str(vwf.ARMIPS), vwf.ASM.relative_to(ROOT).as_posix(), "-erroronwarning"],
-                           cwd=ROOT, capture_output=True, text=True)
+        r = subprocess.run([str(vwf.ARMIPS), str(vwf.ASM), "-erroronwarning"],
+                           cwd=root, capture_output=True, text=True)
         assert r.returncode == 0, r.stdout + r.stderr
-        out = (vwf.WORK / "out.exe").read_bytes()
+        out = (work / "out.exe").read_bytes()
         return {i for i, b in enumerate(out) if b != fill}
 
     touched = asm_touch(0x00) | asm_touch(0xFF)
     doc_hook_bytes = {i for a, b in DOC_HOOKS for i in range(a - vwf.EXE_BASE, b - vwf.EXE_BASE)}
     assert touched == doc_hook_bytes
+    assert {(a, a + len(b)) for a, b in vwf.HOOK_ORIG.items()} == set(DOC_HOOKS)
 
     allowed = [
         range(0x10, 0x14),                          # PS-X EXE entry point
@@ -125,32 +196,59 @@ def test_exe_romdiff_only_allowed_ranges(built_edits):
         range(gfx.ENEMY_TABLE - vwf.EXE_BASE, gfx.ENEMY_TABLE + 28 * gfx.ENEMY_ROWS - vwf.EXE_BASE),
     ]
 
-    errs, ok = romdiff.check(orig, new, allowed, [])
+    # Live halfword variable at 0x800C6AD0 (0x0B72D0-0x0B72DC) must never be whitelisted or modified.
+    assert not any(0x0B72D0 < r.stop and r.start < 0x0B72DC for r in allowed)
+    assert new[0x0B72D0:0x0B72DC] == bytes(12)
+
+    assert len(exe_writes) > 500
+    # Every logged write must fall inside allowed ranges.
+    for off, want_orig, _, by in exe_writes:
+        end = off + len(want_orig)
+        assert all(any(i in r for r in allowed) for i in range(off, end)), f"{by} at {off:#x}-{end:#x} outside allowed"
+
+    # Full romdiff with write log: verifies original bytes, no overlaps, no clobbered writes, no unlogged diffs.
+    errs, ok = romdiff.check(orig, new, allowed, exe_writes)
     assert errs == [], "\n".join(errs[:20])
     assert ok > 0
+    errs_unlogged, _ = romdiff.check(orig, new, [], exe_writes)
+    assert errs_unlogged == [], "\n".join(errs_unlogged[:20])
+
+    # Original-byte guards must reject tampered hook and save_sprite bytes.
+    bad_hook = bytearray(orig)
+    bad_hook[DOC_HOOKS[0][0] - vwf.EXE_BASE] ^= 0xFF
+    with pytest.raises(ValueError, match="hook site"):
+        vwf.patch(bytes(bad_hook), vwf.Codec([]), [b"E"] * vwf.MOVE_RECORDS, b"E", b"")
+    bad_sprite = bytearray(orig)
+    bad_sprite[0x800AAADE - vwf.EXE_BASE] ^= 0xFF
+    with pytest.raises(ValueError, match="save_sprite"):
+        exetext.rebuild_english(bytes(bad_sprite), {"0x80012274": "Save"}, vwf.Codec(["Save"]), vwf.POOL)
 
 
 @pytest.mark.skipif(not HAS_BUILD, reason="no dump, unpacked disc, armips, or mkpsxiso")
 def test_exe_hooks_swallow_no_branch_targets():
-    from capstone import CS_ARCH_MIPS, CS_MODE_LITTLE_ENDIAN, CS_MODE_MIPS32, Cs
     orig = (story.TREE / exetext.NAME).read_bytes()
-    md = Cs(CS_ARCH_MIPS, CS_MODE_MIPS32 | CS_MODE_LITTLE_ENDIAN)
-    for start, end in DOC_HOOKS:
-        if end - start <= 4:
-            continue
-        lo = max(0x800, (start - vwf.EXE_BASE) - 0x1000)
-        hi = min(len(orig), (end - vwf.EXE_BASE) + 0x1000)
-        for ins in md.disasm(orig[lo:hi], lo + vwf.EXE_BASE):
-            if ins.mnemonic[0] not in ("b", "j") or ins.mnemonic in ("break", "jr", "jalr"):
-                continue
-            for hit in re.findall(r"0x8[0-9a-f]{7}", ins.op_str):
-                target = int(hit, 16)
-                assert not (start < target < end), f"{ins.address:#x} ({ins.mnemonic} {ins.op_str}) lands inside hook {start:#x}-{end:#x}"
+    jumps = branches = 0
+    for off in range(0x800, len(orig) - 3, 4):
+        pc = off + vwf.EXE_BASE
+        w = int.from_bytes(orig[off:off + 4], "little")
+        op = w >> 26
+        target = None
+        if op in (2, 3):  # j, jal
+            target = ((pc + 4) & 0xF0000000) | ((w & 0x03FFFFFF) << 2)
+            jumps += 1
+        elif op in (4, 5, 6, 7) or (op == 1 and ((w >> 16) & 31) in (0, 1, 2, 3, 16, 17, 18, 19)):
+            imm = (w & 0xFFFF) - 0x10000 if (w & 0x8000) else (w & 0xFFFF)
+            target = (pc + 4 + (imm << 2)) & 0xFFFFFFFF
+            branches += 1
+        if target is not None:
+            for start, end in DOC_HOOKS:
+                if end - start > 4:
+                    assert not (start < target < end), f"{pc:#x} (op={op:#x}) lands inside hook {start:#x}-{end:#x}"
+    assert jumps > 1000 and branches > 1000
 
 
 @pytest.mark.skipif(not HAS_BUILD, reason="no dump, unpacked disc, armips, or mkpsxiso")
 def test_exe_pointers_and_relocations_are_complete(built_edits):
-    from capstone import CS_ARCH_MIPS, CS_MODE_LITTLE_ENDIAN, CS_MODE_MIPS32, Cs
     orig = (story.TREE / exetext.NAME).read_bytes()
     new = built_edits[exetext.NAME]
     orig_len = len(orig)
@@ -227,21 +325,14 @@ def test_exe_pointers_and_relocations_are_complete(built_edits):
         v = int.from_bytes(new[i:i + 4], "little")
         assert v not in relocated_old, f"stale pointer at {i + vwf.EXE_BASE:#x} -> {v:#x}"
 
-    # No MIPS lui/addiu pair in the code section still computes a relocated string's vacated address.
-    md = Cs(CS_ARCH_MIPS, CS_MODE_MIPS32 | CS_MODE_LITTLE_ENDIAN)
-    recent_lui = {}
-    for ins in md.disasm(new[0xA000:0x99000], 0xA000 + vwf.EXE_BASE):
-        if ins.mnemonic == "lui":
-            reg, imm = ins.op_str.split(", ")
-            recent_lui[reg] = (ins.address, int(imm, 16) << 16)
-        elif ins.mnemonic == "addiu":
-            parts = ins.op_str.split(", ")
-            if len(parts) == 3 and parts[1] in recent_lui:
-                at, hi = recent_lui[parts[1]]
-                if ins.address - at <= 24:
-                    lo = int(parts[2], 0)
-                    val = (hi + lo) & 0xFFFFFFFF
-                    assert val not in relocated_old, f"stale lui/addiu at {ins.address:#x} -> {val:#x}"
+    # Sanity-check the full-EXE MIPS address scanner against all 8 known CODE_REFS lui/addiu sites in orig.
+    orig_code_hits = {pc for pc, _, _ in mips_addr_refs(orig, set(exetext.CODE_REFS), end=len(orig))}
+    want_code_hits = {0x8002FA48, 0x80031B60, 0x80038518, 0x800402CC, 0x80048DA8, 0x80049BF4, 0x80072FB8, 0x80072FFC}
+    assert want_code_hits <= orig_code_hits, f"missed CODE_REFS in orig: {sorted(map(hex, want_code_hits - orig_code_hits))}"
+
+    # No MIPS lui+addiu/ori/load/store or $gp-relative ref in the built EXE computes a relocated address.
+    stale = mips_addr_refs(new, relocated_old | {0x800AFBEC, 0x800AFF60}, end=len(orig))
+    assert stale == [], f"stale MIPS refs: {[(hex(pc), op, hex(val)) for pc, op, val in stale[:10]]}"
 
 
 @pytest.mark.skipif(not HAS_BUILD, reason="no dump, unpacked disc, armips, or mkpsxiso")

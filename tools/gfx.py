@@ -110,7 +110,7 @@ class Page:
 
 
 def font(name, px, weight=None):
-    f = ImageFont.truetype(str(ROOT / "fonts" / FONTS[name]), px)
+    f = ImageFont.truetype(str(ROOT / "fonts" / FONTS[name]), px, layout_engine=ImageFont.Layout.BASIC)
     if name == "sans":
         f.set_variation_by_axes([weight or 400])
     return f
@@ -620,13 +620,16 @@ def guard_labels():
     return t
 
 
-def patch_exe(exe):
+def patch_exe(exe, writes=None):
     """The EXE's sprite tables for the pictures that needed other cells."""
     new = bytearray(exe)
 
-    def put(at, *values):
-        for i, v in enumerate(values):
-            new[at + 2 * i - 0x8000F800:at + 2 * i + 2 - 0x8000F800] = v.to_bytes(2, "little")
+    def put(at, *values, by="gfx"):
+        off = at - 0x8000F800
+        raw = b"".join(v.to_bytes(2, "little") for v in values)
+        if writes is not None:
+            writes.append((off, bytes(exe[off:off + len(raw)]), raw, by))
+        new[off:off + len(raw)] = raw
 
     def get(at):
         return int.from_bytes(exe[at - 0x8000F800:at + 2 - 0x8000F800], "little")
@@ -636,20 +639,20 @@ def patch_exe(exe):
             raise ValueError(f"{at:#x}: {get(at)}, not {value}")
 
     expect(0x800AA3D6, 32)
-    put(0x800AA3D6, *STUDY_2)
+    put(0x800AA3D6, *STUDY_2, by="gfx:study")
     at = plates()
     for i, name in enumerate(HEROES):
         expect(HERO_TABLE + 6 * i + 4, 6)
-        put(HERO_TABLE + 6 * i, *at[name], plate_width(at[name][0]) // 8)
+        put(HERO_TABLE + 6 * i, *at[name], plate_width(at[name][0]) // 8, by=f"gfx:hero:{i}")
     for row in range(ENEMY_ROWS):
         name = next((n for n, rows in ENEMIES.items() if row in rows), None)
         for i in range(7):
             cell = ENEMY_TABLE + 28 * row + 4 * i
             u, v = at[name or ""]
             if name:
-                put(cell, *((u + 8 * i, v) if i < plate_width(u) // 8 else at[""]))
+                put(cell, *((u + 8 * i, v) if i < plate_width(u) // 8 else at[""]), by=f"gfx:enemy:{row}:{i}")
             elif (get(cell), get(cell + 2)) == NO_CELL:
-                put(cell, *at[""])
+                put(cell, *at[""], by=f"gfx:enemy:{row}:{i}")
     return bytes(new)
 
 

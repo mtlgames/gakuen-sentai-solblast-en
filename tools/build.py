@@ -104,14 +104,14 @@ def differences(image):
     return found
 
 
-def edits(docs=None, pictures=True):
+def edits(docs=None, pictures=True, writes=None):
     """{disc path: new bytes} for the translation: the EXE with the text engine, the files with English in script/ and the
     redrawn pictures (pictures=False: text only)."""
     unpack()
-    files = extract.english(docs or extract.load())
+    files = extract.english(docs or extract.load(), writes=writes)
     if not pictures:
         return files
-    files[exetext.NAME] = gfx.patch_exe(files[exetext.NAME])
+    files[exetext.NAME] = gfx.patch_exe(files[exetext.NAME], writes=writes)
     return files | gfx.edits()
 
 

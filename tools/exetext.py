@@ -34,7 +34,8 @@ REGIONS = [
     (0x0B7048, 0x0B7050, "strings"),
     (0x0B707C, 0x0B7080, "strings"),
     (0x0B7090, 0x0B721C, "strings"),
-    (0x0B7234, 0x0B72E4, "strings"),
+    (0x0B7234, 0x0B72D0, "strings"),
+    (0x0B72DC, 0x0B72E4, "strings"),
 ]
 # Bytes between those ranges in the same stretch of the file: variables and debug formats, never drawn.
 NOT_TEXT = {
@@ -42,6 +43,7 @@ NOT_TEXT = {
     (0x0B7050, 0x0B707C): "variables of the schedule",
     (0x0B7080, 0x0B7090): "a variable, then the format %d/%d of the leftover stat editor (0x8004062C)",
     (0x0B721C, 0x0B7234): "a variable, then the format %d of the leftover stat printout (0x800452C0)",
+    (0x0B72D0, 0x0B72DC): "a live halfword variable at 0x800C6AD0 (cleared by 0x800393BC)",
 }
 # Pointer tables, RAM addresses: a string belongs to the box of the first table that points to it.
 TABLES = [
@@ -116,6 +118,28 @@ def save_sprites():
                                  (58, None, None, 112), (138, None, None, None)]):
             out[at + 12 * i] = new
     out[0x800AAD82] = (144, None, None, None)
+    return out
+
+
+def save_sprites_orig():
+    """Expected original (x, u, v, w) halfwords at each save_sprites() slot (None = field not written)."""
+    out = {}
+
+    def date(at, x, w):
+        for i, old in enumerate([(x, None, None, None), (x + 16, None, None, None), (x + 32, 96, 32, w),
+                                 (x + 64, None, None, None), (x + 80, None, None, None), (x + 96, 112, 32, w)]):
+            out[at + 12 * i] = old
+
+    date(0x800AAADE, 136, 0)
+    for row in range(4):
+        at = 0x800AAB5A + 0x6C * row
+        out[at], out[at + 12], out[at + 24] = (8, None, None, None), (24, None, None, None), (40, None, None, 16)
+        date(at + 36, 72, 16)
+    for at, page_u, title_w, num_x in ((0x800AAD3A, 64, 160, 264), (0x800AADAA, 48, 112, 216)):
+        for i, old in enumerate([(8, None, None, None), (24, None, None, None), (40, page_u, 16, 48),
+                                 (88, None, None, 16), (104, None, None, title_w), (num_x, None, None, None)]):
+            out[at + 12 * i] = old
+    out[0x800AAD82] = (280, None, None, None)
     return out
 
 
@@ -285,21 +309,33 @@ def rebuild(data, texts):
     return bytes(new)
 
 
-def rebuild_english(data, texts, codec, pool_at):
+def rebuild_english(data, texts, codec, pool_at, writes=None):
     """(EXE, move records, save menu, string pool at address pool_at) with texts = {id: English}; the rest stays Japanese.
 
-    A string goes back into its slot if it fits, else into the pool, and everything that points to it follows."""
+    A string goes back into its slot if it fits, else into the pool, and everything that points to it follows.
+    When writes is a list, every EXE write is logged as (offset, orig_bytes, new_bytes, writer)."""
     new, left, pool, moves, save = bytearray(data), dict(texts), bytearray(), [], b""
+    orig_sprites = save_sprites_orig()
+
+    def put(off, val, by):
+        if writes is not None:
+            writes.append((off, bytes(data[off:off + len(val)]), bytes(val), by))
+        new[off:off + len(val)] = val
+
     for s in strings(data):
         text = left.pop(s.id, None)
         if s.box in ("battle_move_cells", "save_menu"):  # the engine reads these from its own tables
             code = encode_english(s, text, codec) if text else data[s.at:s.at + s.size]
             if s.box == "save_menu":
                 save = code
-                for at, (x, u, v, w) in save_sprites().items() if text else ():
-                    for i, value in ((0, x), (2, u), (3, v), (4, w)):
+                for at, vals in save_sprites().items() if text else ():
+                    for i, value, want in zip((0, 2, 3, 4), vals, orig_sprites[at]):
                         if value is not None:
-                            new[at + 2 * i - BASE:at + 2 * i + 2 - BASE] = value.to_bytes(2, "little")
+                            off = at + 2 * i - BASE
+                            got = int.from_bytes(data[off:off + 2], "little")
+                            if got != want:
+                                raise ValueError(f"save_sprite {at + 2 * i:#x}: expected {want}, got {got}")
+                            put(off, value.to_bytes(2, "little"), f"save_sprite:{at + 2 * i:#x}")
             else:
                 moves.append(code)
             continue
@@ -307,7 +343,7 @@ def rebuild_english(data, texts, codec, pool_at):
             continue
         code = encode_english(s, text, codec)
         if len(code) < s.size or len(code) == s.size and data[s.at + s.size] == 0:
-            new[s.at:s.at + s.size] = code.ljust(s.size, b"\0")
+            put(s.at, code.ljust(s.size, b"\0"), f"str:{s.id}")
             continue
         if s.box == "system_title":
             raise ValueError(f"{s.id}: {len(code)} bytes; the game copies {s.size}")
@@ -316,12 +352,19 @@ def rebuild_english(data, texts, codec, pool_at):
         for ref in s.refs:
             i = ref - BASE
             if s.id in {f"0x{a:08X}" for a in CODE_REFS}:  # lui, addiu
-                if new[i - 1] != 0x3C or new[i + 3] >> 2 != 9:
-                    raise ValueError(f"{s.id}: no lui/addiu at {ref:#x}")
-                new[i - 4:i - 2] = (at + 0x8000 >> 16).to_bytes(2, "little")
-                new[i:i + 2] = (at & 0xFFFF).to_bytes(2, "little")
+                lui_w = int.from_bytes(data[i - 4:i], "little")
+                addiu_w = int.from_bytes(data[i:i + 4], "little")
+                low = addiu_w & 0xFFFF
+                got_old = ((lui_w & 0xFFFF) << 16) + (low - 0x10000 if low & 0x8000 else low)
+                if data[i - 1] != 0x3C or data[i + 3] >> 2 != 9 or got_old != s.at + BASE:
+                    raise ValueError(f"{s.id}: no lui/addiu to {s.at + BASE:#x} at {ref:#x}")
+                put(i - 4, (at + 0x8000 >> 16).to_bytes(2, "little"), f"code_ref_hi:{s.id}@{ref - 4:#x}")
+                put(i, (at & 0xFFFF).to_bytes(2, "little"), f"code_ref_lo:{s.id}@{ref:#x}")
             else:
-                new[i:i + 4] = at.to_bytes(4, "little")
+                got_old = int.from_bytes(data[i:i + 4], "little")
+                if got_old != s.at + BASE:
+                    raise ValueError(f"{s.id}: pointer at {ref:#x} is {got_old:#x}, not {s.at + BASE:#x}")
+                put(i, at.to_bytes(4, "little"), f"ptr:{s.id}@{ref:#x}")
     if left:
         raise ValueError(f"no such string: {sorted(left)}")
     return bytes(new), moves, save, bytes(pool)

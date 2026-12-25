@@ -44,6 +44,22 @@ SAVE_TEXT = MOVES + (MOVE_RECORDS << MOVE_SHIFT)  # the save menu's labels: the 
 SAVE_SIZE = 0x200
 POOL = SAVE_TEXT + SAVE_SIZE
 
+# Expected original bytes at every fixed hook site in asm/engine.asm and the PS-X EXE header.
+HOOK_ORIG = {
+    0x8001E73C: bytes.fromhex("03006330"),
+    0x8001E74C: bytes.fromhex("58ffbd279c00b1af"),
+    0x8001F488: bytes.fromhex("2e00829728008387"),
+    0x8001FAF4: bytes.fromhex("d0febd272401b3af"),
+    0x8001FC60: bytes.fromhex("d0febd272401b3af"),
+    0x8001FE40: bytes.fromhex("58ffbd279000b0af"),
+    0x80072FA4: bytes.fromhex("402002002120820000210400212082000b80023c60ff4224"),
+    0x80072FE8: bytes.fromhex("402002002120820000210400212082000b80023cecfb4224"),
+}
+HEADER_ORIG = {
+    0x10: bytes.fromhex("54e00880"),  # original entry point (0x8008E054)
+    0x1C: bytes.fromhex("00700b00"),  # original text load size (0xB7000)
+}
+
 
 def load_font():
     """{char: (advance, [16 rows of 16-bit pixels, leftmost in bit 15])}"""
@@ -207,13 +223,20 @@ class Codec:
         return bytes(adv + bits + pairs)
 
 
-def patch(exe, codec, moves, save, pool):
+def patch(exe, codec, moves, save, pool, writes=None):
     """The EXE with the engine: hooks, and font, codes, move records, save menu labels and string pool appended.
 
     The disc's loader puts the appended part at the end of the image, over variables the game clears at start; a stub that
-    runs first moves it to BODY."""
+    runs first moves it to BODY. When writes is a list, every EXE write is logged as (offset, orig_bytes, new_bytes, writer)."""
     if not ARMIPS.is_file():
         sys.exit("missing tools/armips: restore it with the skill's fetch_emu.py armips")
+    for at, want in HOOK_ORIG.items():
+        off = at - EXE_BASE
+        if exe[off:off + len(want)] != want:
+            raise ValueError(f"hook site {at:#x}: expected {want.hex()}, got {exe[off:off + len(want)].hex()}")
+    for off, want in HEADER_ORIG.items():
+        if exe[off:off + len(want)] != want:
+            raise ValueError(f"EXE header {off:#x}: expected {want.hex()}, got {exe[off:off + len(want)].hex()}")
     boot = EXE_BASE + len(exe)
     records = b"".join(m.ljust(1 << MOVE_SHIFT, b"\0") for m in moves)
     if len(moves) != MOVE_RECORDS or len(records) != MOVE_RECORDS << MOVE_SHIFT:
@@ -239,11 +262,19 @@ def patch(exe, codec, moves, save, pool):
         raise RuntimeError(f"armips: {r.stdout}{r.stderr}")
     out = bytearray((WORK / "out.exe").read_bytes())
     code = (WORK / "body.bin").read_bytes().ljust(ADV - BODY, b"\0")
-    out += ((WORK / "boot.bin").read_bytes() + code + data).ljust(BOOT_SIZE + size, b"\0")
+    appended = ((WORK / "boot.bin").read_bytes() + code + data).ljust(BOOT_SIZE + size, b"\0")
+    out += appended
     if len(out) % 0x800:
         raise RuntimeError("the EXE must fill whole sectors")
     out[0x10:0x14] = boot.to_bytes(4, "little")                 # entry point
     out[0x1C:0x20] = (len(out) - 0x800).to_bytes(4, "little")   # bytes to load
+    if writes is not None:
+        for at, want in HOOK_ORIG.items():
+            off = at - EXE_BASE
+            writes.append((off, want, bytes(out[off:off + len(want)]), f"hook:{at:#x}"))
+        writes.append((0x10, HEADER_ORIG[0x10], bytes(out[0x10:0x14]), "header:entry"))
+        writes.append((0x1C, HEADER_ORIG[0x1C], bytes(out[0x1C:0x20]), "header:size"))
+        writes.append((len(exe), b"\xff" * len(appended), appended, "vwf:append"))
     return bytes(out)
 
 

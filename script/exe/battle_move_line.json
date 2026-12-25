@@ -11,7 +11,7 @@
    "id": "0x80016C40",
    "box": "battle_move_line",
    "jp": "かりんチャージ　　　　　　ＢＰ　１０味方の攻撃力ＵＰ",
-   "en": "Karin Charge[x240]BP[x264]10[n]Raises allies' attack"
+   "en": "Karin Charge[x240]BP[x264]10[n]Raises an ally's attack"
   },
   {
    "id": "0x80016C78",
@@ -449,19 +449,19 @@
    "id": "0x80017BE4",
    "box": "battle_move_line",
    "jp": "友達になろうよ～　　　　　ＢＰ　３０敵単体を味方に引き込む",
-   "en": "Let's Be Friends[x240]BP[x264]30[n]Wins one enemy over to your side"
+   "en": "Let's Be Friends![x240]BP[x264]30[n]Wins one enemy over to your side"
   },
   {
    "id": "0x80017C20",
    "box": "battle_move_line",
    "jp": "がんばって～　　　　　　　ＢＰ　１５味方単体　ＢＰ回復",
-   "en": "Do Your Best[x240]BP[x264]15[n]Restores one ally's BP"
+   "en": "Do Your Best!![x240]BP[x264]15[n]Restores one ally's BP"
   },
   {
    "id": "0x80017C58",
    "box": "battle_move_line",
    "jp": "元気だして～　　　　　　　ＢＰ　１０味方単体　身体異常回復",
-   "en": "Cheer Up[x240]BP[x264]10[n]Cures one ally's physical ailments"
+   "en": "Cheer Up!![x240]BP[x264]10[n]Cures one ally's physical ailments"
   },
   {
    "id": "0x80017C94",
