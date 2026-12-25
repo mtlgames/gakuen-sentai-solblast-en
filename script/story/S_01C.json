@@ -12,21 +12,21 @@
     "京子のテーマ"
    ],
    "jp": "　昼休み・食堂",
-   "en": ""
+   "en": "Lunch break. The cafeteria."
   },
   {
    "id": "S_01C:2",
    "box": "story",
    "speaker": "",
    "jp": "　食堂の一角でカレーをむさぼり食べるコギャル風の少女に声をかける。",
-   "en": ""
+   "en": "In a corner of the cafeteria, a trendy-looking girl is wolfing down curry. Tatsui speaks to her."
   },
   {
    "id": "S_01C:3",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]カレーは好きかい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do you like curry?\""
   },
   {
    "id": "S_01C:4",
@@ -36,294 +36,294 @@
     "（→このセリフに合わせて京子ＩＮ）"
    ],
    "jp": "「[S4]んあ？」",
-   "en": ""
+   "en": "\"[S4]Whuh?\""
   },
   {
    "id": "S_01C:5",
    "box": "story",
    "speaker": "",
    "jp": "　良く日焼けした顔をこちらに向ける。[n]　食事を中断されたせいか不機嫌そうだ　もう一度質問を繰り返してみる。",
-   "en": ""
+   "en": "She turns a well-tanned face to him. Maybe it's the interrupted meal, but she looks cross. He tries the question again."
   },
   {
    "id": "S_01C:6",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]カレーは…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Do you like...\""
   },
   {
    "id": "S_01C:7",
    "box": "story",
    "speaker": "",
    "jp": "　テーブルを叩いて立ち上がる。",
-   "en": ""
+   "en": "She slams the table and jumps to her feet."
   },
   {
    "id": "S_01C:8",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]好きに決まってんだろォ！！」",
-   "en": ""
+   "en": "\"[S4]'Course I do, ya dope!!\""
   },
   {
    "id": "S_01C:9",
    "box": "story",
    "speaker": "",
    "jp": "　決まっているかどうかはともかく、[n]どうやら虫の居所の悪い時に[n]来てしまったようだ。",
-   "en": ""
+   "en": "Of course or not, he seems to have caught her in a very bad mood."
   },
   {
    "id": "S_01C:10",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]大体なァ、アタシが[n]カレー食ってる時に邪魔するなんてなァどういう事か分かってるワケ？」",
-   "en": ""
+   "en": "\"[S4]You got any idea what it means to bug me when I'm eatin' my curry? Well? Do ya?\""
   },
   {
    "id": "S_01C:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]えーと…、どういう事…[n]なのかな？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Er... what would it mean, exactly?\""
   },
   {
    "id": "S_01C:12",
    "box": "story",
    "speaker": "",
    "jp": "　首をかしげる龍居に彼女は口を[n]ぐいっと突き出す。",
-   "en": ""
+   "en": "Tatsui tilts his head. She sticks her chin out at him."
   },
   {
    "id": "S_01C:13",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]命なんだよ！[n]　カレーは！　アタシの命！[n]　わかったか！」",
-   "en": ""
+   "en": "\"[S4]It's my life! Curry is! Curry is my life! Got that!?\""
   },
   {
    "id": "S_01C:14",
    "box": "story",
    "speaker": "",
    "jp": "　一気にまくしたてると、[n]イスにドカリと座る。",
-   "en": ""
+   "en": "She rattles it all off, then drops back into her chair with a thud."
   },
   {
    "id": "S_01C:15",
    "box": "story",
    "speaker": "",
    "jp": "　よく分からないがカレーが大好きと[n]言う事は分かった。",
-   "en": ""
+   "en": "He doesn't quite follow, but he does gather that she loves curry."
   },
   {
    "id": "S_01C:16",
    "box": "story",
    "speaker": "",
    "jp": "　見込んだとおり。",
-   "en": ""
+   "en": "Just as he thought."
   },
   {
    "id": "S_01C:17",
    "box": "story",
    "speaker": "",
    "jp": "　彼女はある重要なポイントを[n]クリアしている。",
-   "en": ""
+   "en": "She meets one very important requirement."
   },
   {
    "id": "S_01C:18",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は内心ほくそえんだ。",
-   "en": ""
+   "en": "Inwardly, Tatsui is chuckling to himself."
   },
   {
    "id": "S_01C:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]食事中すまなかった。[n]ところで僕は…」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]I'm sorry to have disturbed your meal. Now, I am...\"[X]"
   },
   {
    "id": "S_01C:20",
    "box": "story",
    "speaker": "カレーの娘",
    "jp": "カレーの娘「[S4]知ってるー。生徒会長、[n]天王丸龍居。金持ちのやなヤツ。[n]だろー？」",
-   "en": ""
+   "en": "Curry Girl: \"[S4]I know who you are. President Tatsui Tennomaru. Rich, and a jerk. Right?\""
   },
   {
    "id": "S_01C:21",
    "box": "story",
    "speaker": "",
    "jp": "　カレーをほお張りながら[n]ぶっきらぼうにしゃべる。",
-   "en": ""
+   "en": "She says it bluntly, her cheeks full of curry."
   },
   {
    "id": "S_01C:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]金持ちは否定しないけど、[n]やなヤツかどうかは付き合ってから[n]決めても遅くはないんじゃないかな？[W70][n]３年Ｄ組[n]黄瀬京子（きせ　きょうこ）君？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I won't deny being rich, but why not give me a try before you decide I'm a jerk? [W70]Kyoko Kise-kun of Class 3-D.\""
   },
   {
    "id": "S_01C:23",
    "box": "story",
    "speaker": "",
    "jp": "　実に「今風」のこの生徒には[n]様々な噂がついてまわっている。",
-   "en": ""
+   "en": "All sorts of rumors follow this very up-to-date schoolgirl around."
   },
   {
    "id": "S_01C:24",
    "box": "story",
    "speaker": "",
    "jp": "　よく言われている事には「近隣の大学の柔道部に道場破りに行き全ての看板を奪ってきた」",
-   "en": ""
+   "en": "The most common: \"She walked into the judo clubs of all the local colleges, beat everyone and took their signboards home.\""
   },
   {
    "id": "S_01C:25",
    "box": "story",
    "speaker": "",
    "jp": "「学校の近くにあるバッティング[n]センターに閉店間際に現れては",
-   "en": ""
+   "en": "\"She turns up at the batting center near school just before closing time, hits every single one"
   },
   {
    "id": "S_01C:26",
    "box": "story",
    "speaker": "",
    "jp": "誰も打てない１６０ｋｍの轟速球を[n]全球ホームランにして、あげくポールにヒットさせ曲げてしまった」などで…",
-   "en": ""
+   "en": "of those 160 km/h fastballs nobody can touch for a home run, and even bent a pole with one of them.\" And so on..."
   },
   {
    "id": "S_01C:27",
    "box": "story",
    "speaker": "",
    "jp": "１人の女子高生に関する噂にしては[n]あまりにもしんぴょう性が低いモノ[n]ばかりだ。",
-   "en": ""
+   "en": "For rumors about one high school girl, they are all rather too hard to believe."
   },
   {
    "id": "S_01C:28",
    "box": "story",
    "speaker": "",
    "jp": "　だが、これらの噂が根強く流れ続けるのは「実際に目撃した」と言う者が比較的多いためだ。",
-   "en": ""
+   "en": "Yet they refuse to die, because so many people claim to have seen it with their own eyes."
   },
   {
    "id": "S_01C:29",
    "box": "story",
    "speaker": "",
    "jp": "　そして、龍居もその目撃者の１人[n]なのである。",
-   "en": ""
+   "en": "And Tatsui is one of those eyewitnesses."
   },
   {
    "id": "S_01C:30",
    "box": "story",
    "speaker": "",
    "jp": "　龍居は、彼女が本当にそんな能力の[n]持ち主なのか実際に確認したいのだ。",
-   "en": ""
+   "en": "He wants to make sure for himself that she really has such powers."
   },
   {
    "id": "S_01C:31",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]はん…、よく言うよ…。[n]でー？　その生徒会長がアタシに[n]何の用なワケ？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Hah... You're one to talk... Sooo? What's Mr. President want with me, anyway?\""
   },
   {
    "id": "S_01C:32",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]実はだね、今、学園は巨大な悪の影に覆われようとしている」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]The fact is, even now, a vast shadow of evil is about to engulf our academy.\"[X]"
   },
   {
    "id": "S_01C:33",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]その悪に対抗する為に僕は[n]秘密裏にある組織を結成したんだ。[W136][n]　用というのは他でも無い。[n]君にその隊員になって欲しいんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]To fight that evil, I have secretly formed a certain organization. [W136]My business with you is none other than this: I want you to join its ranks.\""
   },
   {
    "id": "S_01C:34",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]はあぁ？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Haaah?\""
   },
   {
    "id": "S_01C:35",
    "box": "story",
    "speaker": "",
    "jp": "　思いっきりあきれている。",
-   "en": ""
+   "en": "She couldn't look less impressed."
   },
   {
    "id": "S_01C:36",
    "box": "story",
    "speaker": "",
    "jp": "　当然な反応ではあるのだが。",
-   "en": ""
+   "en": "Which is only natural, really."
   },
   {
    "id": "S_01C:37",
    "box": "story",
    "speaker": "",
    "jp": "　が、しばし考える風な顔を[n]したあと龍居に目を向けた。",
-   "en": ""
+   "en": "But after looking thoughtful for a while, she turns her eyes to Tatsui."
   },
   {
    "id": "S_01C:38",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ま…、ヒマだしな…。[n]いーよ。やる」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Eh... I got nothin' better to do... Sure. I'm in.\""
   },
   {
    "id": "S_01C:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]本当かい？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Really?\""
   },
   {
    "id": "S_01C:40",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]アタシが一度やるって言ったら[n]やるんだよ！　べらぼうめい！！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]When I say I'm gonna do somethin', I do it! Damn right I do!!\""
   },
   {
    "id": "S_01C:41",
    "box": "story",
    "speaker": "",
    "jp": "　いきなり立ち上がって怒鳴る。",
-   "en": ""
+   "en": "She has suddenly shot up again, shouting."
   },
   {
    "id": "S_01C:42",
    "box": "story",
    "speaker": "",
    "jp": "　江戸っ子みたいな人だ。",
-   "en": ""
+   "en": "She's like some old-time Tokyo tough."
   },
   {
    "id": "S_01C:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ…、ありがとう。[n]それじゃ後で連絡するよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Th... thank you. I'll be in touch later, then.\""
   },
   {
    "id": "S_01C:44",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]ん！」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Mm!\""
   },
   {
    "id": "S_01C:45",
    "box": "story",
    "speaker": "",
    "jp": "　とにかく３人目確保。",
-   "en": ""
+   "en": "Well, that makes three."
   }
  ]
 }

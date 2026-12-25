@@ -5,265 +5,265 @@
    "id": "0x80010F90",
    "box": "memory_card",
    "jp": "ロード中です。",
-   "en": ""
+   "en": "Loading."
   },
   {
    "id": "0x80010FA0",
    "box": "memory_card",
    "jp": "メモリーカードが一度抜かれました。[n]メモリーカードを抜かないでください。",
-   "en": ""
+   "en": "The memory card was removed. Please do not remove the memory card."
   },
   {
    "id": "0x80010FEC",
    "box": "memory_card",
    "jp": "このメモリーカードにはデータがありません。",
-   "en": ""
+   "en": "There is no data on this memory card."
   },
   {
    "id": "0x80011018",
    "box": "memory_card",
    "jp": "このメモリーカードにはシステムデータがありません。",
-   "en": ""
+   "en": "There is no system data on this memory card."
   },
   {
    "id": "0x8001104C",
    "box": "memory_card",
    "jp": "このメモリーカードはフォーマットされていません。",
-   "en": ""
+   "en": "This memory card is not formatted."
   },
   {
    "id": "0x80011080",
    "box": "memory_card",
    "jp": "システムデータ読み込み中。",
-   "en": ""
+   "en": "Loading system data."
   },
   {
    "id": "0x8001109C",
    "box": "memory_card",
    "jp": "システムデータ制作中。",
-   "en": ""
+   "en": "Creating system data."
   },
   {
    "id": "0x800110B4",
    "box": "memory_card",
    "jp": "このメモリーカードにはシステムデータがありません。新規に制作しますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "There is no system data on this memory card. Create it?[n]Yes[x144]No"
   },
   {
    "id": "0x80011118",
    "box": "memory_card",
    "jp": "システムデータ検索中。",
-   "en": ""
+   "en": "Looking for system data."
   },
   {
    "id": "0x80011130",
    "box": "memory_card",
    "jp": "ゲームを終了してよろしいですか？[n][n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "Quit the game?[n]Yes[x144]No"
   },
   {
    "id": "0x8001116C",
    "box": "memory_card",
    "jp": "データ読み込み中。",
-   "en": ""
+   "en": "Loading data."
   },
   {
    "id": "0x80011180",
    "box": "memory_card",
    "jp": "クイックロードをしてよろしいですか？[n][n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "Load the quick save?[n]Yes[x144]No"
   },
   {
    "id": "0x800111C0",
    "box": "memory_card",
    "jp": "クイックセーブをしました。",
-   "en": ""
+   "en": "Quick save complete."
   },
   {
    "id": "0x800111DC",
    "box": "memory_card",
    "jp": "クイックセーブをしてよろしいですか？[n][n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "Make a quick save?[n]Yes[x144]No"
   },
   {
    "id": "0x8001121C",
    "box": "memory_card",
    "jp": "ファイルが壊れています。[n]ロードができません。",
-   "en": ""
+   "en": "The file is damaged. It can't be loaded."
   },
   {
    "id": "0x8001124C",
    "box": "memory_card",
    "jp": "このファイルをロードしてよろしいですか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "Load this file?[n]Yes[x144]No"
   },
   {
    "id": "0x80011290",
    "box": "memory_card",
    "jp": "どのファイルをロードしますか？",
-   "en": ""
+   "en": "Which file will you load?"
   },
   {
    "id": "0x800112B0",
    "box": "memory_card",
    "jp": "セーブ中です。[n]セーブ中は電源を切ったりメモリーカードを抜いたりしないでください。",
-   "en": ""
+   "en": "Saving. Please do not turn off the power or remove the memory card."
   },
   {
    "id": "0x80011304",
    "box": "memory_card",
    "jp": "セーブに失敗しました。",
-   "en": ""
+   "en": "The save failed."
   },
   {
    "id": "0x8001131C",
    "box": "memory_card",
    "jp": "上書きしてよろしいですか？[n][n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "Overwrite this file?[n]Yes[x144]No"
   },
   {
    "id": "0x80011354",
    "box": "memory_card",
    "jp": "読み込みに失敗しました。",
-   "en": ""
+   "en": "The load failed."
   },
   {
    "id": "0x80011370",
    "box": "memory_card",
    "jp": "どのファイルにセーブしますか？",
-   "en": ""
+   "en": "Which file will you save to?"
   },
   {
    "id": "0x80011390",
    "box": "memory_card",
    "jp": "ファイルが存在しません。",
-   "en": ""
+   "en": "The file does not exist."
   },
   {
    "id": "0x800113AC",
    "box": "memory_card",
    "jp": "空きブロックがありません。",
-   "en": ""
+   "en": "There are no free blocks."
   },
   {
    "id": "0x800113C8",
    "box": "memory_card",
    "jp": "すでにファイルが存在します。",
-   "en": ""
+   "en": "The file already exists."
   },
   {
    "id": "0x800113E8",
    "box": "memory_card",
    "jp": "制作に失敗しました。",
-   "en": ""
+   "en": "The file could not be created."
   },
   {
    "id": "0x80011400",
    "box": "memory_card",
    "jp": "データ制作中。",
-   "en": ""
+   "en": "Creating data."
   },
   {
    "id": "0x80011410",
    "box": "memory_card",
    "jp": "このメモリーカードにはデータがありません。新規に制作しますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "There is no data on this memory card. Create it?[n]Yes[x144]No"
   },
   {
    "id": "0x8001146C",
    "box": "memory_card",
    "jp": "検索に失敗しました。",
-   "en": ""
+   "en": "The search failed."
   },
   {
    "id": "0x80011484",
    "box": "memory_card",
    "jp": "データ検索中。",
-   "en": ""
+   "en": "Looking for data."
   },
   {
    "id": "0x80011494",
    "box": "memory_card",
    "jp": "フォーマット出来ませんでした。",
-   "en": ""
+   "en": "The memory card could not be formatted."
   },
   {
    "id": "0x800114B4",
    "box": "memory_card",
    "jp": "フォーマット中です。",
-   "en": ""
+   "en": "Formatting."
   },
   {
    "id": "0x800114CC",
    "box": "memory_card",
    "jp": "このメモリーカードはフォーマットされていません。フォーマットしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "This memory card is not formatted. Format it?[n]Yes[x144]No"
   },
   {
    "id": "0x80011530",
    "box": "memory_card",
    "jp": "メモリーカードが壊れています。",
-   "en": ""
+   "en": "The memory card is damaged."
   },
   {
    "id": "0x80011550",
    "box": "memory_card",
    "jp": "メモリーカードがメモリーカード差込口１に入っていません。",
-   "en": ""
+   "en": "There is no memory card in memory card slot 1."
   },
   {
    "id": "0x8001158C",
    "box": "memory_card",
    "jp": "メモリーカードチェック中。",
-   "en": ""
+   "en": "Checking the memory card."
   },
   {
    "id": "0x800115A8",
    "box": "memory_card",
    "jp": "ファイルが壊れていてロードができませんがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "The file is damaged and can't be loaded. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x80011600",
    "box": "memory_card",
    "jp": "ファイルが存在しませんがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "The file does not exist. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x80011648",
    "box": "memory_card",
    "jp": "読み込みに失敗しましたがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "The load failed. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x80011690",
    "box": "memory_card",
    "jp": "このメモリーカードにはシステムデータがありませんがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "There is no system data on this memory card. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x800116F0",
    "box": "memory_card",
    "jp": "データの検索に失敗しましたがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "The search for data failed. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x8001173C",
    "box": "memory_card",
    "jp": "このメモリーカードはフォーマットされていませんがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "This memory card is not formatted. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x8001179C",
    "box": "memory_card",
    "jp": "メモリーカードが壊れていますがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "The memory card is damaged. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x800117E8",
    "box": "memory_card",
    "jp": "メモリーカードがメモリーカード差込口１に入っていませんがスタートしますか？[n]はい　　　　　　　いいえ",
-   "en": ""
+   "en": "There is no memory card in memory card slot 1. Start anyway?[n]Yes[x144]No"
   },
   {
    "id": "0x800C684C",

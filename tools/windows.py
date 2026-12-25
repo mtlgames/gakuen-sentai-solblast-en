@@ -34,6 +34,13 @@ def exe_string(ident):
     return EXE_STRINGS[ident]
 
 
+def rows_allowed(e):
+    """A box may be as long as the Japanese one, whose rows also break by themselves; past the rows on screen it scrolls."""
+    cells = vwf.WIDTH // 16
+    jp = sum(max(1, -(-len(vwf.story.TOKEN.sub("", row)) // cells)) for row in e["jp"].split("[n]"))
+    return max(ROWS[e["box"]], min(jp, SCROLL))
+
+
 def fit(e, text=None):
     """Problems of an entry's English in its box; [] = it fits."""
     text, box = e["en"] if text is None else text, e["box"]
@@ -51,8 +58,7 @@ def fit(e, text=None):
     count, bad = wrapped.count("[n]") + 1, []
     if box == "choice" and count != e["jp"].count("[n]") + 1:
         bad.append(f"{count} rows for {e['jp'].count('[n]') + 1} options: one row each")
-    # A box may be as long as the Japanese one; past the rows on screen it scrolls.
-    if count > max(rows, min(e["jp"].count("[n]") + 1, SCROLL)):
+    if count > rows_allowed(e):
         bad.append(f"{count} rows, the box shows {rows}")
     if exetext.has_answers(box, e["jp"]) and exetext.ANSWERS not in wrapped.rsplit("[n]", 1)[-1]:
         bad.append(f"the last row is \"Yes{exetext.ANSWERS}No\"")

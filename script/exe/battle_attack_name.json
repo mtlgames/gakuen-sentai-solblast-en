@@ -5,607 +5,607 @@
    "id": "0x80018144",
    "box": "battle_attack_name",
    "jp": "マグナム・レベル２",
-   "en": ""
+   "en": "Magnum, Level 2"
   },
   {
    "id": "0x80018158",
    "box": "battle_attack_name",
    "jp": "マグナム・レベル１",
-   "en": ""
+   "en": "Magnum, Level 1"
   },
   {
    "id": "0x8001816C",
    "box": "battle_attack_name",
    "jp": "集中光弾",
-   "en": ""
+   "en": "Focused Light Shot"
   },
   {
    "id": "0x80018178",
    "box": "battle_attack_name",
    "jp": "回復光弾",
-   "en": ""
+   "en": "Healing Light Shot"
   },
   {
    "id": "0x80018184",
    "box": "battle_attack_name",
    "jp": "拡散光弾",
-   "en": ""
+   "en": "Scattered Light Shot"
   },
   {
    "id": "0x80018190",
    "box": "battle_attack_name",
    "jp": "グレネード",
-   "en": ""
+   "en": "Grenade"
   },
   {
    "id": "0x8001819C",
    "box": "battle_attack_name",
    "jp": "シャインスパーク",
-   "en": ""
+   "en": "Shine Spark"
   },
   {
    "id": "0x800181B0",
    "box": "battle_attack_name",
    "jp": "６連ビーム",
-   "en": ""
+   "en": "Six-Beam Barrage"
   },
   {
    "id": "0x800181BC",
    "box": "battle_attack_name",
    "jp": "リフレクトビーム",
-   "en": ""
+   "en": "Reflecting Beam"
   },
   {
    "id": "0x800181D0",
    "box": "battle_attack_name",
    "jp": "機銃掃射",
-   "en": ""
+   "en": "Strafing Fire"
   },
   {
    "id": "0x800181DC",
    "box": "battle_attack_name",
    "jp": "機銃バースト",
-   "en": ""
+   "en": "Machine Gun Burst"
   },
   {
    "id": "0x800181EC",
    "box": "battle_attack_name",
    "jp": "殺人光線",
-   "en": ""
+   "en": "Death Ray"
   },
   {
    "id": "0x800181F8",
    "box": "battle_attack_name",
    "jp": "回復光線",
-   "en": ""
+   "en": "Healing Ray"
   },
   {
    "id": "0x80018204",
    "box": "battle_attack_name",
    "jp": "ファニーキャノン",
-   "en": ""
+   "en": "Funny Cannon"
   },
   {
    "id": "0x80018218",
    "box": "battle_attack_name",
    "jp": "パワーボム",
-   "en": ""
+   "en": "Power Bomb"
   },
   {
    "id": "0x80018224",
    "box": "battle_attack_name",
    "jp": "クロー改",
-   "en": ""
+   "en": "Claw Mk. II"
   },
   {
    "id": "0x80018230",
    "box": "battle_attack_name",
    "jp": "ロケットパンチ",
-   "en": ""
+   "en": "Rocket Punch"
   },
   {
    "id": "0x80018240",
    "box": "battle_attack_name",
    "jp": "ドーピング",
-   "en": ""
+   "en": "Doping"
   },
   {
    "id": "0x8001824C",
    "box": "battle_attack_name",
    "jp": "シールド",
-   "en": ""
+   "en": "Shield"
   },
   {
    "id": "0x80018258",
    "box": "battle_attack_name",
    "jp": "手りゅう弾ＩＩ",
-   "en": ""
+   "en": "Hand Grenade II"
   },
   {
    "id": "0x80018268",
    "box": "battle_attack_name",
    "jp": "手りゅう弾Ｉ",
-   "en": ""
+   "en": "Hand Grenade I"
   },
   {
    "id": "0x80018278",
    "box": "battle_attack_name",
    "jp": "Ｓ・チャージ",
-   "en": ""
+   "en": "S Charge"
   },
   {
    "id": "0x80018288",
    "box": "battle_attack_name",
    "jp": "ブースターＩＩ",
-   "en": ""
+   "en": "Booster II"
   },
   {
    "id": "0x80018298",
    "box": "battle_attack_name",
    "jp": "ブースターＩ",
-   "en": ""
+   "en": "Booster I"
   },
   {
    "id": "0x800182A8",
    "box": "battle_attack_name",
    "jp": "ダッシュパンチＣ",
-   "en": ""
+   "en": "Dash Punch C"
   },
   {
    "id": "0x800182BC",
    "box": "battle_attack_name",
    "jp": "ダッシュパンチＢ",
-   "en": ""
+   "en": "Dash Punch B"
   },
   {
    "id": "0x800182D0",
    "box": "battle_attack_name",
    "jp": "ダッシュパンチＡ",
-   "en": ""
+   "en": "Dash Punch A"
   },
   {
    "id": "0x800182E4",
    "box": "battle_attack_name",
    "jp": "ソルブラスター",
-   "en": ""
+   "en": "Solblaster"
   },
   {
    "id": "0x800182F4",
    "box": "battle_attack_name",
    "jp": "アルテミス",
-   "en": ""
+   "en": "Artemis"
   },
   {
    "id": "0x80018300",
    "box": "battle_attack_name",
    "jp": "音速斬り",
-   "en": ""
+   "en": "Sonic Slash"
   },
   {
    "id": "0x8001830C",
    "box": "battle_attack_name",
    "jp": "分身殺風陣",
-   "en": ""
+   "en": "Phantom Killing Gale"
   },
   {
    "id": "0x80018318",
    "box": "battle_attack_name",
    "jp": "京子ミラクルデンジャラススペシャル　略してＫＭＤＳ",
-   "en": ""
+   "en": "Kyoko Miracle Dangerous Special, KMDS for short"
   },
   {
    "id": "0x8001834C",
    "box": "battle_attack_name",
    "jp": "グンニグル",
-   "en": ""
+   "en": "Gungnir"
   },
   {
    "id": "0x80018358",
    "box": "battle_attack_name",
    "jp": "かりんチャージ",
-   "en": ""
+   "en": "Karin Charge"
   },
   {
    "id": "0x80018368",
    "box": "battle_attack_name",
    "jp": "かりんパンチ",
-   "en": ""
+   "en": "Karin Punch"
   },
   {
    "id": "0x80018378",
    "box": "battle_attack_name",
    "jp": "エース・テンプテーション",
-   "en": ""
+   "en": "Ace Temptation"
   },
   {
    "id": "0x80018394",
    "box": "battle_attack_name",
    "jp": "エース・チャージ",
-   "en": ""
+   "en": "Ace Charge"
   },
   {
    "id": "0x800183A8",
    "box": "battle_attack_name",
    "jp": "エース・リカバリー",
-   "en": ""
+   "en": "Ace Recovery"
   },
   {
    "id": "0x800183BC",
    "box": "battle_attack_name",
    "jp": "エース・ショット",
-   "en": ""
+   "en": "Ace Shot"
   },
   {
    "id": "0x800183D0",
    "box": "battle_attack_name",
    "jp": "エース・コンボプラス",
-   "en": ""
+   "en": "Ace Combo Plus"
   },
   {
    "id": "0x800183E8",
    "box": "battle_attack_name",
    "jp": "エース・コンボ",
-   "en": ""
+   "en": "Ace Combo"
   },
   {
    "id": "0x800183F8",
    "box": "battle_attack_name",
    "jp": "ファイナル・ドラゴン・ブレス",
-   "en": ""
+   "en": "Final Dragon Breath"
   },
   {
    "id": "0x80018418",
    "box": "battle_attack_name",
    "jp": "ドラゴン・ブレス",
-   "en": ""
+   "en": "Dragon Breath"
   },
   {
    "id": "0x8001842C",
    "box": "battle_attack_name",
    "jp": "ドラゴン・ナックル",
-   "en": ""
+   "en": "Dragon Knuckle"
   },
   {
    "id": "0x80018440",
    "box": "battle_attack_name",
    "jp": "サルベーション・レイ",
-   "en": ""
+   "en": "Salvation Ray"
   },
   {
    "id": "0x80018458",
    "box": "battle_attack_name",
    "jp": "ペリファイ・ライト",
-   "en": ""
+   "en": "Purify Light"
   },
   {
    "id": "0x8001846C",
    "box": "battle_attack_name",
    "jp": "ヒーリング・レイ",
-   "en": ""
+   "en": "Healing Ray"
   },
   {
    "id": "0x80018480",
    "box": "battle_attack_name",
    "jp": "ヘヴンズ・ソード",
-   "en": ""
+   "en": "Heaven's Sword"
   },
   {
    "id": "0x80018494",
    "box": "battle_attack_name",
    "jp": "パニッシュ",
-   "en": ""
+   "en": "Punish"
   },
   {
    "id": "0x800184A0",
    "box": "battle_attack_name",
    "jp": "フラッシュ・インパクト",
-   "en": ""
+   "en": "Flash Impact"
   },
   {
    "id": "0x800184B8",
    "box": "battle_attack_name",
    "jp": "チャージ",
-   "en": ""
+   "en": "Charge"
   },
   {
    "id": "0x800184C4",
    "box": "battle_attack_name",
    "jp": "リカバリー",
-   "en": ""
+   "en": "Recovery"
   },
   {
    "id": "0x800184D0",
    "box": "battle_attack_name",
    "jp": "サウンド・ウェーブ",
-   "en": ""
+   "en": "Sound Wave"
   },
   {
    "id": "0x800184E4",
    "box": "battle_attack_name",
    "jp": "超・ハウリング・ボイス",
-   "en": ""
+   "en": "Super Howling Voice"
   },
   {
    "id": "0x800184FC",
    "box": "battle_attack_name",
    "jp": "ハウリング・ボイス",
-   "en": ""
+   "en": "Howling Voice"
   },
   {
    "id": "0x80018510",
    "box": "battle_attack_name",
    "jp": "マーシィ",
-   "en": ""
+   "en": "Mercy"
   },
   {
    "id": "0x8001851C",
    "box": "battle_attack_name",
    "jp": "チェリーストーム",
-   "en": ""
+   "en": "Cherry Storm"
   },
   {
    "id": "0x80018530",
    "box": "battle_attack_name",
    "jp": "アースウィンド",
-   "en": ""
+   "en": "Earth Wind"
   },
   {
    "id": "0x80018540",
    "box": "battle_attack_name",
    "jp": "ウィスパー",
-   "en": ""
+   "en": "Whisper"
   },
   {
    "id": "0x8001854C",
    "box": "battle_attack_name",
    "jp": "アースクェイク",
-   "en": ""
+   "en": "Earthquake"
   },
   {
    "id": "0x8001855C",
    "box": "battle_attack_name",
    "jp": "チェリーボム",
-   "en": ""
+   "en": "Cherry Bomb"
   },
   {
    "id": "0x8001856C",
    "box": "battle_attack_name",
    "jp": "友達になろうよ！",
-   "en": ""
+   "en": "Let's Be Friends!"
   },
   {
    "id": "0x80018580",
    "box": "battle_attack_name",
    "jp": "がんばって～！！",
-   "en": ""
+   "en": "Do Your Best!!"
   },
   {
    "id": "0x80018594",
    "box": "battle_attack_name",
    "jp": "元気だして～！！",
-   "en": ""
+   "en": "Cheer Up!!"
   },
   {
    "id": "0x800185A8",
    "box": "battle_attack_name",
    "jp": "鎌いたち",
-   "en": ""
+   "en": "Kamaitachi"
   },
   {
    "id": "0x800185B4",
    "box": "battle_attack_name",
    "jp": "殺人魔球",
-   "en": ""
+   "en": "Killer Pitch"
   },
   {
    "id": "0x800185C0",
    "box": "battle_attack_name",
    "jp": "スーパーＺ",
-   "en": ""
+   "en": "Super Z"
   },
   {
    "id": "0x800185CC",
    "box": "battle_attack_name",
    "jp": "パイルボール",
-   "en": ""
+   "en": "Pile Ball"
   },
   {
    "id": "0x800185DC",
    "box": "battle_attack_name",
    "jp": "ホームラン・飯綱落とし",
-   "en": ""
+   "en": "Home Run Izuna Drop"
   },
   {
    "id": "0x800185F4",
    "box": "battle_attack_name",
    "jp": "真空地獄車",
-   "en": ""
+   "en": "Vacuum Hell Wheel"
   },
   {
    "id": "0x80018600",
    "box": "battle_attack_name",
    "jp": "マッハ・大外刈り",
-   "en": ""
+   "en": "Mach Osoto Gari"
   },
   {
    "id": "0x80018614",
    "box": "battle_attack_name",
    "jp": "ウォーター・シュラウド",
-   "en": ""
+   "en": "Water Shroud"
   },
   {
    "id": "0x8001862C",
    "box": "battle_attack_name",
    "jp": "パラライズ",
-   "en": ""
+   "en": "Paralyze"
   },
   {
    "id": "0x80018638",
    "box": "battle_attack_name",
    "jp": "オキシディション",
-   "en": ""
+   "en": "Oxidation"
   },
   {
    "id": "0x8001864C",
    "box": "battle_attack_name",
    "jp": "デス・クラウド",
-   "en": ""
+   "en": "Death Cloud"
   },
   {
    "id": "0x8001865C",
    "box": "battle_attack_name",
    "jp": "ポイズン",
-   "en": ""
+   "en": "Poison"
   },
   {
    "id": "0x80018668",
    "box": "battle_attack_name",
    "jp": "フレア・ブレス",
-   "en": ""
+   "en": "Flare Breath"
   },
   {
    "id": "0x80018678",
    "box": "battle_attack_name",
    "jp": "スレイプニール・チャージ",
-   "en": ""
+   "en": "Sleipnir Charge"
   },
   {
    "id": "0x80018694",
    "box": "battle_attack_name",
    "jp": "ウィスプ・ライト",
-   "en": ""
+   "en": "Wisp Light"
   },
   {
    "id": "0x800186A8",
    "box": "battle_attack_name",
    "jp": "フェニックス・ウイング",
-   "en": ""
+   "en": "Phoenix Wing"
   },
   {
    "id": "0x800186C0",
    "box": "battle_attack_name",
    "jp": "イフリート・ナックル",
-   "en": ""
+   "en": "Ifrit Knuckle"
   },
   {
    "id": "0x800186D8",
    "box": "battle_attack_name",
    "jp": "サラマンダ・ブロウ",
-   "en": ""
+   "en": "Salamander Blow"
   },
   {
    "id": "0x800186EC",
    "box": "battle_attack_name",
    "jp": "クリティカル！",
-   "en": ""
+   "en": "Critical!"
   },
   {
    "id": "0x800186FC",
    "box": "battle_attack_name",
    "jp": "ヒット！",
-   "en": ""
+   "en": "Hit!"
   },
   {
    "id": "0x80018708",
    "box": "battle_attack_name",
    "jp": "武器攻撃",
-   "en": ""
+   "en": "Weapon Attack"
   },
   {
    "id": "0x80018714",
    "box": "battle_attack_name",
    "jp": "通常攻撃・レベル３",
-   "en": ""
+   "en": "Normal Attack, Level 3"
   },
   {
    "id": "0x80018728",
    "box": "battle_attack_name",
    "jp": "通常攻撃・レベル２",
-   "en": ""
+   "en": "Normal Attack, Level 2"
   },
   {
    "id": "0x8001873C",
    "box": "battle_attack_name",
    "jp": "通常攻撃・レベル１",
-   "en": ""
+   "en": "Normal Attack, Level 1"
   },
   {
    "id": "0x800C6A50",
    "box": "battle_attack_name",
    "jp": "電撃",
-   "en": ""
+   "en": "Electric Shock"
   },
   {
    "id": "0x800C6A58",
    "box": "battle_attack_name",
    "jp": "ビット",
-   "en": ""
+   "en": "Bit"
   },
   {
    "id": "0x800C6A60",
    "box": "battle_attack_name",
    "jp": "クロー",
-   "en": ""
+   "en": "Claw"
   },
   {
    "id": "0x800C6A68",
    "box": "battle_attack_name",
    "jp": "ガス",
-   "en": ""
+   "en": "Gas"
   },
   {
    "id": "0x800C6A70",
    "box": "battle_attack_name",
    "jp": "爆撃",
-   "en": ""
+   "en": "Bombing"
   },
   {
    "id": "0x800C6A78",
    "box": "battle_attack_name",
    "jp": "火輪",
-   "en": ""
+   "en": "Fire Wheel"
   },
   {
    "id": "0x800C6A80",
    "box": "battle_attack_name",
    "jp": "サート",
-   "en": ""
+   "en": "Dirt"
   },
   {
    "id": "0x800C6A88",
    "box": "battle_attack_name",
    "jp": "烈風陣",
-   "en": ""
+   "en": "Violent Gale"
   },
   {
    "id": "0x800C6A90",
    "box": "battle_attack_name",
    "jp": "春風陣",
-   "en": ""
+   "en": "Spring Gale"
   },
   {
    "id": "0x800C6A98",
    "box": "battle_attack_name",
    "jp": "ニトロ",
-   "en": ""
+   "en": "Nitro"
   },
   {
    "id": "0x800C6AA0",
    "box": "battle_attack_name",
    "jp": "反撃",
-   "en": ""
+   "en": "Counter"
   },
   {
    "id": "0x800C6AA8",
    "box": "battle_attack_name",
    "jp": "ミス！",
-   "en": ""
+   "en": "Miss!"
   },
   {
    "id": "0x800C6ADC",
    "box": "battle_attack_name",
    "jp": "成功！",
-   "en": ""
+   "en": "Success!"
   }
  ]
 }

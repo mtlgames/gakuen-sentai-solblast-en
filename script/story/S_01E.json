@@ -14,21 +14,21 @@
     "ちえりのテーマ"
    ],
    "jp": "　放課後　図書室",
-   "en": ""
+   "en": "After school. The library."
   },
   {
    "id": "S_01E:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]やはりここか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Here she is, just as I thought.\""
   },
   {
    "id": "S_01E:3",
    "box": "story",
    "speaker": "",
    "jp": "　巨大な本棚の前で探し物をしている[n]らしい大きなリボンの少女に近づく。",
-   "en": ""
+   "en": "He walks up to a girl with a big ribbon, who seems to be looking for something on the towering shelves."
   },
   {
    "id": "S_01E:4",
@@ -38,14 +38,14 @@
     "（→後ろ姿の智恵理ＩＮ）"
    ],
    "jp": "龍居「[S4]桜井さん、ちょっと…」[n][S0][T]　と肩に手を置いたら…[n][n]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Sakurai-san, may I have a...\"[n][S0]He puts a hand on her shoulder, and...[n][n]"
   },
   {
    "id": "S_01E:5",
    "box": "story",
    "speaker": "桜井",
    "jp": "桜井「[S4]きゃああッ！！」[X]",
-   "en": ""
+   "en": "Sakurai: \"[S4]Eeeeeek!!\"[X]"
   },
   {
    "id": "S_01E:6",
@@ -55,182 +55,182 @@
     "（→セリフに合わせて正面に向く）"
    ],
    "jp": "龍居「[S4]うわあッ！」[X][W30]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Whoa!\"[X][W30]"
   },
   {
    "id": "S_01E:7",
    "box": "story",
    "speaker": "",
    "jp": "　あまりの叫び声に龍居も[n]驚いてしまった。",
-   "en": ""
+   "en": "The scream is so loud that Tatsui gets a fright, too."
   },
   {
    "id": "S_01E:8",
    "box": "story",
    "speaker": "",
    "jp": "　桜井と呼ばれた少女は引きつった顔でこちらを見つめている。",
-   "en": ""
+   "en": "The girl called Sakurai is staring at him with a frozen face."
   },
   {
    "id": "S_01E:9",
    "box": "story",
    "speaker": "",
    "jp": "　そればかりか、[n]目に涙まで浮かべている。",
-   "en": ""
+   "en": "There are even tears in her eyes."
   },
   {
    "id": "S_01E:10",
    "box": "story",
    "speaker": "",
    "jp": "　さすがに龍居も慌てて謝る。",
-   "en": ""
+   "en": "Even Tatsui hurries to apologize for this one."
   },
   {
    "id": "S_01E:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]驚かせるつもりはなかったんだ。申し訳ない」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I didn't mean to startle you. I'm terribly sorry.\""
   },
   {
    "id": "S_01E:12",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が頭を下げると少女は我に返ったのかひたすらに謝りだした。",
-   "en": ""
+   "en": "As Tatsui bows his head, the girl comes to her senses and starts apologizing for all she is worth."
   },
   {
    "id": "S_01E:13",
    "box": "story",
    "speaker": "桜井",
    "jp": "桜井「[S4]ご…ッ、ごめんなさい、[n]ごめんなさい。[n]おっきな声出してしまって…！[W120][n]あの、いきなりで…、いえ、あの、[n]私が悪いんです。本…、あの、本、[n]選ぶのに熱中してしまって…！[W460][n]　それで…！　ごめんなさい！[n]　ごめんなさい！！」",
-   "en": ""
+   "en": "Sakurai: \"[S4]I-I'm sorry, I'm so sorry. I was so loud...! [W120]Um, it was so sudden... no, I mean, it's my fault. The books... um, I was, I was so caught up in choosing a book...! [W460]And then...! I'm sorry! I'm so sorry!!\""
   },
   {
    "id": "S_01E:14",
    "box": "story",
    "speaker": "",
    "jp": "　ひたすら頭を下げる桜井を制す。",
-   "en": ""
+   "en": "She keeps bowing and bowing until Tatsui stops her."
   },
   {
    "id": "S_01E:15",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]待った。いきなり声をかけた[n]僕の方が悪かった。[W30][n]そんなに謝らないで。[n]一年Ｇ組桜井智恵理[n]（さくらい　ちえり）君。[W170][n]僕は三年Ａ組天王丸龍居」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Wait. It was my fault for speaking to you out of nowhere. [W30]Please, don't apologize so much. Chieri Sakurai-kun of Class 1-G. [W170]I am Tatsui Tennomaru, of Class 3-A.\""
   },
   {
    "id": "S_01E:16",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…、ごめんなさ…」[X]",
-   "en": ""
+   "en": "Chieri: \"[S4]Ah... I'm sor...\"[X]"
   },
   {
    "id": "S_01E:17",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ほら、そんなに謝らないで」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Now, now, no more apologizing.\""
   },
   {
    "id": "S_01E:18",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ、はい。あの、[n]…クセなんです。謝るの」",
-   "en": ""
+   "en": "Chieri: \"[S4]Ah, yes. Um... it's a habit. Apologizing.\""
   },
   {
    "id": "S_01E:19",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ところで、[n]実は君に話があるんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]By the way, there's something I'd like to talk to you about.\""
   },
   {
    "id": "S_01E:20",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]私に…ですか？」",
-   "en": ""
+   "en": "Chieri: \"[S4]To me...?\""
   },
   {
    "id": "S_01E:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう。今、学園は巨大な悪の影に覆われようとしている」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes. Even now, a vast shadow of evil is about to engulf our academy.\"[X][W20]"
   },
   {
    "id": "S_01E:22",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]その悪に対抗する為に僕は[n]秘密裏にある組織を結成したんだ。[W100][n]　話というのは他でも無い。[n]君にその隊員になって欲しいんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]To fight that evil, I have secretly formed a certain organization. [W100]What I have to say is none other than this: I want you to join its ranks.\""
   },
   {
    "id": "S_01E:23",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]私が…？」",
-   "en": ""
+   "en": "Chieri: \"[S4]Me...?\""
   },
   {
    "id": "S_01E:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう、君が」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, you.\""
   },
   {
    "id": "S_01E:25",
    "box": "story",
    "speaker": "",
    "jp": "　相当困っている様子だ。[W30][n][S0][T]　が、意を決したのか龍居の方を[n]しっかりと見据え口を開いた。",
-   "en": ""
+   "en": "She looks deeply troubled. [W30][S0]But then she seems to make up her mind. She looks Tatsui squarely in the eye and speaks."
   },
   {
    "id": "S_01E:26",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]…やります。私、やります」",
-   "en": ""
+   "en": "Chieri: \"[S4]...I'll do it. I will.\""
   },
   {
    "id": "S_01E:27",
    "box": "story",
    "speaker": "",
    "jp": "　静かな口調だが確固たる[n]意思が伝わってくる。",
-   "en": ""
+   "en": "Her voice is quiet, but there is a firm will behind it."
   },
   {
    "id": "S_01E:28",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか、ありがとう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]I see. Thank you.\""
   },
   {
    "id": "S_01E:29",
    "box": "story",
    "speaker": "",
    "jp": "　智恵理が微笑む。",
-   "en": ""
+   "en": "Chieri smiles."
   },
   {
    "id": "S_01E:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それじゃ、[n]詳しい事はあとで連絡するよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Then I'll be in touch later about the details.\""
   },
   {
    "id": "S_01E:31",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]はい」",
-   "en": ""
+   "en": "Chieri: \"[S4]Yes.\""
   },
   {
    "id": "S_01E:32",
@@ -248,77 +248,77 @@
     "日常１（ド根性）"
    ],
    "jp": "　放課後・生徒会室",
-   "en": ""
+   "en": "After school. The student council room."
   },
   {
    "id": "S_01E:33",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]…と、いう訳で、みんなに[n]集まってもらった訳ですが…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...And that is why I have asked all of you to gather here today.\""
   },
   {
    "id": "S_01E:34",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]はーい、しつもーん」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeees, question!\""
   },
   {
    "id": "S_01E:35",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はい、火燐君」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, Karin-kun.\""
   },
   {
    "id": "S_01E:36",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]色とかはどうするの？」",
-   "en": ""
+   "en": "Karin: \"[S4]What about our colors and stuff?\""
   },
   {
    "id": "S_01E:37",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、いい質問だ。　　[n]実は各人のキャラクターにもとづいて[n]既に決めてある」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, an excellent question. In fact, I've already chosen them to match each of your characters.\""
   },
   {
    "id": "S_01E:38",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ぼくは？　ぼくは？」",
-   "en": ""
+   "en": "Karin: \"[S4]What about me? What about me?\""
   },
   {
    "id": "S_01E:39",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]慌てない、慌てない。[n]まずは清伊泉君」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Patience, patience. First, Izumi Kiyoi-kun.\"[X][W20]"
   },
   {
    "id": "S_01E:40",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…」",
-   "en": ""
+   "en": "Izumi: \"[S4]...\""
   },
   {
    "id": "S_01E:41",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君はソルブルーとなってもらう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You shall be Sol Blue.\""
   },
   {
    "id": "S_01E:42",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]分かったわ」",
-   "en": ""
+   "en": "Izumi: \"[S4]All right.\""
   },
   {
    "id": "S_01E:43",
@@ -328,7 +328,7 @@
     "きょうこ"
    ],
    "jp": "龍居「[S4]次に黄瀬京子君」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Next, Kyoko Kise-kun.\"[X][W20]"
   },
   {
    "id": "S_01E:44",
@@ -338,119 +338,119 @@
     "S0T龍居「S4次に亀井京子君」XED"
    ],
    "jp": "京子「[S4]あ～い」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Yeeeah?\""
   },
   {
    "id": "S_01E:45",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君はソルイエローだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You are Sol Yellow.\""
   },
   {
    "id": "S_01E:46",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]オッケーっス」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Okey-doke.\""
   },
   {
    "id": "S_01E:47",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]花翠麗君」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Tsuiri Fa-kun.\"[X][W20]"
   },
   {
    "id": "S_01E:48",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]はーい」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Hereee!\""
   },
   {
    "id": "S_01E:49",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君はソルグリーン」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You are Sol Green.\""
   },
   {
    "id": "S_01E:50",
    "box": "story",
    "speaker": "翠麗",
    "jp": "翠麗「[S4]頑張るでス」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Tsuiri will do her best!\""
   },
   {
    "id": "S_01E:51",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]桜井智恵理君」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Chieri Sakurai-kun.\"[X][W20]"
   },
   {
    "id": "S_01E:52",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]あ…！　はい！」",
-   "en": ""
+   "en": "Chieri: \"[S4]Ah...! Y-yes!\""
   },
   {
    "id": "S_01E:53",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君はソルピンク」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You are Sol Pink.\""
   },
   {
    "id": "S_01E:54",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]は、はい」",
-   "en": ""
+   "en": "Chieri: \"[S4]Y-yes.\""
   },
   {
    "id": "S_01E:55",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そして、鳳火燐君」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]And now, Karin Otori-kun.\"[X][W20]"
   },
   {
    "id": "S_01E:56",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]はい！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yes!\""
   },
   {
    "id": "S_01E:57",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君にはソルレッドを[n]やってもらおう」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]You, I should like to be Sol Red.\"[X][W20]"
   },
   {
    "id": "S_01E:58",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]はい！！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yes!!\""
   },
   {
    "id": "S_01E:59",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そして、ソルブラストの[n]リーダーも君にやってもらおうと思う」[X][W20]",
-   "en": ""
+   "en": "Tatsui: \"[S4]What's more, I want you to be the leader of Solblast.\"[X][W20]"
   },
   {
    "id": "S_01E:60",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah!\""
   },
   {
    "id": "S_01E:61",
@@ -460,14 +460,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　大きくうなずくと一歩踏み出て他の[n]隊員に向き直り、ペコリと一礼。",
-   "en": ""
+   "en": "She gives a big nod, steps forward, turns to the rest of the team and makes a quick little bow."
   },
   {
    "id": "S_01E:62",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]みんな、よろしくね！[n]仲良くしよ！」",
-   "en": ""
+   "en": "Karin: \"[S4]Hi, everybody! Let's all get along, okay?\""
   },
   {
    "id": "S_01E:63",
@@ -479,14 +479,14 @@
     "C0,3,3*０口パク起動"
    ],
    "jp": "翠麗「[S4]はーい」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Okaaay!\""
   },
   {
    "id": "S_01E:64",
    "box": "story",
    "speaker": "智恵理",
    "jp": "智恵理「[S4]よろしくお願いします」",
-   "en": ""
+   "en": "Chieri: \"[S4]I look forward to working with you.\""
   },
   {
    "id": "S_01E:65",
@@ -497,14 +497,14 @@
     "C0,3,3*０口パク起動"
    ],
    "jp": "京子「[S4]よーしくー」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Heeey there.\""
   },
   {
    "id": "S_01E:66",
    "box": "story",
    "speaker": "泉",
    "jp": "泉「[S4]…よろしく」",
-   "en": ""
+   "en": "Izumi: \"[S4]...Hello.\""
   },
   {
    "id": "S_01E:67",
@@ -515,35 +515,35 @@
     "手"
    ],
    "jp": "龍居「[S4]あ、それと、美織君」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, one more thing. Miori-kun.\""
   },
   {
    "id": "S_01E:68",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]はい」",
-   "en": ""
+   "en": "Miori: \"[S4]Yes.\""
   },
   {
    "id": "S_01E:69",
    "box": "story",
    "speaker": "",
    "jp": "　美織が机上のアタッシュケースを[n]開けると中には携帯電話らしき物が[n]五つ納まっている。",
-   "en": ""
+   "en": "Miori opens an attache case on the desk. Inside lie five things that look like mobile phones."
   },
   {
    "id": "S_01E:70",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]これが変身用アイテムの[n]“チャージフォン”だ。もちろん、[n]携帯電話としても使える。[W82][n]これをみんな常に携帯していて欲しい。使い方は追々伝えるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]These are the 'Charge Phones', which you will use to transform. Naturally, they work as mobile phones too. [W82]I want you to carry them at all times. I'll explain how to use them as we go.\""
   },
   {
    "id": "S_01E:71",
    "box": "story",
    "speaker": "",
    "jp": "　美織が全員に[n]チャージフォンを手渡す。",
-   "en": ""
+   "en": "Miori hands each of them a Charge Phone."
   },
   {
    "id": "S_01E:72",
@@ -553,14 +553,14 @@
     "京子　左"
    ],
    "jp": "龍居「[S4]そして、彼女は百合沢美織君。[n]サポートなどを担当してくれる」",
-   "en": ""
+   "en": "Tatsui: \"[S4]And this is Miori Yurisawa-kun. She'll be giving us support, among other things.\""
   },
   {
    "id": "S_01E:73",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]百合沢です。[n]よろしくお願いします」",
-   "en": ""
+   "en": "Miori: \"[S4]My name is Yurisawa. I'm very pleased to meet you.\""
   },
   {
    "id": "S_01E:74",
@@ -570,7 +570,7 @@
     "京子表示"
    ],
    "jp": "京子「[S4]知ってるよ。全男子生徒の[n]あこがれ、学園のアイドル、[n]ついでに生徒会長の女」",
-   "en": ""
+   "en": "Kyoko: \"[S4]I know you. Every guy's dream girl, the school idol, and the president's woman on top of it.\""
   },
   {
    "id": "S_01E:75",
@@ -580,7 +580,7 @@
     "美織　怒り"
    ],
    "jp": "　京子のトゲのある指摘に[n]美織は顔を真っ赤にして否定した。",
-   "en": ""
+   "en": "At Kyoko's barbed remark, Miori turns bright red and denies it."
   },
   {
    "id": "S_01E:76",
@@ -591,7 +591,7 @@
     "C1,3,3*１口パク起動"
    ],
    "jp": "美織「[S4]違います！！[n]　私、そんなんじゃありません！」",
-   "en": ""
+   "en": "Miori: \"[S4]I am not!! It's nothing like that!\""
   },
   {
    "id": "S_01E:77",
@@ -601,42 +601,42 @@
     "美織"
    ],
    "jp": "京子「[S4]あれ？　違うの？[n]　皆、噂してるよ」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Huh? You're not? But everybody says so.\""
   },
   {
    "id": "S_01E:78",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]私は…、龍居さんを尊敬しているし信頼もしていますけど、[n]そんなんじゃ無くて…、[W30][n]頼れるお兄さんって言うか…」",
-   "en": ""
+   "en": "Miori: \"[S4]I... I respect Tatsui-san, and I do trust him, but it's nothing like that... [W30]He's more like a big brother I can count on...\""
   },
   {
    "id": "S_01E:79",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そこまで必死に否定されると[n]ちょっと傷つくね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]It does sting a little to hear it denied so desperately.\""
   },
   {
    "id": "S_01E:80",
    "box": "story",
    "speaker": "",
    "jp": "　美織は、はっと気付くと[n]猛烈に謝りだした。",
-   "en": ""
+   "en": "Miori catches herself and starts apologizing furiously."
   },
   {
    "id": "S_01E:81",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]ご…ごめんなさい！[n]　私、そんなつもりじゃ…！」",
-   "en": ""
+   "en": "Miori: \"[S4]I... I'm sorry! I didn't mean it that way...!\""
   },
   {
    "id": "S_01E:82",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]まあ、気にしな…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, don't worry about...\""
   },
   {
    "id": "S_01E:83",
@@ -646,7 +646,7 @@
     "（ＳＥ「S4ドズーン！！！！」）"
    ],
    "jp": "　美織の肩に手をかけ、[n]言葉をかけようとしたその時、[n]生徒会室のすぐ外で轟音が響き渡った。",
-   "en": ""
+   "en": "Tatsui puts a hand on Miori's shoulder and is about to go on, when a thunderous crash rings out right outside the student council room."
   },
   {
    "id": "S_01E:84",
@@ -659,14 +659,14 @@
     "かづき"
    ],
    "jp": "火燐「[S4]あ！　あれを見て！」",
-   "en": ""
+   "en": "Karin: \"[S4]Ah! Look at that!\""
   },
   {
    "id": "S_01E:85",
    "box": "story",
    "speaker": "",
    "jp": "　火燐が指差す先には赤い箱に手足が[n]生えたような体長５～６ｍのロボットがずっしりとかまえている。",
-   "en": ""
+   "en": "Where Karin is pointing looms a robot some five or six meters tall, like a red box that has sprouted arms and legs."
   },
   {
    "id": "S_01E:86",
@@ -677,21 +677,21 @@
     "翠麗表示"
    ],
    "jp": "翠麗「[S4]上に人がいるデス！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]There is a person on top!\""
   },
   {
    "id": "S_01E:87",
    "box": "story",
    "speaker": "",
    "jp": "　そのロボットの上には[n]金髪をきらめかせて一人の[n]女生徒が立っている。",
-   "en": ""
+   "en": "On top of the robot stands a schoolgirl, her blonde hair gleaming."
   },
   {
    "id": "S_01E:88",
    "box": "story",
    "speaker": "",
    "jp": "　女生徒が右手に持った[n]拡声器を構える。",
-   "en": ""
+   "en": "The schoolgirl raises the megaphone in her right hand."
   },
   {
    "id": "S_01E:89",
@@ -701,7 +701,7 @@
     "（ップー…と言うカンジのＳＥ）"
    ],
    "jp": "女生徒「[S4]あ、あー、…、[W50][n]オーホッホッホ！　お兄様！[n]そんな陳腐なラブコメをしている場合[n]じゃありませんことよ！[X][n][V19088,19327]　それになんですの？　その生徒達は？[W30][n]　まさかそんな者達を使って[n]私に対抗しようというんじゃ[n]ないでしょうね！！？」",
-   "en": ""
+   "en": "Schoolgirl: \"[S4]Ah, ahh... [W50]Ohohoho! Dear Brother! This is no time for such a stale romantic comedy![X] [V19088,19327]And what, pray, are those pupils? [W30]Surely you do not intend to oppose me with the likes of them!!?\""
   },
   {
    "id": "S_01E:90",
@@ -713,7 +713,7 @@
     "火燐表示"
    ],
    "jp": "火燐「[S4]あの娘は…」",
-   "en": ""
+   "en": "Karin: \"[S4]Hey, that girl's...\""
   },
   {
    "id": "S_01E:91",
@@ -725,14 +725,14 @@
     "京子表示"
    ],
    "jp": "京子「[S4]天王丸華月。[n]世界に名だたる天王丸グループの[n]お嬢様。そして、この男の妹」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Kazuki Tennomaru. Daughter of the world-famous Tennomaru Group. And this guy's little sister.\""
   },
   {
    "id": "S_01E:92",
    "box": "story",
    "speaker": "",
    "jp": "　とあごで龍居を指し示す。",
-   "en": ""
+   "en": "She jerks her chin at Tatsui."
   },
   {
    "id": "S_01E:93",
@@ -744,14 +744,14 @@
     "翠麗表示"
    ],
    "jp": "翠麗「[S4]兄妹でケンカしてるデスカ？」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Brother and sister are fighting?\""
   },
   {
    "id": "S_01E:94",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]確かにそのとおり」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Quite so.\""
   },
   {
    "id": "S_01E:95",
@@ -762,35 +762,35 @@
     "翠麗書換"
    ],
    "jp": "翠麗「[S4]兄妹でケンカなんかしちゃ[n]ダメデス！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Brother and sister must not fight!\""
   },
   {
    "id": "S_01E:96",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]君の言うとおりだ。だが、こういう方法でしか心を通じあわせられない者達もいるんだ。[W180][n]しかし、見ての通りあのような…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You are right. But there are those who can only reach each other's hearts in this way. [W180]However, as you can see, with a thing like that...\""
   },
   {
    "id": "S_01E:97",
    "box": "story",
    "speaker": "",
    "jp": "　と、大仰に華月のロボットを[n]指差す。",
-   "en": ""
+   "en": "He points at Kazuki's robot with a grand sweep of his arm."
   },
   {
    "id": "S_01E:98",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ロボットとは生身の僕は戦う事は不可能だ。[W30][n]そこですばらしい能力を持つ君たちに[n]仲直りの手助けをして欲しいんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]...I cannot fight a robot with my bare hands. [W30]That is why I want you, with your marvelous abilities, to help the two of us make up.\""
   },
   {
    "id": "S_01E:99",
    "box": "story",
    "speaker": "",
    "jp": "　ちらりと横目でみんなの反応を[n]見てみる。",
-   "en": ""
+   "en": "He steals a sidelong glance to see how they're taking it."
   },
   {
    "id": "S_01E:100",
@@ -800,7 +800,7 @@
     "翠麗書換"
    ],
    "jp": "翠麗「[S4]うん！　分かったデス！[n]　会長さん達、[n]仲良くなる為に頑張るデス！」",
-   "en": ""
+   "en": "Tsuiri: \"[S4]Yes! Tsuiri understands! We will work hard so Mr. President and his sister can be good friends!\""
   },
   {
    "id": "S_01E:101",
@@ -810,35 +810,35 @@
     "京子　仮"
    ],
    "jp": "京子「[S4]なんか、[n]違うような気がするよ？あたしゃ…」[X]",
-   "en": ""
+   "en": "Kyoko: \"[S4]I dunno, somethin' about this ain't right, if ya ask me...\"[X]"
   },
   {
    "id": "S_01E:102",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]よおし！　みんな行こう！」[X]",
-   "en": ""
+   "en": "Karin: \"[S4]All riiight! Let's go, everybody!\"[X]"
   },
   {
    "id": "S_01E:103",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]だからさあ…」[X]",
-   "en": ""
+   "en": "Kyoko: \"[S4]Like I'm sayin'...\"[X]"
   },
   {
    "id": "S_01E:104",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうか！　ありがとう！[n]　みんなありがとう！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]You will!? Thank you! Thank you, all of you!\""
   },
   {
    "id": "S_01E:105",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が臭い芝居をしていると[n]華月の叫びが響き渡った。",
-   "en": ""
+   "en": "While Tatsui hams it up, Kazuki's scream rings out."
   },
   {
    "id": "S_01E:106",
@@ -850,49 +850,49 @@
     "三条"
    ],
    "jp": "華月「[S4]ちょっと！　あなたたち！[n]　私を無視して話を進めないで[n]ちょうだい！　三条！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Excuse me! You there! Kindly do not carry on as if I were not here! Sanjo!\""
   },
   {
    "id": "S_01E:107",
    "box": "story",
    "speaker": "",
    "jp": "　とロボットの足元に向かって叫んだ。",
-   "en": ""
+   "en": "She is shouting at something by the robot's feet."
   },
   {
    "id": "S_01E:108",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]はい」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Yes.\""
   },
   {
    "id": "S_01E:109",
    "box": "story",
    "speaker": "",
    "jp": "　今まで気付かなかったがロボットの[n]足元には、[n]三人ほどの女生徒が立っている。",
-   "en": ""
+   "en": "Nobody had noticed until now, but three schoolgirls are standing at the robot's feet."
   },
   {
    "id": "S_01E:110",
    "box": "story",
    "speaker": "",
    "jp": "　その内のもっとも背が低く、[n]眼鏡をかけた一人、[n]－三条と呼ばれた生徒－が指を鳴らすと",
-   "en": ""
+   "en": "One of them, the shortest, a girl in glasses — the one called Sanjo — snaps her fingers."
   },
   {
    "id": "S_01E:111",
    "box": "story",
    "speaker": "",
    "jp": "どこからともなく黒の全身タイツに[n]ゴーグルのような物をかけた者達が[n]口々に奇声を発しながら現れた。",
-   "en": ""
+   "en": "Out of nowhere come figures in black bodysuits and goggles, all letting out strange cries."
   },
   {
    "id": "S_01E:112",
    "box": "story",
    "speaker": "三条",
    "jp": "三条「[S4]用意、整いました。華月様」",
-   "en": ""
+   "en": "Sanjo: \"[S4]Preparations are complete, Kazuki-sama.\""
   },
   {
    "id": "S_01E:113",
@@ -903,14 +903,14 @@
     "C0,3,3*０口パク起動"
    ],
    "jp": "華月「[S4]オーッホッホッホ！[n]　そんな者達何人そろえようとも[n]ムダですわ！[W200][n]　お兄様！われらＫＳ団があなたを[n]『こてんぱん』にして差し上げますわ！[n]　覚悟なさいませ！」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Ohohoho! Gather as many of them as you please, it is quite useless! [W200]Dear Brother! We, the KS Gang, shall 'cream' you! Do prepare yourself!\""
   },
   {
    "id": "S_01E:114",
    "box": "story",
    "speaker": "",
    "jp": "　華月が高々と掲げた腕を前に向けて[n]振り出すとロボット達が生徒会室に[n]向かって進軍を始めた。",
-   "en": ""
+   "en": "Kazuki raises her arm high and swings it forward. The robots begin their march on the student council room."
   },
   {
    "id": "S_01E:115",
@@ -921,21 +921,21 @@
     "京子"
    ],
    "jp": "翠麗「[S4]『コテンパン』って何のパン？」[X]",
-   "en": ""
+   "en": "Tsuiri: \"[S4]'Cream'? What kind of cream?\"[X]"
   },
   {
    "id": "S_01E:116",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]違うよ」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Not that kind.\""
   },
   {
    "id": "S_01E:117",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あれは古典的な表現の一つで…」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]That, you see, is a classic turn of phrase...\"[X]"
   },
   {
    "id": "S_01E:118",
@@ -945,7 +945,7 @@
     "かりん 仮"
    ],
    "jp": "火燐「[S4]そんなことよりアレを[n]何とかしなきゃ！」",
-   "en": ""
+   "en": "Karin: \"[S4]Never mind that, we gotta do something about those things!\""
   },
   {
    "id": "S_01E:119",
@@ -955,14 +955,14 @@
     "智恵理"
    ],
    "jp": "智恵理「[S4]…、[n]でも変身の仕方が分かりません…」",
-   "en": ""
+   "en": "Chieri: \"[S4]...B-but we don't know how to transform...\""
   },
   {
    "id": "S_01E:120",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そうだった。[n]君たちに渡したチャージフォンを[n]空高くかざして叫ぶんだ！[W120][n]『ソルチャージ！』と！」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, of course. Hold the Charge Phones I gave you high in the air and shout! [W120]'Sol Charge!'\"[X]"
   },
   {
    "id": "S_01E:121",
@@ -975,7 +975,7 @@
     "火燐書換"
    ],
    "jp": "火燐「[S4]わかった！　よぉし！[n]　みんな行くよ！」",
-   "en": ""
+   "en": "Karin: \"[S4]Got it! All riiight! Here we go, everybody!\""
   },
   {
    "id": "S_01E:122",
@@ -985,28 +985,28 @@
     "京子"
    ],
    "jp": "京子「[S4]なあ、みんな勢いに[n]流されてるぞ？」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Hey, you guys notice we're all just gettin' swept along here?\""
   },
   {
    "id": "S_01E:123",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]京子ちゃん！」",
-   "en": ""
+   "en": "Karin: \"[S4]Kyoko-chan!\""
   },
   {
    "id": "S_01E:124",
    "box": "story",
    "speaker": "京子",
    "jp": "京子「[S4]あー、はいはい…」",
-   "en": ""
+   "en": "Kyoko: \"[S4]Yeah, yeah, okay...\""
   },
   {
    "id": "S_01E:125",
    "box": "story",
    "speaker": "全員",
    "jp": "全員「[S4]ソルチャージ！」[X]",
-   "en": ""
+   "en": "Everyone: \"[S4]Sol Charge!\"[X]"
   },
   {
    "id": "S_01E:126",
@@ -1023,7 +1023,7 @@
     "校庭（状況がいまいちつかめないのでとりあえず校庭）"
    ],
    "jp": "華月「[S4]くうぅぅ～っ！[n]　覚えてなさいよォ～」",
-   "en": ""
+   "en": "Kazuki: \"[S4]Grrrrr! You shall be sorry for thiiis!\""
   },
   {
    "id": "S_01E:127",
@@ -1033,63 +1033,63 @@
     "（フェードアウト）"
    ],
    "jp": "　華月とその一味が負けゼリフを[n]残しながら去っていった。",
-   "en": ""
+   "en": "With that sore loser's line, Kazuki and company make their exit."
   },
   {
    "id": "S_01E:128",
    "box": "story",
    "speaker": "",
    "jp": "　変身を解いた五人のもとへ[n]龍居が駆け寄る。",
-   "en": ""
+   "en": "The five change back, and Tatsui comes running up to them."
   },
   {
    "id": "S_01E:129",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]みんなご苦労様！[n]　よくやってくれたね、ありがとう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well done, everyone! You were splendid. Thank you.\""
   },
   {
    "id": "S_01E:130",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ね、会長さん。[n]これで終わり？」",
-   "en": ""
+   "en": "Karin: \"[S4]Hey, Mr. President. Is that it? Are we done?\""
   },
   {
    "id": "S_01E:131",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]いやいや、彼女はこれからも[n]我々に挑戦を続けるだろう。[n]そして、その挑戦ある限り…！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Oh, no, no. She will go on challenging us. And for as long as those challenges keep coming...!\""
   },
   {
    "id": "S_01E:132",
    "box": "story",
    "speaker": "",
    "jp": "　そこで龍居、近くにいた火燐の肩に[n]手を置いて、夕日を指差し",
-   "en": ""
+   "en": "Here Tatsui puts a hand on Karin's shoulder, as she's the nearest, and points to the setting sun."
   },
   {
    "id": "S_01E:133",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ソルブラストは[n]戦い続けるのだ！！！！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Solblast shall fight on!!!!\""
   },
   {
    "id": "S_01E:134",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が目に涙すら浮かべて自分に[n]酔っているその時、[n]彼女ら五人と美織はあきれていた。",
-   "en": ""
+   "en": "There are actual tears in his eyes, he's so taken with himself. The five girls and Miori just stare."
   },
   {
    "id": "S_01E:135",
    "box": "story",
    "speaker": "",
    "jp": "　こんなことで良いのだろうか。[n]敵もあんなものだし良いのだろうか。[n]学園の平和は守れるのだろうか。",
-   "en": ""
+   "en": "Is this really all right? Is it all right for the enemy to be like that? Can they keep the peace at the academy?"
   },
   {
    "id": "S_01E:136",
@@ -1099,14 +1099,14 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "実はただの兄妹ゲンカだが[n]良いのだろうか。",
-   "en": ""
+   "en": "It's really just a spat between a brother and sister. Is that all right?"
   },
   {
    "id": "S_01E:137",
    "box": "story",
    "speaker": "",
    "jp": "それでも行け、ソルブラスト。[n]戦え、ソルブラスト。[n]ソルブラストの、明日はどっちだ。",
-   "en": ""
+   "en": "Even so, go, Solblast! Fight, Solblast! Which way to tomorrow, Solblast?"
   }
  ]
 }

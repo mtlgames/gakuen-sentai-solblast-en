@@ -14,42 +14,42 @@
     "生徒会室のテーマ"
    ],
    "jp": "　朝・生徒会室",
-   "en": ""
+   "en": "Morning. The student council room."
   },
   {
    "id": "S_01A:2",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]さて、[n]もうそろそろ授業開始の時刻かな」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Well now, classes should be starting any moment.\""
   },
   {
    "id": "S_01A:3",
    "box": "story",
    "speaker": "",
    "jp": "　立ち上がった長身の青年、その名は[n]天王丸龍居（てんのうまる　たつい）。",
-   "en": ""
+   "en": "The tall young man rising from his chair is Tatsui Tennomaru."
   },
   {
    "id": "S_01A:4",
    "box": "story",
    "speaker": "",
    "jp": "　世界有数の規模を誇る[n]「天王丸財閥」の御曹子。",
-   "en": ""
+   "en": "Heir to the Tennomaru conglomerate, one of the largest in the world."
   },
   {
    "id": "S_01A:5",
    "box": "story",
    "speaker": "",
    "jp": "　超巨大学園、[n]天照学園の生徒会長。",
-   "en": ""
+   "en": "Student council president of Amaterasu Academy, a school of truly colossal size."
   },
   {
    "id": "S_01A:6",
    "box": "story",
    "speaker": "",
    "jp": "　そして、このお話の主人公。",
-   "en": ""
+   "en": "And the hero of this story."
   },
   {
    "id": "S_01A:7",
@@ -59,133 +59,133 @@
     "（美織ＩＮ）"
    ],
    "jp": "美織「[S4]あの…」",
-   "en": ""
+   "en": "Miori: \"[S4]Um...\""
   },
   {
    "id": "S_01A:8",
    "box": "story",
    "speaker": "",
    "jp": "　心配そうな顔のこの少女は[n]生徒会副会長、百合沢美織。",
-   "en": ""
+   "en": "The girl with the worried look is Miori Yurisawa, the student council vice president."
   },
   {
    "id": "S_01A:9",
    "box": "story",
    "speaker": "",
    "jp": "　龍居の幼なじみにして[n]良きパートナー。",
-   "en": ""
+   "en": "She is Tatsui's childhood friend, and a fine partner to him."
   },
   {
    "id": "S_01A:10",
    "box": "story",
    "speaker": "",
    "jp": "　何事にも一生懸命で真面目、[n]しかし少々ドジなところもある。",
-   "en": ""
+   "en": "Serious, and earnest about everything she does. Also just a little clumsy."
   },
   {
    "id": "S_01A:11",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ん？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hm?\""
   },
   {
    "id": "S_01A:12",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]本当にやるんですか？[n]　『アレ』を…」",
-   "en": ""
+   "en": "Miori: \"[S4]Are you really going through with it? With... 'that'?\""
   },
   {
    "id": "S_01A:13",
    "box": "story",
    "speaker": "",
    "jp": "　美織は深刻そうな表情を[n]龍居に向ける。",
-   "en": ""
+   "en": "Miori turns a grave face to Tatsui."
   },
   {
    "id": "S_01A:14",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]うん、やるよ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, I am.\""
   },
   {
    "id": "S_01A:15",
    "box": "story",
    "speaker": "",
    "jp": "　美織の表情とは対照的に、[n]にこやかにあっさりと答える。",
-   "en": ""
+   "en": "His answer is as cheerful and easy as her expression is not."
   },
   {
    "id": "S_01A:16",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]でも…、[n]龍居さんは今までの事の延長線上って[n]考えているのかも知れませんが、[W100][n]今度のは規模が大きすぎるんじゃ[n]無いですか？」",
-   "en": ""
+   "en": "Miori: \"[S4]But... you may see it as more of what you've always done, Tatsui-san, [W100]but isn't the scale of it far too big this time?\""
   },
   {
    "id": "S_01A:17",
    "box": "story",
    "speaker": "",
    "jp": "　強い口調だ。",
-   "en": ""
+   "en": "Her tone is firm."
   },
   {
    "id": "S_01A:18",
    "box": "story",
    "speaker": "",
    "jp": "　彼女は自分の意志を主張すべき時は[n]主張する。",
-   "en": ""
+   "en": "When she has something to say, she says it."
   },
   {
    "id": "S_01A:19",
    "box": "story",
    "speaker": "",
    "jp": "　龍居、急に真顔になり、",
-   "en": ""
+   "en": "Tatsui's face turns serious all at once."
   },
   {
    "id": "S_01A:20",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]美織君。僕は本気で相手を[n]しない方が彼女に対して失礼だと[n]思っている」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Miori-kun. To face her with anything less than my best would be an insult to her. That's how I see it.\""
   },
   {
    "id": "S_01A:21",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]僕が調べたところ今回はかなりの準備をしてきているようだ。[n]それに、良い参謀もついたようだしね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]From what I've found out, she has come well prepared this time. And it seems she has a good strategist now, too.\""
   },
   {
    "id": "S_01A:22",
    "box": "story",
    "speaker": "",
    "jp": "　分かったような、分からないような[n]理屈だが、龍居と『彼女』を良く知る[n]美織はしぶしぶ納得したようだ。",
-   "en": ""
+   "en": "It's the kind of logic that almost makes sense. But Miori knows both Tatsui and 'her' well, and she gives in, if reluctantly."
   },
   {
    "id": "S_01A:23",
    "box": "story",
    "speaker": "美織",
    "jp": "美織「[S4]…分かりました」",
-   "en": ""
+   "en": "Miori: \"[S4]...I understand.\""
   },
   {
    "id": "S_01A:24",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ありがとう。君がいてくれない[n]と何かと困るからね」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Thank you. I'd be quite lost without you, you know.\""
   },
   {
    "id": "S_01A:25",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]それじゃ[n]『ソルブラストプロジェクト』[n]　始動させるか」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Then let us set it in motion. 'Project Solblast'!\""
   },
   {
    "id": "S_01A:26",
@@ -204,7 +204,7 @@
     "＃２　２時限め終了、休み時間"
    ],
    "jp": "　２時限め終了、休み時間",
-   "en": ""
+   "en": "Second period is over. Time for a break."
   },
   {
    "id": "S_01A:27",
@@ -214,7 +214,7 @@
     "（ガヤ）"
    ],
    "jp": "龍居「[S4]あ、君！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Ah, you there!\""
   },
   {
    "id": "S_01A:28",
@@ -225,203 +225,203 @@
     "かりんのテーマ"
    ],
    "jp": "「[S4]はへ？」",
-   "en": ""
+   "en": "\"[S4]Hwuh?\""
   },
   {
    "id": "S_01A:29",
    "box": "story",
    "speaker": "",
    "jp": "　パンをくわえた少女が[n]自分の事？と指差す。",
-   "en": ""
+   "en": "A girl with bread in her mouth points at herself. Who, me?"
   },
   {
    "id": "S_01A:30",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう、君、君。えーと、２年…」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes, you, you. Let's see, class 2...\""
   },
   {
    "id": "S_01A:31",
    "box": "story",
    "speaker": "",
    "jp": "　龍居のセリフをさえぎって、[n]口元をもごもごさせる。",
-   "en": ""
+   "en": "She cuts Tatsui off, her mouth working away."
   },
   {
    "id": "S_01A:32",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]は、ひょっほ、[n]はっへ（あ、ちょっと、待って）」",
-   "en": ""
+   "en": "\"[S4]Ah, hol' om, wai' a fec! (Ah, hold on, wait a sec!)\""
   },
   {
    "id": "S_01A:33",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]え？　何？」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Pardon? What was that?\""
   },
   {
    "id": "S_01A:34",
    "box": "story",
    "speaker": "",
    "jp": "　龍居が聞き返したその間に、[n]彼女は口にくわえたパンをあっという[n]間に食べてしまった。",
-   "en": ""
+   "en": "In the time it takes him to ask, the bread in her mouth is gone."
   },
   {
    "id": "S_01A:35",
    "box": "story",
    "speaker": "",
    "jp": "「[S4]（ごっくん）ふう、えーと[n]生徒会長さん…、だよね？[n]　ん・と、ぼくに何か…」",
-   "en": ""
+   "en": "\"[S4](Gulp!) Phew. Um, you're the student council president... right? So, uh, did you want me for some...\""
   },
   {
    "id": "S_01A:36",
    "box": "story",
    "speaker": "",
    "jp": "　今度は龍居が彼女のセリフを[n]さえぎる。",
-   "en": ""
+   "en": "This time it's Tatsui who cuts her off."
   },
   {
    "id": "S_01A:37",
    "box": "story",
    "speaker": "",
    "jp": "　胡散臭さ最高の笑顔を彼女の顔に[n]ぐうっと近づける。",
-   "en": ""
+   "en": "He thrusts the shadiest smile in the world right up to her face."
   },
   {
    "id": "S_01A:38",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]そう！　君に用があるんだよ。[n]２年Ｃ組　[n]鳳火燐（おおとり　かりん）君！」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Yes! I have business with you! Karin Otori of Class 2-C!\""
   },
   {
    "id": "S_01A:39",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]ほえ？」",
-   "en": ""
+   "en": "Karin: \"[S4]Hweh?\""
   },
   {
    "id": "S_01A:40",
    "box": "story",
    "speaker": "",
    "jp": "　きょとんとしている。",
-   "en": ""
+   "en": "She just stares at him."
   },
   {
    "id": "S_01A:41",
    "box": "story",
    "speaker": "",
    "jp": "　が、かまわず龍居は言葉を続ける。",
-   "en": ""
+   "en": "Tatsui carries on regardless."
   },
   {
    "id": "S_01A:42",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]説明しよう。今、学園は巨大な[n]悪の影に覆われようとしている」[X]",
-   "en": ""
+   "en": "Tatsui: \"[S4]Allow me to explain! Even now, a vast shadow of evil is about to engulf our academy.\"[X]"
   },
   {
    "id": "S_01A:43",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]その悪に対抗する為に僕は[n]秘密裏にある組織を結成したんだ。[n]　用というのは他でも無い。[W200][n]君にその隊員になって欲しいんだ」",
-   "en": ""
+   "en": "Tatsui: \"[S4]To fight that evil, I have secretly formed a certain organization. My business with you is none other than this: [W200]I want you to join its ranks.\""
   },
   {
    "id": "S_01A:44",
    "box": "story",
    "speaker": "",
    "jp": "　…、ちょっと大袈裟だったかな？",
-   "en": ""
+   "en": "...Did he lay it on a little thick?"
   },
   {
    "id": "S_01A:45",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん！　やる！　それって、それって、もしかして『戦隊物』ってやつ？[W120][n]　ぼく、ヒーローって[n]やってみたかったんだ！　絶対やる！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! I'm in! Is this, is this maybe one of those 'sentai' things? [W120]I've always wanted to be a hero! I'm so in!\""
   },
   {
    "id": "S_01A:46",
    "box": "story",
    "speaker": "",
    "jp": "　輝かんばかりの笑顔で[n]火燐はいっきにしゃべった。",
-   "en": ""
+   "en": "Karin gets it all out in one breath, with a smile like the sun itself."
   },
   {
    "id": "S_01A:47",
    "box": "story",
    "speaker": "",
    "jp": "　この勢いには龍居の方が[n]押されてしまった。",
-   "en": ""
+   "en": "It's Tatsui who is taken aback by her enthusiasm."
   },
   {
    "id": "S_01A:48",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]あ、ありがとう」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Th-thank you.\""
   },
   {
    "id": "S_01A:49",
    "box": "story",
    "speaker": "",
    "jp": "　（こんなに喜ぶとは思って[n]もみなかったな）",
-   "en": ""
+   "en": "(I never expected her to be this happy about it.)"
   },
   {
    "id": "S_01A:50",
    "box": "story",
    "speaker": "",
    "jp": "　火燐の勢いは止まらない。",
-   "en": ""
+   "en": "There's no stopping Karin now."
   },
   {
    "id": "S_01A:51",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]それで、それで、秘密基地とか[n]あるの？　巨大ロボットは？[n]　やっぱり５人？　え・と、え・と…」",
-   "en": ""
+   "en": "Karin: \"[S4]So, so, is there a secret base? What about a giant robot? It's five people, right? And, um, and...\""
   },
   {
    "id": "S_01A:52",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]ちょっと待って。あとで連絡するよ。それから詳しい話をしようと思うんだけど」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Hold on, hold on. I'll be in touch later. We can go over the details then.\""
   },
   {
    "id": "S_01A:53",
    "box": "story",
    "speaker": "",
    "jp": "　火燐はもう、[n]ワクワクが止まらない[n]と言った感じだ。",
-   "en": ""
+   "en": "Karin looks as if she might burst with excitement."
   },
   {
    "id": "S_01A:54",
    "box": "story",
    "speaker": "",
    "jp": "　ヘッドバンキングと見まがうばかりに頭を振り…、いや、うなずいている。",
-   "en": ""
+   "en": "She shakes her head hard enough for a heavy metal concert... or rather, she nods."
   },
   {
    "id": "S_01A:55",
    "box": "story",
    "speaker": "火燐",
    "jp": "火燐「[S4]うん！　分かった！[n]　じゃ、ねー！」",
-   "en": ""
+   "en": "Karin: \"[S4]Yeah! Got it! Well, see ya!\""
   },
   {
    "id": "S_01A:56",
    "box": "story",
    "speaker": "",
    "jp": "　バビュン！",
-   "en": ""
+   "en": "Zoooom!"
   },
   {
    "id": "S_01A:57",
@@ -432,21 +432,21 @@
     "1２３４５６７８９101112131415161718"
    ],
    "jp": "　言い終わらぬ内に火燐は[n]すさまじい勢いで走り去った。",
-   "en": ""
+   "en": "The words are barely out before Karin has shot off at a terrifying speed."
   },
   {
    "id": "S_01A:58",
    "box": "story",
    "speaker": "",
    "jp": "　「じゃ、ねー！」のあたりが[n]ドップラー現象を起こしている。",
-   "en": ""
+   "en": "Somewhere around \"see ya!\", the Doppler effect sets in."
   },
   {
    "id": "S_01A:59",
    "box": "story",
    "speaker": "龍居",
    "jp": "龍居「[S4]はは、エネルギーの塊みたいな[n]娘だな。さて、１人確保っと」",
-   "en": ""
+   "en": "Tatsui: \"[S4]Haha. What a bundle of energy she is. Well, that's one secured.\""
   }
  ]
 }

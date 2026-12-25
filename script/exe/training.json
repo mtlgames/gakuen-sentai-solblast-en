@@ -5,151 +5,151 @@
    "id": "0x80011850",
    "box": "training",
    "jp": "武器改良中・・・",
-   "en": ""
+   "en": "Upgrading the weapon..."
   },
   {
    "id": "0x80011864",
    "box": "training",
    "jp": "「熱血」の特殊訓練中",
-   "en": ""
+   "en": "Special Training: 'Hot Blood'"
   },
   {
    "id": "0x8001187C",
    "box": "training",
    "jp": "「見切り」の特殊訓練中",
-   "en": ""
+   "en": "Special Training: 'Foresight'"
   },
   {
    "id": "0x80011894",
    "box": "training",
    "jp": "「反撃」の特殊訓練中",
-   "en": ""
+   "en": "Special Training: 'Counter'"
   },
   {
    "id": "0x800118AC",
    "box": "training",
    "jp": "「集中」の特殊訓練中",
-   "en": ""
+   "en": "Special Training: 'Focus'"
   },
   {
    "id": "0x800118C4",
    "box": "training",
    "jp": "「鉄拳」の特殊訓練中",
-   "en": ""
+   "en": "Special Training: 'Iron Fist'"
   },
   {
    "id": "0x800118DC",
    "box": "training",
    "jp": "弱点克服中・・・",
-   "en": ""
+   "en": "Overcome Weakness: in training..."
   },
   {
    "id": "0x800118F0",
    "box": "training",
    "jp": "訓練中・・・",
-   "en": ""
+   "en": "Training..."
   },
   {
    "id": "0x80011900",
    "box": "training",
    "jp": "「熱血」がレベルアップ！",
-   "en": ""
+   "en": "'Hot Blood' leveled up!"
   },
   {
    "id": "0x8001191C",
    "box": "training",
    "jp": "「見切り」がレベルアップ！",
-   "en": ""
+   "en": "'Foresight' leveled up!"
   },
   {
    "id": "0x80011938",
    "box": "training",
    "jp": "「反撃」がレベルアップ！",
-   "en": ""
+   "en": "'Counter' leveled up!"
   },
   {
    "id": "0x80011954",
    "box": "training",
    "jp": "「集中」がレベルアップ！",
-   "en": ""
+   "en": "'Focus' leveled up!"
   },
   {
    "id": "0x80011970",
    "box": "training",
    "jp": "「鉄拳」がレベルアップ！",
-   "en": ""
+   "en": "'Iron Fist' leveled up!"
   },
   {
    "id": "0x8001198C",
    "box": "training",
    "jp": "ホワイトボウがレベルアップ！",
-   "en": ""
+   "en": "The White Bow leveled up!"
   },
   {
    "id": "0x800119AC",
    "box": "training",
    "jp": "ピンクブレードがレベルアップ！",
-   "en": ""
+   "en": "The Pink Blade leveled up!"
   },
   {
    "id": "0x800119CC",
    "box": "training",
    "jp": "グリーンチャクラムがレベルアップ！",
-   "en": ""
+   "en": "The Green Chakram leveled up!"
   },
   {
    "id": "0x800119F0",
    "box": "training",
    "jp": "イエローバットがレベルアップ！",
-   "en": ""
+   "en": "The Yellow Bat leveled up!"
   },
   {
    "id": "0x80011A10",
    "box": "training",
    "jp": "ブルージャベリンがレベルアップ！",
-   "en": ""
+   "en": "The Blue Javelin leveled up!"
   },
   {
    "id": "0x80011A34",
    "box": "training",
    "jp": "レッドトンファーがレベルアップ！",
-   "en": ""
+   "en": "The Red Tonfa leveled up!"
   },
   {
    "id": "0x80011A58",
    "box": "training",
    "jp": "この技能はこれ以上訓練できません。",
-   "en": ""
+   "en": "This skill can't be trained any further."
   },
   {
    "id": "0x80011A7C",
    "box": "training",
    "jp": "「熱血」はこれ以上訓練できません。",
-   "en": ""
+   "en": "'Hot Blood' can't be trained any further."
   },
   {
    "id": "0x80011AA0",
    "box": "training",
    "jp": "「見切り」はこれ以上訓練できません。",
-   "en": ""
+   "en": "'Foresight' can't be trained any further."
   },
   {
    "id": "0x80011AC8",
    "box": "training",
    "jp": "「反撃」はこれ以上訓練できません。",
-   "en": ""
+   "en": "'Counter' can't be trained any further."
   },
   {
    "id": "0x80011AEC",
    "box": "training",
    "jp": "「集中」はこれ以上訓練できません。",
-   "en": ""
+   "en": "'Focus' can't be trained any further."
   },
   {
    "id": "0x80011B10",
    "box": "training",
    "jp": "「鉄拳」はこれ以上訓練できません。",
-   "en": ""
+   "en": "'Iron Fist' can't be trained any further."
   }
  ]
 }

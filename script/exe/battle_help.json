@@ -5,463 +5,463 @@
    "id": "0x80018750",
    "box": "battle_help",
    "jp": "　ずば抜けた指導力を利用して話術で[n]一時的に潜在能力を引き出します。",
-   "en": ""
+   "en": "Uses outstanding leadership and a way with words to draw out hidden potential for a while."
   },
   {
    "id": "0x80018798",
    "box": "battle_help",
    "jp": "　謎の呪力で相手の体力を吸い取り、[n]必殺技使用者に与えます。",
-   "en": ""
+   "en": "A mysterious curse sucks out the enemy's strength and gives it to the user of the special attack."
   },
   {
    "id": "0x800187D8",
    "box": "battle_help",
    "jp": "　ソルグリーンが必殺技使用者の分身を[n]創り出します。",
-   "en": ""
+   "en": "Sol Green creates a double of whoever uses the special attack."
   },
   {
    "id": "0x80018810",
    "box": "battle_help",
    "jp": "　ソルイエロ－が気合いを入れてやる[n]ことで必殺技をもう一度発動させます。",
-   "en": ""
+   "en": "Sol Yellow gives such a pep talk that the special attack goes off a second time."
   },
   {
    "id": "0x8001885C",
    "box": "battle_help",
    "jp": "　客観的な視点で相手の回避行動を[n]予測して、必殺技を命中させます。",
-   "en": ""
+   "en": "Predicts the enemy's dodging with an objective eye, so that the special attack hits."
   },
   {
    "id": "0x800188A0",
    "box": "battle_help",
    "jp": "　ソルレッドが力を貸す事で、[n]必殺技の打撃力を２倍にします。",
-   "en": ""
+   "en": "Sol Red lends her strength and doubles the power of a special attack."
   },
   {
    "id": "0x80018904",
    "box": "battle_help",
    "jp": "　体力の最大値です。",
-   "en": ""
+   "en": "The character's maximum HP."
   },
   {
    "id": "0x8001891C",
    "box": "battle_help",
    "jp": "　１ターンにおける[n]バトルポイントの回復量です。",
-   "en": ""
+   "en": "How many Battle Points come back each turn."
   },
   {
    "id": "0x80018950",
    "box": "battle_help",
    "jp": "　１ターンにおける[n]最大行動回数です。",
-   "en": ""
+   "en": "How many actions the character can take in one turn."
   },
   {
    "id": "0x80018978",
    "box": "battle_help",
    "jp": "　キャラクターの打撃力です。",
-   "en": ""
+   "en": "How hard the character hits."
   },
   {
    "id": "0x80018998",
    "box": "battle_help",
    "jp": "　キャラクターの防御力です。",
-   "en": ""
+   "en": "How well the character withstands attacks."
   },
   {
    "id": "0x800189B8",
    "box": "battle_help",
    "jp": "　キャラクターの持っている[n]武器のレベルです。",
-   "en": ""
+   "en": "The level of the character's weapon."
   },
   {
    "id": "0x800189E8",
    "box": "battle_help",
    "jp": "他キャラの力を借りて必殺技の[n]特性を変更します。",
-   "en": ""
+   "en": "Borrow another character's strength to change how a special attack works."
   },
   {
    "id": "0x80018A1C",
    "box": "battle_help",
    "jp": "必殺技をそのままの能力で[n]使用します",
-   "en": ""
+   "en": "Use the special attack just as it is."
   },
   {
    "id": "0x80018A44",
    "box": "battle_help",
    "jp": "おおとり　かりん",
-   "en": ""
+   "en": "Karin Otori"
   },
   {
    "id": "0x80018A58",
    "box": "battle_help",
    "jp": "ピンチにならないと使用できないが、[n]破壊力は他のどの技よりも高い。",
-   "en": ""
+   "en": "Can only be used in a pinch, but it hits harder than any other move."
   },
   {
    "id": "0x80018A9C",
    "box": "battle_help",
    "jp": "潜在能力を出しきった攻撃です。",
-   "en": ""
+   "en": "An attack with every bit of hidden potential."
   },
   {
    "id": "0x80018ABC",
    "box": "battle_help",
    "jp": "少し気合いを入れた攻撃です。",
-   "en": ""
+   "en": "An attack with a little fighting spirit."
   },
   {
    "id": "0x80018ADC",
    "box": "battle_help",
    "jp": "打撃力そのものの攻撃です。",
-   "en": ""
+   "en": "An attack with plain hitting power."
   },
   {
    "id": "0x80018AF8",
    "box": "battle_help",
    "jp": "　そのターン最初の攻撃を肩代り[n]します。リーダーのみ使用できます。",
-   "en": ""
+   "en": "Takes the first attack of the turn for the others. Only the leader can use it."
   },
   {
    "id": "0x80018B3C",
    "box": "battle_help",
    "jp": "　味方一人に対する攻撃を[n]一回肩代りします。",
-   "en": ""
+   "en": "Takes one attack aimed at one ally."
   },
   {
    "id": "0x80018B6C",
    "box": "battle_help",
    "jp": "　ダメージを一回無効化します。",
-   "en": ""
+   "en": "Cancels the damage of one attack."
   },
   {
    "id": "0x80018B8C",
    "box": "battle_help",
    "jp": "　ダメージを半分に抑えます。",
-   "en": ""
+   "en": "Cuts damage in half."
   },
   {
    "id": "0x80018BAC",
    "box": "battle_help",
    "jp": "　キャラクター固有の技を使用[n]　前列と後列で使用できる技が変化",
-   "en": ""
+   "en": "Use a character's own moves. The front and back rows have different ones."
   },
   {
    "id": "0x80018BEC",
    "box": "battle_help",
    "jp": "　手持ち武器で攻撃します。",
-   "en": ""
+   "en": "Attack with the weapon."
   },
   {
    "id": "0x80018C08",
    "box": "battle_help",
    "jp": "　通常の打撃で攻撃します。",
-   "en": ""
+   "en": "Attack with a normal blow."
   },
   {
    "id": "0x80018C24",
    "box": "battle_help",
    "jp": "行動を終了して[n]敵フェイズに移行します。",
-   "en": ""
+   "en": "End your actions and go to the enemy phase."
   },
   {
    "id": "0x80018C50",
    "box": "battle_help",
    "jp": "カーソルの移動タイプを[n]変更します。",
-   "en": ""
+   "en": "Change how the cursor moves."
   },
   {
    "id": "0x80018C78",
    "box": "battle_help",
    "jp": "各キャラクターの戦闘能力を[n]表示します。",
-   "en": ""
+   "en": "Show each character's fighting abilities."
   },
   {
    "id": "0x80018CA4",
    "box": "battle_help",
    "jp": "　メンバーの移動、入れ替えを[n]行います。",
-   "en": ""
+   "en": "Move members or swap their places."
   },
   {
    "id": "0x80018CD0",
    "box": "battle_help",
    "jp": "　防御行動を設定します。",
-   "en": ""
+   "en": "Choose a defensive action."
   },
   {
    "id": "0x80018CEC",
    "box": "battle_help",
    "jp": "　攻撃および、必殺技を使用します。",
-   "en": ""
+   "en": "Use attacks and special attacks."
   },
   {
    "id": "0x80018E5C",
    "box": "battle_help",
    "jp": "　拳より衝撃波を打ち出す[n]打撃技です。",
-   "en": ""
+   "en": "A blow that sends out shock waves from the fist."
   },
   {
    "id": "0x80018E84",
    "box": "battle_help",
    "jp": "　敵を誘惑して、[n]見方に引き入れます。",
-   "en": ""
+   "en": "Seduces an enemy into joining your side."
   },
   {
    "id": "0x80018EAC",
    "box": "battle_help",
    "jp": "　極限まで練った気を上空から[n]敵エリアに叩き込みます。",
-   "en": ""
+   "en": "Slams ki honed to its very limit down on the enemy area from above."
   },
   {
    "id": "0x80018EE4",
    "box": "battle_help",
    "jp": "　充分に練った気を上空から[n]相手に叩き込みます。",
-   "en": ""
+   "en": "Slams well-honed ki down on the enemy from above."
   },
   {
    "id": "0x80018F18",
    "box": "battle_help",
    "jp": "　敵に気を叩き込みます。",
-   "en": ""
+   "en": "Slams ki into the enemy."
   },
   {
    "id": "0x80018F34",
    "box": "battle_help",
    "jp": "　『救いの光』を照射して、味方全員の[n]体力を回復させます。",
-   "en": ""
+   "en": "Shines the 'Light of Salvation' and restores all allies' HP."
   },
   {
    "id": "0x80018F70",
    "box": "battle_help",
    "jp": "　『清めの光』を照射し、味方の[n]ステータス異常を回復します。",
-   "en": ""
+   "en": "Shines the 'Light of Purity' and cures allies' status ailments."
   },
   {
    "id": "0x80018FB0",
    "box": "battle_help",
    "jp": "　『命の光』を照射し、[n]味方の体力を回復します。",
-   "en": ""
+   "en": "Shines the 'Light of Life' and restores allies' HP."
   },
   {
    "id": "0x80018FE4",
    "box": "battle_help",
    "jp": "　『天空の光』を照射して、[n]敵の行動を制限します。",
-   "en": ""
+   "en": "Shines the 'Light of Heaven' and limits what the enemy can do."
   },
   {
    "id": "0x80019018",
    "box": "battle_help",
    "jp": "　『捌きの光』で相手を萎縮させます。",
-   "en": ""
+   "en": "The 'Light of Judgment' makes the enemy cower."
   },
   {
    "id": "0x80019040",
    "box": "battle_help",
    "jp": "　電光弾を打ち出し攻撃します。",
-   "en": ""
+   "en": "Attacks by firing bolts of lightning."
   },
   {
    "id": "0x80019060",
    "box": "battle_help",
    "jp": "　敵を脅迫して、[n]自分に逆らえなくします。",
-   "en": ""
+   "en": "Blackmails enemies until they can't disobey."
   },
   {
    "id": "0x8001908C",
    "box": "battle_help",
    "jp": "　マイクから超音波を出して、[n]目標を粉砕します。",
-   "en": ""
+   "en": "Sends ultrasonic waves through the microphone and shatters the target."
   },
   {
    "id": "0x800190C0",
    "box": "battle_help",
    "jp": "　マイクを使って[n]すごく嫌な音を出す。",
-   "en": ""
+   "en": "Makes a truly awful noise with the microphone."
   },
   {
    "id": "0x800190E8",
    "box": "battle_help",
    "jp": "　マイクを使って嫌な音を出す。",
-   "en": ""
+   "en": "Makes an awful noise with the microphone."
   },
   {
    "id": "0x80019108",
    "box": "battle_help",
    "jp": "　味方のＨＰ、身体異常を完全回復[n]させます。原理は謎。",
-   "en": ""
+   "en": "Fully cures allies' HP and physical ailments. How it works is a mystery."
   },
   {
    "id": "0x80019140",
    "box": "battle_help",
    "jp": "　敵エリアに謎の爆発をおこします。[n]味方ＨＰも回復します。",
-   "en": ""
+   "en": "Sets off a mysterious explosion in the enemy area. Also restores allies' HP."
   },
   {
    "id": "0x8001917C",
    "box": "battle_help",
    "jp": "　大地の精霊の力をかりて[n]味方のＨＰを回復します。",
-   "en": ""
+   "en": "Borrows the power of the earth spirits to restore allies' HP."
   },
   {
    "id": "0x800191B0",
    "box": "battle_help",
    "jp": "　謎の情報収集能力で得た相手の弱みに[n]つけこんで脅迫します。",
-   "en": ""
+   "en": "Blackmails enemies with the dirt that a mysterious talent for gathering information has dug up."
   },
   {
    "id": "0x800191F0",
    "box": "battle_help",
    "jp": "　大地の精霊の力をかりて[n]敵エリアの地面を揺らします。",
-   "en": ""
+   "en": "Borrows the power of the earth spirits to shake the ground in the enemy area."
   },
   {
    "id": "0x80019228",
    "box": "battle_help",
    "jp": "　さくらんぼ型の爆弾を投げます。",
-   "en": ""
+   "en": "Throws a cherry-shaped bomb."
   },
   {
    "id": "0x8001924C",
    "box": "battle_help",
    "jp": "　敵と友達になります。",
-   "en": ""
+   "en": "Makes friends with an enemy."
   },
   {
    "id": "0x80019264",
    "box": "battle_help",
    "jp": "　味方を応援して、ＢＰを回復させます。",
-   "en": ""
+   "en": "Cheers an ally on and restores BP."
   },
   {
    "id": "0x8001928C",
    "box": "battle_help",
    "jp": "　味方を励まして、[n]身体異常を回復します。",
-   "en": ""
+   "en": "Encourages an ally and cures physical ailments."
   },
   {
    "id": "0x800192B8",
    "box": "battle_help",
    "jp": "　目にも止まらぬ攻撃で鋭い真空の刃[n]を作り出して攻撃します。",
-   "en": ""
+   "en": "Moves too fast for the eye to see and attacks with sharp blades of vacuum."
   },
   {
    "id": "0x800192F8",
    "box": "battle_help",
    "jp": "　持ち前の素早さを生かして[n]目にも止まらぬ連続攻撃を行います。",
-   "en": ""
+   "en": "Uses natural speed for a string of attacks too fast for the eye to see."
   },
   {
    "id": "0x80019338",
    "box": "battle_help",
    "jp": "　持ち前の素早さを生かした[n]連続攻撃を行います。",
-   "en": ""
+   "en": "Uses natural speed for a string of attacks."
   },
   {
    "id": "0x8001936C",
    "box": "battle_help",
    "jp": "　魂のこもった魔球。",
-   "en": ""
+   "en": "A magic pitch with her whole soul in it."
   },
   {
    "id": "0x80019384",
    "box": "battle_help",
    "jp": "　より鋭さを増した豪速球を[n]投げて攻撃します。",
-   "en": ""
+   "en": "Attacks with an even sharper fastball."
   },
   {
    "id": "0x800193B4",
    "box": "battle_help",
    "jp": "　時速１６０Ｋｍを越える豪速球を[n]投げて攻撃します。",
-   "en": ""
+   "en": "Attacks with a fastball of over 160 km/h."
   },
   {
    "id": "0x800193EC",
    "box": "battle_help",
    "jp": "　バットで打ち上げ、空中でキャッチ、[n]そのまま叩き付ける豪快な技。",
-   "en": ""
+   "en": "Bats the enemy into the air, catches it up there and slams it down. A move on a grand scale."
   },
   {
    "id": "0x80019430",
    "box": "battle_help",
    "jp": "　敵単体に凄い投げを食らわします。[n]防御不可。",
-   "en": ""
+   "en": "Hits one enemy with an amazing throw. It can't be blocked."
   },
   {
    "id": "0x80019460",
    "box": "battle_help",
    "jp": "　敵に電光石火の投げを食らわします。[n]防御不可。",
-   "en": ""
+   "en": "Hits an enemy with a throw as quick as lightning. It can't be blocked."
   },
   {
    "id": "0x80019494",
    "box": "battle_help",
    "jp": "　味方全体に耐久力性のバリアを[n]張ります。",
-   "en": ""
+   "en": "Puts a tough barrier around all allies."
   },
   {
    "id": "0x800194C0",
    "box": "battle_help",
    "jp": "　敵全体にマヒ性のあるガスで[n]攻撃します。",
-   "en": ""
+   "en": "Attacks all enemies with a paralyzing gas."
   },
   {
    "id": "0x800194EC",
    "box": "battle_help",
    "jp": "　酸性の物質で敵全体に攻撃し、[n]防御力を下げます。",
-   "en": ""
+   "en": "Attacks all enemies with an acid and lowers their defense."
   },
   {
    "id": "0x80019520",
    "box": "battle_help",
    "jp": "　敵単体に即効マヒ性の薬品で[n]攻撃します。",
-   "en": ""
+   "en": "Attacks one enemy with a chemical that paralyzes at once."
   },
   {
    "id": "0x8001954C",
    "box": "battle_help",
    "jp": "　敵単体に化学変化による爆発で[n]ダメージを与えます。",
-   "en": ""
+   "en": "Damages one enemy with an explosive chemical reaction."
   },
   {
    "id": "0x80019584",
    "box": "battle_help",
    "jp": "　泉の開発した後遺症の残らない[n]安全毒ガスで敵一体に攻撃をします。",
-   "en": ""
+   "en": "Attacks one enemy with a safe poison gas of Izumi's own making. No aftereffects."
   },
   {
    "id": "0x800195C8",
    "box": "battle_help",
    "jp": "　味方一人の攻撃力を大幅に上げます。",
-   "en": ""
+   "en": "Greatly raises one ally's attack."
   },
   {
    "id": "0x800195F0",
    "box": "battle_help",
    "jp": "　味方一人の攻撃力を[n]そこそこに上げます。",
-   "en": ""
+   "en": "Raises one ally's attack a fair amount."
   },
   {
    "id": "0x8001961C",
    "box": "battle_help",
    "jp": "　味方一人の攻撃力を[n]少し上げます。",
-   "en": ""
+   "en": "Raises one ally's attack a little."
   },
   {
    "id": "0x80019644",
    "box": "battle_help",
    "jp": "　相手のいるエリアを熱風で[n]攻撃する技です。",
-   "en": ""
+   "en": "Attacks the area the enemy is in with a searing wind."
   },
   {
    "id": "0x80019674",
    "box": "battle_help",
    "jp": "　拳より炎の衝撃波を打ち出す[n]強い打撃技です。",
-   "en": ""
+   "en": "A strong blow that sends out shock waves of fire from the fist."
   },
   {
    "id": "0x800196A4",
    "box": "battle_help",
    "jp": "　拳より炎の衝撃波を打ち出す[n]打撃技です。",
-   "en": ""
+   "en": "A blow that sends out shock waves of fire from the fist."
   }
  ]
 }

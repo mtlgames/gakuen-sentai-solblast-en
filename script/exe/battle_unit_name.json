@@ -5,187 +5,187 @@
    "id": "0x800188E0",
    "box": "battle_unit_name",
    "jp": "ＫＳＲ－３",
-   "en": ""
+   "en": "KSR-3"
   },
   {
    "id": "0x800188EC",
    "box": "battle_unit_name",
    "jp": "ＮＫＲ－１",
-   "en": ""
+   "en": "NKR-1"
   },
   {
    "id": "0x800188F8",
    "box": "battle_unit_name",
    "jp": "ＮＫＲ－３",
-   "en": ""
+   "en": "NKR-3"
   },
   {
    "id": "0x80018D10",
    "box": "battle_unit_name",
    "jp": "ＳＪ－２",
-   "en": ""
+   "en": "SJ-2"
   },
   {
    "id": "0x80018D1C",
    "box": "battle_unit_name",
    "jp": "ＳＪ－１",
-   "en": ""
+   "en": "SJ-1"
   },
   {
    "id": "0x80018D28",
    "box": "battle_unit_name",
    "jp": "ＮＫＲ－ＬＳＴ",
-   "en": ""
+   "en": "NKR-LST"
   },
   {
    "id": "0x80018D38",
    "box": "battle_unit_name",
    "jp": "ＮＫＲ－２Ｒ",
-   "en": ""
+   "en": "NKR-2R"
   },
   {
    "id": "0x80018D48",
    "box": "battle_unit_name",
    "jp": "ＮＫＲ－２Ｈ",
-   "en": ""
+   "en": "NKR-2H"
   },
   {
    "id": "0x80018D58",
    "box": "battle_unit_name",
    "jp": "ＮＫＲ－２Ｋ",
-   "en": ""
+   "en": "NKR-2K"
   },
   {
    "id": "0x80018D68",
    "box": "battle_unit_name",
    "jp": "ＳＪ－３",
-   "en": ""
+   "en": "SJ-3"
   },
   {
    "id": "0x80018D74",
    "box": "battle_unit_name",
    "jp": "ＫＳＲ－５",
-   "en": ""
+   "en": "KSR-5"
   },
   {
    "id": "0x80018D80",
    "box": "battle_unit_name",
    "jp": "ＫＳＲ－４",
-   "en": ""
+   "en": "KSR-4"
   },
   {
    "id": "0x80018D8C",
    "box": "battle_unit_name",
    "jp": "ＫＳＲ－２",
-   "en": ""
+   "en": "KSR-2"
   },
   {
    "id": "0x80018D98",
    "box": "battle_unit_name",
    "jp": "ＫＳＲ－１",
-   "en": ""
+   "en": "KSR-1"
   },
   {
    "id": "0x80018DA4",
    "box": "battle_unit_name",
    "jp": "ザッカー",
-   "en": ""
+   "en": "Mookor"
   },
   {
    "id": "0x80018DB0",
    "box": "battle_unit_name",
    "jp": "テシター",
-   "en": ""
+   "en": "Henchor"
   },
   {
    "id": "0x80018DBC",
    "box": "battle_unit_name",
    "jp": "シタッパー",
-   "en": ""
+   "en": "Lackeyor"
   },
   {
    "id": "0x80018DC8",
    "box": "battle_unit_name",
    "jp": "キャプテンエース",
-   "en": ""
+   "en": "Captain Ace"
   },
   {
    "id": "0x80018DDC",
    "box": "battle_unit_name",
    "jp": "キャプテンＤ",
-   "en": ""
+   "en": "Captain D"
   },
   {
    "id": "0x80018DEC",
    "box": "battle_unit_name",
    "jp": "ソルホワイト",
-   "en": ""
+   "en": "Sol White"
   },
   {
    "id": "0x80018DFC",
    "box": "battle_unit_name",
    "jp": "ソルオレンジ",
-   "en": ""
+   "en": "Sol Orange"
   },
   {
    "id": "0x80018E0C",
    "box": "battle_unit_name",
    "jp": "ソルピンク",
-   "en": ""
+   "en": "Sol Pink"
   },
   {
    "id": "0x80018E18",
    "box": "battle_unit_name",
    "jp": "ソルグリーン",
-   "en": ""
+   "en": "Sol Green"
   },
   {
    "id": "0x80018E28",
    "box": "battle_unit_name",
    "jp": "ソルイエロー",
-   "en": ""
+   "en": "Sol Yellow"
   },
   {
    "id": "0x80018E38",
    "box": "battle_unit_name",
    "jp": "ソルブルー",
-   "en": ""
+   "en": "Sol Blue"
   },
   {
    "id": "0x80018E44",
    "box": "battle_unit_name",
    "jp": "ソルレッド",
-   "en": ""
+   "en": "Sol Red"
   },
   {
    "id": "0x80018E50",
    "box": "battle_unit_name",
    "jp": "フィールド",
-   "en": ""
+   "en": "Field"
   },
   {
    "id": "0x800C6AB0",
    "box": "battle_unit_name",
    "jp": "シド",
-   "en": ""
+   "en": "Shido"
   },
   {
    "id": "0x800C6AB8",
    "box": "battle_unit_name",
    "jp": "ふめい",
-   "en": ""
+   "en": "Unknown"
   },
   {
    "id": "0x800C6AC0",
    "box": "battle_unit_name",
    "jp": "混乱",
-   "en": ""
+   "en": "Confusion"
   },
   {
    "id": "0x800C6AC8",
    "box": "battle_unit_name",
    "jp": "ザカー",
-   "en": ""
+   "en": "Mookor"
   }
  ]
 }

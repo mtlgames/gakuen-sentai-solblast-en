@@ -5,145 +5,145 @@
    "id": "0x80010CBC",
    "box": "schedule_message",
    "jp": "以前のスケジュールの中に強化不能の項目が有ります。[n]スケジュールを設定しなおしてください。",
-   "en": ""
+   "en": "The previous schedule has something that can't be improved any more. Please plan the schedule again."
   },
   {
    "id": "0x80010D18",
    "box": "schedule_message",
    "jp": "どちらを鍛えますか？",
-   "en": ""
+   "en": "Which one will you train?"
   },
   {
    "id": "0x80010D30",
    "box": "schedule_message",
    "jp": "このスケジュールで良いですか。",
-   "en": ""
+   "en": "Is this schedule OK?"
   },
   {
    "id": "0x80010D50",
    "box": "schedule_message",
    "jp": "何を覚えますか？[n]一度習得すると変更できません。",
-   "en": ""
+   "en": "What will she learn?[n]Once learned, it can't be changed."
   },
   {
    "id": "0x80010D84",
    "box": "schedule_message",
    "jp": "何をしますか。",
-   "en": ""
+   "en": "What will you do?"
   },
   {
    "id": "0x80010D94",
    "box": "schedule_message",
    "jp": "何を開発しますか。",
-   "en": ""
+   "en": "What will you develop?"
   },
   {
    "id": "0x80010DA8",
    "box": "schedule_message",
    "jp": "誰の武器を改良しますか？",
-   "en": ""
+   "en": "Whose weapon will you upgrade?"
   },
   {
    "id": "0x80010DC4",
    "box": "schedule_message",
    "jp": "スケジュールの設定が、完了していません。",
-   "en": ""
+   "en": "The schedule isn't complete yet."
   },
   {
    "id": "0x80010DF0",
    "box": "schedule_message",
    "jp": "曜日を選んでください。",
-   "en": ""
+   "en": "Please choose a day of the week."
   },
   {
    "id": "0x80010E08",
    "box": "schedule_message",
    "jp": "トレーニングメニューを選択してください。",
-   "en": ""
+   "en": "Please choose a type of training."
   },
   {
    "id": "0x80010E34",
    "box": "schedule_message",
    "jp": "誰の特訓を行いますか？",
-   "en": ""
+   "en": "Who will you train?"
   },
   {
    "id": "0x80010E4C",
    "box": "schedule_message",
    "jp": "スケジュールを決めてください。",
-   "en": ""
+   "en": "Please plan the schedule."
   },
   {
    "id": "0x80010E6C",
    "box": "schedule_message",
    "jp": "使用武器の改良を行います。",
-   "en": ""
+   "en": "Upgrade the weapons in use."
   },
   {
    "id": "0x80010E88",
    "box": "schedule_message",
    "jp": "キャラクターの訓練をします。",
-   "en": ""
+   "en": "Train the characters."
   },
   {
    "id": "0x80010EA8",
    "box": "schedule_message",
    "jp": "スケジュールを実行します。",
-   "en": ""
+   "en": "Carry out the schedule."
   },
   {
    "id": "0x80010EC4",
    "box": "schedule_message",
    "jp": "クイックセーブを行います。",
-   "en": ""
+   "en": "Make a quick save."
   },
   {
    "id": "0x80010EE0",
    "box": "schedule_message",
    "jp": "システムメニューを呼び出します。",
-   "en": ""
+   "en": "Open the system menu."
   },
   {
    "id": "0x80010F04",
    "box": "schedule_message",
    "jp": "この武器はもう改良出来ません。",
-   "en": ""
+   "en": "This weapon can't be upgraded any further."
   },
   {
    "id": "0x80010F24",
    "box": "schedule_message",
    "jp": "ホワイトボウ",
-   "en": ""
+   "en": "White Bow"
   },
   {
    "id": "0x80010F34",
    "box": "schedule_message",
    "jp": "ピンクブレード",
-   "en": ""
+   "en": "Pink Blade"
   },
   {
    "id": "0x80010F44",
    "box": "schedule_message",
    "jp": "グリーンチャクラム",
-   "en": ""
+   "en": "Green Chakram"
   },
   {
    "id": "0x80010F58",
    "box": "schedule_message",
    "jp": "イエローバット",
-   "en": ""
+   "en": "Yellow Bat"
   },
   {
    "id": "0x80010F68",
    "box": "schedule_message",
    "jp": "ブルージャベリン",
-   "en": ""
+   "en": "Blue Javelin"
   },
   {
    "id": "0x80010F7C",
    "box": "schedule_message",
    "jp": "レッドトンファー",
-   "en": ""
+   "en": "Red Tonfa"
   },
   {
    "id": "0x800C6848",

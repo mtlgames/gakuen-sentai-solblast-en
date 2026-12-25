@@ -6,140 +6,140 @@
    "box": "battle_move_cells",
    "max": 24,
    "jp": "Ｓ・ブロウ　　　Ｅ・ナックル　　Ｐ・ウイング　　",
-   "en": ""
+   "en": "Salamander Blow|Ifrit Knuckle|Phoenix Wing"
   },
   {
    "id": "0x800AFC1D",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "ウィスプ・ライトＳ・チャージ　　フレア・ブレス　",
-   "en": ""
+   "en": "Wisp Light|Sleipnir Charge|Flare Breath"
   },
   {
    "id": "0x800AFC4E",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "ポイズン　　　　ニトロ　　　　　デス・クラウド　",
-   "en": ""
+   "en": "Poison|Nitro|Death Cloud"
   },
   {
    "id": "0x800AFC7F",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "オキシディションパラライズ　　　Ｗ・シュラウド　",
-   "en": ""
+   "en": "Oxidation|Paralyze|Water Shroud"
   },
   {
    "id": "0x800AFCB0",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "Ｍ・大外刈り　　真空地獄車　　　Ｈ・飯綱落とし　",
-   "en": ""
+   "en": "Mach Osoto Gari|Vacuum Hell Wheel|Home Run Izuna Drop"
   },
   {
    "id": "0x800AFCE1",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "パイルボール　　スーパーＺ　　　殺人魔球　　　　",
-   "en": ""
+   "en": "Pile Ball|Super Z|Killer Pitch"
   },
   {
    "id": "0x800AFD12",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "春風陣　　　　　烈風陣　　　　　鎌いたち　　　　",
-   "en": ""
+   "en": "Spring Gale|Violent Gale|Kamaitachi"
   },
   {
    "id": "0x800AFD43",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "元気だして～！！がんばって～！！友達になろうよ！",
-   "en": ""
+   "en": "Cheer Up!!|Do Your Best!!|Let's Be Friends!"
   },
   {
    "id": "0x800AFD74",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "チェリーボム　　アースクェイク　ウィスパー　　　",
-   "en": ""
+   "en": "Cherry Bomb|Earthquake|Whisper"
   },
   {
    "id": "0x800AFDA5",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "アースウィンド　チェリーストームマーシィ　　　　",
-   "en": ""
+   "en": "Earth Wind|Cherry Storm|Mercy"
   },
   {
    "id": "0x800AFDD6",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "Ｈ・ボイス　　　超・Ｈ・ボイス　Ｓ・ウェーブ　　",
-   "en": ""
+   "en": "Howling Voice|Super Howling Voice|Sound Wave"
   },
   {
    "id": "0x800AFE07",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "リカバリー　　　チャージ　　　　サート　　　　　",
-   "en": ""
+   "en": "Recovery|Charge|Dirt"
   },
   {
    "id": "0x800AFE38",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "Ｆ・インパクト　パニッシュ　　　ヘヴンズ・ソード",
-   "en": ""
+   "en": "Flash Impact|Punish|Heaven's Sword"
   },
   {
    "id": "0x800AFE69",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "ヒーリング・レイＰ・ライト　　　Ｓ・レイ　　　　",
-   "en": ""
+   "en": "Healing Ray|Purify Light|Salvation Ray"
   },
   {
    "id": "0x800AFE9A",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "Ｄ・ナックル　　Ｄ・ブレス　　　Ｆ・Ｄ・ブレス　",
-   "en": ""
+   "en": "Dragon Knuckle|Dragon Breath|Final Dragon Breath"
   },
   {
    "id": "0x800AFECB",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "ヒーリング・レイＰ・ライト　　　Ｓ・レイ　　　　",
-   "en": ""
+   "en": "Healing Ray|Purify Light|Salvation Ray"
   },
   {
    "id": "0x800AFEFC",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "エース・コンボ　エース・コンボ＋エース・ショット",
-   "en": ""
+   "en": "Ace Combo|Ace Combo Plus|Ace Shot"
   },
   {
    "id": "0x800AFF2D",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "エース・リカバリエース・チャージエース・Ｔ　　　",
-   "en": ""
+   "en": "Ace Recovery|Ace Charge|Ace Temptation"
   },
   {
    "id": "0x800AFF60",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "かりんパンチ　　　　　　　　　　　　　　　　　　",
-   "en": ""
+   "en": "Karin Punch||"
   },
   {
    "id": "0x800AFF91",
    "box": "battle_move_cells",
    "max": 24,
    "jp": "かりんチャージ　　　　　　　　　　　　　　　　　",
-   "en": ""
+   "en": "Karin Charge||"
   }
  ]
 }

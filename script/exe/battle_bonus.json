@@ -5,43 +5,43 @@
    "id": "0x80016B78",
    "box": "battle_bonus",
    "jp": "『ＭＡＸ　ＨＰ』",
-   "en": ""
+   "en": "Max HP"
   },
   {
    "id": "0x80016B8C",
    "box": "battle_bonus",
    "jp": "『ＢＰ　ＲＥＣＯＶＥＲＹ』",
-   "en": ""
+   "en": "BP Recovery"
   },
   {
    "id": "0x80016BA8",
    "box": "battle_bonus",
    "jp": "『ＭＯＢＩＬＩＴＹ』",
-   "en": ""
+   "en": "Mobility"
   },
   {
    "id": "0x80016BC0",
    "box": "battle_bonus",
    "jp": "『ＡＴＴＡＣＫ』",
-   "en": ""
+   "en": "Attack"
   },
   {
    "id": "0x80016BD4",
    "box": "battle_bonus",
    "jp": "『ＤＥＦＥＮＳＥ』",
-   "en": ""
+   "en": "Defense"
   },
   {
    "id": "0x80016BE8",
    "box": "battle_bonus",
    "jp": "『ＷＥＡＰＯＮ　ＬＥＶＥＬ』",
-   "en": ""
+   "en": "Weapon Level"
   },
   {
    "id": "0x80016C08",
    "box": "battle_bonus",
    "jp": "戦闘員補充・・・",
-   "en": ""
+   "en": "Calling in more grunts..."
   }
  ]
 }

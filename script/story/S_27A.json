@@ -6,357 +6,357 @@
    "box": "choice",
    "speaker": "",
    "jp": "ＥＸＩＴ[n]５４番へ[n]５番へ",
-   "en": ""
+   "en": "Exit[n]To No. 54[n]To No. 5"
   },
   {
    "id": "S_27A:2",
    "box": "choice",
    "speaker": "",
    "jp": "５番演奏[n]ＥＸＩＴ選択へ[n]６番へ",
-   "en": ""
+   "en": "Play No. 5[n]To the exit choice[n]To No. 6"
   },
   {
    "id": "S_27A:3",
    "box": "choice",
    "speaker": "",
    "jp": "６番演奏[n]５番へ[n]７番へ",
-   "en": ""
+   "en": "Play No. 6[n]To No. 5[n]To No. 7"
   },
   {
    "id": "S_27A:4",
    "box": "choice",
    "speaker": "",
    "jp": "７番演奏[n]６番へ[n]８番へ",
-   "en": ""
+   "en": "Play No. 7[n]To No. 6[n]To No. 8"
   },
   {
    "id": "S_27A:5",
    "box": "choice",
    "speaker": "",
    "jp": "８番演奏[n]７番へ[n]９番へ",
-   "en": ""
+   "en": "Play No. 8[n]To No. 7[n]To No. 9"
   },
   {
    "id": "S_27A:6",
    "box": "choice",
    "speaker": "",
    "jp": "９番演奏[n]８番へ[n]１０番へ",
-   "en": ""
+   "en": "Play No. 9[n]To No. 8[n]To No. 10"
   },
   {
    "id": "S_27A:7",
    "box": "choice",
    "speaker": "",
    "jp": "１０番演奏[n]９番へ[n]１１番へ",
-   "en": ""
+   "en": "Play No. 10[n]To No. 9[n]To No. 11"
   },
   {
    "id": "S_27A:8",
    "box": "choice",
    "speaker": "",
    "jp": "１１番演奏[n]１０番へ[n]１２番へ",
-   "en": ""
+   "en": "Play No. 11[n]To No. 10[n]To No. 12"
   },
   {
    "id": "S_27A:9",
    "box": "choice",
    "speaker": "",
    "jp": "１２番演奏[n]１１番へ[n]１３番へ",
-   "en": ""
+   "en": "Play No. 12[n]To No. 11[n]To No. 13"
   },
   {
    "id": "S_27A:10",
    "box": "choice",
    "speaker": "",
    "jp": "１３番演奏[n]１２番へ[n]１４番へ",
-   "en": ""
+   "en": "Play No. 13[n]To No. 12[n]To No. 14"
   },
   {
    "id": "S_27A:11",
    "box": "choice",
    "speaker": "",
    "jp": "１４番演奏[n]１３番へ[n]１５番へ",
-   "en": ""
+   "en": "Play No. 14[n]To No. 13[n]To No. 15"
   },
   {
    "id": "S_27A:12",
    "box": "choice",
    "speaker": "",
    "jp": "１５番演奏[n]１４番へ[n]１６番へ",
-   "en": ""
+   "en": "Play No. 15[n]To No. 14[n]To No. 16"
   },
   {
    "id": "S_27A:13",
    "box": "choice",
    "speaker": "",
    "jp": "１６番演奏[n]１５番へ[n]１７番へ",
-   "en": ""
+   "en": "Play No. 16[n]To No. 15[n]To No. 17"
   },
   {
    "id": "S_27A:14",
    "box": "choice",
    "speaker": "",
    "jp": "１７番演奏[n]１６番へ[n]１８番へ",
-   "en": ""
+   "en": "Play No. 17[n]To No. 16[n]To No. 18"
   },
   {
    "id": "S_27A:15",
    "box": "choice",
    "speaker": "",
    "jp": "１８番演奏[n]１７番へ[n]１９番へ",
-   "en": ""
+   "en": "Play No. 18[n]To No. 17[n]To No. 19"
   },
   {
    "id": "S_27A:16",
    "box": "choice",
    "speaker": "",
    "jp": "１９番演奏[n]１８番へ[n]２０番へ",
-   "en": ""
+   "en": "Play No. 19[n]To No. 18[n]To No. 20"
   },
   {
    "id": "S_27A:17",
    "box": "choice",
    "speaker": "",
    "jp": "２０番演奏[n]１９番へ[n]２１番へ",
-   "en": ""
+   "en": "Play No. 20[n]To No. 19[n]To No. 21"
   },
   {
    "id": "S_27A:18",
    "box": "choice",
    "speaker": "",
    "jp": "２１番演奏[n]２０番へ[n]２２番へ",
-   "en": ""
+   "en": "Play No. 21[n]To No. 20[n]To No. 22"
   },
   {
    "id": "S_27A:19",
    "box": "choice",
    "speaker": "",
    "jp": "２２番演奏[n]２１番へ[n]２３番へ",
-   "en": ""
+   "en": "Play No. 22[n]To No. 21[n]To No. 23"
   },
   {
    "id": "S_27A:20",
    "box": "choice",
    "speaker": "",
    "jp": "２３番演奏[n]２２番へ[n]２４番へ",
-   "en": ""
+   "en": "Play No. 23[n]To No. 22[n]To No. 24"
   },
   {
    "id": "S_27A:21",
    "box": "choice",
    "speaker": "",
    "jp": "２４番演奏[n]２３番へ[n]２５番へ",
-   "en": ""
+   "en": "Play No. 24[n]To No. 23[n]To No. 25"
   },
   {
    "id": "S_27A:22",
    "box": "choice",
    "speaker": "",
    "jp": "２５番演奏[n]２４番へ[n]２６番へ",
-   "en": ""
+   "en": "Play No. 25[n]To No. 24[n]To No. 26"
   },
   {
    "id": "S_27A:23",
    "box": "choice",
    "speaker": "",
    "jp": "２６番演奏[n]２５番へ[n]２７番へ",
-   "en": ""
+   "en": "Play No. 26[n]To No. 25[n]To No. 27"
   },
   {
    "id": "S_27A:24",
    "box": "choice",
    "speaker": "",
    "jp": "２７番演奏[n]２６番へ[n]２８番へ",
-   "en": ""
+   "en": "Play No. 27[n]To No. 26[n]To No. 28"
   },
   {
    "id": "S_27A:25",
    "box": "choice",
    "speaker": "",
    "jp": "２８番演奏[n]２７番へ[n]２９番へ",
-   "en": ""
+   "en": "Play No. 28[n]To No. 27[n]To No. 29"
   },
   {
    "id": "S_27A:26",
    "box": "choice",
    "speaker": "",
    "jp": "２９番演奏[n]２８番へ[n]３０番へ",
-   "en": ""
+   "en": "Play No. 29[n]To No. 28[n]To No. 30"
   },
   {
    "id": "S_27A:27",
    "box": "choice",
    "speaker": "",
    "jp": "３０番演奏[n]２９番へ[n]３１番へ",
-   "en": ""
+   "en": "Play No. 30[n]To No. 29[n]To No. 31"
   },
   {
    "id": "S_27A:28",
    "box": "choice",
    "speaker": "",
    "jp": "３１番演奏[n]３０番へ[n]３２番へ",
-   "en": ""
+   "en": "Play No. 31[n]To No. 30[n]To No. 32"
   },
   {
    "id": "S_27A:29",
    "box": "choice",
    "speaker": "",
    "jp": "３２番演奏[n]３１番へ[n]３３番へ",
-   "en": ""
+   "en": "Play No. 32[n]To No. 31[n]To No. 33"
   },
   {
    "id": "S_27A:30",
    "box": "choice",
    "speaker": "",
    "jp": "３３番演奏[n]３２番へ[n]３４番へ",
-   "en": ""
+   "en": "Play No. 33[n]To No. 32[n]To No. 34"
   },
   {
    "id": "S_27A:31",
    "box": "choice",
    "speaker": "",
    "jp": "３４番演奏[n]３３番へ[n]３５番へ",
-   "en": ""
+   "en": "Play No. 34[n]To No. 33[n]To No. 35"
   },
   {
    "id": "S_27A:32",
    "box": "choice",
    "speaker": "",
    "jp": "３５番演奏[n]３４番へ[n]３６番へ",
-   "en": ""
+   "en": "Play No. 35[n]To No. 34[n]To No. 36"
   },
   {
    "id": "S_27A:33",
    "box": "choice",
    "speaker": "",
    "jp": "３６番演奏[n]３５番へ[n]３７番へ",
-   "en": ""
+   "en": "Play No. 36[n]To No. 35[n]To No. 37"
   },
   {
    "id": "S_27A:34",
    "box": "choice",
    "speaker": "",
    "jp": "３７番演奏[n]３６番へ[n]３８番へ",
-   "en": ""
+   "en": "Play No. 37[n]To No. 36[n]To No. 38"
   },
   {
    "id": "S_27A:35",
    "box": "choice",
    "speaker": "",
    "jp": "３８番演奏[n]３７番へ[n]３９番へ",
-   "en": ""
+   "en": "Play No. 38[n]To No. 37[n]To No. 39"
   },
   {
    "id": "S_27A:36",
    "box": "choice",
    "speaker": "",
    "jp": "３９番演奏[n]３８番へ[n]４０番へ",
-   "en": ""
+   "en": "Play No. 39[n]To No. 38[n]To No. 40"
   },
   {
    "id": "S_27A:37",
    "box": "choice",
    "speaker": "",
    "jp": "４０番演奏[n]３９番へ[n]４１番へ",
-   "en": ""
+   "en": "Play No. 40[n]To No. 39[n]To No. 41"
   },
   {
    "id": "S_27A:38",
    "box": "choice",
    "speaker": "",
    "jp": "４１番演奏[n]４０番へ[n]４２番へ",
-   "en": ""
+   "en": "Play No. 41[n]To No. 40[n]To No. 42"
   },
   {
    "id": "S_27A:39",
    "box": "choice",
    "speaker": "",
    "jp": "４２番演奏[n]４１番へ[n]４３番へ",
-   "en": ""
+   "en": "Play No. 42[n]To No. 41[n]To No. 43"
   },
   {
    "id": "S_27A:40",
    "box": "choice",
    "speaker": "",
    "jp": "４３番演奏[n]４２番へ[n]４４番へ",
-   "en": ""
+   "en": "Play No. 43[n]To No. 42[n]To No. 44"
   },
   {
    "id": "S_27A:41",
    "box": "choice",
    "speaker": "",
    "jp": "４４番演奏[n]４３番へ[n]４５番へ",
-   "en": ""
+   "en": "Play No. 44[n]To No. 43[n]To No. 45"
   },
   {
    "id": "S_27A:42",
    "box": "choice",
    "speaker": "",
    "jp": "４５番演奏[n]４４番へ[n]４６番へ",
-   "en": ""
+   "en": "Play No. 45[n]To No. 44[n]To No. 46"
   },
   {
    "id": "S_27A:43",
    "box": "choice",
    "speaker": "",
    "jp": "４６番演奏[n]４５番へ[n]４７番へ",
-   "en": ""
+   "en": "Play No. 46[n]To No. 45[n]To No. 47"
   },
   {
    "id": "S_27A:44",
    "box": "choice",
    "speaker": "",
    "jp": "４７番演奏[n]４６番へ[n]４８番へ",
-   "en": ""
+   "en": "Play No. 47[n]To No. 46[n]To No. 48"
   },
   {
    "id": "S_27A:45",
    "box": "choice",
    "speaker": "",
    "jp": "４８番演奏[n]４７番へ[n]４９番へ",
-   "en": ""
+   "en": "Play No. 48[n]To No. 47[n]To No. 49"
   },
   {
    "id": "S_27A:46",
    "box": "choice",
    "speaker": "",
    "jp": "４９番演奏[n]４８番へ[n]５０番へ",
-   "en": ""
+   "en": "Play No. 49[n]To No. 48[n]To No. 50"
   },
   {
    "id": "S_27A:47",
    "box": "choice",
    "speaker": "",
    "jp": "５０番演奏[n]４９番へ[n]５１番へ",
-   "en": ""
+   "en": "Play No. 50[n]To No. 49[n]To No. 51"
   },
   {
    "id": "S_27A:48",
    "box": "choice",
    "speaker": "",
    "jp": "５１番演奏[n]５０番へ[n]５２番へ",
-   "en": ""
+   "en": "Play No. 51[n]To No. 50[n]To No. 52"
   },
   {
    "id": "S_27A:49",
    "box": "choice",
    "speaker": "",
    "jp": "５２番演奏[n]５１番へ[n]５３番へ",
-   "en": ""
+   "en": "Play No. 52[n]To No. 51[n]To No. 53"
   },
   {
    "id": "S_27A:50",
    "box": "choice",
    "speaker": "",
    "jp": "５３番演奏[n]５２番へ[n]５４番へ",
-   "en": ""
+   "en": "Play No. 53[n]To No. 52[n]To No. 54"
   },
   {
    "id": "S_27A:51",
    "box": "choice",
    "speaker": "",
    "jp": "５４番演奏[n]５３番へ[n]ＥＸＩＴ選択へ",
-   "en": ""
+   "en": "Play No. 54[n]To No. 53[n]To the exit choice"
   }
  ]
 }

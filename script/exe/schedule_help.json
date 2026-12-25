@@ -5,199 +5,199 @@
    "id": "0x80011B34",
    "box": "schedule_help",
    "jp": "『熱血』[n]　体力低下時にステータスアップ",
-   "en": ""
+   "en": "Hot Blood[n]Raises all stats when HP is low."
   },
   {
    "id": "0x80011B60",
    "box": "schedule_help",
    "jp": "『見切り』[n]　回避能力強化",
-   "en": ""
+   "en": "Foresight[n]Improves dodging."
   },
   {
    "id": "0x80011B7C",
    "box": "schedule_help",
    "jp": "『反撃』[n]　カウンター能力付加",
-   "en": ""
+   "en": "Counter[n]Adds the ability to strike back."
   },
   {
    "id": "0x80011B9C",
    "box": "schedule_help",
    "jp": "『集中』[n]　索敵能力強化",
-   "en": ""
+   "en": "Focus[n]Improves the ability to track enemies."
   },
   {
    "id": "0x80011BB8",
    "box": "schedule_help",
    "jp": "『鉄拳』[n]　打撃力強化",
-   "en": ""
+   "en": "Iron Fist[n]Raises attack power."
   },
   {
    "id": "0x80011BD0",
    "box": "schedule_help",
    "jp": "スケジュールを組み直したい時に[n]使用します。",
-   "en": ""
+   "en": "Use this to plan the schedule over again."
   },
   {
    "id": "0x80011C00",
    "box": "schedule_help",
    "jp": "△ボタンでショートカット可能。",
-   "en": ""
+   "en": "The triangle button is a shortcut for this."
   },
   {
    "id": "0x80011C20",
    "box": "schedule_help",
    "jp": "『土曜日』[n]週の終わり",
-   "en": ""
+   "en": "Saturday[n]The end of the week."
   },
   {
    "id": "0x80011C38",
    "box": "schedule_help",
    "jp": "『金曜日』[n]週の終盤",
-   "en": ""
+   "en": "Friday[n]The week is nearly over."
   },
   {
    "id": "0x80011C50",
    "box": "schedule_help",
    "jp": "『木曜日』[n]週の後半",
-   "en": ""
+   "en": "Thursday[n]The second half of the week."
   },
   {
    "id": "0x80011C68",
    "box": "schedule_help",
    "jp": "『水曜日』[n]週のなかば",
-   "en": ""
+   "en": "Wednesday[n]The middle of the week."
   },
   {
    "id": "0x80011C80",
    "box": "schedule_help",
    "jp": "『火曜日』[n]週の前半",
-   "en": ""
+   "en": "Tuesday[n]The first half of the week."
   },
   {
    "id": "0x80011C98",
    "box": "schedule_help",
    "jp": "『月曜日』[n]週の始まり",
-   "en": ""
+   "en": "Monday[n]The start of the week."
   },
   {
    "id": "0x80011CB0",
    "box": "schedule_help",
    "jp": "『特殊訓練』[n]　戦闘における特殊なスキルを習得、[n]強化します。",
-   "en": ""
+   "en": "Special Training[n]Teaches and improves special battle skills."
   },
   {
    "id": "0x80011CF0",
    "box": "schedule_help",
    "jp": "『弱点克服』[n]　キャラクターの苦手分野を中心に[n]トレーニングします。",
-   "en": ""
+   "en": "Overcome Weakness[n]Training that centers on what the character is bad at."
   },
   {
    "id": "0x80011D34",
    "box": "schedule_help",
    "jp": "『通常訓練』[n]　キャラクターの長所を[n]伸ばしてやります。",
-   "en": ""
+   "en": "Normal Training[n]Builds on what the character is good at."
   },
   {
    "id": "0x80011D6C",
    "box": "schedule_help",
    "jp": "ホワイトボウ[n]　光の矢を打ち出して攻撃します。",
-   "en": ""
+   "en": "White Bow[n]Attacks by shooting arrows of light."
   },
   {
    "id": "0x80011D9C",
    "box": "schedule_help",
    "jp": "ピンクブレード[n]　刀を振った時に発生する[n]真空の刃で攻撃します。",
-   "en": ""
+   "en": "Pink Blade[n]Attacks with the vacuum blade that a swing of the sword creates."
   },
   {
    "id": "0x80011DDC",
    "box": "schedule_help",
    "jp": "グリーンチャクラム[n]　チャクラムを投げて攻撃します。",
-   "en": ""
+   "en": "Green Chakram[n]Attacks by throwing chakrams."
   },
   {
    "id": "0x80011E14",
    "box": "schedule_help",
    "jp": "イエローバット[n]　バットでボールをノックして攻撃します。",
-   "en": ""
+   "en": "Yellow Bat[n]Attacks by batting balls at the enemy."
   },
   {
    "id": "0x80011E50",
    "box": "schedule_help",
    "jp": "ブルージャベリン[n]　槍を投てきして攻撃します。",
-   "en": ""
+   "en": "Blue Javelin[n]Attacks by throwing a spear."
   },
   {
    "id": "0x80011E80",
    "box": "schedule_help",
    "jp": "レッドトンファー[n]　トンファーの衝撃波で攻撃します。",
-   "en": ""
+   "en": "Red Tonfa[n]Attacks with the tonfa's shock waves."
   },
   {
    "id": "0x80011EB8",
    "box": "schedule_help",
    "jp": "百合沢美織（ゆりさわ　みおり）[n]２年Ａ組　生徒会副会長[n]学園のアイドル…という事になっている",
-   "en": ""
+   "en": "Miori Yurisawa, Class 2-A[n]Student council vice president. The school idol... or so they say."
   },
   {
    "id": "0x80011F14",
    "box": "schedule_help",
    "jp": "桜井智恵理（さくらい　ちえり）[n]１年Ｇ組　居合道部　占い愛好会所属[n]図書室で本を読むのが趣味",
-   "en": ""
+   "en": "Chieri Sakurai, Class 1-G[n]Iaido Club and Fortune-Telling Society. Her hobby is reading in the library."
   },
   {
    "id": "0x80011F70",
    "box": "schedule_help",
    "jp": "花翠麗（ふぁ　つぃりぃ）[n]１年Ｆ組　新体操部所属[n]友達を１００人つくるのが目標",
-   "en": ""
+   "en": "Tsuili Fa, Class 1-F[n]Rhythmic Gymnastics Club. Her goal is to make 100 friends."
   },
   {
    "id": "0x80011FC0",
    "box": "schedule_help",
    "jp": "黄瀬京子（きせ　きょうこ）[n]３年Ｄ組[n]カレーが好き",
-   "en": ""
+   "en": "Kyoko Kise, Class 3-D[n]Likes curry."
   },
   {
    "id": "0x80011FF4",
    "box": "schedule_help",
    "jp": "清伊泉（きよい　いずみ）[n]３年Ｂ組　化学部所属[n]渡り廊下付近に現われる事が多い",
-   "en": ""
+   "en": "Izumi Kiyoi, Class 3-B[n]Chemistry Club. Often sighted around the covered walkway."
   },
   {
    "id": "0x80012044",
    "box": "schedule_help",
    "jp": "鳳火燐（おおとり　かりん）[n]２年Ｃ組　格闘部所属[n]天照学園の健康優良児",
-   "en": ""
+   "en": "Karin Otori, Class 2-C[n]Martial Arts Club. The very picture of health at Amaterasu Academy."
   },
   {
    "id": "0x8001208C",
    "box": "schedule_help",
    "jp": "『開発』[n]　武器の強化を行います。",
-   "en": ""
+   "en": "Development[n]Upgrades the weapons."
   },
   {
    "id": "0x800120B0",
    "box": "schedule_help",
    "jp": "『特訓』[n]　各キャラクターのトレーニングを[n]行います。",
-   "en": ""
+   "en": "Training[n]Trains each of the characters."
   },
   {
    "id": "0x800120E8",
    "box": "schedule_help",
    "jp": "△ボタンで[n]同コマンドを実行できます",
-   "en": ""
+   "en": "The triangle button runs the same command."
   },
   {
    "id": "0x80012110",
    "box": "schedule_help",
    "jp": "ｓａｖｅ",
-   "en": ""
+   "en": "Save"
   },
   {
    "id": "0x8001211C",
    "box": "schedule_help",
    "jp": "『システム』[n]　ゲームのセーブ、ロード、終了を[n]行います。",
-   "en": ""
+   "en": "System[n]Save, load or quit the game."
   }
  ]
 }

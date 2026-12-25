@@ -5,607 +5,607 @@
    "id": "0x80016C1C",
    "box": "battle_move_line",
    "jp": "合体技　ソルブラスター　使用可能",
-   "en": ""
+   "en": "Joint attack Solblaster is ready"
   },
   {
    "id": "0x80016C40",
    "box": "battle_move_line",
    "jp": "かりんチャージ　　　　　　ＢＰ　１０味方の攻撃力ＵＰ",
-   "en": ""
+   "en": "Karin Charge[x240]BP[x264]10[n]Raises allies' attack"
   },
   {
    "id": "0x80016C78",
    "box": "battle_move_line",
    "jp": "かりんパンチ　　　　　　　ＢＰ　１０単体攻撃",
-   "en": ""
+   "en": "Karin Punch[x240]BP[x264]10[n]Attacks one enemy"
   },
   {
    "id": "0x80016CA8",
    "box": "battle_move_line",
    "jp": "フルポテンシャルα　　　　ＢＰ　　５必殺技使用時の命中率、打撃力ＵＰ",
-   "en": ""
+   "en": "Full Potential α[x240]BP[x270]5[n]Raises a special attack's accuracy and power"
   },
   {
    "id": "0x80016CF0",
    "box": "battle_move_line",
    "jp": "フルポテンシャルβ　　　　ＢＰ　　５必殺技使用時の命中率、打撃力ＵＰ",
-   "en": ""
+   "en": "Full Potential β[x240]BP[x270]5[n]Raises a special attack's accuracy and power"
   },
   {
    "id": "0x80016D38",
    "box": "battle_move_line",
    "jp": "アブソーブ　　　　　　　　ＢＰ　　４必殺技にＨＰ回復能力を追加",
-   "en": ""
+   "en": "Absorb[x240]BP[x270]4[n]Adds HP recovery to a special attack"
   },
   {
    "id": "0x80016D78",
    "box": "battle_move_line",
    "jp": "ブラーンチ　　　　　　　　ＢＰ　　７必殺技を全体対応にする",
-   "en": ""
+   "en": "Branch[x240]BP[x270]7[n]Makes a special attack hit everyone"
   },
   {
    "id": "0x80016DB4",
    "box": "battle_move_line",
    "jp": "ダブルハリケーン　　　　　ＢＰ　　５必殺技２回発動",
-   "en": ""
+   "en": "Double Hurricane[x240]BP[x270]5[n]Uses a special attack twice"
   },
   {
    "id": "0x80016DE8",
    "box": "battle_move_line",
    "jp": "サーチ　　　　　　　　　　ＢＰ　　３必殺技命中率９９％",
-   "en": ""
+   "en": "Search[x240]BP[x270]3[n]Special attacks hit 99% of the time"
   },
   {
    "id": "0x80016E20",
    "box": "battle_move_line",
    "jp": "ターボ　　　　　　　　　　ＢＰ　　５必殺技の打撃力２倍",
-   "en": ""
+   "en": "Turbo[x240]BP[x270]5[n]Doubles a special attack's power"
   },
   {
    "id": "0x80016E58",
    "box": "battle_move_line",
    "jp": "身代わり",
-   "en": ""
+   "en": "Substitute"
   },
   {
    "id": "0x80016E64",
    "box": "battle_move_line",
    "jp": "通常防御",
-   "en": ""
+   "en": "Normal Defense"
   },
   {
    "id": "0x80016E70",
    "box": "battle_move_line",
    "jp": "敵単体・前列",
-   "en": ""
+   "en": "One enemy, front row"
   },
   {
    "id": "0x80016E80",
    "box": "battle_move_line",
    "jp": "エース・テンプテーション　ＢＰ　１５敵全体を誘惑する",
-   "en": ""
+   "en": "Ace Temptation[x240]BP[x264]15[n]Seduces all enemies"
   },
   {
    "id": "0x80016EB8",
    "box": "battle_move_line",
    "jp": "エース・チャージ　　　　　ＢＰ　１０味方全員　ＢＰ回復",
-   "en": ""
+   "en": "Ace Charge[x240]BP[x264]10[n]Restores all allies' BP"
   },
   {
    "id": "0x80016EF0",
    "box": "battle_move_line",
    "jp": "エース・リカバリー　　　　ＢＰ　　５味方全員　身体異常回復",
-   "en": ""
+   "en": "Ace Recovery[x240]BP[x270]5[n]Cures all allies' physical ailments"
   },
   {
    "id": "0x80016F2C",
    "box": "battle_move_line",
    "jp": "エース・ショット　　　　　ＢＰ　１０全体攻撃　貫通効果有り",
-   "en": ""
+   "en": "Ace Shot[x240]BP[x264]10[n]Attacks all enemies, piercing"
   },
   {
    "id": "0x80016F68",
    "box": "battle_move_line",
    "jp": "ドラゴン・ブレス　　　　　ＢＰ　１５全体攻撃",
-   "en": ""
+   "en": "Dragon Breath[x240]BP[x264]15[n]Attacks all enemies"
   },
   {
    "id": "0x80016F98",
    "box": "battle_move_line",
    "jp": "ドラゴン・ナックル　　　　ＢＰ　１０全体攻撃",
-   "en": ""
+   "en": "Dragon Knuckle[x240]BP[x264]10[n]Attacks all enemies"
   },
   {
    "id": "0x80016FC8",
    "box": "battle_move_line",
    "jp": "サルベーション・レイ　　　ＢＰ　３０味方全員　ＨＰ回復",
-   "en": ""
+   "en": "Salvation Ray[x240]BP[x264]30[n]Restores all allies' HP"
   },
   {
    "id": "0x80017000",
    "box": "battle_move_line",
    "jp": "ペリファイ・ライト　　　　ＢＰ　１０味方全員　状態回復",
-   "en": ""
+   "en": "Purify Light[x240]BP[x264]10[n]Cures all allies' status ailments"
   },
   {
    "id": "0x80017038",
    "box": "battle_move_line",
    "jp": "ヒーリングレイ　　　　　　ＢＰ　　５味方全員　ＨＰ回復",
-   "en": ""
+   "en": "Healing Ray[x240]BP[x270]5[n]Restores all allies' HP"
   },
   {
    "id": "0x80017070",
    "box": "battle_move_line",
    "jp": "パニッシュ　　　　　　　　ＢＰ　１５敵全体　防御力低下",
-   "en": ""
+   "en": "Punish[x240]BP[x264]15[n]Lowers all enemies' defense"
   },
   {
    "id": "0x800170A8",
    "box": "battle_move_line",
    "jp": "フラッシュ・インパクト　　ＢＰ　１０全体攻撃　マヒ付加",
-   "en": ""
+   "en": "Flash Impact[x240]BP[x264]10[n]Attacks and paralyzes all enemies"
   },
   {
    "id": "0x800170E0",
    "box": "battle_move_line",
    "jp": "サート　　　　　　　　　　ＢＰ　１５敵全体を脅迫する",
-   "en": ""
+   "en": "Dirt[x240]BP[x264]15[n]Blackmails all enemies"
   },
   {
    "id": "0x80017118",
    "box": "battle_move_line",
    "jp": "チャージ　　　　　　　　　ＢＰ　１０味方全員　ＢＰ回復",
-   "en": ""
+   "en": "Charge[x240]BP[x264]10[n]Restores all allies' BP"
   },
   {
    "id": "0x80017150",
    "box": "battle_move_line",
    "jp": "リカバリー　　　　　　　　ＢＰ　　５味方全員　身体異常回復",
-   "en": ""
+   "en": "Recovery[x240]BP[x270]5[n]Cures all allies' physical ailments"
   },
   {
    "id": "0x8001718C",
    "box": "battle_move_line",
    "jp": "マーシィ　　　　　　　　　ＢＰ　２０味方全員　状態、ＨＰ完全回復",
-   "en": ""
+   "en": "Mercy[x240]BP[x264]20[n]Fully restores all allies' HP and status"
   },
   {
    "id": "0x800171D0",
    "box": "battle_move_line",
    "jp": "アースウィンド　　　　　　ＢＰ　　５味方全員　ＨＰ回復",
-   "en": ""
+   "en": "Earth Wind[x240]BP[x270]5[n]Restores all allies' HP"
   },
   {
    "id": "0x80017208",
    "box": "battle_move_line",
    "jp": "ウィスパー　　　　　　　　ＢＰ　１５全体攻撃　硬直",
-   "en": ""
+   "en": "Whisper[x240]BP[x264]15[n]Attacks all enemies, freezing them stiff"
   },
   {
    "id": "0x8001723C",
    "box": "battle_move_line",
    "jp": "チェリーボム　　　　　　　ＢＰ　１０全体攻撃",
-   "en": ""
+   "en": "Cherry Bomb[x240]BP[x264]10[n]Attacks all enemies"
   },
   {
    "id": "0x8001726C",
    "box": "battle_move_line",
    "jp": "殺人魔球　　　　　　　　　ＢＰ　４０全体攻撃　即死有り",
-   "en": ""
+   "en": "Killer Pitch[x240]BP[x264]40[n]Attacks all enemies, may kill instantly"
   },
   {
    "id": "0x800172A4",
    "box": "battle_move_line",
    "jp": "スーパーＺ　　　　　　　　ＢＰ　１５全体攻撃　貫通効果有り",
-   "en": ""
+   "en": "Super Z[x240]BP[x264]15[n]Attacks all enemies, piercing"
   },
   {
    "id": "0x800172E0",
    "box": "battle_move_line",
    "jp": "パイルボール　　　　　　　ＢＰ　１０全体攻撃",
-   "en": ""
+   "en": "Pile Ball[x240]BP[x264]10[n]Attacks all enemies"
   },
   {
    "id": "0x80017310",
    "box": "battle_move_line",
    "jp": "ホームラン・飯綱落とし　　ＢＰ　２０全体＋α　防御不能　メカには無効",
-   "en": ""
+   "en": "Home Run Izuna Drop[x240]BP[x264]20[n]All + α, unblockable, useless on machines"
   },
   {
    "id": "0x80017358",
    "box": "battle_move_line",
    "jp": "真空地獄車　　　　　　　　ＢＰ　１５全体攻撃　防御不能　メカには無効",
-   "en": ""
+   "en": "Vacuum Hell Wheel[x240]BP[x264]15[n]Hits all, unblockable, useless on machines"
   },
   {
    "id": "0x800173A0",
    "box": "battle_move_line",
    "jp": "マッハ・大外刈り　　　　　ＢＰ　１０全体攻撃　防御不能　メカには無効",
-   "en": ""
+   "en": "Mach Osoto Gari[x240]BP[x264]10[n]Hits all, unblockable, useless on machines"
   },
   {
    "id": "0x800173E8",
    "box": "battle_move_line",
    "jp": "デスクラウド　　　　　　　ＢＰ　５０全体攻撃　即死有り",
-   "en": ""
+   "en": "Death Cloud[x240]BP[x264]50[n]Attacks all enemies, may kill instantly"
   },
   {
    "id": "0x80017420",
    "box": "battle_move_line",
    "jp": "ニトロ　　　　　　　　　　ＢＰ　１５全体攻撃",
-   "en": ""
+   "en": "Nitro[x240]BP[x264]15[n]Attacks all enemies"
   },
   {
    "id": "0x80017450",
    "box": "battle_move_line",
    "jp": "ポイズン　　　　　　　　　ＢＰ　１０全体攻撃　毒付可",
-   "en": ""
+   "en": "Poison[x240]BP[x264]10[n]Attacks and poisons all enemies"
   },
   {
    "id": "0x80017488",
    "box": "battle_move_line",
    "jp": "フレア・ブレス　　　　　　ＢＰ　２０味方全員の攻撃力を大幅にＵＰ",
-   "en": ""
+   "en": "Flare Breath[x240]BP[x264]20[n]Greatly raises all allies' attack"
   },
   {
    "id": "0x800174CC",
    "box": "battle_move_line",
    "jp": "スレイプニル・チャージ　　ＢＰ　１５味方全員の攻撃力ＵＰ",
-   "en": ""
+   "en": "Sleipnir Charge[x240]BP[x264]15[n]Raises all allies' attack"
   },
   {
    "id": "0x80017508",
    "box": "battle_move_line",
    "jp": "ウィスプ・ライト　　　　　ＢＰ　１０味方全員の攻撃力ＵＰ",
-   "en": ""
+   "en": "Wisp Light[x240]BP[x264]10[n]Raises all allies' attack"
   },
   {
    "id": "0x80017544",
    "box": "battle_move_line",
    "jp": "フェニックス・ウィング　　ＢＰ　４０全体に大打撃",
-   "en": ""
+   "en": "Phoenix Wing[x240]BP[x264]40[n]Massive damage to all enemies"
   },
   {
    "id": "0x80017578",
    "box": "battle_move_line",
    "jp": "イフリート・ナックル　　　ＢＰ　２０全体攻撃",
-   "en": ""
+   "en": "Ifrit Knuckle[x240]BP[x264]20[n]Attacks all enemies"
   },
   {
    "id": "0x800175A8",
    "box": "battle_move_line",
    "jp": "サラマンダ・ブロウ　　　　ＢＰ　１０全体攻撃",
-   "en": ""
+   "en": "Salamander Blow[x240]BP[x264]10[n]Attacks all enemies"
   },
   {
    "id": "0x800175D8",
    "box": "battle_move_line",
    "jp": "エース・テンプテーション　ＢＰ　１５敵単体を誘惑する",
-   "en": ""
+   "en": "Ace Temptation[x240]BP[x264]15[n]Seduces one enemy"
   },
   {
    "id": "0x80017610",
    "box": "battle_move_line",
    "jp": "エース・チャージ　　　　　ＢＰ　１０味方単体　ＢＰ回復",
-   "en": ""
+   "en": "Ace Charge[x240]BP[x264]10[n]Restores one ally's BP"
   },
   {
    "id": "0x80017648",
    "box": "battle_move_line",
    "jp": "エース・リカバリー　　　　ＢＰ　　５味方単体　身体異常回復",
-   "en": ""
+   "en": "Ace Recovery[x240]BP[x270]5[n]Cures one ally's physical ailments"
   },
   {
    "id": "0x80017684",
    "box": "battle_move_line",
    "jp": "エース・ショット　　　　　ＢＰ　１０単体攻撃　貫通効果有り",
-   "en": ""
+   "en": "Ace Shot[x240]BP[x264]10[n]Attacks one enemy, piercing"
   },
   {
    "id": "0x800176C0",
    "box": "battle_move_line",
    "jp": "エース・コンボプラス　　　ＢＰ　１０８回連続攻撃",
-   "en": ""
+   "en": "Ace Combo Plus[x240]BP[x264]10[n]Attacks 8 times in a row"
   },
   {
    "id": "0x800176F4",
    "box": "battle_move_line",
    "jp": "エース・コンボ　　　　　　ＢＰ　　５４回連続攻撃",
-   "en": ""
+   "en": "Ace Combo[x240]BP[x270]5[n]Attacks 4 times in a row"
   },
   {
    "id": "0x80017728",
    "box": "battle_move_line",
    "jp": "サルベーション・レイ　　　ＢＰ　２０味方全体　ＨＰ回復",
-   "en": ""
+   "en": "Salvation Ray[x240]BP[x264]20[n]Restores all allies' HP"
   },
   {
    "id": "0x80017760",
    "box": "battle_move_line",
    "jp": "ファイナル・Ｄ・ブレス　　ＢＰ　３０全体攻撃",
-   "en": ""
+   "en": "Final Dragon Breath[x240]BP[x264]30[n]Attacks all enemies"
   },
   {
    "id": "0x80017790",
    "box": "battle_move_line",
    "jp": "ドラゴン・ブレス　　　　　ＢＰ　１５単体攻撃",
-   "en": ""
+   "en": "Dragon Breath[x240]BP[x264]15[n]Attacks one enemy"
   },
   {
    "id": "0x800177C0",
    "box": "battle_move_line",
    "jp": "ドラゴン・ナックル　　　　ＢＰ　１０単体攻撃",
-   "en": ""
+   "en": "Dragon Knuckle[x240]BP[x264]10[n]Attacks one enemy"
   },
   {
    "id": "0x800177F0",
    "box": "battle_move_line",
    "jp": "サルベーション・レイ　　　ＢＰ　３０味方全体　ＨＰ回復",
-   "en": ""
+   "en": "Salvation Ray[x240]BP[x264]30[n]Restores all allies' HP"
   },
   {
    "id": "0x80017828",
    "box": "battle_move_line",
    "jp": "ペリファイ・ライト　　　　ＢＰ　１０味方単体　状態回復",
-   "en": ""
+   "en": "Purify Light[x240]BP[x264]10[n]Cures one ally's status ailments"
   },
   {
    "id": "0x80017860",
    "box": "battle_move_line",
    "jp": "ヒーリングレイ　　　　　　ＢＰ　　５味方単体　ＨＰ回復",
-   "en": ""
+   "en": "Healing Ray[x240]BP[x270]5[n]Restores one ally's HP"
   },
   {
    "id": "0x80017898",
    "box": "battle_move_line",
    "jp": "ヘヴンズ・ソード　　　　　ＢＰ　３０全体攻撃＋？？？？",
-   "en": ""
+   "en": "Heaven's Sword[x240]BP[x264]30[n]Attacks all enemies + ????"
   },
   {
    "id": "0x800178D0",
    "box": "battle_move_line",
    "jp": "パニッシュ　　　　　　　　ＢＰ　１５敵単体　防御力低下",
-   "en": ""
+   "en": "Punish[x240]BP[x264]15[n]Lowers one enemy's defense"
   },
   {
    "id": "0x80017908",
    "box": "battle_move_line",
    "jp": "フラッシュ・インパクト　　ＢＰ　１０単体攻撃　マヒ付加",
-   "en": ""
+   "en": "Flash Impact[x240]BP[x264]10[n]Attacks and paralyzes one enemy"
   },
   {
    "id": "0x80017940",
    "box": "battle_move_line",
    "jp": "サート　　　　　　　　　　ＢＰ　１５敵単体を脅迫する",
-   "en": ""
+   "en": "Dirt[x240]BP[x264]15[n]Blackmails one enemy"
   },
   {
    "id": "0x80017978",
    "box": "battle_move_line",
    "jp": "チャージ　　　　　　　　　ＢＰ　１０味方単体　ＢＰ回復",
-   "en": ""
+   "en": "Charge[x240]BP[x264]10[n]Restores one ally's BP"
   },
   {
    "id": "0x800179B0",
    "box": "battle_move_line",
    "jp": "リカバリー　　　　　　　　ＢＰ　　５味方単体　身体異常回復",
-   "en": ""
+   "en": "Recovery[x240]BP[x270]5[n]Cures one ally's physical ailments"
   },
   {
    "id": "0x800179EC",
    "box": "battle_move_line",
    "jp": "サウンド・ウェーブ　　　　ＢＰ　１０全体攻撃　貫通効果有り",
-   "en": ""
+   "en": "Sound Wave[x240]BP[x264]10[n]Attacks all enemies, piercing"
   },
   {
    "id": "0x80017A28",
    "box": "battle_move_line",
    "jp": "超・ハウリング・ボイス　　ＢＰ　１０全体攻撃　マヒ付加",
-   "en": ""
+   "en": "Super Howling Voice[x240]BP[x264]10[n]Attacks and paralyzes all enemies"
   },
   {
    "id": "0x80017A60",
    "box": "battle_move_line",
    "jp": "ハウリング・ボイス　　　　ＢＰ　　５全体攻撃　マヒ付加",
-   "en": ""
+   "en": "Howling Voice[x240]BP[x270]5[n]Attacks and paralyzes all enemies"
   },
   {
    "id": "0x80017A98",
    "box": "battle_move_line",
    "jp": "マーシィ　　　　　　　　　ＢＰ　２０味方単体　状態、ＨＰ完全回復",
-   "en": ""
+   "en": "Mercy[x240]BP[x264]20[n]Fully restores one ally's HP and status"
   },
   {
    "id": "0x80017ADC",
    "box": "battle_move_line",
    "jp": "チェリーストーム　　　　　ＢＰ　３０全体攻撃　ＨＰ回復付可",
-   "en": ""
+   "en": "Cherry Storm[x240]BP[x264]30[n]Attacks all enemies and restores HP"
   },
   {
    "id": "0x80017B18",
    "box": "battle_move_line",
    "jp": "アースウィンド　　　　　　ＢＰ　　５味方単体　ＨＰ回復",
-   "en": ""
+   "en": "Earth Wind[x240]BP[x270]5[n]Restores one ally's HP"
   },
   {
    "id": "0x80017B50",
    "box": "battle_move_line",
    "jp": "ウィスパー　　　　　　　　ＢＰ　１５単体攻撃　硬直",
-   "en": ""
+   "en": "Whisper[x240]BP[x264]15[n]Attacks one enemy, freezing it stiff"
   },
   {
    "id": "0x80017B84",
    "box": "battle_move_line",
    "jp": "アースクェイク　　　　　　ＢＰ　２０全体攻撃",
-   "en": ""
+   "en": "Earthquake[x240]BP[x264]20[n]Attacks all enemies"
   },
   {
    "id": "0x80017BB4",
    "box": "battle_move_line",
    "jp": "チェリーボム　　　　　　　ＢＰ　１０単体攻撃",
-   "en": ""
+   "en": "Cherry Bomb[x240]BP[x264]10[n]Attacks one enemy"
   },
   {
    "id": "0x80017BE4",
    "box": "battle_move_line",
    "jp": "友達になろうよ～　　　　　ＢＰ　３０敵単体を味方に引き込む",
-   "en": ""
+   "en": "Let's Be Friends[x240]BP[x264]30[n]Wins one enemy over to your side"
   },
   {
    "id": "0x80017C20",
    "box": "battle_move_line",
    "jp": "がんばって～　　　　　　　ＢＰ　１５味方単体　ＢＰ回復",
-   "en": ""
+   "en": "Do Your Best[x240]BP[x264]15[n]Restores one ally's BP"
   },
   {
    "id": "0x80017C58",
    "box": "battle_move_line",
    "jp": "元気だして～　　　　　　　ＢＰ　１０味方単体　身体異常回復",
-   "en": ""
+   "en": "Cheer Up[x240]BP[x264]10[n]Cures one ally's physical ailments"
   },
   {
    "id": "0x80017C94",
    "box": "battle_move_line",
    "jp": "鎌いたち　　　　　　　　　ＢＰ　２０単体攻撃　貫通効果有り",
-   "en": ""
+   "en": "Kamaitachi[x240]BP[x264]20[n]Attacks one enemy, piercing"
   },
   {
    "id": "0x80017CD0",
    "box": "battle_move_line",
    "jp": "烈風陣　　　　　　　　　　ＢＰ　２０８回連続攻撃",
-   "en": ""
+   "en": "Violent Gale[x240]BP[x264]20[n]Attacks 8 times in a row"
   },
   {
    "id": "0x80017D04",
    "box": "battle_move_line",
    "jp": "春風陣　　　　　　　　　　ＢＰ　１５４回連続攻撃",
-   "en": ""
+   "en": "Spring Gale[x240]BP[x264]15[n]Attacks 4 times in a row"
   },
   {
    "id": "0x80017D38",
    "box": "battle_move_line",
    "jp": "殺人魔球　　　　　　　　　ＢＰ　４０単体攻撃　即死有り",
-   "en": ""
+   "en": "Killer Pitch[x240]BP[x264]40[n]Attacks one enemy, may kill instantly"
   },
   {
    "id": "0x80017D70",
    "box": "battle_move_line",
    "jp": "スーパーＺ　　　　　　　　ＢＰ　１５単体攻撃　貫通効果有り",
-   "en": ""
+   "en": "Super Z[x240]BP[x264]15[n]Attacks one enemy, piercing"
   },
   {
    "id": "0x80017DAC",
    "box": "battle_move_line",
    "jp": "パイルボール　　　　　　　ＢＰ　１０単体攻撃",
-   "en": ""
+   "en": "Pile Ball[x240]BP[x264]10[n]Attacks one enemy"
   },
   {
    "id": "0x80017DDC",
    "box": "battle_move_line",
    "jp": "ホームラン・飯綱落とし　　ＢＰ　２０単体＋α　防御不能　メカには無効",
-   "en": ""
+   "en": "Home Run Izuna Drop[x240]BP[x264]20[n]One + α, unblockable, useless on machines"
   },
   {
    "id": "0x80017E24",
    "box": "battle_move_line",
    "jp": "真空地獄車　　　　　　　　ＢＰ　１５単体攻撃　防御不能　メカには無効",
-   "en": ""
+   "en": "Vacuum Hell Wheel[x240]BP[x264]15[n]Hits one, unblockable, useless on machines"
   },
   {
    "id": "0x80017E6C",
    "box": "battle_move_line",
    "jp": "マッハ・大外刈り　　　　　ＢＰ　１０単体攻撃　防御不能　メカには無効",
-   "en": ""
+   "en": "Mach Osoto Gari[x240]BP[x264]10[n]Hits one, unblockable, useless on machines"
   },
   {
    "id": "0x80017EB4",
    "box": "battle_move_line",
    "jp": "ウォーターシュラウド　　　ＢＰ　２５味方全員　バリアを張る",
-   "en": ""
+   "en": "Water Shroud[x240]BP[x264]25[n]Puts a barrier around all allies"
   },
   {
    "id": "0x80017EF0",
    "box": "battle_move_line",
    "jp": "パラライズ　　　　　　　　ＢＰ　２０敵全体　マヒ付可",
-   "en": ""
+   "en": "Paralyze[x240]BP[x264]20[n]Paralyzes all enemies"
   },
   {
    "id": "0x80017F28",
    "box": "battle_move_line",
    "jp": "オキシディション　　　　　ＢＰ　１２敵全体　防御力低下",
-   "en": ""
+   "en": "Oxidation[x240]BP[x264]12[n]Lowers all enemies' defense"
   },
   {
    "id": "0x80017F60",
    "box": "battle_move_line",
    "jp": "デスクラウド　　　　　　　ＢＰ　５０単体攻撃　即死有り",
-   "en": ""
+   "en": "Death Cloud[x240]BP[x264]50[n]Attacks one enemy, may kill instantly"
   },
   {
    "id": "0x80017F98",
    "box": "battle_move_line",
    "jp": "ニトロ　　　　　　　　　　ＢＰ　１５単体攻撃",
-   "en": ""
+   "en": "Nitro[x240]BP[x264]15[n]Attacks one enemy"
   },
   {
    "id": "0x80017FC8",
    "box": "battle_move_line",
    "jp": "ポイズン　　　　　　　　　ＢＰ　１０単体攻撃　毒付可",
-   "en": ""
+   "en": "Poison[x240]BP[x264]10[n]Attacks and poisons one enemy"
   },
   {
    "id": "0x80018000",
    "box": "battle_move_line",
    "jp": "フレア・ブレス　　　　　　ＢＰ　２０味方の攻撃力を大幅にＵＰ",
-   "en": ""
+   "en": "Flare Breath[x240]BP[x264]20[n]Greatly raises an ally's attack"
   },
   {
    "id": "0x80018040",
    "box": "battle_move_line",
    "jp": "スレイプニル・チャージ　　ＢＰ　１５味方の攻撃力ＵＰ",
-   "en": ""
+   "en": "Sleipnir Charge[x240]BP[x264]15[n]Raises an ally's attack"
   },
   {
    "id": "0x80018078",
    "box": "battle_move_line",
    "jp": "ウィスプ・ライト　　　　　ＢＰ　１０味方の攻撃力ＵＰ",
-   "en": ""
+   "en": "Wisp Light[x240]BP[x264]10[n]Raises an ally's attack"
   },
   {
    "id": "0x800180B0",
    "box": "battle_move_line",
    "jp": "フェニックス・ウィング　　ＢＰ　４０単体に大打撃",
-   "en": ""
+   "en": "Phoenix Wing[x240]BP[x264]40[n]Massive damage to one enemy"
   },
   {
    "id": "0x800180E4",
    "box": "battle_move_line",
    "jp": "イフリート・ナックル　　　ＢＰ　２０単体攻撃",
-   "en": ""
+   "en": "Ifrit Knuckle[x240]BP[x264]20[n]Attacks one enemy"
   },
   {
    "id": "0x80018114",
    "box": "battle_move_line",
    "jp": "サラマンダ・ブロウ　　　　ＢＰ　１０単体攻撃",
-   "en": ""
+   "en": "Salamander Blow[x240]BP[x264]10[n]Attacks one enemy"
   },
   {
    "id": "0x800C6A34",
    "box": "battle_move_line",
    "jp": "かばう",
-   "en": ""
+   "en": "Cover"
   },
   {
    "id": "0x800C6A3C",
    "box": "battle_move_line",
    "jp": "鉄壁",
-   "en": ""
+   "en": "Iron Wall"
   },
   {
    "id": "0x800C6A44",
    "box": "battle_move_line",
    "jp": "敵単体",
-   "en": ""
+   "en": "One enemy"
   },
   {
    "id": "0x800C6A4C",
